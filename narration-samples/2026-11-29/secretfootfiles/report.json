@@ -1,0 +1,66 @@
+{
+ "channel": "secretfootfiles",
+ "env": {
+  "has_readable_gemini_key": false,
+  "cpus": 2
+ },
+ "gemini_models": {
+  "error": "403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorIn"
+ },
+ "takes": [
+  {
+   "use": "legacy",
+   "file": "00_current_kokoro_bm_george.mp3",
+   "engine": "kokoro",
+   "model": null,
+   "voice": "bm_george:0.6,bm_lewis:0.4",
+   "duration_s": 56.17,
+   "auto_qc": {
+    "duration_s": 56.17,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.0,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 69.2,
+   "fallback_used": false
+  },
+  {
+   "use": "candidate:0",
+   "voice": "Fenrir",
+   "error": "all narration engines failed:\ngemini/Fenrir: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\","
+  },
+  {
+   "use": "candidate:1",
+   "voice": "Puck",
+   "error": "all narration engines failed:\ngemini/Puck: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n "
+  },
+  {
+   "use": "candidate:2",
+   "voice": "Orus",
+   "error": "all narration engines failed:\ngemini/Orus: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\",\n "
+  },
+  {
+   "use": "candidate:3",
+   "file": "kokoro_am_fenrir.mp3",
+   "engine": "kokoro",
+   "model": null,
+   "voice": "am_fenrir",
+   "duration_s": 49.84,
+   "auto_qc": {
+    "duration_s": 49.84,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.2,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 33.5,
+   "fallback_used": false
+  }
+ ],
+ "month_spend_usd": 0
+}
