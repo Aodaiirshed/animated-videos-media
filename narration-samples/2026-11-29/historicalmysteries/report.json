@@ -1,0 +1,66 @@
+{
+ "channel": "historicalmysteries",
+ "env": {
+  "has_readable_gemini_key": false,
+  "cpus": 2
+ },
+ "gemini_models": {
+  "error": "403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorIn"
+ },
+ "takes": [
+  {
+   "use": "legacy",
+   "file": "00_current_kokoro_bm_lewis.mp3",
+   "engine": "kokoro",
+   "model": null,
+   "voice": "bm_lewis",
+   "duration_s": 53.94,
+   "auto_qc": {
+    "duration_s": 53.94,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.1,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 58.5,
+   "fallback_used": false
+  },
+  {
+   "use": "candidate:0",
+   "voice": "Algenib",
+   "error": "all narration engines failed:\ngemini/Algenib: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\""
+  },
+  {
+   "use": "candidate:1",
+   "voice": "Gacrux",
+   "error": "all narration engines failed:\ngemini/Gacrux: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\","
+  },
+  {
+   "use": "candidate:2",
+   "voice": "Charon",
+   "error": "all narration engines failed:\ngemini/Charon: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\","
+  },
+  {
+   "use": "candidate:3",
+   "file": "kokoro_bm_george.mp3",
+   "engine": "kokoro",
+   "model": null,
+   "voice": "bm_george",
+   "duration_s": 56.76,
+   "auto_qc": {
+    "duration_s": 56.76,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.0,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 54.5,
+   "fallback_used": false
+  }
+ ],
+ "month_spend_usd": 0
+}
