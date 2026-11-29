@@ -163,10 +163,17 @@ def t_video_gate(fast):
 
 
 def t_guards():
-    r = run(["git", "diff", "--quiet", "origin/main", "--", "tools/narration/channels.json"])
-    check("guard: tools/narration/channels.json (approved voices) unchanged vs origin/main", r.returncode == 0)
-    r = run(["git", "diff", "--quiet", "origin/main", "--", "tools/review_loop.py", "reviews/_ledger.json", "reviews/README.md"])
-    check("guard: review loop, ledger and rules unchanged vs origin/main", r.returncode == 0)
+    # "this branch did not touch them": diff from the merge-base with main (main itself keeps moving: the daily
+    # runs append to the ledger). Needs main's history; a single-branch shallow clone skips these two guards.
+    run(["git", "fetch", "-q", "--depth=200", "origin", "main"])
+    mb = run(["git", "merge-base", "HEAD", "FETCH_HEAD"]).stdout.strip()
+    if not mb:
+        print("SKIP guards vs main: no merge-base available (shallow single-branch clone)")
+    else:
+        r = run(["git", "diff", "--quiet", mb, "HEAD", "--", "tools/narration/channels.json"])
+        check("guard: this branch does not change tools/narration/channels.json (approved voices)", r.returncode == 0)
+        r = run(["git", "diff", "--quiet", mb, "HEAD", "--", "tools/review_loop.py", "reviews/"])
+        check("guard: this branch does not change the review loop, ledger, rules or any review folder", r.returncode == 0)
     r = run(["bash", "tools/test_review_loop.sh"])
     check("existing review-loop test still ALL PASS", r.returncode == 0 and "ALL PASS" in r.stdout, r.stdout[-200:])
     pat = re.compile(r"(AIza[0-9A-Za-z_\-]{30,}|sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{30,}|xi-api-key\s*[:=]\s*\w{10,})")
