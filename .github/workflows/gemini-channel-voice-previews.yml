@@ -1,0 +1,84 @@
+name: Gemini channel voice previews
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/gemini-channel-voice-previews.yml']
+permissions:
+  contents: read
+concurrency:
+  group: gemini-channel-voice-previews
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Generate four bounded voice previews
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import base64, io, json, os, pathlib, sys, urllib.request, urllib.error, wave
+          key = os.environ['GEMINI_API_KEY']
+          if not key:
+              sys.exit('Missing repository secret')
+          model = 'gemini-3.8-flash-tts'
+          root = pathlib.Path('tools/narration')
+          config = json.loads((root / 'channels.json').read_text(encoding='utf-8'))
+          voices = {'wondersynapse':'Kore', 'secretfootfiles':'Fenrir',
+                    'historicalmysteries':'Algenib', 'daftarnoor':'Sadaltager'}
+          out = pathlib.Path('gemini-previews')
+          out.mkdir(exist_ok=True)
+          report = []
+          for channel, voice in voices.items():
+              lines = json.loads((root / 'samples' / (channel + '.json')).read_text(encoding='utf-8'))
+              # Only the first three lines of the existing public benchmark; no production upload.
+              transcript = ' '.join(line[1] for line in lines[:3])
+              assert len(transcript) <= 1000
+              style = config[channel]['style']
+              body = {'model':model,'input':[{'type':'user_input','content':[{'type':'text','text':transcript,'annotations':[{'type':'speech_metadata','style':style}]}]}], 'response_format':{'type':'audio'},'generation_config':{'speech_config':[{'voice':voice}]}}
+              req = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/interactions', data=json.dumps(body).encode(),headers={'x-goog-api-key':key,'Content-Type':'application/json'})
+              row = {'channel':channel,'voice':voice,'model':model,'transcript':transcript}
+              try:
+                  with urllib.request.urlopen(req,timeout=55) as response:
+                      result = json.load(response)
+                      row['http'] = response.status
+                  blocks = [c for s in result.get('steps',[]) if s.get('type')=='model_output' for c in s.get('content',[]) if c.get('type')=='audio']
+                  if not blocks: raise ValueError('No audio returned')
+                  raw = base64.b64decode(blocks[-1]['data'],validate=True)
+                  with wave.open(io.BytesIO(raw)) as f:
+                      row['seconds'] = round(f.getnframes()/f.getframerate(),2)
+                      row['sample_rate'] = f.getframerate()
+                      if not 0 < row['seconds'] <= 90: raise ValueError('Unexpected audio duration')
+                  filename = channel + '-' + voice + '.wav'
+                  (out / filename).write_bytes(raw)
+                  row['file'] = filename
+                  row['usage'] = result.get('usage',{})
+                  print(channel, voice, 'HTTP',row['http'],row['seconds'],'seconds')
+              except urllib.error.HTTPError as e:
+                  row['http'] = e.code
+                  row['error'] = 'API request failed; not retried'
+                  print(channel, voice, 'HTTP',e.code)
+                  report.append(row)
+                  break
+              except Exception as e:
+                  row['error'] = type(e).__name__
+                  print(channel, voice, row['error'])
+                  report.append(row)
+                  break
+              report.append(row)
+          (out / 'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          if len(report) != 4 or any('file' not in row for row in report):
+              sys.exit(1)
+          PY
+      - name: Save voice previews and usage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: channel-voice-previews
+          path: gemini-previews/
+          retention-days: 7
