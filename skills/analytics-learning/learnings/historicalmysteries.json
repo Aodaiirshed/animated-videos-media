@@ -1,0 +1,15 @@
+{
+ "channel": "historicalmysteries",
+ "updated": "2026-11-29",
+ "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.",
+ "learnings": [
+  {
+   "date": "2026-11-29",
+   "finding": "YouTube-only, posted manually by the user; no per-video analytics connected yet - every metric n/a until he shares them.",
+   "metric": "data gap",
+   "n": null,
+   "status": "confounder",
+   "source": "channel strategy"
+  }
+ ]
+}

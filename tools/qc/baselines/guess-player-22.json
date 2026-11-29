@@ -1,0 +1,227 @@
+{
+ "video": "videos/2026-11-23/guess-player-22.mp4",
+ "channel": "secretfootfiles",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 34.1,
+  "video_duration": 34.066667,
+  "audio_duration": 34.1,
+  "has_audio": true
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   0.75,
+   1.25,
+   4.25,
+   4.75,
+   6.25,
+   6.75,
+   7.25,
+   7.75,
+   8.25,
+   8.75,
+   9.5,
+   10.0,
+   11.0,
+   11.5,
+   12.0,
+   13.0,
+   13.5,
+   14.5,
+   16.5,
+   17.0,
+   17.5,
+   18.25,
+   18.75,
+   19.25,
+   19.75,
+   20.5,
+   21.5,
+   22.0,
+   22.75,
+   23.25,
+   25.75,
+   26.25,
+   27.0,
+   27.5,
+   28.0,
+   28.5,
+   29.75,
+   30.25,
+   30.75,
+   31.25,
+   31.75,
+   32.5,
+   33.5
+  ],
+  "max_gap_s": 3.0,
+  "max_gap_at_s": 1.25,
+  "beats_per_10s": 12.94,
+  "gaps_over_limit": 0,
+  "mean_motion": 10.15,
+  "caption_rows_masked": []
+ },
+ "loudness": {
+  "integrated_lufs": -14.1,
+  "true_peak_db": -1.3,
+  "lra": 1.3
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 34.1,
+   "expect": [
+    30,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": false,
+   "hard": false,
+   "value": 34.1,
+   "expect": [
+    35,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 96.5,
+    "std": 59.9
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 96.5,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 96.5,
+    "t0.5": 97.6
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 9.52,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 3.0,
+    "at_s": 1.25,
+    "beats_per_10s": 12.94
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.033,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.1,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.3,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "mirrored_text",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none"
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "duration_nominal"
+ ],
+ "auto_score": 94.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/qc_base/guess-player-22.png",
+  "times_s": [
+   0.0,
+   5.12,
+   8.53,
+   11.94,
+   15.35,
+   18.76,
+   22.16,
+   25.57,
+   28.99,
+   32.39
+  ]
+ }
+}

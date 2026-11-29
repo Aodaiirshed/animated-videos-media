@@ -1,0 +1,23 @@
+{
+ "channel": "daftarnoor",
+ "updated": "2026-11-29",
+ "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.",
+ "learnings": [
+  {
+   "date": "2026-11-29",
+   "finding": "Adjacent test (Fatima al-Fihri university, 55.8 s) beat Daftar Noor story-reel medians on IG: 982 vs 570 views, 23.3% vs 20.6% viewed, skip 46.8% vs 55.4%, 7.1 vs 1.8 saves/1k.",
+   "metric": "instagram",
+   "n": 1,
+   "status": "hint",
+   "source": "docs/weekly-review-2026-11-29.md"
+  },
+  {
+   "date": "2026-11-29",
+   "finding": "Daftar Noor YouTube is not in Windsor: YouTube metrics are n/a until connected.",
+   "metric": "data gap",
+   "n": null,
+   "status": "confounder",
+   "source": "docs/weekly-review-2026-11-29.md"
+  }
+ ]
+}

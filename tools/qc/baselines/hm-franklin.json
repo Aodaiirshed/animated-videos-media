@@ -1,0 +1,233 @@
+{
+ "video": "videos/2026-11-28/hm-franklin.mp4",
+ "channel": "historicalmysteries",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 53.966667,
+  "video_duration": 53.966667,
+  "audio_duration": 53.952,
+  "has_audio": true
+ },
+ "beats": {
+  "beats": [
+   0.75,
+   1.5,
+   2.0,
+   2.5,
+   4.25,
+   4.75,
+   8.0,
+   11.75,
+   14.0,
+   15.5,
+   16.5,
+   17.0,
+   17.5,
+   18.0,
+   19.0,
+   20.25,
+   22.25,
+   23.75,
+   24.25,
+   24.75,
+   26.0,
+   26.5,
+   27.75,
+   28.75,
+   29.25,
+   31.5,
+   33.0,
+   33.5,
+   34.0,
+   35.25,
+   35.75,
+   37.5,
+   40.5,
+   41.25,
+   41.75,
+   42.25,
+   42.75,
+   43.25,
+   43.75,
+   44.25,
+   44.75,
+   45.25,
+   46.25,
+   47.75,
+   48.25,
+   50.25,
+   53.75
+  ],
+  "max_gap_s": 3.75,
+  "max_gap_at_s": 8.0,
+  "beats_per_10s": 8.7,
+  "gaps_over_limit": 3,
+  "mean_motion": 5.29,
+  "caption_rows_masked": [
+   9
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -13.6,
+  "true_peak_db": -1.1,
+  "lra": 2.0
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 53.97,
+   "expect": [
+    32,
+    58
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": false,
+   "hard": false,
+   "value": 53.97,
+   "expect": [
+    38,
+    52
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 30.3,
+    "std": 47.7
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 30.3,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 30.3,
+    "t0.5": 31.5
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 2.03,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": false,
+   "hard": false,
+   "value": {
+    "max_gap_s": 3.75,
+    "at_s": 8.0,
+    "beats_per_10s": 8.7
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.015,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -13.6,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.1,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "mirrored_text",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none"
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "duration_nominal",
+  "visual_beat_cadence"
+ ],
+ "auto_score": 88.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/qc_base/hm-franklin.png",
+  "times_s": [
+   0.0,
+   8.1,
+   13.49,
+   18.89,
+   24.29,
+   29.68,
+   35.08,
+   40.48,
+   45.87,
+   51.27
+  ]
+ }
+}

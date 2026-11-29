@@ -1,0 +1,39 @@
+{
+ "channel": "wondersynapse",
+ "updated": "2026-11-29",
+ "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.",
+ "learnings": [
+  {
+   "date": "2026-11-29",
+   "finding": "v3 medical pilot (Sleep Paralysis, 52.8 s) beat the old-format YouTube median: 57.6% viewed vs 55.7%, 4.5 vs 1.1 subs/1k, 896 vs 522 views.",
+   "metric": "youtube pct_viewed, subs/1k",
+   "n": 1,
+   "status": "hint",
+   "source": "docs/weekly-review-2026-11-29.md"
+  },
+  {
+   "date": "2026-11-29",
+   "finding": "Instagram: brain-freeze and wrinkly-fingers each 1,323 views (5.7x old median), skip 32% / 27%; high-recognition medical topics carry IG.",
+   "metric": "instagram views, skip",
+   "n": 2,
+   "status": "hint",
+   "source": "docs/weekly-review-2026-11-29.md"
+  },
+  {
+   "date": "2026-11-29",
+   "finding": "TikTok distribution fell from ~900-1,900 to 37-162 views/day from 25 Nov; TikTok numbers are confounded - don't judge formats on TikTok alone until it recovers.",
+   "metric": "tiktok daily views",
+   "n": null,
+   "status": "confounder",
+   "source": "docs/weekly-review-2026-11-29.md"
+  },
+  {
+   "date": "2026-11-29",
+   "finding": "Sleep Paralysis TikTok curve: 64% left at 1 s, 45% at 3 s - the first second is the biggest loss; prioritise a recognisable frame 0 (GPT review 29 Nov agrees).",
+   "metric": "tiktok retention curve",
+   "n": 1,
+   "status": "hint",
+   "source": "docs/weekly-review-2026-11-29.md"
+  }
+ ]
+}
