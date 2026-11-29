@@ -1,0 +1,144 @@
+[
+ {
+  "id": "c1",
+  "text": "A foot 'falls asleep' because sustained pressure stops its nerves sending signals (numbness), not because it is asleep",
+  "where": "narration",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://kidshealth.org/en/kids/foot-asleep.html",
+    "type": "institution",
+    "supports": "compressing the nerves stops them sending messages to the brain; feeling returns when pressure is released"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/24932-paresthesia",
+    "type": "institution",
+    "supports": "transient paresthesia (obdormition) from pressure on the nerve or blood vessels, usually harmless"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Your weight squeezes the nerve and the small vessels that supply it",
+  "where": "narration",
+  "scene": "squeeze",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/24932-paresthesia",
+    "type": "institution",
+    "supports": "release of pressure on the nerve or blood vessels"
+   },
+   {
+    "url": "https://www.the-scientist.com/what-causes-the-pins-and-needles-sensation-73518",
+    "type": "institution",
+    "supports": "compressing a limb cuts off the nerve cells' oxygen and glucose supply"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Nerves run on ATP, which powers their sodium pumps",
+  "where": "narration",
+  "scene": "battery",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK10857/",
+    "type": "textbook",
+    "supports": "Na+/K+ pump efflux ceases when the axon's ATP supply is interrupted (Purves, Neuroscience)"
+   },
+   {
+    "url": "https://www.the-scientist.com/what-causes-the-pins-and-needles-sensation-73518",
+    "type": "institution",
+    "supports": "nerves need oxygen and glucose; ATP powers the sodium pump that keeps the membrane voltage"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537088/",
+    "type": "textbook",
+    "supports": "StatPearls: Na,K-ATPase uses ATP; neurons need it to fire"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Starved of oxygen and sugar, the pumps stall and the signals stop: the foot goes numb",
+  "where": "narration",
+  "scene": "starve",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269401",
+    "type": "primary-study",
+    "study_type": "human nerve excitability study",
+    "sample": "6 healthy subjects",
+    "supports": "brief ischaemia paralyses the electrogenic Na+-K+ pump and depolarises the axon (Grosskreutz et al. 1999)"
+   },
+   {
+    "url": "https://www.the-scientist.com/what-causes-the-pins-and-needles-sensation-73518",
+    "type": "institution",
+    "supports": "less ATP for the sodium pump, the cell stops firing: the dead-limb feeling"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "When blood returns the nerves restart unevenly and sensory nerves, which are more excitable than motor axons, fire on their own (ectopic activity) \u2014 felt as pins and needles",
+  "where": "narration",
+  "scene": "fire",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/69879285",
+    "type": "review",
+    "study_type": "review",
+    "sample": "n/a",
+    "supports": "Mogyoros et al. 2000 Muscle Nerve 23:310: paresthesias are ectopic impulses in cutaneous afferents; afferents more excitable than motor axons; induced by ischaemia and its release"
+   },
+   {
+    "url": "https://www.the-scientist.com/what-causes-the-pins-and-needles-sensation-73518",
+    "type": "institution",
+    "supports": "on release the nerve fires without stimulus; large myelinated touch fibres are the main culprits"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "On-screen: Tingling that won't go away? Talk to a doctor.",
+  "where": "label",
+  "scene": "loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/24932-paresthesia",
+    "type": "institution",
+    "supports": "when it won't go away or happens often it can be a symptom of a medical condition"
+   },
+   {
+    "url": "https://www.medicinenet.com/what_is_paresthesia_and_what_causes_it/article.htm",
+    "type": "institution",
+    "supports": "if the feeling persists or comes with other symptoms, see a doctor"
+   }
+  ]
+ },
+ {
+  "id": "v1",
+  "text": "Visual: compression shown on the sciatic/peroneal nerve path behind the knee and lower leg, not at the foot sole only",
+  "where": "visual",
+  "scene": "squeeze",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/24932-paresthesia",
+    "type": "institution",
+    "supports": "pressure on a nerve in the limb (e.g. crossing legs)"
+   },
+   {
+    "url": "https://kidshealth.org/en/kids/foot-asleep.html",
+    "type": "institution",
+    "supports": "sitting on the leg compresses the nerves in that area"
+   }
+  ]
+ }
+]

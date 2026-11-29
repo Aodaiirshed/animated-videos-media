@@ -1,0 +1,236 @@
+{
+ "video": "videos/v3/DaftarNoor_FatimaAlFihri_v2.mp4",
+ "channel": "daftarnoor",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 55.766667,
+  "video_duration": 55.766667,
+  "audio_duration": 55.757,
+  "has_audio": true
+ },
+ "beats": {
+  "beats": [
+   1.75,
+   2.75,
+   3.25,
+   5.75,
+   6.5,
+   7.0,
+   7.75,
+   8.25,
+   8.75,
+   9.75,
+   10.5,
+   12.25,
+   14.25,
+   14.75,
+   15.5,
+   16.0,
+   17.0,
+   18.25,
+   20.25,
+   21.0,
+   22.25,
+   23.0,
+   25.5,
+   26.0,
+   26.5,
+   27.25,
+   27.75,
+   28.25,
+   29.0,
+   29.5,
+   30.0,
+   30.5,
+   31.25,
+   31.75,
+   32.5,
+   33.75,
+   35.75,
+   36.25,
+   37.75,
+   39.75,
+   40.75,
+   41.5,
+   42.0,
+   42.5,
+   43.0,
+   43.5,
+   44.0,
+   44.5,
+   45.0,
+   45.75,
+   46.75,
+   49.25,
+   52.0,
+   52.5
+  ],
+  "max_gap_s": 3.25,
+  "max_gap_at_s": 52.5,
+  "beats_per_10s": 9.69,
+  "gaps_over_limit": 1,
+  "mean_motion": 3.16,
+  "caption_rows_masked": [
+   6
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -15.4,
+  "true_peak_db": -1.3,
+  "lra": 3.1
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 55.77,
+   "expect": [
+    22,
+    62
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": false,
+   "hard": false,
+   "value": 55.77,
+   "expect": [
+    25,
+    55
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 18.7,
+    "std": 19.9
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": false,
+   "hard": false,
+   "value": 18.7,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 18.7,
+    "t0.5": 20.0
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 2.27,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": false,
+   "hard": false,
+   "value": {
+    "max_gap_s": 3.25,
+    "at_s": 52.5,
+    "beats_per_10s": 9.69
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.01,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": false,
+   "hard": true,
+   "value": -15.4,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.3,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  }
+ ],
+ "hard_fail": [
+  "loudness_-14_lufs"
+ ],
+ "soft_warn": [
+  "duration_nominal",
+  "first_frame_bright_enough",
+  "visual_beat_cadence"
+ ],
+ "auto_score": 75.0,
+ "verdict": "FAIL",
+ "contact_sheet": {
+  "path": "/home/claude/qc_base/DaftarNoor_FatimaAlFihri_v2.png",
+  "times_s": [
+   0.0,
+   8.37,
+   13.94,
+   19.52,
+   25.1,
+   30.67,
+   36.25,
+   41.83,
+   47.4,
+   52.98
+  ]
+ }
+}

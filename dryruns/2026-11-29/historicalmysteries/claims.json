@@ -1,0 +1,29 @@
+[
+ {"id":"h1","text":"Nobody can read it: the script is undeciphered","where":"narration","scene":"hook","label":"confirmed","sources":[
+  {"url":"https://livescience.com/12838-mystery-book-secret-110211-html.html","type":"news","supports":"written in a language no one can read, not found anywhere else"},
+  {"url":"https://www.nbcnews.com/id/wbna41581204","type":"news","supports":"has frustrated codebreakers and linguists for a century"}]},
+ {"id":"h2","text":"About 240 pages, unknown alphabet, illustrations of strange plants and astronomical diagrams","where":"narration","scene":"gap","label":"confirmed","sources":[
+  {"url":"https://www.medievalists.net/2011/02/mysterious-voynich-manuscript-dates-back-to-the-15th-century/","type":"news","supports":"unknown author, about 240 pages"},
+  {"url":"https://livescience.com/12838-mystery-book-secret-110211-html.html","type":"news","supports":"unintelligible writings and strange illustrations"}]},
+ {"id":"h3","text":"Parchment radiocarbon dated in 2009 (University of Arizona) to 1404-1438","where":"narration","scene":"date","label":"confirmed","sources":[
+  {"url":"https://www.nbcnews.com/id/wbna41581204","type":"news","supports":"Hodgins' team: samples made between 1404 and 1438"},
+  {"url":"https://www.voynich.nu/extra/carbon.html","type":"scholarly site","supports":"2009 radiocarbon dating, 1404-1438 with 95% probability; dates the parchment"}]},
+ {"id":"h4","text":"The pages are genuinely medieval (the parchment, not the ink, is dated)","where":"narration","scene":"real","label":"confirmed","sources":[
+  {"url":"https://www.medievalists.net/2011/02/mysterious-voynich-manuscript-dates-back-to-the-15th-century/","type":"news","supports":"dated the parchment; inks consistent with the period but hard to date"},
+  {"url":"https://www.voynich.nu/extra/carbon.html","type":"scholarly site","supports":"result gives the time the animal whose skin was used died"}]},
+ {"id":"h5","text":"In the 1660s it belonged to a doctor in Prague (Johannes Marcus Marci, owner 1662-1665)","where":"narration","scene":"prague","label":"confirmed","sources":[
+  {"url":"https://www.medievalists.net/?p=100511","type":"news","supports":"Johannes Marcus Marci, a Prague doctor who owned the manuscript 1662-1665"},
+  {"url":"https://www.theartnewspaper.com/2024/09/25/voynich-manuscript-scans-reveal-early-decoding-attempt","type":"news","supports":"scrutinised by its owner, a Prague doctor"}]},
+ {"id":"h6","text":"Bought by book dealer Wilfrid Voynich in 1912","where":"narration","scene":"dealer","label":"confirmed","sources":[
+  {"url":"https://www.voynich.nu/extra/carbon.html","type":"scholarly site","supports":"named after Wilfrid Voynich (site history pages)"},
+  {"url":"https://www.wikipedia.com/wiki/Voynich_Manuscript","type":"encyclopedia (pointer)","supports":"purchased by Wilfrid Voynich in 1912"}]},
+ {"id":"h7","text":"In 2024 multispectral images revealed three hidden columns of letters in the margin of the first page","where":"narration","scene":"reveal","label":"confirmed","sources":[
+  {"url":"https://www.theartnewspaper.com/2024/09/25/voynich-manuscript-scans-reveal-early-decoding-attempt","type":"news","supports":"three columns of letters in the right-hand margin of the first page"},
+  {"url":"https://www.medievalists.net/?p=100511","type":"news","supports":"three columns of lettering discovered via multispectral imaging"}]},
+ {"id":"h8","text":"One leading expert thinks the Prague doctor added them as an attempt to decode the script","where":"narration","scene":"theory","label":"theory","sources":[
+  {"url":"https://www.medievalists.net/?p=100511","type":"news","supports":"Davis believes these were added by Marci; may have been an early decoding attempt"},
+  {"url":"https://www.theartnewspaper.com/2024/09/25/voynich-manuscript-scans-reveal-early-decoding-attempt","type":"news","supports":"believed to have been added by the owner; early decoding attempt"}]},
+ {"id":"v1","text":"Visual: page and script are an original illustrative reconstruction, not the real folio","where":"visual","scene":"gap","label":"confirmed","sources":[
+  {"url":"https://www.theartnewspaper.com/2024/09/25/voynich-manuscript-scans-reveal-early-decoding-attempt","type":"news","supports":"description of the folio layout"},
+  {"url":"https://www.medievalists.net/?p=100511","type":"news","supports":"margin columns on the first page"}]}
+]

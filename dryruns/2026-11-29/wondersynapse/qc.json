@@ -1,0 +1,251 @@
+{
+ "video": "/home/claude/dry/out/wondersynapse/final.mp4",
+ "channel": "wondersynapse",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 43.9,
+  "video_duration": 43.9,
+  "audio_duration": 43.882,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 33.18391799926758,
+  "f0_std": 34.38886642456055,
+  "f05_mean": 34.66990661621094,
+  "f0_to_05_diff": 7.378271579742432
+ },
+ "beats": {
+  "beats": [
+   1.25,
+   2.0,
+   2.5,
+   3.25,
+   5.25,
+   6.25,
+   9.25,
+   10.5,
+   11.25,
+   13.5,
+   14.0,
+   14.5,
+   17.25,
+   18.5,
+   19.0,
+   21.0,
+   22.0,
+   23.25,
+   24.5,
+   26.0,
+   26.5,
+   27.0,
+   27.5,
+   28.0,
+   28.5,
+   29.0,
+   29.75,
+   32.0,
+   34.0,
+   34.75,
+   35.25,
+   35.75,
+   36.75,
+   37.25,
+   37.75,
+   38.75,
+   40.25,
+   41.5,
+   42.5,
+   43.75
+  ],
+  "max_gap_s": 3.0,
+  "max_gap_at_s": 6.25,
+  "beats_per_10s": 9.09,
+  "gaps_over_limit": 0,
+  "mean_motion": 4.1,
+  "caption_rows_masked": [
+   9
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.2,
+  "true_peak_db": -1.3,
+  "lra": 2.0
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 43.9,
+   "expect": [
+    30,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 43.9,
+   "expect": [
+    35,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 33.2,
+    "std": 34.4
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 33.2,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 33.2,
+    "t0.5": 34.7
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 7.38,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 3.0,
+    "at_s": 6.25,
+    "beats_per_10s": 9.09
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.018,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.2,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.3,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "mirrored_text",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 177.1,
+   "expect": [
+    150,
+    185
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/dry/out/wondersynapse/sheet.png",
+  "times_s": [
+   0.0,
+   6.58,
+   10.97,
+   15.37,
+   19.75,
+   24.14,
+   28.53,
+   32.92,
+   37.31,
+   41.7
+  ]
+ },
+ "comparison": {
+  "reference": "videos/2026-11-29/wonder-funny-bone.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 6.0,
+   "beats_per_10s": -0.02,
+   "max_beat_gap_s": -0.25,
+   "integrated_lufs": 0.3,
+   "duration_s": -1.07
+  },
+  "verdict": "OK"
+ }
+}

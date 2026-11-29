@@ -1,0 +1,239 @@
+{
+ "video": "/home/claude/dry/out/daftarnoor/final.mp4",
+ "channel": "daftarnoor",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 41.566667,
+  "video_duration": 41.566667,
+  "audio_duration": 41.557,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 32.05170440673828,
+  "f0_std": 28.591703414916992,
+  "f05_mean": 33.26798629760742,
+  "f0_to_05_diff": 2.012376546859741
+ },
+ "beats": {
+  "beats": [
+   1.75,
+   2.25,
+   2.75,
+   3.25,
+   5.0,
+   5.5,
+   7.25,
+   7.75,
+   8.75,
+   9.75,
+   10.25,
+   12.5,
+   13.75,
+   14.25,
+   15.0,
+   16.5,
+   18.25,
+   19.25,
+   20.75,
+   21.25,
+   22.25,
+   24.75,
+   26.25,
+   27.0,
+   28.25,
+   30.5,
+   32.0,
+   34.75,
+   39.5,
+   40.5
+  ],
+  "max_gap_s": 4.75,
+  "max_gap_at_s": 34.75,
+  "beats_per_10s": 7.23,
+  "gaps_over_limit": 1,
+  "mean_motion": 1.99,
+  "caption_rows_masked": [
+   9
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.4,
+  "true_peak_db": -1.7,
+  "lra": 3.8
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 41.57,
+   "expect": [
+    22,
+    62
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 41.57,
+   "expect": [
+    25,
+    55
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 32.1,
+    "std": 28.6
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 32.1,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 32.1,
+    "t0.5": 33.3
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 2.01,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": false,
+   "hard": false,
+   "value": {
+    "max_gap_s": 4.75,
+    "at_s": 34.75,
+    "beats_per_10s": 7.23
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.01,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.4,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.7,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": false,
+   "hard": false,
+   "value": 108.8,
+   "expect": [
+    110,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "visual_beat_cadence",
+  "narration_pace_wpm"
+ ],
+ "auto_score": 90.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/dry/out/daftarnoor/sheet.png",
+  "times_s": [
+   0.0,
+   6.24,
+   10.39,
+   14.55,
+   18.71,
+   22.86,
+   27.02,
+   31.18,
+   35.33,
+   39.49
+  ]
+ },
+ "comparison": {
+  "reference": "videos/v3/DaftarNoor_FatimaAlFihri_v2.mp4",
+  "regressions": [
+   "visual beat density <75% of reference (slideshow risk)"
+  ],
+  "deltas": {
+   "auto_score": 15.0,
+   "beats_per_10s": -2.46,
+   "max_beat_gap_s": 1.5,
+   "integrated_lufs": 1.0,
+   "duration_s": -14.2
+  },
+  "verdict": "REGRESSION"
+ }
+}

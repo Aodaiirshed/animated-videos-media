@@ -1,0 +1,2 @@
+stats: {"words": 119, "scenes": 9, "pause_total_s": 1.5, "est_duration_s": 42.3, "est_range_s": [38.1, 47.6], "first_sentence_words": 7, "payoff_starts_at_pct": 79}
+LINT OK

@@ -1,0 +1,22 @@
+[
+ {"id":"f1","text":"Iniesta scored Spain's World Cup final winner vs the Netherlands, Johannesburg, July 2010, in the 116th minute of extra time","where":"narration","scene":"goal","label":"confirmed","sources":[
+  {"url":"https://www.upi.com/Sports_News/2010/07/11/WORLD-CUP-Spain-1-Netherlands-0-OT/UPI-57331278883055/","type":"news","supports":"Iniesta found the net in the 116th minute, Spain 1-0 Netherlands, Johannesburg, July 11"},
+  {"url":"https://www.foxsports.com/stories/soccer/iniesta-dedicates-goal-to-fallen-teammate","type":"news","supports":"goal that gave Spain its first World Cup; shot into the far post"}]},
+ {"id":"f2","text":"Undershirt message 'Dani Jarque siempre con nosotros' (always with us); booked for removing his shirt","where":"narration","scene":"shirt","label":"confirmed","sources":[
+  {"url":"https://www.foxsports.com/stories/soccer/iniesta-dedicates-goal-to-fallen-teammate","type":"news","supports":"yellow card for the gesture"},
+  {"url":"https://philstar.com/sports/2010/07/13/592514/iniestas-epic-goal-tribute-fallen-pal","type":"news","supports":"yellow card - the rule when players remove their jerseys"},
+  {"url":"https://www.fourfourtwo.com/news/iniesta-vest-goes-display-espanyol","type":"news","supports":"white sleeveless vest emblazoned 'Dani Jarque siempre con nosotros'"}]},
+ {"id":"f3","text":"Jarque was Espanyol captain (city rivals of Barcelona); friends with Iniesta since Spain youth teams","where":"narration","scene":"who","label":"confirmed","sources":[
+  {"url":"https://www.uefa.com/insideuefa/news/newsid=870895.html","type":"governing body","supports":"RCD Espanyol mourning their 26-year-old captain"},
+  {"url":"https://www.goal.com/it/notizie/dani-jarque-leterno-capitano-dellespanyol-morto-a-26-anni/17ia0plbneaso16r65mzx8fmwg","type":"news","supports":"Iniesta, great friend of Jarque, relationship from Spain youth teams"},
+  {"url":"https://www.goal.com/en/news/andres-iniestas-tribute-to-dani-jarque-saved-the-world-cup/bltcb8bf8ec213003ce","type":"news","supports":"El Derbi Barcelones (Espanyol v Barcelona city derby)"}]},
+ {"id":"f4","text":"Jarque died of heart failure on a pre-season tour of Italy in August 2009, aged 26","where":"narration","scene":"death","label":"confirmed","sources":[
+  {"url":"https://www.uefa.com/insideuefa/news/newsid=870895.html","type":"governing body","supports":"died from heart failure on a pre-season tour of Italy, 8 Aug 2009, aged 26"},
+  {"url":"https://www.eurosport.com/football/la-liga/2008-2009/jarque-dies_sto2026205/story.shtml","type":"news (Reuters)","supports":"Espanyol captain died from heart failure while on a pre-season tour of Italy"}]},
+ {"id":"f5","text":"Iniesta later said he had no feelings or passion after Jarque's death and sought help (paraphrase, 2016 autobiography / interviews)","where":"narration","scene":"dark","label":"quote","sources":[
+  {"url":"https://www.skysports.com/amp/football/news/11833/11389975/andres-iniesta-opens-up-on-his-struggles-following-death-of-friend-dani-jarque","type":"news","who":"Andres Iniesta","when":"2018 (Sky Sports report)","supports":"'no feelings or passion' and that he sought help"},
+  {"url":"https://www.thescore.com/esp_fed/news/1664357","type":"news","who":"Andres Iniesta","when":"2016 autobiography","supports":"detailed battle with depression after Jarque's death"}]},
+ {"id":"f6","text":"Iniesta presented the vest to Espanyol (Nov 2010); it went on display at their stadium","where":"narration","scene":"payoff","label":"confirmed","sources":[
+  {"url":"https://arxiu.fcbarcelona.cat/web/english/noticies/club/temporada10-11/11/11/n101111113954.html","type":"club official","supports":"11.11.2010: the T-shirt will be housed at gate 2 of Espanyol's Cornella-El Prat stadium"},
+  {"url":"https://www.fourfourtwo.com/news/iniesta-vest-goes-display-espanyol","type":"news","supports":"presented last November; on display next to a mural remembering Jarque"}]}
+]

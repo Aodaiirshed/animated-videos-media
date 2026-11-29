@@ -1,0 +1,9 @@
+date,channel,platform,video,views,pct_viewed,avg_watch_s,skip_rate,shares,saves,comments,follows,LEN
+2026-11-10,wondersynapse,instagram,a,200,30,10,40,0,0,0,n/a,long
+2026-11-12,wondersynapse,instagram,b,250,32,11,38,1,0,0,,short
+2026-11-14,wondersynapse,instagram,c,240,35,12,36,0,1,0,,short
+2026-11-16,wondersynapse,instagram,d,300,28,13,41,2,0,1,,long
+2026-11-18,wondersynapse,instagram,e,900,38,14,30,5,3,2,,short
+2026-11-20,wondersynapse,instagram,f,260,27,12,44,0,0,0,,long
+2026-11-22,wondersynapse,instagram,g,1300,36,15,27,5,2,1,,short
+2026-11-24,wondersynapse,instagram,h,400,29,14,39,1,1,0,,long

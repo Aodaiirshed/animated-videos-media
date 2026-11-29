@@ -1,0 +1,36 @@
+---
+name: cinematic-animation
+description: Plan and build premium, original Remotion animation for the four channels with kit v3 (or the Sahaba engine for Daftar Noor) — real scenes with camera, depth, lighting and motivated motion instead of image-and-zoom slideshows. Use at the storyboard and scene-building stage of every production run, and whenever writing or fixing Remotion scene components, frame 0, transitions, captions or visual identity.
+---
+
+# Cinematic animation
+
+The channels compete with millions of AI slideshows. What makes ours worth watching is that every second is a *scene*: something moves for a reason the narration just gave. This skill is the method; the kit is the toolbox.
+
+## 1. Storyboard before code (cheap, catches slideshow thinking early)
+For each narration scene write one line:
+`scene_id | environment | subject | movement (what changes) | camera | fg/bg layers | lighting | transition in | sync word | caption behaviour`
+Rules that make it cinematic:
+- **A new visual beat every 1–3 s**, each motivated by a word in the narration (the sync word). A beat is a new element, a reveal, a cut, a camera move starting or a state change — not grain or particles.
+- **No image→slow zoom.** At most one push-in per video longer than 3 s, and it must reveal something by its end.
+- **Depth on every shot:** at least foreground + subject + background, moving at different speeds (parallax) or lit differently.
+- **Frame 0 is the hook image already in motion** — never a fade-in, a title card or a dark/empty frame. The gate checks luma and motion at 0–0.5 s.
+- Show, don't caption: text on screen is captions + at most a few labels/stamps. Labels ≥34 px at 1080 px.
+- Plan one **signature moment** per video (a cutaway, a match-cut, a reveal stamp) that someone would screenshot.
+
+## 2. Build with kit v3 (`kit-v3.tgz` → `kitv3/`)
+- `src/lib.tsx` helpers: `Scenes` (word-timed scene sequencing with crossfade), `Cam` (camera move: from/to, x, y, rot), `Particles`, `Grain`, `Vignette`, `Captions` (word-synced, `rtl` for Arabic), `lerp`, `ease`/`inOut`, `wordTime`/`sceneFrom`/`localF` to sync motion to a spoken word.
+- Channel scene files are style references: `Wonder.tsx`, `Foot.tsx`, `Hist.tsx`, `Noor.tsx`. Reuse helpers, palettes and type; **write new scene components for each story** — never reuse an earlier episode's scenes as the visual story.
+- Register only the new composition in `Root.tsx` — and remove the pilot imports there: they import `public/audio/*_scenes.json` files that are not shipped in kit-v3.tgz, so bundling fails otherwise (found in the 29 Nov dry run).
+- `scripts/align.py` transcribes in Arabic only when the key is literally `noor` (`lang = "ar" if key == "noor"`): for any other Arabic key it matches 0 words. Copy `<key>_vo.wav`/`<key>_scenes.json` to `noor_*`, align, copy back (29 Nov dry run).
+- Paths in the kit scripts are hard-coded to `/home/claude/studio` (audio) and `/home/claude/out` (mix): extract the kit there or symlink it.
+- Bundle once (`npx remotion bundle src/index.ts --out-dir build`) and point `still`/`render` at `build` — each re-bundle costs ~30 s.
+- Remotion correctness: drive all motion from `useCurrentFrame()` + `interpolate`/`spring`; CSS transitions/animations and Tailwind animation classes don't render. Use `fps` from `useVideoConfig()`. Arabic: `dir="rtl"`, animate words not letters (letter boxes break joining).
+- Deeper Remotion topics (transitions, light leaks, motion blur, audio, Arabic text, timing): fetch the pinned official Remotion skills once per session with `bash tools/skills/fetch_remotion_skills.sh` and read only the one file you need from the list it prints. Don't load the whole set.
+
+## 3. Preview, then render
+1. Render key stills (frame 0, each scene's sync frame, the signature moment) one at a time: `npx remotion still src/index.ts <comp> out/f<N>.png --frame=<N>`. Look at them — including whether any two labels/stamps overlap or touch the frame edge (qc_gate can't see that; it caused the Historical Mysteries dry run's readability fail). Fix there — a still costs seconds, a re-render minutes.
+2. Full render: `npx remotion render src/index.ts <comp> out.mp4 --muted --concurrency=2`, mux with the mix, then run video-quality-control.
+
+## 4. Channel identity
+Read only `references/<channel>.md` — palette, type, signature devices and what each channel must never look like. Channels must not look alike: if a frame could belong to another channel, it is off-identity.

@@ -1,0 +1,119 @@
+{
+  "_note": "Which skill files each production stage loads, per channel. Read through tools/skills_router.py, never all at once. {ch} = channel id, {fc} = fact-check section. Paths are relative to skills/.",
+  "channels": [
+    "wondersynapse",
+    "secretfootfiles",
+    "daftarnoor",
+    "historicalmysteries"
+  ],
+  "fact_sections": {
+    "wondersynapse": null,
+    "secretfootfiles": "football",
+    "daftarnoor": "islamic",
+    "historicalmysteries": "history"
+  },
+  "stages": {
+    "start": {
+      "all": [
+        "_channels/{ch}.md",
+        "token-budget-manager/SKILL.md"
+      ]
+    },
+    "review": {
+      "all": [
+        "gpt-feedback-loop/SKILL.md"
+      ]
+    },
+    "topic": {
+      "all": [
+        "viral-topic-research/SKILL.md",
+        "viral-topic-research/references/{ch}.md",
+        "analytics-learning/learnings/{ch}.json"
+      ]
+    },
+    "script": {
+      "all": [
+        "shorts-retention/SKILL.md",
+        "shorts-retention/references/{ch}.md"
+      ],
+      "daftarnoor": [
+        "arabic-storytelling/SKILL.md"
+      ]
+    },
+    "factcheck": {
+      "wondersynapse": [
+        "medical-fact-checker/SKILL.md"
+      ],
+      "secretfootfiles": [
+        "historical-fact-checker/SKILL.md",
+        "historical-fact-checker/references/football.md"
+      ],
+      "daftarnoor": [
+        "historical-fact-checker/SKILL.md",
+        "historical-fact-checker/references/islamic.md"
+      ],
+      "historicalmysteries": [
+        "historical-fact-checker/SKILL.md",
+        "historical-fact-checker/references/history.md"
+      ]
+    },
+    "narration": {
+      "all": [
+        "narration-director/SKILL.md",
+        "narration-director/references/{ch}.md"
+      ]
+    },
+    "animation": {
+      "all": [
+        "cinematic-animation/SKILL.md",
+        "cinematic-animation/references/{ch}.md"
+      ]
+    },
+    "qc": {
+      "all": [
+        "video-quality-control/SKILL.md",
+        "vendor/verification-before-completion/SKILL.md"
+      ]
+    },
+    "publish": {
+      "all": [
+        "gpt-feedback-loop/references/brief-template.md"
+      ]
+    },
+    "weekly": {
+      "all": [
+        "analytics-learning/SKILL.md",
+        "analytics-learning/references/metrics.md"
+      ]
+    },
+    "debug": {
+      "all": [
+        "vendor/systematic-debugging/SKILL.md"
+      ]
+    }
+  },
+  "stage_order": [
+    "start",
+    "review",
+    "topic",
+    "script",
+    "factcheck",
+    "narration",
+    "animation",
+    "qc",
+    "publish"
+  ],
+  "budget_tokens": {
+    "start": 1800,
+    "review": 1500,
+    "topic": 2500,
+    "script": 3000,
+    "factcheck": 2500,
+    "narration": 2000,
+    "animation": 2500,
+    "qc": 3000,
+    "publish": 600,
+    "weekly": 2500,
+    "debug": 4000
+  }
+}

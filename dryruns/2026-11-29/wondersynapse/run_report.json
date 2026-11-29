@@ -1,0 +1,59 @@
+{
+ "channel": "wondersynapse",
+ "date": "2026-11-29",
+ "dry_run": true,
+ "published": false,
+ "topic": "Pins and needles: your foot isn't asleep, its nerves ran out of power",
+ "skills_check": "PASS",
+ "skill_tokens_loaded": 10958,
+ "gates": {
+  "script_lint": "PASS",
+  "claims_check": "PASS (after fixing c3: needed an independent domain)",
+  "listen_check": "PASS 177.1 wpm, WER 0.008",
+  "qc_gate": "PASS (with --listen)"
+ },
+ "qc_machine_verdict": "PASS",
+ "auto_score": 100.0,
+ "soft_warn": [],
+ "creative_scores": {
+  "hook": 8,
+  "script": 9,
+  "pacing": 9,
+  "animation": 7,
+  "motion": 8,
+  "camera": 7,
+  "audio": 8,
+  "curiosity": 8,
+  "readability": 9,
+  "accuracy": 9
+ },
+ "creative_total": 82,
+ "would_publish": false,
+ "reason": "creative score 82 < 85 target (prompt: below the bar, send MP4 and ask)",
+ "comparison": {
+  "reference": "videos/2026-11-29/wonder-funny-bone.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 1.0,
+   "beats_per_10s": -0.02,
+   "max_beat_gap_s": -0.25,
+   "integrated_lufs": 0.3,
+   "duration_s": -1.07
+  },
+  "verdict": "OK"
+ },
+ "narration_cost_usd": 0.00961,
+ "fallback_used": false,
+ "renders": 3,
+ "problems": [
+  "listen_check crashed on PyAV (fixed)",
+  "kit Root.tsx imports unshipped pilot JSON (documented)",
+  "frame0 dim, 2 static spans (fixed by gate)",
+  "narrate.py vs listen_check wpm differ"
+ ],
+ "skill_improvements": [
+  "qc_gate: prefer listen.json for wpm",
+  "registry: start budget 1800",
+  "cinematic-animation: Root.tsx note"
+ ]
+}

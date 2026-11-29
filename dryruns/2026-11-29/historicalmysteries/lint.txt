@@ -1,0 +1,3 @@
+stats: {"words": 134, "scenes": 9, "pause_total_s": 2.8, "est_duration_s": 52.3, "est_range_s": [50.1, 54.7], "first_sentence_words": 6, "payoff_starts_at_pct": 61}
+SOFT duration: estimated 52.3 s, nominal 38–52 s
+LINT OK

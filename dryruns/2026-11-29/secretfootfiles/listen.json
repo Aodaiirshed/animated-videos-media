@@ -1,0 +1,61 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 45.06,
+ "words": 119,
+ "wpm": 158.4,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.084,
+  "changed": [
+   {
+    "script": "hundred and sixteenth",
+    "heard": "116th"
+   },
+   {
+    "script": "dani jarque",
+    "heard": "danny harque"
+   },
+   {
+    "script": "jarque",
+    "heard": "harque"
+   },
+   {
+    "script": "preseason",
+    "heard": "pre season"
+   },
+   {
+    "script": "jarque's",
+    "heard": "harque's"
+   },
+   {
+    "script": "twentysix",
+    "heard": "26"
+   }
+  ],
+  "names_checked": [
+   "World",
+   "Cup",
+   "Johannesburg",
+   "Netherlands",
+   "Andrés",
+   "Iniesta",
+   "Dani",
+   "Jarque",
+   "Espanyol",
+   "Barcelona's",
+   "Spain's",
+   "Italy",
+   "Jarque's"
+  ],
+  "names_not_heard": [],
+  "transcript": "He  scored  to  win  a  World  Cup,  then  he  lifted  his  shirt  for  a  rival's  captain.  July  2010,  Johannesburg,  Spain  and  the  Netherlands,  deep  into  extra  time.  In  the  116th  minute,  Andrés  Iniesta  fires  the  winner.  He  tears  off  his  jersey.  Underneath,  Danny  Harque,  always  with  us.  Harque  was  the  captain  of  Espanyol,  Barcelona's  city  rivals.  He  and  Iniesta  had  been  friends  since  Spain's  youth  teams.  A  year  earlier,  on  a  pre -season  trip  to  Italy,  Harque's  heart  stopped.  He  was  26.  Iniesta  later  said  he  lost  all  feeling  and  passion  and  needed  help.  Months  later,  he  gave  that  vest  to  Espanyol.  It  went  on  display  inside  their  stadium.  Some  goals  win  trophies.  That  one  carried  a  friend."
+ },
+ "verdict": "PASS"
+}

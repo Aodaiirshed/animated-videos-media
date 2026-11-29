@@ -1,0 +1,61 @@
+{
+ "channel": "secretfootfiles",
+ "dry_run": true,
+ "published": false,
+ "topic": "Iniesta's World Cup winner and the vest for Dani Jarque",
+ "skills_check": "PASS",
+ "gates": {
+  "script_lint": "PASS",
+  "claims_check": "PASS",
+  "listen_check": "take1 PASS after phonetic-matching fix (Spanish J heard as H); take2 FAIL 'Jarke' (English J) -> pron fix; take3 PASS 158.4 wpm",
+  "qc_gate": "PASS (after mixer true-peak fix)"
+ },
+ "qc_machine_verdict": "PASS",
+ "auto_score": 100.0,
+ "soft_warn": [],
+ "comparison": {
+  "reference": "videos/v3/SecretFootFiles_Adriano_v2.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 24.4,
+   "beats_per_10s": 1.97,
+   "max_beat_gap_s": -2.0,
+   "integrated_lufs": 0.7,
+   "duration_s": -10.43
+  },
+  "verdict": "OK"
+ },
+ "beats_per_10s": 6.63,
+ "max_beat_gap_s": 2.75,
+ "lufs": -14.5,
+ "true_peak": -1.5,
+ "duration_s": 45.27,
+ "wpm_listen": 158.4,
+ "creative_scores": {
+  "hook": 8,
+  "script": 9,
+  "pacing": 8,
+  "animation": 6,
+  "character_motion": 6,
+  "camera": 7,
+  "audio": 8,
+  "emotion": 9,
+  "readability": 9,
+  "accuracy": 9
+ },
+ "creative_total": 79,
+ "narration_voice": "Fenrir",
+ "fallback_used": false,
+ "last_take_cost_usd": 0.01046,
+ "shared_month_spend_usd_after": 0.10287,
+ "narration_takes": 3,
+ "narration_cost_total_usd": 0.0316,
+ "would_publish": false,
+ "reason": "creative 79 < 85: crude silhouettes; production would send MP4 and ask",
+ "reference_note": "vs Adriano pilot (the prompt's quality bar): OK; vs guess-player-22 (retired quiz format, 12.9 beats/10s): REGRESSION",
+ "problems": [
+  "listen_check flagged correct Spanish pronunciation (fixed: phonetic key)",
+  "take 2 drifted to English J (caught; pron/en.json 'Jarque':'Har-keh')",
+  "dry-run mixer let TP -0.9 through (my tooling; qc_gate caught it)"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "channel": "historicalmysteries",
+ "duration_s": 50.17,
+ "words": 134,
+ "wpm": 160.3,
+ "wpm_range": [
+  155,
+  170
+ ],
+ "pace_ok": true,
+ "pace_hard": true,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.097,
+  "changed": [
+   {
+    "script": "two hundred and forty",
+    "heard": "240"
+   },
+   {
+    "script": "carbondated",
+    "heard": "carbon dated"
+   },
+   {
+    "script": "fourteenohfour",
+    "heard": "1404"
+   },
+   {
+    "script": "fourteen thirtyeight",
+    "heard": "1438"
+   },
+   {
+    "script": "wilfrid",
+    "heard": "wilfred"
+   },
+   {
+    "script": "codebreakers",
+    "heard": "code breakers"
+   },
+   {
+    "script": "has",
+    "heard": "is"
+   }
+  ],
+  "names_checked": [
+   "Prague",
+   "Wilfrid",
+   "Voynich"
+  ],
+  "names_not_heard": [],
+  "transcript": "Nobody  alive  can  read  this  book.  240  pages  in  an  alphabet  found  nowhere  else,  filled  with  strange  plants  and  star  charts.  In  2009,  scientists  carbon -dated  the  parchment  between  1404  and  1438.  So  the  pages  are  genuinely  medieval.  The  writing  on  them  is  still  a  mystery.  In  the  1660s,  the  book  sat  on  a  doctor's  desk  in  Prague.  Then  its  trail  goes  cold.  In  1912,  a  book  dealer  named  Wilfred  Voynich  bought  it,  and  code  breakers  have  failed  ever  since.  Then  in  2024,  special  light  revealed  something  faded  on  page  one,  three  hidden  columns  of  letters  in  the  margin.  One  leading  expert  thinks  that  Prague  doctor  wrote  them,  trying  to  match  the  strange  symbols  to  our  alphabet.  Three  centuries  on,  nobody  is  cracked  it.  So  what  does  the  world's  strangest  book  say?"
+ },
+ "verdict": "PASS"
+}

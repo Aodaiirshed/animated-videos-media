@@ -1,0 +1,2 @@
+[{"id":"c1","text":"Take 200 mg of ibuprofen to stop it","label":"established","sources":[{"url":"https://a.com/x","supports":"x"}]},
+ {"id":"c2","text":"Wrinkles improve grip","label":"preliminary","sources":[{"url":"https://a.com/1","supports":"y"},{"url":"https://b.org/2","supports":"z"}]}]

@@ -1,0 +1,247 @@
+{
+ "video": "/home/claude/dry/out/historicalmysteries/final.mp4",
+ "channel": "historicalmysteries",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 50.366667,
+  "video_duration": 50.366667,
+  "audio_duration": 50.346,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 108.77110290527344,
+  "f0_std": 85.82659912109375,
+  "f05_mean": 109.13056182861328,
+  "f0_to_05_diff": 3.4244444370269775
+ },
+ "beats": {
+  "beats": [
+   1.25,
+   2.0,
+   2.5,
+   3.0,
+   3.5,
+   4.0,
+   8.5,
+   9.5,
+   11.5,
+   12.5,
+   13.0,
+   13.75,
+   15.5,
+   17.0,
+   19.0,
+   23.25,
+   24.5,
+   29.0,
+   31.0,
+   31.75,
+   33.25,
+   34.0,
+   34.5,
+   35.0,
+   38.5,
+   39.75,
+   40.25,
+   43.25,
+   44.25,
+   45.75,
+   48.25,
+   48.75
+  ],
+  "max_gap_s": 4.5,
+  "max_gap_at_s": 4.0,
+  "beats_per_10s": 6.37,
+  "gaps_over_limit": 4,
+  "mean_motion": 4.96,
+  "caption_rows_masked": [
+   9
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.4,
+  "true_peak_db": -1.4,
+  "lra": 2.4
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 50.37,
+   "expect": [
+    32,
+    58
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 50.37,
+   "expect": [
+    38,
+    52
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 108.8,
+    "std": 85.8
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 108.8,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 108.8,
+    "t0.5": 109.1
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 3.42,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": false,
+   "hard": false,
+   "value": {
+    "max_gap_s": 4.5,
+    "at_s": 4.0,
+    "beats_per_10s": 6.37
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.021,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.4,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.4,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "mirrored_text",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": true,
+   "value": 160.3,
+   "expect": [
+    155,
+    170
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "visual_beat_cadence"
+ ],
+ "auto_score": 94.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/dry/out/historicalmysteries/sheet.png",
+  "times_s": [
+   0.0,
+   7.56,
+   12.59,
+   17.63,
+   22.67,
+   27.7,
+   32.74,
+   37.78,
+   42.81,
+   47.85
+  ]
+ },
+ "comparison": {
+  "reference": "videos/2026-11-28/hm-franklin.mp4",
+  "regressions": [
+   "visual beat density <75% of reference (slideshow risk)"
+  ],
+  "deltas": {
+   "auto_score": 6.0,
+   "beats_per_10s": -2.33,
+   "max_beat_gap_s": 0.75,
+   "integrated_lufs": -0.8,
+   "duration_s": -3.6
+  },
+  "verdict": "REGRESSION"
+ }
+}
