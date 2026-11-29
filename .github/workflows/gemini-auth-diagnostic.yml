@@ -1,0 +1,47 @@
+name: Gemini API authentication diagnostic
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/gemini-auth-diagnostic.yml']
+permissions: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - name: Test Gemini directly (one GET; no generation)
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request, urllib.error
+          key = os.environ.get('GEMINI_API_KEY', '')
+          if not key:
+              print('GEMINI_API_KEY is missing from repository secrets')
+              sys.exit(1)
+          request = urllib.request.Request(
+              'https://generativelanguage.googleapis.com/v1beta/models?pageSize=100',
+              headers={'x-goog-api-key': key})
+          try:
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  data = json.load(response)
+                  print('HTTP', response.status)
+                  print('TTS models in first page:', [m['name'] for m in data.get('models', []) if 'tts' in m.get('name', '').lower()])
+          except urllib.error.HTTPError as e:
+              print('HTTP', e.code)
+              try:
+                  error = json.load(e).get('error', {})
+                  clean = lambda v: str(v).replace(key, '[REDACTED]')
+                  print('Status:', clean(error.get('status')))
+                  print('Message:', clean(error.get('message')))
+                  for detail in error.get('details', []):
+                      print('Reason:', clean(detail.get('reason')), 'Service:', clean(detail.get('metadata', {}).get('service')))
+              except (ValueError, TypeError):
+                  print('Error body not parsed')
+              sys.exit(1)
+          except urllib.error.URLError:
+              print('Network connection failed')
+              sys.exit(1)
+          PY
