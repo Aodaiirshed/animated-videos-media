@@ -1,0 +1,44 @@
+name: Gemini TTS smoke test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/gemini-tts-smoke-test.yml']
+permissions: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Generate one short test sample
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import base64, io, json, os, sys, urllib.request, urllib.error, wave
+          key = os.environ['GEMINI_API_KEY']
+          body = {'model':'gemini-3.8-flash-tts','input':[{'type':'user_input','content':[{'type':'text','text':'Your brain is constantly predicting what happens next.','annotations':[{'type':'speech_metadata','style':'Clear, curious scientific documentary narration'}]}]}], 'response_format':{'type':'audio'},'generation_config':{'speech_config':[{'voice':'Kore'}]}}
+          req = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/interactions',data=json.dumps(body).encode(),headers={'x-goog-api-key':key,'Content-Type':'application/json'})
+          try:
+              with urllib.request.urlopen(req, timeout=90) as r:
+                  result = json.load(r)
+                  print('HTTP',r.status)
+          except urllib.error.HTTPError as e:
+              print('HTTP', e.code)
+              err = json.load(e).get('error',{})
+              print(str(err.get('status','')).replace(key,'[REDACTED]'),str(err.get('message','')).replace(key,'[REDACTED]'))
+              sys.exit(1)
+          blocks = [c for s in result.get('steps',[]) if s.get('type')=='model_output' for c in s.get('content',[]) if c.get('type')=='audio']
+          if not blocks: sys.exit('No audio returned')
+          audio = base64.b64decode(blocks[-1]['data'],validate=True)
+          with wave.open(io.BytesIO(audio)) as f:
+              assert f.getnframes() > 0
+              print('Valid WAV:',f.getframerate(),'Hz;',round(f.getnframes()/f.getframerate(),2),'seconds;',len(audio),'bytes')
+          open('kore-smoke-test.wav','wb').write(audio)
+          PY
+      - name: Save public-safe sample
+        uses: actions/upload-artifact@v4
+        with:
+          name: kore-smoke-test
+          path: kore-smoke-test.wav
+          retention-days: 1
