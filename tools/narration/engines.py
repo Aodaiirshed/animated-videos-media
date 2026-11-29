@@ -33,7 +33,7 @@ def _http_json(url, body, headers, timeout=180):
         msg = e.read().decode(errors="replace")[:400]
         if e.code == 429 or "RESOURCE_EXHAUSTED" in msg or "quota" in msg.lower():
             raise QuotaExceeded(f"{e.code}: {msg}")
-        if e.code in (401, 403):
+        if e.code in (401, 403) or (e.code == 400 and "API key" in msg):
             raise EngineUnavailable(f"auth {e.code}: {msg}")
         raise RuntimeError(f"HTTP {e.code}: {msg}")
 
@@ -53,9 +53,10 @@ GEMINI_MODELS = [m for m in os.environ.get("GEMINI_TTS_MODELS", "gemini-3.8-flas
 
 
 def synth_gemini(text, cfg, style):
+    # The cloud environment's proxy injects x-goog-api-key for generativelanguage.googleapis.com.
+    # A readable GEMINI_API_KEY is optional (used only if present, e.g. outside the cloud).
     key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        raise EngineUnavailable("GEMINI_API_KEY not set")
+    hdr = {"x-goog-api-key": key} if key else {}
     pace = cfg.get("speed", 1.0)
     pace_txt = "" if abs(pace - 1) < 0.03 else (" Speak a little faster than normal." if pace > 1 else " Speak at a calm, unhurried pace.")
     prompt_style = (style + pace_txt).strip()
@@ -70,7 +71,7 @@ def synth_gemini(text, cfg, style):
         }
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            r = _http_json(url, body, {"x-goog-api-key": key})
+            r = _http_json(url, body, hdr)
         except QuotaExceeded as e:
             last = e
             continue
@@ -82,6 +83,7 @@ def synth_gemini(text, cfg, style):
         part = r["candidates"][0]["content"]["parts"][0]["inlineData"]
         a, sr = _decode(part["data"], part.get("mimeType", "audio/L16;rate=24000").lower())
         cfg["_model_used"] = model
+        cfg["_usage"] = r.get("usageMetadata", {})
         return a, sr
     if isinstance(last, QuotaExceeded):
         raise last
@@ -194,3 +196,15 @@ LICENSING = {
     "edge": "edge-tts uses Microsoft Edge's read-aloud service without an official licence; free but unofficial and can break.",
     "chatterbox": "Chatterbox (Resemble AI): MIT, commercial use OK; adds an inaudible Perth watermark; slow on CPU.",
 }
+
+
+def list_gemini_tts():
+    import ssl
+    ctx = ssl.create_default_context(cafile=_ca_bundle())
+    key = os.environ.get("GEMINI_API_KEY")
+    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=500", headers={"x-goog-api-key": key} if key else {})
+    try:
+        d = json.loads(urllib.request.urlopen(req, timeout=60, context=ctx).read())
+    except urllib.error.HTTPError as e:
+        return {"error": f"{e.code}: {e.read().decode(errors='replace')[:200]}"}
+    return {"tts_models": [m["name"].split("/")[-1] for m in d.get("models", []) if "tts" in m["name"].lower()]}

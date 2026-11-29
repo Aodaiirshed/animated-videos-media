@@ -16,13 +16,16 @@ python3 tools/narration/narrate.py --channel <wondersynapse|secretfootfiles|hist
 - **Quota:** Gemini uses ONE request per script (scenes split with Whisper word timestamps). Own budget `GEMINI_DAILY_BUDGET` (default 8/day, Pacific day) logged in `state/usage.json` — commit it with the run.
 - **Pronunciation:** `pron/en.json`, `pron/ar.json` (selective tashkeel; per-engine overrides under `engine:<name>`).
 - **Auto-QC:** missing audio, clipping, silence gaps >1.4 s, truncated/garbled scenes, abrupt ending. It cannot hear mispronunciations: listen-check still required.
-- **Secrets:** only from env (`GEMINI_API_KEY`; `GOOGLE_TTS_API_KEY` + `CHIRP_ENABLED=1` for Chirp). Never write keys to files, logs or briefs.
+- **Secrets:** the Default cloud environment's proxy injects the Gemini key (network secret for generativelanguage.googleapis.com), so no key is read or stored. A `GEMINI_API_KEY` env var is used only if present. Never write keys to files, logs or briefs.
+- **Budget:** Gemini spend is estimated from each response's token usage and capped at **$6/month** (`NARRATION_MONTHLY_USD`); past the cap it falls back to the legacy narrator.
+- **Self-test / samples:** `python3 tools/narration/selftest.py <channel> narration-samples/<date>/<channel>`.
+- **Review pack:** `python3 tools/narration/report.py <channel> <vo.wav> <scenes.json>` prints the `## Narration` block for brief.md.
 
 ## Engines (verified 29 Nov 2026)
 | engine | cost | licence | runs here |
 |---|---|---|---|
 | kokoro | $0, CPU | Apache-2.0 | yes |
 | edge (Microsoft voices) | $0 | unofficial use of Edge read-aloud | yes (proxy CA fix built in) |
-| gemini (3.8 Flash / 3.1 Flash preview / 3.8 Flash-Lite / 2.5 Flash TTS) | free tier, low daily quota | Google claims no ownership; free-tier data may be used by Google | yes, needs `GEMINI_API_KEY` |
+| gemini (3.8 Flash / 3.1 Flash preview / 3.8 Flash-Lite / 2.5 Flash TTS) | paid Tier 1 (prepaid, auto-reload off), capped $6/month | Google claims no ownership of output | yes, key injected by the proxy |
 | chirp (Cloud TTS Chirp 3 HD) | 1M chars/month free, needs billing on | Google Cloud terms | off until the user approves billing |
 | chatterbox multilingual | $0, CPU | MIT (+ inaudible watermark) | installs, but ~10× slower than real time on 2 CPUs and hallucinated after the first sentence in Arabic: not for production |

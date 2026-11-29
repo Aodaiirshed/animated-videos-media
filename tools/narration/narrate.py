@@ -19,8 +19,12 @@ import engines, audio  # noqa: E402
 CACHE = os.environ.get("NARRATION_CACHE", os.path.expanduser("~/.cache/narration"))
 USAGE = os.path.join(HERE, "state", "usage.json")
 # Daily request budgets we allow ourselves (kept under Google's free-tier limits; RPD resets 00:00 Pacific).
-DAILY_BUDGET = {"gemini": int(os.environ.get("GEMINI_DAILY_BUDGET", "8")), "chirp": 50}
-BATCH_ENGINES = {"gemini"}  # one request per script, split by alignment, to save quota
+DAILY_BUDGET = {"gemini": int(os.environ.get("GEMINI_DAILY_BUDGET", "30")), "chirp": 50}
+BATCH_ENGINES = {"gemini"}
+# Hard monthly spend cap for paid engines (user: $6/month). Prices are conservative estimates in USD per 1M tokens
+# (Gemini 3.8 TTS prices weren't published when this was written; 3.1 Flash TTS preview is $1 in / $20 out).
+MONTHLY_USD_CAP = float(os.environ.get("NARRATION_MONTHLY_USD", "6"))
+PRICE = {"default": (2.0, 30.0), "gemini-3.1-flash-tts-preview": (1.0, 20.0), "gemini-2.5-flash-preview-tts": (0.5, 10.0)}  # one request per script, split by alignment, to save quota
 
 
 def load_json(p, default):
@@ -32,6 +36,22 @@ def load_json(p, default):
 
 def pacific_day():
     return (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=8)).strftime("%Y-%m-%d")
+
+
+def month_spend():
+    u = load_json(USAGE, {})
+    m = pacific_day()[:7]
+    return round(sum(v.get("usd", 0) for d, v in u.items() if d.startswith(m)), 4)
+
+
+def spend_add(model, usage):
+    pin, pout = PRICE.get(model, PRICE["default"])
+    usd = (usage.get("promptTokenCount", 0) * pin + usage.get("candidatesTokenCount", usage.get("totalTokenCount", 0)) * pout) / 1e6
+    u = load_json(USAGE, {})
+    day = pacific_day()
+    u.setdefault(day, {})["usd"] = round(u.get(day, {}).get("usd", 0) + usd, 5)
+    json.dump(u, open(USAGE, "w"), indent=1, sort_keys=True)
+    return usd
 
 
 def usage_get(engine):
@@ -76,6 +96,8 @@ def cached(key, fn):
 
 
 def call(engine, text, cfg, style):
+    if engine == "gemini" and month_spend() >= MONTHLY_USD_CAP:
+        raise engines.QuotaExceeded(f"monthly narration budget ${MONTHLY_USD_CAP} reached (spent ${month_spend()})")
     if engine in DAILY_BUDGET and usage_get(engine) >= DAILY_BUDGET[engine]:
         raise engines.QuotaExceeded(f"{engine}: own daily budget {DAILY_BUDGET[engine]} reached")
     for attempt in range(3):
@@ -83,6 +105,8 @@ def call(engine, text, cfg, style):
             out = engines.ENGINES[engine](text, cfg, style)
             if engine in DAILY_BUDGET:
                 usage_add(engine)
+            if engine == "gemini" and cfg.get("_usage") is not None:
+                spend_add(cfg.get("_model_used", ""), cfg["_usage"])
             return out
         except engines.QuotaExceeded:
             if engine in DAILY_BUDGET:
@@ -205,7 +229,7 @@ def build(channel, lines, out, key, use="primary", master=True):
         "speed_or_rate": used.get("speed", used.get("rate")), "delivery_instructions": style if used["engine"] in ("gemini",) else None,
         "duration_s": round(t, 2), "voice_stem_levels": levels, "auto_qc": q,
         "fallback_used": used is not order[0], "fallback_log": log, "cache_hits": hits,
-        "quota_today": {e: usage_get(e) for e in DAILY_BUDGET}, "licensing": engines.LICENSING.get(used["engine"]),
+        "quota_today": {e: usage_get(e) for e in DAILY_BUDGET}, "month_spend_usd": month_spend(), "monthly_cap_usd": MONTHLY_USD_CAP, "licensing": engines.LICENSING.get(used["engine"]),
         "pronunciation_issues": "listen-check required (auto QC cannot hear mispronunciations)",
     }
     json.dump(meta, open(os.path.join(out, f"{key}_narration.json"), "w"), ensure_ascii=False, indent=1)
