@@ -1,0 +1,279 @@
+[
+ {
+  "id": "c1",
+  "text": "He could have lied and escaped; he told the truth; no one spoke to him for fifty nights",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«والله لقد أعطيت جدلا... ما كان لي من عذر» ... «حتى كملت لنا خمسون ليلة من حين نهى رسول الله ﷺ عن كلامنا»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "same wording: «لقد أعطيت جدلا» ... «حتى كملت لنا خمسون ليلة»"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The army left for Tabuk in intense heat; he kept saying he would prepare tomorrow until the army had gone",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«غزاها رسول الله ﷺ في حر شديد» ... «فطفقت أغدو لكي أتجهز معهم فأرجع ولم أقض شيئا... حتى أسرعوا وتفارط الغزو»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "«في حر شديد» ... «فأقول في نفسي أنا قادر على ذلك إذا أردت... حتى أسرعوا وتفارط الغزو»"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "On return those who stayed behind made excuses and swore oaths; the Prophet accepted their outward excuses",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«جاءه المخلفون فطفقوا يعتذرون إليه ويحلفون له، وكانوا بضعة وثمانين رجلا، فقبل منهم رسول الله ﷺ علانيتهم»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "same: «فقبل منهم علانيتهم وبايعهم واستغفر لهم ووكل سرائرهم إلى الله»"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Ka'b said: by Allah I had no excuse",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«والله ما كان لي من عذر»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "«والله ما كان لي عذر»"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The Prophet said: as for this one, he has told the truth; and he forbade people from speaking to him",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«أما هذا فقد صدق، فقم حتى يقضي الله فيك» ... «ونهى رسول الله ﷺ المسلمين عن كلامنا أيها الثلاثة»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "«أما هذا فقد صدق» ... «ونهى رسول الله ﷺ المسلمين عن كلامنا أيها الثلاثة»"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "He greeted his cousin (Abu Qatada) who did not return the greeting; the earth felt strange to him",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«تسورت جدار حائط أبي قتادة وهو ابن عمي... فسلمت عليه فوالله ما رد علي السلام» ... «حتى تنكرت في نفسي الأرض فما هي التي أعرف»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "same: «فسلمت عليه فوالله ما رد علي السلام» ... «تنكرت لي في نفسي الأرض»"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "A letter came from the king of Ghassan inviting him; he threw it into the oven",
+  "where": "narration",
+  "scene": "s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«فإذا فيه: أما بعد فإنه قد بلغني أن صاحبك قد جفاك... فالحق بنا نواسك. فقلت لما قرأتها: وهذا أيضا من البلاء. فتيممت بها التنور فسجرته بها»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "«كتابا من ملك غسان... فتياممت بها التنور فسجرتها بها»"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "At fajr of the fiftieth night a voice called from atop the mountain (Sal'): O Ka'b ibn Malik, rejoice",
+  "where": "narration",
+  "scene": "s8",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«فلما صليت صلاة الفجر صبح خمسين ليلة... سمعت صوت صارخ أوفى على جبل سلع بأعلى صوته: يا كعب بن مالك أبشر»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "same: «يا كعب بن مالك أبشر»"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Allah accepted his repentance and that of his two companions, and Quran was revealed about them",
+  "where": "narration",
+  "scene": "s9",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«فأنزل الله على رسوله ﷺ: لقد تاب الله على النبي والمهاجرين والأنصار... وعلى الثلاثة الذين خلفوا... إلى قوله: وكونوا مع الصادقين» (companions: Murara b. al-Rabi' and Hilal b. Umayya)"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "same, naming مرارة بن الربيع العمري وهلال بن أمية الواقفي"
+   },
+   {
+    "url": "https://quran.com/9/118",
+    "type": "quran",
+    "supports": "وعلى الثلاثة الذين خلفوا حتى إذا ضاقت عليهم الأرض بما رحبت... ثم تاب عليهم"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Ka'b said: Allah only saved me through truthfulness",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "«يا رسول الله إن الله إنما نجاني بالصدق»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/2769/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2769",
+    "grading": "sahih",
+    "supports": "«يا رسول الله إنما أنجاني الله بالصدق»"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Lesson line «قد يكلّفك الصدق كثيرًا… لكنه لا يخذلك» is our reflection, not a hadith",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4418",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "grading": "sahih",
+    "supports": "Ka'b: «إنما نجاني الله بالصدق» and his vow to speak only truth thereafter"
+   },
+   {
+    "url": "https://quran.com/9/118",
+    "type": "quran",
+    "supports": "9:119 «يا أيها الذين آمنوا اتقوا الله وكونوا مع الصادقين» (revealed with the story)"
+   }
+  ]
+ }
+]
