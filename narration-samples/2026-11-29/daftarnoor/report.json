@@ -1,0 +1,147 @@
+{
+ "channel": "daftarnoor",
+ "env": {
+  "has_readable_gemini_key": false,
+  "cpus": 2
+ },
+ "gemini_models": {
+  "error": "403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorIn"
+ },
+ "takes": [
+  {
+   "use": "legacy",
+   "file": "00_current_edge_ar-SA-Hamed.mp3",
+   "engine": "edge",
+   "model": null,
+   "voice": "ar-SA-HamedNeural",
+   "duration_s": 59.11,
+   "auto_qc": {
+    "duration_s": 59.11,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.1,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 13.2,
+   "fallback_used": false
+  },
+  {
+   "use": "candidate:0",
+   "voice": "Sadaltager",
+   "error": "all narration engines failed:\ngemini/Sadaltager: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.c"
+  },
+  {
+   "use": "candidate:1",
+   "voice": "Charon",
+   "error": "all narration engines failed:\ngemini/Charon: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\","
+  },
+  {
+   "use": "candidate:2",
+   "voice": "Algenib",
+   "error": "all narration engines failed:\ngemini/Algenib: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\""
+  },
+  {
+   "use": "candidate:3",
+   "voice": "Gacrux",
+   "error": "all narration engines failed:\ngemini/Gacrux: auth 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis.com\","
+  },
+  {
+   "use": "candidate:6",
+   "file": "edge_ar-JO-Taim.mp3",
+   "engine": "edge",
+   "model": null,
+   "voice": "ar-JO-TaimNeural",
+   "duration_s": 56.52,
+   "auto_qc": {
+    "duration_s": 56.52,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.0,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 12.6,
+   "fallback_used": false
+  },
+  {
+   "use": "candidate:7",
+   "file": "edge_ar-SY-Laith.mp3",
+   "engine": "edge",
+   "model": null,
+   "voice": "ar-SY-LaithNeural",
+   "duration_s": 50.04,
+   "auto_qc": {
+    "duration_s": 50.04,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.2,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 12.1,
+   "fallback_used": false
+  },
+  {
+   "use": "candidate:8",
+   "file": "edge_ar-EG-Shakir.mp3",
+   "engine": "edge",
+   "model": null,
+   "voice": "ar-EG-ShakirNeural",
+   "duration_s": 58.52,
+   "auto_qc": {
+    "duration_s": 58.52,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.0,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 12.9,
+   "fallback_used": false
+  },
+  {
+   "use": "candidate:9",
+   "file": "edge_ar-KW-Fahed.mp3",
+   "engine": "edge",
+   "model": null,
+   "voice": "ar-KW-FahedNeural",
+   "duration_s": 57.98,
+   "auto_qc": {
+    "duration_s": 57.98,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.1,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 12.4,
+   "fallback_used": false
+  },
+  {
+   "use": "candidate:10",
+   "file": "edge_ar-QA-Moaz.mp3",
+   "engine": "edge",
+   "model": null,
+   "voice": "ar-QA-MoazNeural",
+   "duration_s": 56.32,
+   "auto_qc": {
+    "duration_s": 56.32,
+    "issues": [],
+    "pass": true
+   },
+   "levels": {
+    "lufs": -16.0,
+    "true_peak_db": -1.5
+   },
+   "seconds_to_make": 12.9,
+   "fallback_used": false
+  }
+ ],
+ "month_spend_usd": 0
+}
