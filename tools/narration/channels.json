@@ -1,5 +1,5 @@
 {
-  "_note": "primary = active production narrator. approved_next = user-approved voice staged for deployment via verified GitHub Actions backend; activate only after full scheduled dry-run, budget and audio QC pass. Until then preserve current primary and fallbacks. NARRATION_ROLLBACK=1 forces legacy. approved_next uses backend=github (tools/narration/gh_backend.py + .github/workflows/narration-backend.yml); run with --use approved_next for dry-runs.",
+  "_note": "primary = active production narrator (Gemini via GitHub Actions backend since 29 Nov 2026, user-approved voices). Any backend failure, budget refusal or timeout falls back to fallback[0] = the previous narrator, then legacy. NARRATION_ROLLBACK=1 forces legacy. Do not change narrators without the user.",
   "wondersynapse": {
     "lang": "en-us",
     "legacy": {
@@ -8,9 +8,12 @@
       "speed": 1.08
     },
     "primary": {
-      "engine": "kokoro",
-      "voice": "am_onyx:0.55,am_michael:0.45",
-      "speed": 1.08
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Kore",
+      "speed": 1.05,
+      "style": "Premium medical documentary narrator. Intelligent, curious, trustworthy and reassuring; natural and conversational, never sensational. Clear pronunciation of medical terms. Slightly brisk pace.",
+      "backend": "github"
     },
     "fallback": [
       {
@@ -48,7 +51,7 @@
       "voice": "Kore",
       "speed": 1.05,
       "style": "Premium medical documentary narrator. Intelligent, curious, trustworthy and reassuring; natural and conversational, never sensational. Clear pronunciation of medical terms. Slightly brisk pace.",
-      "activation": "pending_github_backend_and_scheduled_dry_run",
+      "activation": "active 2026-11-29: promoted to primary after GitHub-backend dry-run (generation, retrieval, completeness, scene split, auto-QC, mastering passed)",
       "backend": "github"
     }
   },
@@ -60,9 +63,12 @@
       "speed": 1.06
     },
     "primary": {
-      "engine": "kokoro",
-      "voice": "bm_george:0.6,bm_lewis:0.4",
-      "speed": 1.06
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Fenrir",
+      "speed": 1.1,
+      "style": "Energetic, passionate football documentary narrator. Confident male voice, punchy opening hook, lifts with emotion on the reveals, never shouting. Brisk pace.",
+      "backend": "github"
     },
     "fallback": [
       {
@@ -100,7 +106,7 @@
       "voice": "Fenrir",
       "speed": 1.1,
       "style": "Energetic, passionate football documentary narrator. Confident male voice, punchy opening hook, lifts with emotion on the reveals, never shouting. Brisk pace.",
-      "activation": "pending_github_backend_and_scheduled_dry_run",
+      "activation": "active 2026-11-29: promoted to primary after GitHub-backend dry-run (generation, retrieval, completeness, scene split, auto-QC, mastering passed)",
       "backend": "github"
     }
   },
@@ -112,9 +118,12 @@
       "speed": 1.04
     },
     "primary": {
-      "engine": "kokoro",
-      "voice": "bm_lewis",
-      "speed": 1.04
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Orus",
+      "speed": 1.1,
+      "style": "Engaging historical mystery YouTube Shorts narrator. Deliver the opening immediately with confident urgency. Aim for 155 to 170 words per minute, conversational and crisp, with short natural pauses only. Cinematic authority without a slow theatrical drawl or long silence. Maintain curiosity, vary emphasis and read only the transcript verbatim.",
+      "backend": "github"
     },
     "fallback": [
       {
@@ -157,7 +166,7 @@
       "voice": "Orus",
       "speed": 1.1,
       "style": "Engaging historical mystery YouTube Shorts narrator. Deliver the opening immediately with confident urgency. Aim for 155 to 170 words per minute, conversational and crisp, with short natural pauses only. Cinematic authority without a slow theatrical drawl or long silence. Maintain curiosity, vary emphasis and read only the transcript verbatim.",
-      "activation": "pending_github_backend_and_scheduled_dry_run",
+      "activation": "active 2026-11-29: promoted to primary after GitHub-backend dry-run (generation, retrieval, completeness, scene split, auto-QC, mastering passed)",
       "backend": "github"
     }
   },
@@ -169,11 +178,19 @@
       "rate": "+8%"
     },
     "primary": {
-      "engine": "edge",
-      "voice": "ar-SA-HamedNeural",
-      "rate": "+8%"
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Sadaltager",
+      "speed": 1.05,
+      "style": "راوٍ عربي دافئ وطبيعي بالفصحى المبسطة، أسلوب قصصي تعليمي هادئ وجذاب. ليس مذيع أخبار، وبلا مبالغة مسرحية. وقفات قصيرة قبل اللحظات المؤثرة.",
+      "backend": "github"
     },
     "fallback": [
+      {
+        "engine": "edge",
+        "voice": "ar-SA-HamedNeural",
+        "rate": "+8%"
+      },
       {
         "engine": "edge",
         "voice": "ar-JO-TaimNeural",
@@ -244,7 +261,7 @@
       "voice": "Sadaltager",
       "speed": 1.05,
       "style": "راوٍ عربي دافئ وطبيعي بالفصحى المبسطة، أسلوب قصصي تعليمي هادئ وجذاب. ليس مذيع أخبار، وبلا مبالغة مسرحية. وقفات قصيرة قبل اللحظات المؤثرة.",
-      "activation": "pending_github_backend_and_scheduled_dry_run",
+      "activation": "active 2026-11-29: promoted to primary after GitHub-backend dry-run (generation, retrieval, completeness, scene split, auto-QC, mastering passed)",
       "backend": "github"
     }
   }
