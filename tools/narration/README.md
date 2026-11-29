@@ -29,3 +29,16 @@ python3 tools/narration/narrate.py --channel <wondersynapse|secretfootfiles|hist
 | gemini (3.8 Flash / 3.1 Flash preview / 3.8 Flash-Lite / 2.5 Flash TTS) | paid Tier 1 (prepaid, auto-reload off), capped $6/month | Google claims no ownership of output | yes, key injected by the proxy |
 | chirp (Cloud TTS Chirp 3 HD) | 1M chars/month free, needs billing on | Google Cloud terms | off until the user approves billing |
 | chatterbox multilingual | $0, CPU | MIT (+ inaudible watermark) | installs, but ~10× slower than real time on 2 CPUs and hallucinated after the first sentence in Arabic: not for production |
+
+## GitHub Actions backend (Gemini, production path)
+The Gemini key only works inside GitHub Actions, so production sessions reach Gemini through git:
+`engines.synth_gemini` with `"backend": "github"` → `gh_backend.synthesize()` pushes an **encrypted** request to the
+`narration-queue` branch → `.github/workflows/narration-backend.yml` checks the shared budget, cache and daily caps, calls
+`gemini-3.8-flash-tts` (Interactions API), and pushes an encrypted FLAC result → the session decrypts it and verifies job id + content hash.
+- Needs only push access to this repo in the session (no GitHub token, no Gemini key). Bootstrap: push this workflow to main or run it manually once; it creates the branch and `pubkey.txt`.
+- Privacy: scripts/audio are sealed (X25519); the backend key is derived from `GEMINI_API_KEY` inside Actions. Clear text on the branch: job ids, channel, voice, cost.
+- Budget: `ledger.json` (Pacific calendar month), $6 cap minus $0.40 reserve for previews made outside the ledger; pre-check assumes all 3 attempts are billed; timeouts and bad-audio responses are charged at the estimate; max 6 uncached jobs per channel per day. Prices verified 29 Nov 2026: $0.50/$9 per 1M tokens until 31 Dec 2026, $1/$18 from 1 Jan 2027 (25 audio tokens/s).
+- Cache: identical requests (model+voice+style+text) are served for $0 for 7 days. Requests/results are pruned after 48 h; the branch is kept as one squashed snapshot.
+- Failure of any kind (budget, auth, timeout ~9 min, git) raises the normal fallback signal: primary → fallback → legacy narrator.
+- Dry-run: `python3 tools/narration/narrate.py --channel <ch> --lines lines.json --out out --key test --use approved_next`.
+- Offline test: `python3 tools/narration/test_gh_backend.py` (bare repo + mocked Gemini; 11 checks).

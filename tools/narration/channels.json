@@ -1,5 +1,5 @@
 {
-  "_note": "primary = active production narrator. approved_next = user-approved voice staged for deployment via verified GitHub Actions backend; activate only after full scheduled dry-run, budget and audio QC pass. Until then preserve current primary and fallbacks. NARRATION_ROLLBACK=1 forces legacy.",
+  "_note": "primary = active production narrator. approved_next = user-approved voice staged for deployment via verified GitHub Actions backend; activate only after full scheduled dry-run, budget and audio QC pass. Until then preserve current primary and fallbacks. NARRATION_ROLLBACK=1 forces legacy. approved_next uses backend=github (tools/narration/gh_backend.py + .github/workflows/narration-backend.yml); run with --use approved_next for dry-runs.",
   "wondersynapse": {
     "lang": "en-us",
     "legacy": {
@@ -48,7 +48,8 @@
       "voice": "Kore",
       "speed": 1.05,
       "style": "Premium medical documentary narrator. Intelligent, curious, trustworthy and reassuring; natural and conversational, never sensational. Clear pronunciation of medical terms. Slightly brisk pace.",
-      "activation": "pending_github_backend_and_scheduled_dry_run"
+      "activation": "pending_github_backend_and_scheduled_dry_run",
+      "backend": "github"
     }
   },
   "secretfootfiles": {
@@ -99,7 +100,8 @@
       "voice": "Fenrir",
       "speed": 1.1,
       "style": "Energetic, passionate football documentary narrator. Confident male voice, punchy opening hook, lifts with emotion on the reveals, never shouting. Brisk pace.",
-      "activation": "pending_github_backend_and_scheduled_dry_run"
+      "activation": "pending_github_backend_and_scheduled_dry_run",
+      "backend": "github"
     }
   },
   "historicalmysteries": {
@@ -155,7 +157,8 @@
       "voice": "Orus",
       "speed": 1.1,
       "style": "Engaging historical mystery YouTube Shorts narrator. Deliver the opening immediately with confident urgency. Aim for 155 to 170 words per minute, conversational and crisp, with short natural pauses only. Cinematic authority without a slow theatrical drawl or long silence. Maintain curiosity, vary emphasis and read only the transcript verbatim.",
-      "activation": "pending_github_backend_and_scheduled_dry_run"
+      "activation": "pending_github_backend_and_scheduled_dry_run",
+      "backend": "github"
     }
   },
   "daftarnoor": {
@@ -241,7 +244,8 @@
       "voice": "Sadaltager",
       "speed": 1.05,
       "style": "راوٍ عربي دافئ وطبيعي بالفصحى المبسطة، أسلوب قصصي تعليمي هادئ وجذاب. ليس مذيع أخبار، وبلا مبالغة مسرحية. وقفات قصيرة قبل اللحظات المؤثرة.",
-      "activation": "pending_github_backend_and_scheduled_dry_run"
+      "activation": "pending_github_backend_and_scheduled_dry_run",
+      "backend": "github"
     }
   }
 }

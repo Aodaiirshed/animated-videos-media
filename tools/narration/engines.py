@@ -60,6 +60,19 @@ def synth_gemini(text, cfg, style):
     pace = cfg.get("speed", 1.0)
     pace_txt = "" if abs(pace - 1) < 0.03 else (" Speak a little faster than normal." if pace > 1 else " Speak at a calm, unhurried pace.")
     prompt_style = (style + pace_txt).strip()
+    if cfg.get("backend") == "github":
+        # Production path: the GitHub Actions backend holds the working key and the shared budget ledger.
+        import gh_backend
+        try:
+            data, meta = gh_backend.synthesize(text, cfg["voice"], cfg["model"], prompt_style, cfg.get("_channel", "selftest"))
+        except gh_backend.BudgetRefused as e:
+            raise QuotaExceeded(f"github backend budget: {e}")
+        except gh_backend.BackendError as e:
+            raise EngineUnavailable(f"github backend: {e}")
+        a, sr = sf.read(io.BytesIO(data), dtype="float32")
+        cfg["_model_used"] = meta.get("model")
+        cfg["_backend_meta"] = meta
+        return (a.mean(axis=1) if a.ndim > 1 else a), sr
     models = [cfg["model"]] if cfg.get("model") else GEMINI_MODELS
     last = None
     for model in models:

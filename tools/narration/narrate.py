@@ -24,7 +24,10 @@ BATCH_ENGINES = {"gemini"}
 # Hard monthly spend cap for paid engines (user: $6/month). Prices are conservative estimates in USD per 1M tokens
 # (Gemini 3.8 TTS prices weren't published when this was written; 3.1 Flash TTS preview is $1 in / $20 out).
 MONTHLY_USD_CAP = float(os.environ.get("NARRATION_MONTHLY_USD", "6"))
-PRICE = {"default": (2.0, 30.0), "gemini-3.1-flash-tts-preview": (1.0, 20.0), "gemini-2.5-flash-preview-tts": (0.5, 10.0)}  # one request per script, split by alignment, to save quota
+# Verified 29 Nov 2026 (Google pricing): 3.8 Flash TTS $0.50 in / $9 out until 31 Dec 2026, doubling from 1 Jan 2027.
+# The 2027 price is used here on purpose (conservative). The GitHub backend keeps its own shared ledger.
+PRICE = {"default": (1.0, 20.0), "gemini-3.8-flash-tts": (1.0, 18.0), "gemini-3.8-flash-lite-tts": (1.0, 12.0),
+         "gemini-3.1-flash-tts-preview": (1.0, 20.0), "gemini-2.5-flash-preview-tts": (0.5, 10.0)}  # one request per script, split by alignment, to save quota
 
 
 def load_json(p, default):
@@ -96,6 +99,9 @@ def cached(key, fn):
 
 
 def call(engine, text, cfg, style):
+    if engine == "gemini" and cfg.get("backend") == "github":
+        # Budget, retries and caching are enforced centrally by the backend (shared by all channels).
+        return engines.ENGINES[engine](text, cfg, style)
     if engine == "gemini" and month_spend() >= MONTHLY_USD_CAP:
         raise engines.QuotaExceeded(f"monthly narration budget ${MONTHLY_USD_CAP} reached (spent ${month_spend()})")
     if engine in DAILY_BUDGET and usage_get(engine) >= DAILY_BUDGET[engine]:
@@ -167,11 +173,12 @@ def split_by_alignment(a, sr, lines, lang):
     return [a[int(bounds[i] * sr): int(bounds[i + 1] * sr)] for i in range(len(lines))]
 
 
-def synth_lines(lines, cfg, lang, style):
+def synth_lines(lines, cfg, lang, style, channel="selftest"):
     eng = cfg["engine"]
     texts = [apply_pron(t, lang, eng) for _, t, _ in lines]
     hits = 0
-    c = {**cfg, "lang": cfg.get("lang", lang)}
+    c = {**cfg, "lang": cfg.get("lang", lang), "_channel": channel}
+    style = cfg.get("style", style)
     if eng in BATCH_ENGINES:
         joined = "\n".join(texts)
         key = chash(eng, c.get("voice"), c.get("model"), c.get("speed"), style, joined)
@@ -186,6 +193,7 @@ def synth_lines(lines, cfg, lang, style):
             a, sr, hit = cached(key, lambda t=t: call(eng, t, c, style))
             hits += hit
             clips.append(audio.trim(audio.resample(np.asarray(a, np.float32), sr)))
+    cfg["_backend_meta"] = c.get("_backend_meta")
     return clips, hits, c.get("_model_used")
 
 
@@ -202,7 +210,7 @@ def build(channel, lines, out, key, use="primary", master=True):
     log, clips, used, hits, model = [], None, None, 0, None
     for cfg in order:
         try:
-            clips, hits, model = synth_lines(lines, cfg, lang, style)
+            clips, hits, model = synth_lines(lines, cfg, lang, style, channel)
             used = cfg
             break
         except (engines.QuotaExceeded, engines.EngineUnavailable, RuntimeError) as e:
@@ -230,6 +238,12 @@ def build(channel, lines, out, key, use="primary", master=True):
         "duration_s": round(t, 2), "voice_stem_levels": levels, "auto_qc": q,
         "fallback_used": used is not order[0], "fallback_log": log, "cache_hits": hits,
         "quota_today": {e: usage_get(e) for e in DAILY_BUDGET}, "month_spend_usd": month_spend(), "monthly_cap_usd": MONTHLY_USD_CAP, "licensing": engines.LICENSING.get(used["engine"]),
+        "backend": (used.get("_backend_meta") or {}).get("backend", "local"),
+        "backend_job_id": (used.get("_backend_meta") or {}).get("job_id"),
+        "narration_cost_usd": (used.get("_backend_meta") or {}).get("usd", 0.0),
+        "backend_cache_hit": (used.get("_backend_meta") or {}).get("cached"),
+        "shared_month_spend_usd": (used.get("_backend_meta") or {}).get("month_spent_usd"),
+        "words_per_minute": round(sum(len(x[1].split()) for x in lines) / max(1e-6, sum(s["end"] - s["start"] for s in scenes)) * 60, 1),
         "pronunciation_issues": "listen-check required (auto QC cannot hear mispronunciations)",
     }
     json.dump(meta, open(os.path.join(out, f"{key}_narration.json"), "w"), ensure_ascii=False, indent=1)
