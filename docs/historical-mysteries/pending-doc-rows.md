@@ -17,3 +17,18 @@ Franklin expedition (checked 28 Nov 2026):
 - All 129 died (TCE): https://thecanadianencyclopedia.ca/en/article/sir-john-franklin
 - Franklin's tomb not found (2024 reporting): https://www.livescience.com/archaeology/explorers-retrace-deadly-1845-arctic-expedition-that-ended-in-death-and-cannibalism
 - Follow-up topics: Peglar's "wrong uniform" and backwards-written papers; Inuit testimony leading to the wrecks.
+
+## 2026-11-29 · for history/topic-backlog.md "Used topics"
+- Voynich Manuscript / 2024 folio-1r scans, Naibbe cipher (hm-voynich, 29 Nov)
+
+## 2026-11-29 · for history/performance-log.md
+| 2026-11-29 | hm-voynich | The Voynich Manuscript: 600 Years and Nobody Can Read It | strange documents (unsolved) | 49 s | QC 86 | voice: Gemini 3.8 Flash TTS Orus, 168 wpm | views — | AVD — | % viewed — | likes — | shares — | subs — |
+
+## 2026-11-29 · for history/research-cache.md
+Voynich Manuscript (checked 29 Nov 2026):
+- Vellum radiocarbon-dated early 15th c. (U. Arizona); Davis: "ca. 1425". Beinecke (Yale) since 1969, MS 408; Voynich bought it 1912 from the Jesuit college at Frascati. https://www.history.com/articles/voynich-manuscript-mystery
+- Pages: 230 (Medievalists) / 240 (Art Newspaper 2025): say "about 240". Five scribes (2020 study); possible Italian origin (swallowtail merlons); Widemann → Rudolf II for 600 gold coins in 1599 is hedged ("appears"). https://www.theartnewspaper.com/2025/05/05/the-voynich-manuscript-revealed-five-things-you-probably-did-not-know-about-the-medieval-masterpiece
+- 2024: Lisa Fagin Davis studied 2014 Lazarus Project multispectral images; folio 1r has 3 added columns (Roman a–z, Voynich characters, alphabet offset by one); hand best matches Johannes Marcus Marci (owner 1662–1665) = theory. https://www.theartnewspaper.com/2024/09/25/voynich-manuscript-scans-reveal-early-decoding-attempt , https://www.medievalists.net/2024/09/hidden-secrets-of-the-voynich-manuscript-revealed-through-cutting-edge-scans/
+- 2025: Michael Greshko, "Naibbe cipher", peer-reviewed in Cryptologia: historically plausible cipher (Latin/Italian, respaced into 1–2-letter chunks) reproduces Voynich-like statistics; not a decipherment. https://doi.org/10.1080/01611194.2025.2566408 · https://www.iflscience.com/is-this-how-the-voynich-manuscript-was-made-a-new-cipher-offers-fascinating-clues-81786
+- 2026: only self-published Zenodo "decipherment" claims; none accepted. Still undeciphered.
+- Follow-ups: Marci's letter to Kircher (1665); "bound out of order" study (Live Science); Rudolf II provenance.
