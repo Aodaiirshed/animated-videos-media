@@ -1,4 +1,4 @@
-# Skills integration — 29 Nov 2026 (branch `skills-v1`, NOT merged to main)
+# Skills integration — 29 Nov 2026 (promoted to main 29 Nov ~20:20 with the user's approval)
 
 ## What exists on the branch
 - `skills/` — 11 project skills (SKILL.md format) + `_channels/` identity cards and gate parameters + `registry.json`
@@ -50,7 +50,7 @@ Kit facts documented in cinematic-animation: Root.tsx imports unshipped pilot JS
 as Arabic; paths are hard-coded to /home/claude/studio.
 
 ## Remaining blockers / open items
-1. **Promotion not done.** Production prompts don't reference skills yet; main is untouched. Needs the user's OK.
+1. **Promoted 29 Nov.** skills-v1 merged into main (698a8a1); a SKILLS block was added to the 4 daily tasks and the weekly review (everything else in each prompt unchanged). First runs using it: Daftar Noor 29 Nov 22:00, WonderSynapse 30 Nov 15:14, Historical Mysteries 30 Nov 19:17, SecretFootFiles 1 Dec (30 Nov is the Adriano pilot day), weekly review 6 Dec.
 2. **No scheduled-session test** (permission refused). First promoted run of each task is the real test.
 3. **Creative quality** of the dry runs is below the pilots (75–82/100). Skills add method and gates, not polish.
 4. **qc_gate cannot see overlapping/clipped on-screen text** (found by eye in the HM run). Still a visual check.
