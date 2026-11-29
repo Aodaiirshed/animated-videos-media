@@ -1,0 +1,71 @@
+name: Historical Mysteries voice comparison
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/historical-voice-comparison.yml']
+permissions: {}
+concurrency:
+  group: historical-voice-comparison
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Compare three voices on identical short script
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import base64, io, json, os, pathlib, sys, urllib.request, urllib.error, wave
+          key = os.environ['GEMINI_API_KEY']
+          if not key: sys.exit('Missing repository secret')
+          model = 'gemini-3.8-flash-tts'
+          transcript = "For ten years, scientists believed he froze to death. Then an X-ray found an arrowhead. September 1991. Two hikers in the Alps spot a body in the melting ice. They think it's a lost climber. He is five thousand three hundred years old."
+          style = "Engaging historical mystery YouTube Shorts narrator. Deliver the opening immediately with confident urgency. Aim for 155 to 170 words per minute, conversational and crisp, with short natural pauses only. Cinematic authority without a slow theatrical drawl or long silence. Maintain curiosity, vary emphasis and read only the transcript verbatim."
+          out = pathlib.Path('historical-voice-comparison')
+          out.mkdir(exist_ok=True)
+          report = []
+          for voice in ('Orus','Charon','Algenib'):
+              row = {'voice':voice,'model':model,'words':len(transcript.split())}
+              body = {'model':model,'input':[{'type':'user_input','content':[{'type':'text','text':transcript,'annotations':[{'type':'speech_metadata','style':style}]}]}], 'response_format':{'type':'audio'},'generation_config':{'speech_config':[{'voice':voice}]}}
+              req = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/interactions',data=json.dumps(body).encode(),headers={'x-goog-api-key':key,'Content-Type':'application/json'})
+              try:
+                  with urllib.request.urlopen(req,timeout=50) as response:
+                      result=json.load(response)
+                      row['http']=response.status
+                  blocks=[c for s in result.get('steps',[]) if s.get('type')=='model_output' for c in s.get('content',[]) if c.get('type')=='audio']
+                  if not blocks: raise ValueError('No audio returned')
+                  raw=base64.b64decode(blocks[-1]['data'],validate=True)
+                  with wave.open(io.BytesIO(raw)) as f:
+                      seconds=f.getnframes()/f.getframerate()
+                      if not 0<seconds<=90: raise ValueError('Unexpected duration')
+                      row['seconds']=round(seconds,2)
+                      row['wpm']=round(row['words']*60/seconds)
+                  row['file']=voice+'-shorts.wav'
+                  (out/row['file']).write_bytes(raw)
+                  row['usage']=result.get('usage',{})
+                  print(voice,'HTTP',row['http'],row['seconds'],'seconds',row['wpm'],'WPM')
+              except urllib.error.HTTPError as e:
+                  row['http']=e.code
+                  row['error']='Request failed; not retried'
+                  print(voice,'HTTP',e.code)
+                  report.append(row)
+                  break
+              except Exception as e:
+                  row['error']=type(e).__name__
+                  print(voice,row['error'])
+                  report.append(row)
+                  break
+              report.append(row)
+          (out/'report.json').write_text(json.dumps(report,indent=2))
+          if len(report)!=3 or any('file' not in r for r in report): sys.exit(1)
+          PY
+      - name: Upload comparison
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: historical-voice-comparison
+          path: historical-voice-comparison/
+          retention-days: 7
