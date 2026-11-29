@@ -1,6 +1,6 @@
 ---
 name: analytics-learning
-description: Turn real channel analytics (Windsor: TikTok, Instagram, YouTube) into tested learnings the daily runs can use — baselines, 48-hour and D7 comparisons, drop-off diagnosis, A/B arm verdicts with sample-size discipline, and a compact per-channel learnings file. Use in the weekly growth review, any 48-hour pilot/test check, and whenever someone asks what is working, why a video underperformed, or whether a test has a winner.
+description: Turn real channel analytics from Windsor (TikTok, Instagram, YouTube) into tested learnings the daily runs can use — baselines, 48-hour and D7 comparisons, drop-off diagnosis, A/B arm verdicts with sample-size discipline, and a compact per-channel learnings file. Use in the weekly growth review, any 48-hour pilot/test check, and whenever someone asks what is working, why a video underperformed, or whether a test has a winner.
 ---
 
 # Analytics learning

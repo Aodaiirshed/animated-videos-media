@@ -1,0 +1,59 @@
+{
+ "channel": "historicalmysteries",
+ "dry_run": true,
+ "published": false,
+ "topic": "The Voynich manuscript: nobody alive can read this book (2024 multispectral find)",
+ "skills_check": "PASS",
+ "gates": {
+  "script_lint": "PASS after trim (136\u2192134 words)",
+  "claims_check": "PASS after validator fix",
+  "listen_check": "PASS 160.3 wpm (hard 155-170)",
+  "qc_gate": "PASS"
+ },
+ "auto_score": 94.0,
+ "soft_warn": [
+  "visual_beat_cadence"
+ ],
+ "comparison": {
+  "reference": "videos/2026-11-28/hm-franklin.mp4",
+  "regressions": [
+   "visual beat density <75% of reference (slideshow risk)"
+  ],
+  "deltas": {
+   "auto_score": 6.0,
+   "beats_per_10s": -2.33,
+   "max_beat_gap_s": 0.75,
+   "integrated_lufs": -0.8,
+   "duration_s": -3.6
+  },
+  "verdict": "REGRESSION"
+ },
+ "creative_scores": {
+  "hook": 8,
+  "script": 9,
+  "pacing": 8,
+  "animation": 7,
+  "motion": 7,
+  "camera": 7,
+  "audio": 8,
+  "curiosity": 9,
+  "readability": 6,
+  "accuracy": 9
+ },
+ "creative_total": 78,
+ "would_deliver_as_is": false,
+ "reason": "overlapping stamps (readability 6) and beat density just under 75% of hm-franklin; production would fix or flag the score",
+ "narration_cost_usd": 0.01118,
+ "fallback_used": false,
+ "renders": 3,
+ "problems": [
+  "claims_check hedge vocabulary gap (fixed)",
+  "qc_gate can't detect overlapping/clipped on-screen text",
+  "empty React console errors in render (unexplained, no visible defect)",
+  "Whisper 'is' vs 'has' needs a human ear"
+ ],
+ "skill_improvements": [
+  "add 'no overlapping text' to cinematic-animation stills check",
+  "listen_check: normalise numbers before WER"
+ ]
+}

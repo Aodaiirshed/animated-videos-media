@@ -1,0 +1,11 @@
+[
+ {"id":"d1","text":"أمر النبي صلى الله عليه وسلم بالصدقة؛ جاء عمر بنصف ماله؛ سُئل ما أبقيت لأهلك؟ قال: مثله","where":"narration","scene":"ctx","label":"hasan","sources":[
+  {"type":"hadith","url":"https://sunnah.com/tirmidhi:3675","collection":"Jami at-Tirmidhi","number":"3675","grading":"hasan","supports":"Umar: ordered to give charity, brought half, 'What did you leave for your family?' 'The like of it' — graded Hasan (Darussalam; al-Albani hasan)"},
+  {"type":"hadith","url":"https://dorar.net/hadith/sharh/28264","collection":"Sunan Abi Dawud","number":"1678","grading":"hasan","supports":"Dorar: takhrij Abu Dawud 1678 and Tirmidhi 3675 (wording of Tirmidhi)"}]},
+ {"id":"d2","text":"جاء أبو بكر بكل ما عنده؛ قال: أبقيت لهم الله ورسوله؛ قال عمر: لا أسبقه إلى شيء أبدًا","where":"narration","scene":"answer","label":"hasan","sources":[
+  {"type":"hadith","url":"https://sunnah.com/tirmidhi:3675","collection":"Jami at-Tirmidhi","number":"3675","grading":"hasan","supports":"Abu Bakr came with all he had; 'I left them Allah and His Messenger'; Umar: I will never beat him to anything"},
+  {"type":"hadith","url":"https://hadithprophet.com/hadith-61886.html","collection":"Jami at-Tirmidhi","number":"3675","grading":"hasan","supports":"Arabic text; Tirmidhi: hadith hasan sahih"}]},
+ {"id":"d3","text":"Lesson line is our reflection, shown under a separate 'الدرس' label, not attributed to the hadith","where":"label","scene":"lesson","label":"historical","sources":[
+  {"url":"https://sunnah.com/tirmidhi:3675","supports":"story the reflection is drawn from"},
+  {"url":"https://dorar.net/hadith/sharh/28264","supports":"sharh: tawakkul and yaqin (topic classification)"}]}
+]

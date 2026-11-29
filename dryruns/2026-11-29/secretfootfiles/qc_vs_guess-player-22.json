@@ -1,0 +1,244 @@
+{
+ "video": "/home/claude/dry/out/secretfootfiles/final.mp4",
+ "channel": "secretfootfiles",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 45.266667,
+  "video_duration": 45.266667,
+  "audio_duration": 45.248,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 30.933029174804688,
+  "f0_std": 23.733137130737305,
+  "f05_mean": 34.19558334350586,
+  "f0_to_05_diff": 7.0716047286987305
+ },
+ "beats": {
+  "beats": [
+   2.25,
+   2.75,
+   5.0,
+   6.25,
+   7.25,
+   10.0,
+   11.25,
+   13.25,
+   14.0,
+   14.5,
+   15.0,
+   17.25,
+   18.25,
+   19.25,
+   20.5,
+   21.25,
+   24.0,
+   26.0,
+   28.0,
+   30.5,
+   32.0,
+   33.75,
+   36.0,
+   37.0,
+   38.75,
+   39.25,
+   41.0,
+   41.75,
+   43.25,
+   45.0
+  ],
+  "max_gap_s": 2.75,
+  "max_gap_at_s": 7.25,
+  "beats_per_10s": 6.63,
+  "gaps_over_limit": 0,
+  "mean_motion": 3.92,
+  "caption_rows_masked": [
+   10,
+   9
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.5,
+  "true_peak_db": -1.5,
+  "lra": 2.3
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 45.27,
+   "expect": [
+    30,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 45.27,
+   "expect": [
+    35,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 30.9,
+    "std": 23.7
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 30.9,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 30.9,
+    "t0.5": 34.2
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 7.07,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 2.75,
+    "at_s": 7.25,
+    "beats_per_10s": 6.63
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.019,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.5,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.5,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "mirrored_text",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 158.4,
+   "expect": [
+    155,
+    195
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/dry/out/secretfootfiles/sheet.png",
+  "times_s": [
+   0.0,
+   6.79,
+   11.32,
+   15.84,
+   20.37,
+   24.9,
+   29.42,
+   33.95,
+   38.48,
+   43.0
+  ]
+ },
+ "comparison": {
+  "reference": "videos/2026-11-23/guess-player-22.mp4",
+  "regressions": [
+   "visual beat density <75% of reference (slideshow risk)"
+  ],
+  "deltas": {
+   "auto_score": 6.0,
+   "beats_per_10s": -6.31,
+   "max_beat_gap_s": -0.25,
+   "integrated_lufs": -0.4,
+   "duration_s": 11.17
+  },
+  "verdict": "REGRESSION"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 43.41,
+ "words": 119,
+ "wpm": 164.5,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Jarque, Jarque's (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.118,
+  "changed": [
+   {
+    "script": "hundred and sixteenth",
+    "heard": "116th"
+   },
+   {
+    "script": "andrés",
+    "heard": "andres"
+   },
+   {
+    "script": "dani jarque",
+    "heard": "danny jarke"
+   },
+   {
+    "script": "jarque",
+    "heard": "jarke"
+   },
+   {
+    "script": "espanyol",
+    "heard": "espanol"
+   },
+   {
+    "script": "preseason",
+    "heard": "pre season"
+   },
+   {
+    "script": "jarque's",
+    "heard": "jarke's"
+   },
+   {
+    "script": "twentysix iniesta",
+    "heard": "26 andiesta"
+   },
+   {
+    "script": "espanyol",
+    "heard": "espanol"
+   }
+  ],
+  "names_checked": [
+   "World",
+   "Cup",
+   "Johannesburg",
+   "Netherlands",
+   "Andrés",
+   "Iniesta",
+   "Dani",
+   "Jarque",
+   "Espanyol",
+   "Barcelona's",
+   "Spain's",
+   "Italy",
+   "Jarque's"
+  ],
+  "names_not_heard": [
+   "Jarque",
+   "Jarque's"
+  ],
+  "transcript": "He  scored  to  win  a  World  Cup.  Then  he  lifted  his  shirt  for  a  rival's  captain.  July  2010,  Johannesburg,  Spain  and  the  Netherlands  deep  into  extra  time.  In  the  116th  minute,  Andres  Iniesta  fires  the  winner.  He  tears  off  his  jersey.  Underneath,  Danny  Jarke  always  with  us.  Jarke  was  the  captain  of  Espanol,  Barcelona's  city  rivals.  He  and  Iniesta  had  been  friends  since  Spain's  youth  teams.  A  year  earlier,  on  a  pre -season  trip  to  Italy,  Jarke's  heart  stopped.  He  was  26.  Andiesta  later  said  he  lost  all  feeling  and  passion  and  needed  help.  Months  later,  he  gave  that  vest  to  Espanol.  It  went  on  display  inside  their  stadium.  Some  goals  win  trophies.  That  one  carried  a  friend."
+ },
+ "verdict": "FAIL"
+}

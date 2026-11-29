@@ -8,7 +8,8 @@ calibrated gate. They are the regression references for `--compare`.
 | channel | reference for --compare | verdict | auto | LUFS | beats/10 s | max gap |
 |---|---|---|---|---|---|---|
 | wondersynapse | wonder-funny-bone.json (29 Nov) | PASS | 94.0 | -14.5 | 9.1 | 3.25 s |
-| secretfootfiles | guess-player-22.json (23 Nov) | PASS | 94.0 | -14.1 | 12.9 | 3.0 s |
+| secretfootfiles | SecretFootFiles_Adriano_v2.json (pilot = the prompt's quality bar) | FAIL (loudness only) | 75.6 | -15.2 | 4.7 | 4.75 s |
+| (secretfootfiles, old quiz format) | guess-player-22.json (23 Nov) | PASS | 94.0 | -14.1 | 12.9 | 3.0 s |
 | daftarnoor | DaftarNoor_FatimaAlFihri_v2.json (pilot) | FAIL (loudness only) | 75.0 | -15.4 | 9.7 | 3.25 s |
 | historicalmysteries | hm-franklin.json (28 Nov) | PASS | 88.0 | -13.6 | 8.7 | 3.75 s |
 

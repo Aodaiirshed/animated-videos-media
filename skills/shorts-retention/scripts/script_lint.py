@@ -43,7 +43,7 @@ def lint(lines, channel):
         issues.append(("HARD", "duration", f"estimated {est:.1f} s at {wpm_mid:.0f} wpm, channel range {dlo}–{dhi} s"))
     elif not (dlo <= est <= dhi):
         issues.append(("SOFT", "duration", f"estimated {est:.1f} s, nominal {dlo}–{dhi} s"))
-    first = re.split(r"(?<=[.!?؟])\s+", texts[0].strip())[0]
+    first = re.split(r"(?<=[.!?؟…])\s+", texts[0].strip())[0]  # an ellipsis ends the hook beat too
     fw = len(words(first))
     max_first = int(wpm_mid / 60 * 2.5 + 0.5)
     stats["first_sentence_words"] = fw

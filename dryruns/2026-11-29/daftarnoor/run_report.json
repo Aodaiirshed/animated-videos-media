@@ -1,0 +1,67 @@
+{
+ "channel": "daftarnoor",
+ "dry_run": true,
+ "published": false,
+ "topic": "أبو بكر يتصدّق بكل ماله — الترمذي 3675 (حسن)",
+ "skills_check": "PASS",
+ "gates": {
+  "script_lint": "PASS (after ellipsis fix)",
+  "arabic_lint": "PASS",
+  "claims_check": "PASS",
+  "listen_check": "small: FAIL (شيءٍ heard شيئا) -> medium on the same take: PASS; take2 (re-diacritised) worse and discarded; take1 restored from cache at $0",
+  "qc_gate": "PASS"
+ },
+ "qc_machine_verdict": "PASS",
+ "auto_score": 90.0,
+ "soft_warn": [
+  "visual_beat_cadence",
+  "narration_pace_wpm"
+ ],
+ "comparison": {
+  "reference": "videos/v3/DaftarNoor_FatimaAlFihri_v2.mp4",
+  "regressions": [
+   "visual beat density <75% of reference (slideshow risk)"
+  ],
+  "deltas": {
+   "auto_score": 15.0,
+   "beats_per_10s": -2.46,
+   "max_beat_gap_s": 1.5,
+   "integrated_lufs": 1.0,
+   "duration_s": -14.2
+  },
+  "verdict": "REGRESSION"
+ },
+ "beats_per_10s": 7.23,
+ "max_beat_gap_s": 4.75,
+ "lufs": -14.4,
+ "true_peak": -1.7,
+ "duration_s": 41.57,
+ "wpm_listen": 108.8,
+ "creative_scores": {
+  "hook": 7,
+  "script": 9,
+  "pacing": 7,
+  "animation": 6,
+  "motion": 6,
+  "camera": 6,
+  "audio": 7,
+  "emotion": 8,
+  "readability": 9,
+  "accuracy": 10
+ },
+ "creative_total": 75,
+ "narration_voice": "Sadaltager",
+ "fallback_used": false,
+ "last_take_cost_usd": 0.0,
+ "shared_month_spend_usd_after": null,
+ "narration_takes": 2,
+ "narration_cost_total_usd": 0.0188,
+ "would_publish": false,
+ "reason": "creative 75 < 85 and beat density 7.2 vs pilot 9.7 (just under 75 %)",
+ "applied_from_gpt_review": "2026-11-29-julaybib: consequence-first hook, lesson kept separate from the hadith (label الدرس + source line)",
+ "problems": [
+  "align.py only treats key 'noor' as Arabic (0/75 matched) -> workaround + documented",
+  "Whisper small false case-ending alarm -> Arabic default now medium",
+  "pace 109 wpm, long arm (41 s) although the short arm was intended"
+ ]
+}

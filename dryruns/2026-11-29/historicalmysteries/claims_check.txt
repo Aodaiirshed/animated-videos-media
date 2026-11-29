@@ -1,0 +1,3 @@
+CLAIMS OK
+
+(first runs: script_lint FAIL 136 words -> trimmed; claims_check FAIL h8 because the validator did not know "thinks" as a hedge -> validator fixed)

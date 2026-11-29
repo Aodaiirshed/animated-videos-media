@@ -11,7 +11,8 @@ from urllib.parse import urlparse
 
 HEDGES = ["scientists think", "researchers think", "may", "might", "could", "one idea", "leading idea", "possibly",
           "likely", "suggest", "theory", "debated", "not yet peer-reviewed", "يُروى", "يروى", "تروي المصادر", "قيل",
-          "according to", "legend", "some historians", "it is said"]
+          "according to", "legend", "some historians", "it is said", "thinks", "believes", "believed", "experts think",
+          "historians think", "probably", "perhaps"]
 ADVICE = re.compile(r"\b(\d+\s?(mg|mcg|ml|iu)\b|take (a|an|two|\d)|you should (take|stop|start)|dose|dosage|treat(ment)? with|cure[sd]? by)", re.I)
 LABELS = {
     "medical": {"established", "debated", "preliminary"},

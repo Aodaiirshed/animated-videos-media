@@ -41,3 +41,7 @@ broken clips plus real published videos. `bash tools/test_review_loop.sh` for th
 ## Claude.ai upload (optional)
 `dist/skills/*.zip` are uploadable packages. Not required for the scheduled tasks (they read from git), and an
 uploaded copy does not update itself when the repo changes — prefer the repo.
+
+ZIP note: each package also carries the channel cards under `references/_channels/`. Its scripts locate
+`skills/_channels/channels.json` relative to the repo layout, so the bundled scripts only run from a clone of this repo;
+an uploaded ZIP on its own gives the instructions, not the gates.

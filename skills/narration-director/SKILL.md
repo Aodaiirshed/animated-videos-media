@@ -25,10 +25,11 @@ Takes ~1–3 min. Outputs `<key>_vo.wav`, `<key>_scenes.json`, `<key>_vo_master.
 
 ## 3. Verify (measurable, before animation timing is locked)
 ```
-python3 skills/narration-director/scripts/listen_check.py <key>_vo.wav lines.json --channel <ch> [--model small]
+python3 skills/narration-director/scripts/listen_check.py <key>_vo.wav lines.json --channel <ch> --json listen.json
 ```
 Reports words-per-minute over the whole narration (incl. pauses), the channel's pace range, a Whisper transcript diff (word error rate, missing/changed words) and every capitalised name or Arabic name/«الله» that Whisper didn't hear as written. Exit 1 when pace is outside a hard range (Historical Mysteries 155–170) or a name is missing.
 - Under pace → shorten pauses; over pace → add a few words or slightly longer pauses. Max 2 regenerations per video.
+- Whisper defaults: small for English, medium for Arabic (small mis-hears case endings and produced false alarms in the 29 Nov dry run). Arabic WER is naturally higher; judge «الله», names and case endings, not the raw WER.
 - A flagged name is not automatically wrong (Whisper also mishears) — listen to that span (`ffmpeg -ss <t> -t 2`) and decide; if wrong, add a pron fix and regenerate.
 - Whisper cannot judge tone. Note in the brief whether delivery sounds natural (not robotic, not news-anchor) — the user explicitly rejects AI-sounding Arabic.
 

@@ -41,6 +41,19 @@ def frontmatter(p):
 
 
 def t_structure():
+    try:
+        import yaml
+    except ImportError:
+        yaml = None
+    for s in EXPECTED_SKILLS + ["vendor/verification-before-completion", "vendor/systematic-debugging"]:
+        raw = open(os.path.join(SK, s, "SKILL.md"), encoding="utf-8").read()
+        block = raw.split("---", 2)[1] if raw.startswith("---") else ""
+        if yaml:
+            try:
+                ok = isinstance(yaml.safe_load(block), dict)
+            except Exception as e:  # e.g. an unquoted ": " in a description breaks skill loading
+                ok = False
+            check(f"skill {s}: frontmatter is valid YAML (what Claude Code / Claude.ai parse)", ok)
     for s in EXPECTED_SKILLS:
         p = os.path.join(SK, s, "SKILL.md")
         fm, body = frontmatter(p) if os.path.exists(p) else (None, "")

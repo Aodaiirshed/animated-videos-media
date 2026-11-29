@@ -26,6 +26,14 @@ def norm(w, lang):
     return w
 
 
+def phon(w):
+    """Loose phonetic key for name matching: accents off, j/h and y/i merged (Spanish J is /x/, which
+    Whisper writes as H: "Jarque" -> "Harque"), double letters collapsed ("Danny" ~ "Dani")."""
+    w = "".join(c for c in unicodedata.normalize("NFKD", w) if not unicodedata.combining(c)).lower()
+    w = re.sub(r"[^a-z]", "", w).replace("ph", "f").replace("ck", "k").replace("qu", "k").replace("j", "h").replace("y", "i")
+    return re.sub(r"(.)\1+", r"\1", w)
+
+
 def tokens(text, lang):
     return [t for t in (norm(w, lang) for w in text.split()) if t]
 
@@ -58,10 +66,13 @@ def name_tokens(lines, lang):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("vo"); ap.add_argument("lines"); ap.add_argument("--channel", required=True)
-    ap.add_argument("--model", default="small"); ap.add_argument("--no-asr", action="store_true"); ap.add_argument("--json")
+    ap.add_argument("--model", default=None, help="Whisper size; default small for English, medium for Arabic"); ap.add_argument("--no-asr", action="store_true"); ap.add_argument("--json")
     a = ap.parse_args()
     prof = json.load(open(PROFILES))[a.channel]
     lang = prof["lang"]
+    # 29 Nov dry run: Whisper small flagged a correct «شيءٍ» as «شيئا» (false case-ending alarm); medium heard it
+    # correctly and takes ~40 s for a 40 s take on 2 CPUs, so Arabic defaults to medium.
+    a.model = a.model or ("medium" if lang == "ar" else "small")
     lines = json.load(open(a.lines, encoding="utf-8"))
     script = " ".join(str(l[1]) for l in lines)
     nwords = len(tokens(script, lang))
@@ -100,7 +111,8 @@ def main():
             missing = []
             for n in names:
                 k = norm(n, lang)
-                if k not in hs and not any(difflib.SequenceMatcher(a=k, b=h).ratio() >= 0.85 for h in hs):
+                pk = phon(n) if lang != "ar" else k
+                if k not in hs and not any(difflib.SequenceMatcher(a=k, b=h).ratio() >= 0.85 or (lang != "ar" and phon(h) == pk) for h in hs):
                     missing.append(n)
             rep["asr"] = {"model": a.model, "wer": round(edits / max(1, len(ref)), 3), "changed": changed,
                           "names_checked": names, "names_not_heard": missing,

@@ -1,0 +1,29 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 43.7,
+ "words": 129,
+ "wpm": 177.1,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.008,
+  "changed": [
+   {
+    "script": "signals",
+    "heard": "signal"
+   }
+  ],
+  "names_checked": [
+   "ATP"
+  ],
+  "names_not_heard": [],
+  "transcript": "Your  foot  isn't  asleep,  its  nerves  ran  out  of  power.  Sit  on  your  leg  long  enough  and  you  can't  feel  the  floor.  Stand  up  and  it  explodes  into  pins  and  needles.  Here's  why.  Your  weight  squeezes  the  nerve  and  the  tiny  vessels  that  feed  it.  Every  nerve  runs  on  ATP,  a  chemical  battery  that  powers  its  sodium  pumps.  Starved  of  oxygen  and  sugar,  the  pumps  stall.  The  signal  stop  and  your  foot  goes  numb.  Then  you  stand.  Blood  rushes  back  and  the  nerves  restart  unevenly.  Your  touch  nerves  are  more  excitable  than  the  ones  that  move  your  muscles.  So  they  fire  on  their  own,  with  nothing  touching  you.  Your  brain  reads  that  static  as  pins  and  needles.  So  that  tingling  isn't  your  foot  waking  up.  It's  your  nerves  rebooting."
+ },
+ "verdict": "PASS"
+}
