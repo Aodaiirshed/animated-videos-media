@@ -1,0 +1,210 @@
+{
+  "_note": "primary = what production uses. Until the user approves new voices, primary stays the established narrator (rollback-safe). Candidates are for benchmarking only. Set NARRATION_ROLLBACK=1 to force the legacy narrator.",
+  "wondersynapse": {
+    "lang": "en-us",
+    "legacy": {
+      "engine": "kokoro",
+      "voice": "am_onyx:0.55,am_michael:0.45",
+      "speed": 1.08
+    },
+    "primary": {
+      "engine": "kokoro",
+      "voice": "am_onyx:0.55,am_michael:0.45",
+      "speed": 1.08
+    },
+    "fallback": [
+      {
+        "engine": "kokoro",
+        "voice": "am_onyx:0.55,am_michael:0.45",
+        "speed": 1.08
+      }
+    ],
+    "style": "Premium medical documentary narrator. Intelligent, curious, trustworthy and reassuring; natural and conversational, never sensational. Clear pronunciation of medical terms. Slightly brisk pace.",
+    "candidates": [
+      {
+        "engine": "gemini",
+        "voice": "Kore",
+        "speed": 1.05
+      },
+      {
+        "engine": "gemini",
+        "voice": "Charon",
+        "speed": 1.05
+      },
+      {
+        "engine": "gemini",
+        "voice": "Aoede",
+        "speed": 1.05
+      },
+      {
+        "engine": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+      }
+    ]
+  },
+  "secretfootfiles": {
+    "lang": "en-gb",
+    "legacy": {
+      "engine": "kokoro",
+      "voice": "bm_george:0.6,bm_lewis:0.4",
+      "speed": 1.06
+    },
+    "primary": {
+      "engine": "kokoro",
+      "voice": "bm_george:0.6,bm_lewis:0.4",
+      "speed": 1.06
+    },
+    "fallback": [
+      {
+        "engine": "kokoro",
+        "voice": "bm_george:0.6,bm_lewis:0.4",
+        "speed": 1.06
+      }
+    ],
+    "style": "Energetic, passionate football documentary narrator. Confident male voice, punchy opening hook, lifts with emotion on the reveals, never shouting. Brisk pace.",
+    "candidates": [
+      {
+        "engine": "gemini",
+        "voice": "Fenrir",
+        "speed": 1.1
+      },
+      {
+        "engine": "gemini",
+        "voice": "Puck",
+        "speed": 1.1
+      },
+      {
+        "engine": "gemini",
+        "voice": "Orus",
+        "speed": 1.1
+      },
+      {
+        "engine": "kokoro",
+        "voice": "am_fenrir",
+        "speed": 1.1
+      }
+    ]
+  },
+  "historicalmysteries": {
+    "lang": "en-gb",
+    "legacy": {
+      "engine": "kokoro",
+      "voice": "bm_lewis",
+      "speed": 1.04
+    },
+    "primary": {
+      "engine": "kokoro",
+      "voice": "bm_lewis",
+      "speed": 1.04
+    },
+    "fallback": [
+      {
+        "engine": "kokoro",
+        "voice": "bm_lewis",
+        "speed": 1.04
+      }
+    ],
+    "style": "Deep, cinematic, authoritative documentary narrator. Controlled suspense, measured pace, a short pause before each revelation. No horror-movie exaggeration.",
+    "candidates": [
+      {
+        "engine": "gemini",
+        "voice": "Algenib",
+        "speed": 1.0
+      },
+      {
+        "engine": "gemini",
+        "voice": "Gacrux",
+        "speed": 1.0
+      },
+      {
+        "engine": "gemini",
+        "voice": "Charon",
+        "speed": 1.0
+      },
+      {
+        "engine": "kokoro",
+        "voice": "bm_george",
+        "speed": 1.0
+      }
+    ]
+  },
+  "daftarnoor": {
+    "lang": "ar",
+    "legacy": {
+      "engine": "edge",
+      "voice": "ar-SA-HamedNeural",
+      "rate": "+8%"
+    },
+    "primary": {
+      "engine": "edge",
+      "voice": "ar-SA-HamedNeural",
+      "rate": "+8%"
+    },
+    "fallback": [
+      {
+        "engine": "edge",
+        "voice": "ar-JO-TaimNeural",
+        "rate": "+5%"
+      }
+    ],
+    "style": "راوٍ عربي دافئ وطبيعي بالفصحى المبسطة، أسلوب قصصي تعليمي هادئ وجذاب. ليس مذيع أخبار، وبلا مبالغة مسرحية. وقفات قصيرة قبل اللحظات المؤثرة.",
+    "candidates": [
+      {
+        "engine": "gemini",
+        "voice": "Sadaltager",
+        "speed": 1.05
+      },
+      {
+        "engine": "gemini",
+        "voice": "Charon",
+        "speed": 1.05
+      },
+      {
+        "engine": "gemini",
+        "voice": "Algenib",
+        "speed": 1.05
+      },
+      {
+        "engine": "gemini",
+        "voice": "Gacrux",
+        "speed": 1.05
+      },
+      {
+        "engine": "chirp",
+        "voice": "ar-XA-Chirp3-HD-Charon",
+        "speed": 1.05
+      },
+      {
+        "engine": "chatterbox",
+        "voice": "default",
+        "speed": 1.0
+      },
+      {
+        "engine": "edge",
+        "voice": "ar-JO-TaimNeural",
+        "rate": "+5%"
+      },
+      {
+        "engine": "edge",
+        "voice": "ar-SY-LaithNeural",
+        "rate": "+5%"
+      },
+      {
+        "engine": "edge",
+        "voice": "ar-EG-ShakirNeural",
+        "rate": "+5%"
+      },
+      {
+        "engine": "edge",
+        "voice": "ar-KW-FahedNeural",
+        "rate": "+5%"
+      },
+      {
+        "engine": "edge",
+        "voice": "ar-QA-MoazNeural",
+        "rate": "+5%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "_note": "Replacements applied before Arabic TTS. Use for selective tashkeel on words engines get wrong. Keys are matched as whole words after normalising tatweel. Per-engine overrides go under \"engine:<name>\".",
+  "الله": "اللّٰه",
+  "engine:edge": {
+    "الله": "اللّٰه"
+  },
+  "engine:gemini": {}
+}

@@ -1,0 +1,9 @@
+{
+  "_note": "Whole-word replacements applied before English TTS (case-sensitive). Add names that an engine mispronounces; spell them the way they should sound.",
+  "Ötzi": "Ertsee",
+  "Otzi": "Ertsee",
+  "GABA": "gabba",
+  "REM": "rem",
+  "Adriano": "Ad-ree-ah-no",
+  "Zanetti": "Zah-netty"
+}
