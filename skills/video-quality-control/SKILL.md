@@ -10,7 +10,7 @@ Never judge a video from the code or the plan. Judge the MP4 that will actually 
 ## 1. Machine gate (always, ~1 min)
 ```
 python3 skills/video-quality-control/scripts/qc_gate.py final.mp4 --channel <ch> \
-   --narration <key>_narration.json --sheet sheet.png --json qc.json \
+   --narration <key>_narration.json --listen listen.json --sheet sheet.png --json qc.json \
    --compare tools/qc/baselines/<reference>.json
 ```
 - **HARD gates** (exit 1 → do not publish; fix and re-render): 1080×1920@30, duration in the channel's hard range, frame 0 not dark/empty, no fade-in on frame 0, no black frames ≥0.25 s, no frozen video ≥2 s, audio present and in sync (±0.25 s), −14 ±1 LUFS, true peak ≤ −1 dBTP, no mirrored text (English channels, needs tesseract+wordfreq), Historical Mysteries pace 155–170 wpm.

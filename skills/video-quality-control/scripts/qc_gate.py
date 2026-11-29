@@ -3,7 +3,7 @@
 
 usage:
   python3 skills/video-quality-control/scripts/qc_gate.py <video.mp4> --channel <ch> [--narration <key>_narration.json]
-                              [--sheet out.png] [--json out.json] [--compare ref_report.json]
+                              [--listen listen.json] [--sheet out.png] [--json out.json] [--compare ref_report.json]
 Exit code 0 = no HARD gate failed, 1 = at least one HARD gate failed, 2 = could not analyse.
 
 Needs only ffmpeg/ffprobe, numpy and Pillow. Optional: tesseract + wordfreq for the mirrored-text check
@@ -206,7 +206,7 @@ def gate(name, ok, hard, value, expect):
     return {"gate": name, "pass": bool(ok), "hard": hard, "value": value, "expect": expect}
 
 
-def analyse(path, channel, narration=None, sheet=None):
+def analyse(path, channel, narration=None, sheet=None, listen=None):
     prof = json.load(open(PROFILES))[channel]
     p = probe(path)
     gates = []
@@ -249,14 +249,17 @@ def analyse(path, channel, narration=None, sheet=None):
             gates.append(gate("mirrored_text", True, False, mt, "skipped"))
         else:
             gates.append(gate("mirrored_text", not mt["mirrored_at"], True, mt["mirrored_at"], "none"))
-    if narration and os.path.exists(narration):
-        nj = json.load(open(narration))
+    wpm = None
+    if listen and os.path.exists(listen):   # listen_check counts whitespace words over the whole take (the user's definition)
+        wpm = json.load(open(listen)).get("wpm")
+    if wpm is None and narration and os.path.exists(narration):
+        nj = json.load(open(narration))  # narrate.py splits contractions, so it reads ~5-8 % higher
         wpm = nj.get("wpm") or nj.get("words_per_minute") or (nj.get("pace") or {}).get("wpm")
         if wpm is None and nj.get("duration_s") and nj.get("words"):
             wpm = nj["words"] / nj["duration_s"] * 60
-        if wpm is not None:
-            a, b = prof["wpm"]
-            gates.append(gate("narration_pace_wpm", a <= wpm <= b, channel == "historicalmysteries", round(float(wpm), 1), [a, b]))
+    if wpm is not None:
+        a, b = prof["wpm"]
+        gates.append(gate("narration_pace_wpm", a <= wpm <= b, channel == "historicalmysteries", round(float(wpm), 1), [a, b]))
     soft = [g for g in gates if not g["hard"]]
     hard = [g for g in gates if g["hard"]]
     auto = round(100 * (0.7 * sum(g["pass"] for g in hard) / len(hard) + 0.3 * (sum(g["pass"] for g in soft) / len(soft) if soft else 1)), 1)
@@ -294,10 +297,10 @@ def compare(rep, ref):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video"); ap.add_argument("--channel", required=True)
-    ap.add_argument("--narration"); ap.add_argument("--sheet"); ap.add_argument("--json"); ap.add_argument("--compare")
+    ap.add_argument("--narration"); ap.add_argument("--listen"); ap.add_argument("--sheet"); ap.add_argument("--json"); ap.add_argument("--compare")
     a = ap.parse_args()
     try:
-        rep = analyse(os.path.abspath(a.video), a.channel, a.narration, a.sheet)
+        rep = analyse(os.path.abspath(a.video), a.channel, a.narration, a.sheet, a.listen)
     except Exception as e:  # noqa
         print(json.dumps({"error": str(e)})); sys.exit(2)
     if a.compare:

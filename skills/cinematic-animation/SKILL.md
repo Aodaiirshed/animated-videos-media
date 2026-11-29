@@ -21,7 +21,9 @@ Rules that make it cinematic:
 ## 2. Build with kit v3 (`kit-v3.tgz` → `kitv3/`)
 - `src/lib.tsx` helpers: `Scenes` (word-timed scene sequencing with crossfade), `Cam` (camera move: from/to, x, y, rot), `Particles`, `Grain`, `Vignette`, `Captions` (word-synced, `rtl` for Arabic), `lerp`, `ease`/`inOut`, `wordTime`/`sceneFrom`/`localF` to sync motion to a spoken word.
 - Channel scene files are style references: `Wonder.tsx`, `Foot.tsx`, `Hist.tsx`, `Noor.tsx`. Reuse helpers, palettes and type; **write new scene components for each story** — never reuse an earlier episode's scenes as the visual story.
-- Register only the new composition in `Root.tsx`.
+- Register only the new composition in `Root.tsx` — and remove the pilot imports there: they import `public/audio/*_scenes.json` files that are not shipped in kit-v3.tgz, so bundling fails otherwise (found in the 29 Nov dry run).
+- Paths in the kit scripts are hard-coded to `/home/claude/studio` (audio) and `/home/claude/out` (mix): extract the kit there or symlink it.
+- Bundle once (`npx remotion bundle src/index.ts --out-dir build`) and point `still`/`render` at `build` — each re-bundle costs ~30 s.
 - Remotion correctness: drive all motion from `useCurrentFrame()` + `interpolate`/`spring`; CSS transitions/animations and Tailwind animation classes don't render. Use `fps` from `useVideoConfig()`. Arabic: `dir="rtl"`, animate words not letters (letter boxes break joining).
 - Deeper Remotion topics (transitions, light leaks, motion blur, audio, Arabic text, timing): fetch the pinned official Remotion skills once per session with `bash tools/skills/fetch_remotion_skills.sh` and read only the one file you need from the list it prints. Don't load the whole set.
 

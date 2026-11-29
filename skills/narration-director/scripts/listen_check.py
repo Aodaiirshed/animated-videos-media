@@ -80,7 +80,13 @@ def main():
             rep["asr"] = {"skipped": "faster-whisper not installed"}
         else:
             m = WhisperModel(a.model, device="cpu", compute_type="int8")
-            segs, _ = m.transcribe(a.vo, language="ar" if lang == "ar" else "en", word_timestamps=True, vad_filter=False)
+            # decode with ffmpeg ourselves: passing a path makes faster-whisper use PyAV, whose installed
+            # version can be incompatible (seen 29 Nov 2026: open() got an unexpected keyword 'metadata_errors')
+            import numpy as np
+            pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", a.vo, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                                 capture_output=True, check=True).stdout
+            audio = np.frombuffer(pcm, dtype=np.float32)
+            segs, _ = m.transcribe(audio, language="ar" if lang == "ar" else "en", word_timestamps=True, vad_filter=False, beam_size=5)
             words = [(w.word, w.start) for s in segs for w in (s.words or [])]
             heard = [norm(w, lang) for w, _ in words]
             heard_t = [t for _, t in words]
