@@ -6,7 +6,7 @@
 - `tools/skills_router.py` — progressive loader used by runs; `--check` is the discovery self-test.
 - `skills/*/scripts/` — script_lint, arabic_lint, claims_check, listen_check, qc_gate, analyze, route.
 - `tools/qc/baselines/` — gate reports for 9 published/pilot videos (regression references).
-- `tools/tests/test_skills.py` — 42 offline checks; `tools/test_review_loop.sh` fixed (2 stale assertions).
+- `tools/tests/test_skills.py` — 55 offline checks; `tools/test_review_loop.sh` fixed (2 stale assertions).
 - `tools/narration/pron/en.json` — one new respelling ("Jarque" → "Har-keh"), found by the SFF dry run.
 - `.claude/skills/` symlinks + a short `CLAUDE.md` for interactive Claude Code sessions.
 - `dryruns/2026-11-29/` — four dry-run videos with full reports.
@@ -36,7 +36,7 @@ Not tested: an actual scheduled task picking this up — creating one-off dry-ru
 permission system in this session.
 
 ## Test results (all from commands run in this session)
-- `python3 tools/tests/test_skills.py` → 42/42 PASS (structure, router, linters, guards, synthetic broken clips:
+- `python3 tools/tests/test_skills.py` → 55/55 PASS (incl. YAML frontmatter parsing) (structure, router, linters, guards, synthetic broken clips:
   black start, frozen + quiet, landscape, mirrored text; real videos: wrinkly-fingers PASS, Ötzi pilot loudness FAIL).
 - `bash tools/test_review_loop.sh` → ALL PASS (was FAIL on main: tests 4 and 11 broke once real reviews were pending).
 - Dry runs: see dryruns/2026-11-29/README.md. All four pass every hard machine gate; none reached the 85 creative bar.

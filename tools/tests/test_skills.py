@@ -118,7 +118,7 @@ def make_video(path, kind):
                       "-af", "volume=-30dB", "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", path]
     elif kind == "mirrored":
         font = next((f for f in subprocess.run(["fc-list", "-f", "%{file}\n"], capture_output=True, text=True).stdout.split()
-                     if f.endswith((".ttf", ".otf")) and "Italic" not in f), None)
+                     if f.endswith((".ttf", ".otf")) and "Italic" not in f and "[" not in f and ":" not in f), None)
         dt = ",".join(f"drawtext=fontfile='{font}':text='{t}':fontsize=90:fontcolor=white:x=(w-text_w)/2:y={y}"
                       for t, y in (("THE NEXT RONALDO", 500), ("ONE PHONE CALL", 700), ("BROKE HIS CAREER", 900)))
         cmd = base + ["-f", "lavfi", "-i", "color=c=0x101820:size=1080x1920:rate=30:duration=36", "-f", "lavfi", "-i", tone,
