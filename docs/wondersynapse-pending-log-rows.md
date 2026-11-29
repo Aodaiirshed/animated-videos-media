@@ -6,3 +6,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-11-28 · for channel/topics-covered.md
 | 2026-11-28 | WonderSynapse | Why fingers wrinkle in water (nerve-driven vasoconstriction; grip hypothesis unsettled) | videos/2026-11-28/wonder-wrinkly-fingers.mp4 |
+
+## 2026-11-29 · for channel/autopilot-log.md
+| 2026-11-29 15:50 | WONDER | funny-bone | You hit your elbow. So why does your pinky feel it? | V3; TOPIC: funny bone 8.4; HOOK: unresolved question; HOOKTEST: symptom; QC: 86 (hook 8.5, accuracy 9, no hard fails); MUSIC: px_ambient-electronic-background-explainer, ducked, −14.5 LUFS; LEN 45 s (long arm); GPT review: wrinkly-fingers answered | scheduled 18:00 (TikTok + IG scheduled; YT private until 18:00) | a1b9f33a-ebf2-462f-ba87-a4190e033299 | loop ending |
+
+## 2026-11-29 · for channel/topics-covered.md
+| 2026-11-29 | WonderSynapse | Funny bone = ulnar nerve at the medial epicondyle (referred to little + ring finger; bent-elbow numbness) | videos/2026-11-29/wonder-funny-bone.mp4 |
