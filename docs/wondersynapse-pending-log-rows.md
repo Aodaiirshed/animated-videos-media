@@ -12,3 +12,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-11-29 · for channel/topics-covered.md
 | 2026-11-29 | WonderSynapse | Funny bone = ulnar nerve at the medial epicondyle (referred to little + ring finger; bent-elbow numbness) | videos/2026-11-29/wonder-funny-bone.mp4 |
+
+## 2026-11-30 · for channel/autopilot-log.md
+| 2026-11-30 15:50 | WONDER | ear-pop | That ear pop on a plane? It's a hidden tube in your head, snapping open. | V3; TOPIC: ears pop on a plane 73/90; HOOK: unresolved question; HOOKTEST: cutaway; QC: 86 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked, low-passed on "muffled", −14.5 LUFS; VOICE: Gemini Kore $0.0076; LEN 35 s (short arm #2); GPT review: funny-bone answered | YT 9nFLweeus3Y live; TikTok + IG scheduled 18:00 | 29b2073e-c554-47e2-b1da-9c9dce1d5970 | reveal ending |
+
+## 2026-11-30 · for channel/topics-covered.md
+| 2026-11-30 | WonderSynapse | Why ears pop on a plane (Eustachian tube opens on swallow/yawn to equalise middle-ear pressure; cold blocks it) | videos/2026-11-30/wonder-ear-pop.mp4 |

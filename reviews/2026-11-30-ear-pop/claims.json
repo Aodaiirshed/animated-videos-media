@@ -1,0 +1,243 @@
+[
+ {
+  "id": "c1",
+  "text": "The middle ear behind the eardrum is an air-filled space",
+  "where": "narration+visual",
+  "scene": "pressure",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482338/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "The middle ear is an air-filled cavity within the petrous portion of the temporal bone."
+   },
+   {
+    "url": "https://www.stlouischildrens.org/health-resources/pulse/medical-animation-ear-pressure",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The middle ear is an air-filled chamber that is connected to the nose and throat via a channel called the eustachian tube."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "A narrow tube (Eustachian tube) connects the middle ear to the back of the nose",
+  "where": "narration+label+visual",
+  "scene": "tube",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "connected to the back of the nose and throat by a narrow passageway called the eustachian tube"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482338/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "connects the middle ear cleft to the nasopharynx"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "On descent, cabin pressure rises and the eardrum is pushed/pulled inward",
+  "where": "narration+visual",
+  "scene": "pressure",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.stlouischildrens.org/health-resources/pulse/medical-animation-ear-pressure",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "as the plane descends and the pressure in the cabin increases, the middle ear pressure seems relatively low and the eardrum is pulled slightly inward"
+   },
+   {
+    "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/barotrauma-of-the-ear",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "If outside pressure is increasing, as in a plane descending ... When air pressure is lower in the middle ear than in the ear canal, the eardrum bulges inward."
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Muffled hearing is a symptom of airplane ear",
+  "where": "narration+label",
+  "scene": "pressure",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Muffled hearing or some hearing loss."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/17929-airplane-ear",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Trouble hearing."
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The Eustachian tube is normally closed at rest",
+  "where": "narration+visual",
+  "scene": "tube",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482338/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "The cartilaginous segment remains closed under normal conditions."
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK555908/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "The valve mucosa is S-shaped when closed at resting state."
+   },
+   {
+    "url": "https://www.therotherhamft.nhs.uk/patients-and-visitors/patient-information/etd",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "The Eustachian tube is normally closed but opens when we swallow, yawn or chew."
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Swallowing or yawning opens the tube via small muscles (tensor veli palatini)",
+  "where": "narration+label+visual",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482338/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "contraction of the tensor veli palatini muscle during pharyngeal activities, such as swallowing, yawning"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Swallowing or yawning opens the eustachian tube."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "When the tube opens, air moves through and evens out the pressure; the pop sensation is the tube opening",
+  "where": "narration+visual",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.stlouischildrens.org/health-resources/pulse/medical-animation-ear-pressure",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "the eustachian tubes open with a popping sensation ... air rushes into the middle ears"
+   },
+   {
+    "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/barotrauma-of-the-ear",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Any of these measures may open the eustachian tube and allow air to pass"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "This equals out the air pressure."
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "A cold/congestion can swell and block the tube, making airplane ear more likely",
+  "where": "narration+visual",
+  "scene": "cold",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Anything that blocks the eustachian tube ... can increase the risk of airplane ear. Common cold."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/17929-airplane-ear",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Congestion may block or inflame your eustachian tubes, making it even harder for them to manage air pressure changes."
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Airplane ear can cause ear pain (flying can hurt)",
+  "where": "narration",
+  "scene": "cold",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Symptoms ... Moderate discomfort or pain in the ear"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/17929-airplane-ear",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "ear pain"
+   }
+  ]
+ }
+]
