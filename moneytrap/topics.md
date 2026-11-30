@@ -1,0 +1,19 @@
+# الفخ المالي — topic log
+ChatGPT writes new topic recommendations to `moneytrap/gpt-topics.md` (Claude reads it before each run; never edits it).
+If it has no unused recommendation, take the next unused topic from the backlog below.
+
+## Used
+| date | ep | topic | slug | review folder |
+|---|---|---|---|---|
+| 2026-11-30 | 01 | لماذا ينتهي السعر بالرقم 9؟ | price-ending-9 | reviews/2026-11-30-mt-price-ending-9 (pilot, approved) |
+
+## Backlog (from the production directive)
+2. لماذا الطابعة رخيصة والحبر غالٍ؟
+3. كيف يؤثر حجم الفشار المتوسط على اختيارك؟
+4. كيف تجعلك التجربة المجانية تدفع المال؟
+5. هل التوصيل المجاني مجاني فعلاً؟
+6. لماذا يصعب إلغاء بعض الاشتراكات؟
+7. كيف تؤثر قائمة المطعم على اختياراتك؟
+8. كيف تربح التطبيقات المجانية؟
+9. لماذا يصغر المنتج ويبقى سعره؟
+10. كيف يجعلك التقسيط تتجاهل السعر الحقيقي؟
