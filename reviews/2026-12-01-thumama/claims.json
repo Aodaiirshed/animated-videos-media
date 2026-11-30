@@ -1,0 +1,168 @@
+[
+ {
+  "id": "c1",
+  "text": "Captive Thumama was released and came back of his own accord to the mosque (to accept Islam)",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4372",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4372",
+    "grading": "sahih",
+    "supports": "«أطلقوا ثمامة. فانطلق إلى نخل قريب من المسجد فاغتسل ثم دخل المسجد فقال: أشهد أن لا إله إلا الله»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/1764/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "1764",
+    "grading": "sahih",
+    "supports": "same: «أطلقوا ثمامة. فانطلق إلى نخل قريب من المسجد فاغتسل ثم دخل المسجد»; chapter باب ربط الأسير وحبسه وجواز المن عليه"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:462",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "462",
+    "grading": "sahih",
+    "supports": "short version: «فربطوه بسارية من سواري المسجد ... أطلقوا ثمامة ... ثم دخل المسجد»"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "He was tied to a pillar of the mosque and asked on three days 'What do you have?'",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4372",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4372",
+    "grading": "sahih",
+    "supports": "«فربطوه بسارية من سواري المسجد فخرج إليه النبي ﷺ فقال: ما عندك يا ثمامة؟» ... «حتى كان الغد» ... «فقال: ما عندك يا ثمامة» (three days)"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/1764/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "1764",
+    "grading": "sahih",
+    "supports": "same three-day questioning «ما عندك يا ثمامة؟»"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "His answer: «إن تقتلني تقتل ذا دم، وإن تنعم تنعم على شاكر»",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4372",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4372",
+    "grading": "sahih",
+    "supports": "«عندي خير يا محمد، إن تقتلني تقتل ذا دم، وإن تنعم تنعم على شاكر، وإن كنت تريد المال فسل منه ما شئت»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/1764/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "1764",
+    "grading": "sahih",
+    "supports": "«عندي يا محمد خير، إن تقتل تقتل ذا دم، وإن تنعم تنعم على شاكر» (Muslim: «إن تقتل»; narration follows Bukhari)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "He was released, bathed (at a nearby palm grove), entered the mosque as a Muslim and spoke to the Prophet",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4372",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4372",
+    "grading": "sahih",
+    "supports": "«فانطلق إلى نخل قريب من المسجد فاغتسل ثم دخل المسجد فقال: أشهد أن لا إله إلا الله وأشهد أن محمدا رسول الله»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/1764/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "1764",
+    "grading": "sahih",
+    "supports": "same wording"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:462",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "462",
+    "grading": "sahih",
+    "supports": "«فاغتسل ثم دخل المسجد فقال أشهد أن لا إله إلا الله»"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Quote: «والله ما كان على الأرض وجه أبغض إليّ من وجهك، فقد أصبح وجهك أحب الوجوه إليّ» (opening «يا محمد» omitted, rest verbatim)",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4372",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4372",
+    "grading": "sahih",
+    "supports": "«يا محمد، والله ما كان على الأرض وجه أبغض إلي من وجهك، فقد أصبح وجهك أحب الوجوه إلي» (verified on sunnah.com/bukhari/64/398, 30 Nov 2026)"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/1764/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "1764",
+    "grading": "sahih",
+    "supports": "«يا محمد، والله ما كان على الأرض وجه أبغض إلي من وجهك، فقد أصبح وجهك أحب الوجوه كلها إلي» (Muslim adds «كلها»)"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Name: Thumama ibn Uthal of Banu Hanifa",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:4372",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4372",
+    "grading": "sahih",
+    "supports": "«فجاءت برجل من بني حنيفة يقال له ثمامة بن أثال»"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/muslim/1764/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "1764",
+    "grading": "sahih",
+    "supports": "«فجاءت برجل من بني حنيفة يقال له ثمامة بن أثال»"
+   }
+  ]
+ }
+]
