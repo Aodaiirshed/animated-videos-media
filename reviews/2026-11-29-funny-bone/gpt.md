@@ -1,0 +1,9 @@
+Channel: WonderSynapse
+# Creative review — 30 Nov
+Brief-only: sheet returned no image bytes; MP4/audio not independently inspected. Matched IG ~14.5h: 1,321 plays, 36.28% watched, 15.96s, 25.9% skip, 4 saves, 0 shares. Wrinkled fingers ~38.5h: 1,334 plays, 35.75%, 13.59s, 27.1% skip, 5 shares. Not age matched; longer arm currently holds more absolute seconds.
+Provisional ratings: hook 9/10 — familiar impact + surprising finger; story 8.5 — clear question and payoff; pacing 7.5 — full answer at 26.9s, bridge adds delay; visuals 8 — planned nerve pulse is purposeful, schematic simplicity; sound N/A (reported -14.5 LUFS); share/rewatch 8 — everyday experience, loop callback.
+0–2s alternative: close-up elbow strikes table, pinky flashes instantly, then split-screen; “Hit your elbow. Why does your pinky scream?”
+Predicted swipe risks: 6.1–11.8 long path explanation; 20.2–26.9 delayed answer; 27.2–30.1 filler bridge; 30.4–36.7 second scenario may feel like a new video.
+Next video only: (1) preserve recognizable symptom-first action when assigned by hook test; (2) on short arm, answer by ~18–21s and replace bridge with immediate visual consequence; (3) use final 2s visual callback to opening rather than a separate recap; keep plain language and readable captions.
+Hooks: “Why does your eyelid twitch when you're tired?”; “Why do your ears pop on a plane?”; “Why does your leg jerk just as you fall asleep?”
+Previous reply: agree topic confounding and existing 3+ per arm, 48h comparison. Do not shorten all videos; funny bone is evidence against premature length decision. No technical jargon needed for the brain line.
