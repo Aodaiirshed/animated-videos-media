@@ -1,86 +1,87 @@
 {
- "video": "/home/claude/mt/out/money-trap-ar_2026-11-30_ep01_price-ending-9_PILOT.mp4",
+ "video": "/home/claude/mt/out/money-trap-ar_2026-11-30_ep01_price-ending-9_PILOT_v2.mp4",
  "channel": "moneytrap",
  "probe": {
   "width": 1080,
   "height": 1920,
   "fps": 30.0,
-  "duration": 44.366667,
-  "video_duration": 44.366667,
-  "audio_duration": 44.352,
+  "duration": 45.794,
+  "video_duration": 45.7,
+  "audio_duration": 45.794,
   "has_audio": true
  },
  "first_frame": {
-  "f0_mean": 51.518558502197266,
-  "f0_std": 67.08194732666016,
-  "f05_mean": 49.66009521484375,
-  "f0_to_05_diff": 8.87867259979248
+  "f0_mean": 51.51818084716797,
+  "f0_std": 67.08106231689453,
+  "f05_mean": 49.65513229370117,
+  "f0_to_05_diff": 8.872160911560059
  },
  "beats": {
   "beats": [
    1.75,
    2.25,
    2.75,
-   3.25,
    3.75,
    4.25,
-   6.5,
-   7.0,
-   7.5,
+   4.75,
+   6.25,
+   7.25,
    8.25,
-   9.25,
-   10.5,
+   9.5,
+   10.75,
    11.25,
    12.0,
    12.75,
    13.25,
-   14.5,
-   15.75,
+   14.25,
+   15.5,
+   17.0,
    17.5,
    18.0,
-   18.5,
-   19.25,
-   19.75,
-   21.0,
-   22.25,
-   23.25,
-   24.25,
-   25.0,
-   26.0,
+   19.0,
+   20.75,
+   22.0,
+   23.0,
+   24.0,
+   24.75,
+   25.25,
+   25.75,
+   26.25,
    27.5,
-   28.25,
-   29.25,
-   29.75,
-   30.25,
-   30.75,
-   31.25,
-   32.25,
+   29.0,
+   30.0,
+   30.5,
+   31.0,
+   31.5,
+   32.0,
    32.75,
    33.5,
    34.0,
    34.5,
    35.0,
-   35.75,
-   36.75,
-   37.5,
+   36.25,
+   37.0,
+   38.25,
    38.75,
-   40.5,
+   39.25,
+   40.0,
    41.25,
-   41.75
+   42.0,
+   42.75
   ],
-  "max_gap_s": 2.5,
-  "max_gap_at_s": 41.75,
-  "beats_per_10s": 11.07,
+  "max_gap_s": 3.0,
+  "max_gap_at_s": 42.75,
+  "beats_per_10s": 10.93,
   "gaps_over_limit": 0,
-  "mean_motion": 4.22,
+  "mean_motion": 4.11,
   "caption_rows_masked": [
    6
   ]
  },
  "loudness": {
-  "integrated_lufs": -13.9,
-  "true_peak_db": -1.5,
-  "lra": 2.4
+  "integrated_lufs": -14.2,
+  "true_peak_db": -1.4,
+  "lra": 2.9
  },
  "silences": [],
  "gates": [
@@ -95,7 +96,7 @@
    "gate": "duration_hard",
    "pass": true,
    "hard": true,
-   "value": 44.37,
+   "value": 45.79,
    "expect": [
     27,
     56
@@ -105,7 +106,7 @@
    "gate": "duration_nominal",
    "pass": true,
    "hard": false,
-   "value": 44.37,
+   "value": 45.79,
    "expect": [
     30,
     50
@@ -142,7 +143,7 @@
    "gate": "motion_in_first_0.5s",
    "pass": true,
    "hard": false,
-   "value": 8.88,
+   "value": 8.87,
    "expect": ">=2.0 mean abs diff"
   },
   {
@@ -164,9 +165,9 @@
    "pass": true,
    "hard": false,
    "value": {
-    "max_gap_s": 2.5,
-    "at_s": 41.75,
-    "beats_per_10s": 11.07
+    "max_gap_s": 3.0,
+    "at_s": 42.75,
+    "beats_per_10s": 10.93
    },
    "expect": "new beat at least every 3.0 s"
   },
@@ -181,14 +182,14 @@
    "gate": "audio_video_in_sync",
    "pass": true,
    "hard": true,
-   "value": -0.015,
+   "value": 0.094,
    "expect": "|a-v| <= 0.25 s"
   },
   {
    "gate": "loudness_-14_lufs",
    "pass": true,
    "hard": true,
-   "value": -13.9,
+   "value": -14.2,
    "expect": [
     -15.0,
     -13.0
@@ -198,7 +199,7 @@
    "gate": "true_peak",
    "pass": true,
    "hard": true,
-   "value": -1.5,
+   "value": -1.4,
    "expect": "<= -1.0 dBTP"
   },
   {
@@ -212,7 +213,7 @@
    "gate": "narration_pace_wpm",
    "pass": true,
    "hard": false,
-   "value": 132.6,
+   "value": 128.3,
    "expect": [
     125,
     165
@@ -224,18 +225,18 @@
  "auto_score": 100.0,
  "verdict": "PASS",
  "contact_sheet": {
-  "path": "/home/claude/mt/sheet.png",
+  "path": "/home/claude/mt/sheet2.png",
   "times_s": [
    0.0,
-   6.66,
-   11.09,
-   15.53,
-   19.97,
-   24.4,
-   28.84,
-   33.28,
-   37.71,
-   42.15
+   6.87,
+   11.45,
+   16.03,
+   20.61,
+   25.19,
+   29.77,
+   34.35,
+   38.92,
+   43.5
   ]
  }
 }

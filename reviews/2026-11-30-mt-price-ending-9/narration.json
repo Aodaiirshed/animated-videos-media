@@ -1,17 +1,17 @@
 {
  "channel": "moneytrap",
- "engine": "edge",
- "model": null,
- "voice": "ar-JO-TaimNeural",
- "speed_or_rate": "+36%",
- "delivery_instructions": null,
- "duration_s": 43.45,
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadaltager",
+ "speed_or_rate": 1.05,
+ "delivery_instructions": "راوٍ عربي واثق وطبيعي بالفصحى المبسطة، نبرة ذكية فيها لمسة كشف وفضول. إيقاع حيوي.",
+ "duration_s": 52.98,
  "voice_stem_levels": {
-  "lufs": -16.0,
+  "lufs": -16.3,
   "true_peak_db": -1.5
  },
  "auto_qc": {
-  "duration_s": 43.45,
+  "duration_s": 52.98,
   "issues": [],
   "pass": true
  },
@@ -24,12 +24,12 @@
  },
  "month_spend_usd": 0,
  "monthly_cap_usd": 6.0,
- "licensing": "edge-tts uses Microsoft Edge's read-aloud service without an official licence; free but unofficial and can break.",
- "backend": "local",
- "backend_job_id": null,
- "narration_cost_usd": 0.0,
- "backend_cache_hit": null,
- "shared_month_spend_usd": null,
- "words_per_minute": 143.3,
+ "licensing": "Gemini API free tier: Google claims no ownership of output; free-tier inputs/outputs may be used by Google and human-reviewed (scripts are public anyway). Low daily request quota.",
+ "backend": "github-actions",
+ "backend_job_id": "20261130T104227-moneytrap-f37c77dc",
+ "narration_cost_usd": 0.01182,
+ "backend_cache_hit": false,
+ "shared_month_spend_usd": 0.2031,
+ "words_per_minute": 115.8,
  "pronunciation_issues": "listen-check required (auto QC cannot hear mispronunciations)"
 }
