@@ -267,26 +267,21 @@
   },
   "moneytrap": {
     "lang": "ar",
-    "_note": "الفخ المالي (money-trap-ar), added 30 Nov 2026. primary = Gemini Sadaltager (approved Arabic Gemini voice, via GitHub backend); legacy/fallback = edge ar-JO-TaimNeural (user's preferred edge Arabic voice, 28 Nov).",
+    "_note": "الفخ المالي (money-trap-ar), 30 Nov 2026: same narrator as Daftar Noor (user: 'use same voice for daftar noor', not Taim). primary = Gemini Sadaltager via GitHub backend; fallback = Daftar Noor's edge Hamed.",
     "legacy": {
       "engine": "edge",
-      "voice": "ar-JO-TaimNeural",
-      "rate": "+36%"
+      "voice": "ar-SA-HamedNeural",
+      "rate": "+8%"
     },
     "primary": {
       "engine": "gemini",
       "model": "gemini-3.8-flash-tts",
       "voice": "Sadaltager",
       "speed": 1.05,
-      "style": "راوٍ عربي واثق وطبيعي بالفصحى المبسطة، نبرة ذكية فيها لمسة كشف وفضول، كأنه يشرح سراً لصديق. ليس مذيع إعلانات ولا مذيع أخبار. إيقاع حيوي.",
+      "style": "راوٍ عربي واثق وطبيعي بالفصحى المبسطة، نبرة ذكية فيها فضول وكشف، كأنه يشرح سراً لصديق. ليس مذيع إعلانات ولا مذيع أخبار. إيقاع حيوي أسرع قليلاً من السرد القصصي.",
       "backend": "github"
     },
     "fallback": [
-      {
-        "engine": "edge",
-        "voice": "ar-JO-TaimNeural",
-        "rate": "+36%"
-      },
       {
         "engine": "edge",
         "voice": "ar-SA-HamedNeural",
