@@ -32,3 +32,19 @@ Voynich Manuscript (checked 29 Nov 2026):
 - 2025: Michael Greshko, "Naibbe cipher", peer-reviewed in Cryptologia: historically plausible cipher (Latin/Italian, respaced into 1–2-letter chunks) reproduces Voynich-like statistics; not a decipherment. https://doi.org/10.1080/01611194.2025.2566408 · https://www.iflscience.com/is-this-how-the-voynich-manuscript-was-made-a-new-cipher-offers-fascinating-clues-81786
 - 2026: only self-published Zenodo "decipherment" claims; none accepted. Still undeciphered.
 - Follow-ups: Marci's letter to Kircher (1665); "bound out of order" study (Live Science); Rudolf II provenance.
+
+## 2026-11-30 · for history/topic-backlog.md "Used topics"
+- Lost Colony of Roanoke / CROATOAN / 2025 Hatteras hammerscale claim (hm-roanoke, 30 Nov)
+- Backlog candidates from GPT review 29 Nov (score before use): phantom island on old maps (e.g. Sandy Island); an unsolved final coded message (e.g. Somerton Man / Tamam Shud); a sealed letter whose writer is unknown.
+
+## 2026-11-30 · for history/performance-log.md
+| 2026-11-30 | hm-roanoke | Roanoke: 100+ Colonists Vanished and Left One Word | disappearances (unsolved) | 48 s | QC 87 | voice: Gemini 3.8 Flash TTS Orus, 168 wpm | views — | AVD — | % viewed — | likes — | shares — | subs — |
+
+## 2026-11-30 · for history/research-cache.md
+Lost Colony of Roanoke (checked 30 Nov 2026):
+- 1587 colony; counts differ: 115 / 116 (NCH) / 117 / 118 (History) → say "over a hundred". White = governor; left 1587 for supplies; war with Spain/Armada delayed him 3 years. https://www.history.com/articles/what-happened-to-the-lost-colony-of-roanoke · https://www.nationalgeographic.com/magazine/article/lost-colony-roanoke-history-theories-croatoan
+- Virginia Dare born 18 Aug 1587; White landed 18 Aug 1590, her 3rd birthday; no Maltese cross; "CRO" on a tree, "CROATOAN" on a palisade post; hurricane/bad weather stopped the Croatoan search; never reunited. https://northcarolinahistory.org/encyclopedia/john-white-ca-1540-1593/ · https://home.nps.gov/people/johnwhite.htm · https://www.dncr.nc.gov/blog/2016/08/18/origins-lost-colony-mystery · https://www.history.com/this-day-in-history/august-18/roanoke-colony-deserted
+- Croatoan = island to the south (now part of Hatteras) + its people, allies of the English (NatGeo).
+- 2025: Mark Horton (Royal Agricultural Univ.) reported hammerscale in a pit under a shell midden on Hatteras, layer radiocarbon-dated to the colony's era; NOT peer-reviewed (press only). Critics: Charles Ewen (ECU: wants a hearth; ships/trade could explain), Whitney Leeson ("a bit of a stretch"). https://www.livescience.com/archaeology/lost-colony-of-roanoke-may-have-assimilated-into-indigenous-society-archaeologist-claims-but-not-everyone-is-convinced · https://www.history.com/articles/lost-colony-roanoke-assimilation
+- Theories: assimilated with the Croatoan; moved inland ("Site X", head of Albemarle Sound, NatGeo); lost at sea / killed (History.com). Still unsolved.
+- Not used (single source): houses dismantled; exact colonist count.

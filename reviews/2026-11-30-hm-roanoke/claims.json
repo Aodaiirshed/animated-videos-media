@@ -1,0 +1,255 @@
+[
+ {
+  "id": "c1",
+  "text": "Over a hundred settlers (sources give 115-118) vanished",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://northcarolinahistory.org/encyclopedia/john-white-ca-1540-1593/",
+    "type": "encyclopedia",
+    "supports": "White left 116 colonists at Roanoke Island"
+   },
+   {
+    "url": "https://www.history.com/this-day-in-history/august-18/roanoke-colony-deserted",
+    "type": "news",
+    "supports": "no trace of the 100 or so colonists"
+   },
+   {
+    "url": "https://www.history.com/articles/lost-colony-roanoke-assimilation",
+    "type": "news",
+    "supports": "118 men, women and children"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "CROATOAN carved into a post of the palisade",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://home.nps.gov/people/johnwhite.htm",
+    "type": "government",
+    "supports": "CROATOAN carved on a post in the palisade"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/magazine/article/lost-colony-roanoke-history-theories-croatoan",
+    "type": "magazine",
+    "supports": "a post with CROATOAN without any cross or sign of distress"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Roanoke Island colony 1587; John White its governor sailed to England for supplies",
+  "where": "narration",
+  "scene": "gap",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/what-happened-to-the-lost-colony-of-roanoke",
+    "type": "news",
+    "supports": "John White, governor of the new colony, would sail back to England"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/magazine/article/lost-colony-roanoke-history-theories-croatoan",
+    "type": "magazine",
+    "supports": "Governor John White ... brief resupply mission"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "White left behind his newborn granddaughter Virginia Dare (born 18 Aug 1587)",
+  "where": "narration",
+  "scene": "family",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://northcarolinahistory.org/encyclopedia/john-white-ca-1540-1593/",
+    "type": "encyclopedia",
+    "supports": "On August 18, 1587, Eleanor gave birth to Virginia Dare"
+   },
+   {
+    "url": "https://home.nps.gov/people/johnwhite.htm",
+    "type": "government",
+    "supports": "granddaughter had just been born and baptized"
+   },
+   {
+    "url": "https://www.history.com/articles/what-happened-to-the-lost-colony-of-roanoke",
+    "type": "news",
+    "supports": "his infant granddaughter (Virginia Dare)"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "He could not get back for three years (war with Spain)",
+  "where": "narration",
+  "scene": "years",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/what-happened-to-the-lost-colony-of-roanoke",
+    "type": "news",
+    "supports": "naval war between England and Spain; three long years"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/magazine/article/lost-colony-roanoke-history-theories-croatoan",
+    "type": "magazine",
+    "supports": "Three years had passed ... delayed by war with Spain"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Landed 18 Aug 1590, Virginia Dare's third birthday; colonists gone",
+  "where": "narration",
+  "scene": "arrive",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/this-day-in-history/august-18/roanoke-colony-deserted",
+    "type": "news",
+    "supports": "August 18 was to have been Virginia's third birthday"
+   },
+   {
+    "url": "https://northcarolinahistory.org/encyclopedia/john-white-ca-1540-1593/",
+    "type": "encyclopedia",
+    "supports": "arrived on the date of Virginia Dare's third birthday"
+   },
+   {
+    "url": "https://www.nps.gov/fora/learn/historyculture/1590-voyage.htm",
+    "type": "government",
+    "supports": "Landing on August 18, 1590"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "No sign of distress (no Maltese cross); CRO carved on a tree",
+  "where": "narration",
+  "scene": "clues",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dncr.nc.gov/blog/2016/08/18/origins-lost-colony-mystery",
+    "type": "government",
+    "supports": "didn't find that particular distress signal"
+   },
+   {
+    "url": "https://northcarolinahistory.org/encyclopedia/john-white-ca-1540-1593/",
+    "type": "encyclopedia",
+    "supports": "Neither were crossed out or showed any sign of distress"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/magazine/article/lost-colony-roanoke-history-theories-croatoan",
+    "type": "magazine",
+    "supports": "a tree with the carved letters C R O"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Croatoan: an island to the south, home to the Croatoan people (now part of Hatteras)",
+  "where": "narration",
+  "scene": "island",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/what-happened-to-the-lost-colony-of-roanoke",
+    "type": "news",
+    "supports": "an island south of Roanoke home to a Native American tribe of the same name"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/magazine/article/lost-colony-roanoke-history-theories-croatoan",
+    "type": "magazine",
+    "supports": "a barrier island to the south and the indigenous people who lived there"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "A storm stopped White's search; he never saw the colonists again",
+  "where": "narration",
+  "scene": "storm",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://home.nps.gov/people/johnwhite.htm",
+    "type": "government",
+    "supports": "a hurricane blew the ship off course"
+   },
+   {
+    "url": "https://www.dncr.nc.gov/blog/2016/08/18/origins-lost-colony-mystery",
+    "type": "government",
+    "supports": "the weather forced White to leave without searching"
+   },
+   {
+    "url": "https://northcarolinahistory.org/encyclopedia/john-white-ca-1540-1593/",
+    "type": "encyclopedia",
+    "supports": "White never reunited with the colonists or his family"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "2025: Mark Horton's team reported hammerscale (blacksmithing iron flakes) on Hatteras/Croatoan, soil layer radiocarbon-dated to the colony's era \u2014 narrated as 'reported', followed by 'not yet peer-reviewed'",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://www.livescience.com/archaeology/lost-colony-of-roanoke-may-have-assimilated-into-indigenous-society-archaeologist-claims-but-not-everyone-is-convinced",
+    "type": "news",
+    "supports": "hammer scale in a pit; not yet published in a peer-reviewed journal"
+   },
+   {
+    "url": "https://www.history.com/articles/lost-colony-roanoke-assimilation",
+    "type": "news",
+    "supports": "radiocarbon dating suggests age aligns with the Lost Colony"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Not yet peer-reviewed; critics (Charles Ewen) say ships or trade could explain it",
+  "where": "narration",
+  "scene": "doubt",
+  "label": "disputed",
+  "sources": [
+   {
+    "url": "https://www.livescience.com/archaeology/lost-colony-of-roanoke-may-have-assimilated-into-indigenous-society-archaeologist-claims-but-not-everyone-is-convinced",
+    "type": "news",
+    "supports": "Ewen: scale could be trade debris from passing ships; no report"
+   },
+   {
+    "url": "https://www.history.com/articles/lost-colony-roanoke-assimilation",
+    "type": "news",
+    "supports": "Whitney Leeson: a bit of a stretch"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Competing theories (narrated as an open question): they may have joined the Croatoan, moved inland, or died",
+  "where": "narration",
+  "scene": "end",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/what-happened-to-the-lost-colony-of-roanoke",
+    "type": "news",
+    "supports": "moved inland and absorbed into a friendly tribe; lost at sea; killed"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/magazine/article/lost-colony-roanoke-history-theories-croatoan",
+    "type": "magazine",
+    "supports": "adopted by the Croatoan; fifty miles into the main (Site X)"
+   }
+  ]
+ }
+]
