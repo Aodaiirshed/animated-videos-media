@@ -1,0 +1,114 @@
+[
+ {
+  "id": "m1",
+  "text": "يلتقط العقل الخانة الأكبر (الرقم الأيسر) أولاً، فيبدو السعر المنتهي بـ9 أرخص من سعر أعلى منه بوحدة واحدة عندما يتغير الرقم الأيسر",
+  "where": "narration",
+  "scene": "brain",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "paper",
+    "url": "https://doi.org/10.1086/429600",
+    "supports": "Thomas & Morwitz (2005), J. Consumer Research 32(1):54-64: nine-ending prices perceived lower than a price one cent higher when the leftmost digit changes; magnitude encoding starts from the leftmost digit"
+   },
+   {
+    "type": "press",
+    "url": "https://www.eurekalert.org/news-releases/545204",
+    "supports": "University of Chicago Press release quoting Thomas & Morwitz on the left-digit effect"
+   }
+  ]
+ },
+ {
+  "id": "m2",
+  "text": "اسم الظاهرة: تأثير الرقم الأيسر (left-digit effect/bias)",
+  "where": "narration",
+  "scene": "name",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "paper",
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/0022243720932532",
+    "supports": "Sokolova, Seenivasan & Thomas (2020), J. Marketing Research: 'commonly referred to as the left-digit bias'"
+   },
+   {
+    "type": "paper",
+    "url": "https://doi.org/10.1086/429600",
+    "supports": "Thomas & Morwitz 2005 title: The Left-Digit Effect in Price Cognition"
+   }
+  ]
+ },
+ {
+  "id": "m3",
+  "text": "في تجربة ميدانية على كتالوج ملابس نسائية أمريكي، رفع سعر فستان من 34 إلى 39 دولاراً زاد الطلب عليه",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "paper",
+    "url": "https://doi.org/10.1023/A:1023581927405",
+    "supports": "Anderson & Simester (2003), Quantitative Marketing and Economics 1:93-110: three field experiments in a women's clothing catalog; $9 endings increased demand in all three"
+   },
+   {
+    "type": "secondary",
+    "url": "https://dish.andrewsullivan.com/2011/08/06/why-expensive-stuff-doesnt-end-in-99-cents",
+    "supports": "Quotes Anderson & Simester (HBR 2003, 'Mind Your Pricing Cues'): raising a dress from $34 to $39 increased demand; $44 no difference. Exact % not used in the script because sources disagree (a third vs 24%)"
+   }
+  ]
+ },
+ {
+  "id": "m4",
+  "text": "الرقم 9 يعمل عند كثيرين كإشارة إلى سعر منخفض/مخفض (price cue)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "paper",
+    "url": "https://www.kellogg.northwestern.edu/faculty/anderson_e/htm/personalpage_files/Papers/Price%20Cues%20Book%20Chapter%20Jan%203.pdf",
+    "supports": "Anderson & Simester (2008) Price Cues and Customer Price Knowledge: 9-endings act as price cues; more effective when customers have poor price knowledge"
+   },
+   {
+    "type": "paper",
+    "url": "https://econpapers.repec.org/RePEc:kap:qmktec:v:1:y:2003:i:1:p:93-110",
+    "supports": "9-endings more effective when customers have limited information; less effective with 'Sale' cues"
+   }
+  ]
+ },
+ {
+  "id": "m5",
+  "text": "التسعير المنتهي بـ9 ممارسة تسويقية مشروعة وليست احتيالاً (السعر معلن كاملاً)",
+  "where": "label",
+  "scene": "legit",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "paper",
+    "url": "https://doi.org/10.1023/A:1023581927405",
+    "supports": "Treated in the literature as a standard, widespread pricing practice (price endings / odd pricing); the full price is disclosed to the buyer"
+   },
+   {
+    "type": "paper",
+    "url": "https://www.kellogg.northwestern.edu/faculty/anderson_e/htm/personalpage_files/Papers/Price%20Cues%20Book%20Chapter%20Jan%203.pdf",
+    "supports": "Price cues described as common retail practice; price itself is fully shown"
+   }
+  ]
+ },
+ {
+  "id": "m6",
+  "text": "نصيحة: قرّب السعر إلى الأعلى ذهنياً",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://doi.org/10.1086/429600",
+    "supports": "advice derived from the left-digit effect: rounding up removes the underestimation"
+   },
+   {
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/0022243720932532",
+    "supports": "left-digit bias affects evaluations when attention is on leftmost digits"
+   }
+  ]
+ }
+]

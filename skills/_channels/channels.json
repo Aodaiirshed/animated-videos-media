@@ -5,59 +5,145 @@
     "lang": "en",
     "rtl": false,
     "fact_checker": "medical-fact-checker",
-    "duration_s": [35, 50],
-    "duration_hard_s": [30, 56],
-    "wpm": [150, 185],
+    "duration_s": [
+      35,
+      50
+    ],
+    "duration_hard_s": [
+      30,
+      56
+    ],
+    "wpm": [
+      150,
+      185
+    ],
     "music": true,
     "max_beat_gap_s": 3.0,
-    "loudness_lufs": [-15.0, -13.0],
+    "loudness_lufs": [
+      -15.0,
+      -13.0
+    ],
     "true_peak_max_db": -1.0,
     "posting": "daily 18:00 Asia/Jerusalem (TikTok, IG, YouTube)",
-    "reference_videos": ["videos/v3/WonderSynapse_SleepParalysis_v2.mp4", "videos/2026-11-27/wonder-brain-freeze.mp4"]
+    "reference_videos": [
+      "videos/v3/WonderSynapse_SleepParalysis_v2.mp4",
+      "videos/2026-11-27/wonder-brain-freeze.mp4"
+    ]
   },
   "secretfootfiles": {
     "display": "SecretFootFiles",
     "lang": "en",
     "rtl": false,
     "fact_checker": "historical-fact-checker",
-    "duration_s": [35, 50],
-    "duration_hard_s": [30, 56],
-    "wpm": [155, 195],
+    "duration_s": [
+      35,
+      50
+    ],
+    "duration_hard_s": [
+      30,
+      56
+    ],
+    "wpm": [
+      155,
+      195
+    ],
     "music": true,
     "max_beat_gap_s": 3.0,
-    "loudness_lufs": [-15.0, -13.0],
+    "loudness_lufs": [
+      -15.0,
+      -13.0
+    ],
     "true_peak_max_db": -1.0,
     "posting": "daily 13:15 Asia/Jerusalem (IG, TikTok, YouTube)",
-    "reference_videos": ["videos/v3/SecretFootFiles_Adriano_v2.mp4"]
+    "reference_videos": [
+      "videos/v3/SecretFootFiles_Adriano_v2.mp4"
+    ]
   },
   "daftarnoor": {
     "display": "Daftar Noor",
     "lang": "ar",
     "rtl": true,
     "fact_checker": "historical-fact-checker",
-    "duration_s": [25, 55],
-    "duration_hard_s": [22, 62],
-    "wpm": [110, 165],
+    "duration_s": [
+      25,
+      55
+    ],
+    "duration_hard_s": [
+      22,
+      62
+    ],
+    "wpm": [
+      110,
+      165
+    ],
     "music": false,
     "max_beat_gap_s": 3.0,
-    "loudness_lufs": [-15.0, -13.0],
+    "loudness_lufs": [
+      -15.0,
+      -13.0
+    ],
     "true_peak_max_db": -1.0,
     "posting": "nightly build, IG 10:00 next day, YouTube after 10:00 Asia/Jerusalem",
-    "reference_videos": ["videos/v3/DaftarNoor_FatimaAlFihri_v2.mp4"]
+    "reference_videos": [
+      "videos/v3/DaftarNoor_FatimaAlFihri_v2.mp4"
+    ]
   },
   "historicalmysteries": {
     "display": "Historical Mysteries",
     "lang": "en",
     "rtl": false,
     "fact_checker": "historical-fact-checker",
-    "duration_s": [38, 52],
-    "duration_hard_s": [32, 58],
-    "wpm": [155, 170],
+    "duration_s": [
+      38,
+      52
+    ],
+    "duration_hard_s": [
+      32,
+      58
+    ],
+    "wpm": [
+      155,
+      170
+    ],
     "music": true,
     "max_beat_gap_s": 3.0,
-    "loudness_lufs": [-15.0, -13.0],
+    "loudness_lufs": [
+      -15.0,
+      -13.0
+    ],
     "true_peak_max_db": -1.0,
     "posting": "daily delivery ~21:00 Asia/Jerusalem; user uploads to YouTube himself",
-    "reference_videos": ["videos/v3/HistoricalMysteries_Otzi_v2.mp4", "videos/2026-11-28/hm-franklin.mp4"]
+    "reference_videos": [
+      "videos/v3/HistoricalMysteries_Otzi_v2.mp4",
+      "videos/2026-11-28/hm-franklin.mp4"
+    ]
+  },
+  "moneytrap": {
+    "display": "الفخ المالي",
+    "id": "money-trap-ar",
+    "lang": "ar",
+    "rtl": true,
+    "fact_checker": "historical-fact-checker",
+    "duration_s": [
+      30,
+      50
+    ],
+    "duration_hard_s": [
+      27,
+      56
+    ],
+    "wpm": [
+      125,
+      165
+    ],
+    "music": false,
+    "max_beat_gap_s": 3.0,
+    "loudness_lufs": [
+      -15.0,
+      -13.0
+    ],
+    "true_peak_max_db": -1.0,
+    "posting": "manual: owner uploads; no auto-publishing, no Metricool, no vidIQ credits",
+    "reference_videos": []
   }
 }

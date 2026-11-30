@@ -1,0 +1,241 @@
+{
+ "video": "/home/claude/mt/out/money-trap-ar_2026-11-30_ep01_price-ending-9_PILOT.mp4",
+ "channel": "moneytrap",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 44.366667,
+  "video_duration": 44.366667,
+  "audio_duration": 44.352,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 51.518558502197266,
+  "f0_std": 67.08194732666016,
+  "f05_mean": 49.66009521484375,
+  "f0_to_05_diff": 8.87867259979248
+ },
+ "beats": {
+  "beats": [
+   1.75,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   6.5,
+   7.0,
+   7.5,
+   8.25,
+   9.25,
+   10.5,
+   11.25,
+   12.0,
+   12.75,
+   13.25,
+   14.5,
+   15.75,
+   17.5,
+   18.0,
+   18.5,
+   19.25,
+   19.75,
+   21.0,
+   22.25,
+   23.25,
+   24.25,
+   25.0,
+   26.0,
+   27.5,
+   28.25,
+   29.25,
+   29.75,
+   30.25,
+   30.75,
+   31.25,
+   32.25,
+   32.75,
+   33.5,
+   34.0,
+   34.5,
+   35.0,
+   35.75,
+   36.75,
+   37.5,
+   38.75,
+   40.5,
+   41.25,
+   41.75
+  ],
+  "max_gap_s": 2.5,
+  "max_gap_at_s": 41.75,
+  "beats_per_10s": 11.07,
+  "gaps_over_limit": 0,
+  "mean_motion": 4.22,
+  "caption_rows_masked": [
+   6
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -13.9,
+  "true_peak_db": -1.5,
+  "lra": 2.4
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 44.37,
+   "expect": [
+    27,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 44.37,
+   "expect": [
+    30,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 51.5,
+    "std": 67.1
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 51.5,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 51.5,
+    "t0.5": 49.7
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 8.88,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 2.5,
+    "at_s": 41.75,
+    "beats_per_10s": 11.07
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.015,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -13.9,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.5,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 132.6,
+   "expect": [
+    125,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/mt/sheet.png",
+  "times_s": [
+   0.0,
+   6.66,
+   11.09,
+   15.53,
+   19.97,
+   24.4,
+   28.84,
+   33.28,
+   37.71,
+   42.15
+  ]
+ }
+}

@@ -264,5 +264,35 @@
       "activation": "active 2026-11-29: promoted to primary after GitHub-backend dry-run (generation, retrieval, completeness, scene split, auto-QC, mastering passed)",
       "backend": "github"
     }
+  },
+  "moneytrap": {
+    "lang": "ar",
+    "_note": "الفخ المالي (money-trap-ar), added 30 Nov 2026. primary = Gemini Sadaltager (approved Arabic Gemini voice, via GitHub backend); legacy/fallback = edge ar-JO-TaimNeural (user's preferred edge Arabic voice, 28 Nov).",
+    "legacy": {
+      "engine": "edge",
+      "voice": "ar-JO-TaimNeural",
+      "rate": "+36%"
+    },
+    "primary": {
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Sadaltager",
+      "speed": 1.05,
+      "style": "راوٍ عربي واثق وطبيعي بالفصحى المبسطة، نبرة ذكية فيها لمسة كشف وفضول، كأنه يشرح سراً لصديق. ليس مذيع إعلانات ولا مذيع أخبار. إيقاع حيوي.",
+      "backend": "github"
+    },
+    "fallback": [
+      {
+        "engine": "edge",
+        "voice": "ar-JO-TaimNeural",
+        "rate": "+36%"
+      },
+      {
+        "engine": "edge",
+        "voice": "ar-SA-HamedNeural",
+        "rate": "+8%"
+      }
+    ],
+    "style": "راوٍ عربي واثق وطبيعي بالفصحى المبسطة، نبرة ذكية فيها لمسة كشف وفضول. إيقاع حيوي."
   }
 }

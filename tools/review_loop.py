@@ -10,7 +10,7 @@ Commands (run from the repo root, after `git pull --rebase origin main`):
   done    <folder>    record a processed review (needs reply.md; refuses duplicates)
   init                record every folder that already has gpt.md + reply.md (safe to re-run)
   channel <folder>    print the detected channel
-Channels: wondersynapse | secretfootfiles | daftarnoor | historicalmysteries
+Channels: wondersynapse | secretfootfiles | daftarnoor | historicalmysteries | moneytrap
 """
 import hashlib, json, os, re, sys, datetime
 
@@ -21,6 +21,7 @@ ALIASES = {
     "secretfootfiles": ["secretfootfiles", "secretfootyfiles", "secret foot files", "football"],
     "daftarnoor": ["daftarnoor", "daftar noor", "دفتر نور"],
     "historicalmysteries": ["historical mysteries", "historicalmysteries", "codex obscura", "history mysteries"],
+    "moneytrap": ["moneytrap", "money-trap-ar", "money trap", "الفخ المالي"],
 }
 
 def norm_channel(s):
