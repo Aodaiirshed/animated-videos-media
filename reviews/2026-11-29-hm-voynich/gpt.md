@@ -1,0 +1,8 @@
+Channel: Historical Mysteries
+# Creative review — 30 Nov
+Brief-only: sheet retrieval returned no image bytes; MP4/audio not independently inspected; no owner analytics. Ratings are storyboard predictions: hook 8.5/10 — immediate object and question; story 8 — clear mystery but competing clues; pacing 7.5 — several exposition beats before fresh clue; visuals 8 — promising page/scan contrasts, invented glyphs less distinctive; sound N/A (reported -14.7 LUFS, ducked music); share/rewatch 8 — three-way unresolved choice invites discussion.
+0–2s alternative: real folio fills frame, magnifier exposes strange letters; “Six centuries. Nobody can read this book.”
+Predicted swipe risks: 3.2–9.9 repeats premise; 14.4–19.1 dating detour; 28.9–33.1 alphabet diagram may be abstract; 37.9–43.7 cipher needs instant visual payoff.
+Next video only: (1) keep clue at frame zero and hook <=4s; (2) use cleared authentic object imagery where available, zoom into one tangible clue; (3) demonstrate puzzle with one before/after transformation, then end with two or three clear competing possibilities rather than another exposition beat.
+Hooks: “This ancient map shows an island nobody can find”; “The last message was written in a code nobody could solve”; “A sealed letter survived centuries. Its writer is still a mystery.” Research topics separately.
+Previous reply: agree with unresolved ending; retain central reveal before final question. No claim shorter hook improved retention without owner data.
