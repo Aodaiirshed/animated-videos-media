@@ -12,3 +12,4 @@ Source of truth: the scheduled task prompt and project doc history/channel-bible
 - **Fact standard:** historical-fact-checker, history section (check whether the mystery was solved or changed in the last 2 years; preprints = "not yet peer-reviewed").
 - **Quality bar:** Ötzi pilot (26 Nov, kit-v3 src/Hist.tsx) and the Franklin jawbone video (28 Nov).
 - **Delivery:** finished MP4 + YouTube pack by ~21:00 Asia/Jerusalem; nothing posted by Claude.
+- **Format test (user, 30 Nov 2026):** MYSTERY and GUESSWHO ("guess the historical figure", name revealed on the last spoken word) alternate daily from 1 Dec. Topics "mix freely" across core + adjacent pillars. Spec, idea bank and logging: docs/historical-mysteries/format-test.md.
