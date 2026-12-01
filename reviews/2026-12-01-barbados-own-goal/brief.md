@@ -5,8 +5,7 @@ Scores: cur 10 emo 6 rec 5 nov 7 vis 9 prog 9 pay 9 share 9 | evid 4 | total 68/
 Runner-up: Ronaldinho's 2003 near-move to Man United (near-transfer pillar; lost on visual potential + used-players.md unreadable, repeat risk)
 Hook seed: Barbados needed to win by two, so at 2–1 they scored in their own net to force a golden goal worth two.
 Hooks: 1) "To win, they scored against themselves." (contradiction) 2) "Two teams. One match. Both trying to score own goals." 3) "One rule made a defender shoot at his own keeper." → used 1 (6 words, ≤2 s, gap only the video closes)
-Applied from GPT review: 2026-11-29-football-analytics — share prompt in caption line 1 + forwardable payoff (quote). CTA test: arm B (no spoken CTA) today; next SFF run = arm A.
-Structure: same-video payoff (Master Strategy v3 default; reveal-timing verdict pending the user's decision).
+Applied from GPT review: 2026-11-29-football-analytics — share prompt in caption line 1 + forwardable payoff (quote). CTA test: arm B (no spoken CTA) today; next SFF run = arm A. Same-video payoff (v3 default; reveal-timing verdict awaits the user).
 ## Script by scene (Fenrir, 43.7 s VO, 44.7 s video)
 | t | scene | line |
 |---|---|---|
