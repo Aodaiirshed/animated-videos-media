@@ -6,6 +6,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | date | ep | topic | slug | review folder |
 |---|---|---|---|---|
 | 2026-11-30 | 01 | لماذا ينتهي السعر بالرقم 9؟ | price-ending-9 | reviews/2026-11-30-mt-price-ending-9 (pilot, approved) |
+| 2026-12-01 | 02 | لماذا الطابعة رخيصة والحبر غالٍ؟ | printer-ink | reviews/2026-12-01-mt-printer-ink |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

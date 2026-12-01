@@ -1,0 +1,65 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.13,
+  "t1": 2.165,
+  "narration": "الحبرُ… أغلى من الطابعةِ نفسِها!",
+  "visual": "Frame 0: seesaw already swinging — cheap printer ($ tag) up, heavy ink cartridge down; $$$ tag pops and beam slams on «أغلى», red «!» on «نفسها». Headline «الحبر أغلى من الطابعة؟!»."
+ },
+ {
+  "scene": "shop",
+  "t0": 2.47,
+  "t1": 5.685,
+  "narration": "سامي اشترى طابعةً رخيصة، وظنَّها صفقةً رابحة.",
+  "visual": "Electronics store shelves; Sami walks in, the printer slides from its pedestal into his hands on «اشترى»; red «رخيصة!» on «رخيصة»; gold «صفقة رابحة ✓» + sparkles on «صفقة»."
+ },
+ {
+  "scene": "empty",
+  "t0": 5.903,
+  "t1": 10.937,
+  "narration": "بعد أشهرٍ نفدَ الحبر… فوجدَ الخراطيشَ الجديدةَ بثمنِ الطابعةِ كلِّها.",
+  "visual": "Home desk: printer printing pages, ink gauge draining, wall calendar flipping months (no digits); «نفد الحبر» stamp + red LED on «نفد»; 3-cartridge set slides in on «الخراطيش»; printer $ tag = cartridges $ tag with gold «=» on «بثمن»."
+ },
+ {
+  "scene": "plan",
+  "t0": 11.198,
+  "t1": 14.53,
+  "narration": "هل أَخْطَأَ سامي في الحساب؟ لا. هذه هي الخُطّة.",
+  "visual": "Sami next to a giant calculator, «؟» on its screen on «الحساب»; red «لا» stamp on «لا»; a blueprint slides up on «الخطة» and draws: cheap printer → recurring ink → profit."
+ },
+ {
+  "scene": "reveal",
+  "t0": 14.791,
+  "t1": 21.765,
+  "narration": "اسمُها: الطُّعمُ والصِّنّارة. يبيعونَ الطابعةَ رخيصة، أحياناً بخسارة… لأنّ المَكْسَبَ الحقيقيَّ في الحبر.",
+  "visual": "Signature: a fishing line drops with the printer as bait; «الطُّعم» / «الصنّارة» labels on the words; Sami rises reaching for it; red «بخسارة أحياناً ↓» on «بخسارة»; camera pans to the hook where an ink cartridge glows and gold coins climb the line; «المكسب الحقيقي: الحبر»."
+ },
+ {
+  "scene": "flow",
+  "t0": 22.026,
+  "t1": 28.6,
+  "narration": "الطابعةُ تدفعُ ثمنَها مرّةً واحدة. أمّا الحبرُ فتدفعُه مرّةً بعد مرّة… لسنوات.",
+  "visual": "RTL timeline: printer + one coin stack «مرّة واحدة»; cartridges drop one after another on «فتدفعه… مرّة بعد مرّة», the ink stack climbs past the printer stack; year ticks + «سنوات ←» on «لسنوات». Qualitative (no amounts)."
+ },
+ {
+  "scene": "legit",
+  "t0": 28.861,
+  "t1": 38.135,
+  "narration": "هذا نموذجٌ تجاريٌّ قانوني. لكنّ إيطاليا غرّمت شركةَ طابعاتٍ كبرى، لأنّها منعت الحبرَ غيرَ الأصلي دون أن تُخبرَ المشتري.",
+  "visual": "Card «نموذج تجاري ✓ قانوني»; slide to Italy badge (tricolour, «هيئة المنافسة»); gavel slams + «غرامة» on «غرّمت»; printer rejects a grey non-original cartridge (✗, «حبر غير أصلي: مرفوض»); «ولم يُخبَر المشتري بوضوح» on «تخبر». Source line AGCM PS11144, Dec 2020."
+ },
+ {
+  "scene": "payoff",
+  "t0": 38.439,
+  "t1": 43.816,
+  "narration": "فقبل أن تشتري، لا تسأل: كم ثمنُ الطابعة؟ بل: كم يكلّفني حبرُها؟",
+  "visual": "«قبل أن تشتري»; card «كم ثمن الطابعة؟» struck through on «بل»; gold card «كم يكلّفني حبرها؟» + magnifier sweeping onto the cartridge; Sami nods."
+ },
+ {
+  "scene": "outro",
+  "t0": 44.163,
+  "t1": 46.462,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "A gold cage drops over the bait printer (shake), logo «الفخ المالي», slogan words light up with the voice, last coin drops on «الثمن»."
+ }
+]

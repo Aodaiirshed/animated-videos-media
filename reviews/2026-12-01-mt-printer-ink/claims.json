@@ -1,0 +1,150 @@
+[
+ {
+  "id": "p1",
+  "text": "قد يكلّف طقم خراطيش الحبر البديلة أكثر من ثمن الطابعة نفسها (لبعض طابعات الخراطيش الرخيصة)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "consumer-body",
+    "url": "https://www.which.co.uk/reviews/printers-and-ink/article/best-cheap-printers-to-buy-and-run-aVsLD0H9hlPF",
+    "supports": "Which? (UK): 'A cartridge inkjet can cost as little as £40, but a replacement set of ink cartridges can cost more than the printer itself.'"
+   },
+   {
+    "type": "consumer-body",
+    "url": "https://www.consumer.org.nz/tech/computing/printers/printer-ink",
+    "supports": "Consumer NZ (30 Jan 2025): 'Just a few replacement ink cartridges can set you back more than the machine itself.'"
+   },
+   {
+    "type": "consumer-body",
+    "url": "https://www.which.co.uk/news/article/ways-to-avoid-the-great-printer-ink-rip-off-afyNC2Y7dajt",
+    "supports": "Which? 27 May 2024: 'for some models, you'd pay more for replacement ink in just three months than you did for the printer itself.'"
+   }
+  ]
+ },
+ {
+  "id": "p2",
+  "text": "قصة سامي (طابعة رخيصة ثم خراطيش بثمن الطابعة بعد أشهر) مثال توضيحي مبني على p1، لا حالة حقيقية",
+  "where": "label",
+  "scene": "empty",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "consumer-body",
+    "url": "https://www.which.co.uk/news/article/ways-to-avoid-the-great-printer-ink-rip-off-afyNC2Y7dajt",
+    "supports": "ink in three months can exceed the printer price for some models"
+   },
+   {
+    "type": "consumer-body",
+    "url": "https://www.consumer.org.nz/tech/computing/printers/printer-ink",
+    "supports": "'Ever wondered why some printers are so cheap to buy? It's because they cost big money to run.'"
+   }
+  ]
+ },
+ {
+  "id": "p3",
+  "text": "نموذج الطُّعم والصنّارة (bait and hook / razor and blades): الطابعة بسعر منخفض جداً وأحياناً بخسارة، والحبر بهامش ربح مرتفع",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "paper",
+    "url": "https://pubsonline.informs.org/doi/10.1287/ited.1100.0052ca",
+    "supports": "Leong & Ma (2011), INFORMS Transactions on Education 11(3), 'Inkjet Printer Pricing': 'bait and hook' strategy, also known as 'razors and blades'; basic printer 'at a very low (possibly below cost) price' and 'a highly marked-up price for its proprietary ink cartridge'"
+   },
+   {
+    "type": "consumer-body",
+    "url": "https://www.consumer.org.nz/tech/computing/printers/printer-ink",
+    "supports": "'Printers are often priced using a \"razor and blades\" strategy, where the printer is sold at a loss'"
+   },
+   {
+    "type": "press",
+    "url": "https://hothardware.com/news/hp-ceo-defends-bricking-printers-calls-customers-bad-investments",
+    "supports": "reports HP CEO Enrique Lores (CNBC, Jan 2024): 'every time a customer buys a printer, it's an investment for us'"
+   }
+  ]
+ },
+ {
+  "id": "p4",
+  "text": "الطابعة تُدفع مرة واحدة والحبر مصروف متكرر طوال عمر الطابعة",
+  "where": "narration",
+  "scene": "flow",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "paper",
+    "url": "https://pubsonline.informs.org/doi/10.1287/ited.1100.0052ca",
+    "supports": "tied products: low printer price, recurring cartridge purchases"
+   },
+   {
+    "type": "filing",
+    "url": "https://s203.q4cdn.com/918857832/files/doc_financials/2024/ar/2024-Form-10-K.pdf",
+    "supports": "HP FY2024 10-K: supplies are consumables 'for recurring use in consumer and commercial hardware'"
+   }
+  ]
+ },
+ {
+  "id": "p5",
+  "text": "النموذج نفسه قانوني؛ الخط الأحمر هو إخفاء القيود عن المشتري",
+  "where": "label",
+  "scene": "legit",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://en.agcm.it/en/media/press-releases/2020/12/PS11144",
+    "supports": "AGCM sanctioned HP not for its pricing but because it 'failed to adequately inform consumers - at the time of purchase' about limits on non-original cartridges"
+   },
+   {
+    "type": "consumer-body",
+    "url": "https://www.which.co.uk/policy-and-insight/article/which-calls-for-action-over-printer-inks-costing-up-to-seven-times-more-than-dom-perignon-champagne-aeHrW6g7B3vb",
+    "supports": "Which? (23 Sep 2022) asked the CMA to investigate whether ink costs and 'dynamic security' are fair, i.e. the fairness question is about disclosure/blocking"
+   }
+  ]
+ },
+ {
+  "id": "p6",
+  "text": "هيئة المنافسة الإيطالية (AGCM) غرّمت HP Inc و HP Italy عشرة ملايين يورو (ديسمبر 2020) لممارسات مضلّلة وعدوانية: تحديثات برمجية (Dynamic Security) ترفض الخراطيش غير الأصلية دون إبلاغ المشتري بوضوح عند الشراء",
+  "where": "narration",
+  "scene": "legit",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://en.agcm.it/en/media/press-releases/2020/12/PS11144",
+    "supports": "AGCM 9 Dec 2020: 'HP fined 10 million Euros for misleading and aggressive commercial practices'; printer 'denies printing when it recognizes non-original cartridges'; HP 'failed to adequately inform consumers - at the time of purchase'"
+   },
+   {
+    "type": "press",
+    "url": "https://www.corrierecomunicazioni.it/digital-economy/hp-ostacola-luso-di-cartucce-non-originali-multa-antitrust-da-10-milioni/",
+    "supports": "Italian press report of the €10m Antitrust fine on HP for obstructing non-original cartridges"
+   },
+   {
+    "type": "consumer-body",
+    "url": "https://www.which.co.uk/policy-and-insight/article/which-calls-for-action-over-printer-inks-costing-up-to-seven-times-more-than-dom-perignon-champagne-aeHrW6g7B3vb",
+    "supports": "HP 'dynamic security' 'recognises cartridges with a non-HP chip and stops them working'"
+   }
+  ]
+ },
+ {
+  "id": "p7",
+  "text": "نصيحة: قارن كلفة الحبر المستمرة (كلفة الصفحة) لا سعر الطابعة فقط",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "consumer-body",
+    "url": "https://www.which.co.uk/reviews/printers-and-ink/article/best-cheap-printers-to-buy-and-run-aVsLD0H9hlPF",
+    "supports": "'When buying, you should focus on the ongoing ink costs, rather than the upfront cost of the printer.'"
+   },
+   {
+    "type": "consumer-body",
+    "url": "https://www.choice.com.au/electronics-and-technology/computers/scanners-and-printers/articles/the-best-cheap-printers-from-our-tests",
+    "supports": "CHOICE (Australia, Sep 2025): 'Some cheap models drink a lot of ink, which can end up costing more over time'; tests report cost per page and running costs"
+   }
+  ]
+ }
+]
