@@ -48,3 +48,20 @@ Lost Colony of Roanoke (checked 30 Nov 2026):
 - 2025: Mark Horton (Royal Agricultural Univ.) reported hammerscale in a pit under a shell midden on Hatteras, layer radiocarbon-dated to the colony's era; NOT peer-reviewed (press only). Critics: Charles Ewen (ECU: wants a hearth; ships/trade could explain), Whitney Leeson ("a bit of a stretch"). https://www.livescience.com/archaeology/lost-colony-of-roanoke-may-have-assimilated-into-indigenous-society-archaeologist-claims-but-not-everyone-is-convinced · https://www.history.com/articles/lost-colony-roanoke-assimilation
 - Theories: assimilated with the Croatoan; moved inland ("Site X", head of Albemarle Sound, NatGeo); lost at sea / killed (History.com). Still unsolved.
 - Not used (single source): houses dismantled; exact colonist count.
+
+## 2026-12-01 · for history/topic-backlog.md "Used topics"
+- Isaac Newton: Mint/counterfeiters, alchemy, apple myth (hm-newton, 1 Dec, GUESSWHO)
+- (The 26 Nov skip rule's Ötzi entry is already listed above under 2026-11-28.)
+
+## 2026-12-01 · for history/performance-log.md
+| 2026-12-01 | hm-newton | Guess Who: This Genius Hunted London's Counterfeiters | famous people's hidden truths | guesswho | adjacent | 41 s | QC 87 | voice: Gemini 3.8 Flash TTS Orus, 168 wpm | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-01 · for history/research-cache.md
+Isaac Newton (checked 1 Dec 2026):
+- Warden of the Mint 1696, Master end of 1699 until death 1727; prosecuted many counterfeiters incl. William Chaloner (hanged 16 Mar 1699). "In disguise in taverns" = APS only; Physics World says he hired undercover agents → don't say "disguise". https://newtonandthemint.history.ox.ac.uk/newtons-london/newton-at-the-mint · https://www.aps.org/publications/apsnews/201103/physicshistory.cfm · https://physicsworld.com/a/the-giant-and-the-thief/ · https://www.history.com/articles/9-things-you-may-not-know-about-isaac-newton
+- Born prematurely, Christmas Day 1642 (Julian); "quart mug" attributed to his mother (Nottingham) → say "reportedly". https://nottingham.ac.uk/physics/about/history/isaac-newton.aspx
+- Plague closed Cambridge 1665 → Woolsthorpe; back 1667 (History.com apple article). Sources don't tie calculus/optics to the Woolsthorpe years specifically.
+- >1 million words on alchemy, kept quiet (NatGeo 2016; Princeton/Newman). https://www.nationalgeographic.com/science/article/160404-isaac-newton-alchemy-mercury-recipe-chemistry-science · https://press.princeton.edu/node/5578
+- Apple: no evidence it hit his head; Newton told Stukeley in 1726, memoir published 1752. History.com apple + SciAm blog.
+- Knighted 1705 (Queen Anne); President of the Royal Society from 1703; never married.
+- Prism sources: https://www.cabinet.ox.ac.uk/node/4307 · https://catalogue.museogalileo.it/multimedia/PrismExperimentBis.html

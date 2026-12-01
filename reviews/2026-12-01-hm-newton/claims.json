@@ -1,0 +1,179 @@
+[
+ {
+  "id": "c1",
+  "text": "As Warden of the Royal Mint (from 1696) Newton pursued counterfeiters; some forgers he went after were hanged (e.g. William Chaloner, 16 March 1699)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/9-things-you-may-not-know-about-isaac-newton",
+    "type": "news",
+    "supports": "A number of forgers he went after were sent to the gallows"
+   },
+   {
+    "url": "https://www.aps.org/publications/apsnews/201103/physicshistory.cfm",
+    "type": "society",
+    "supports": "Newton prowled the bars and taverns... On March 16, 1699, Chaloner was hanged"
+   },
+   {
+    "url": "https://newtonandthemint.history.ox.ac.uk/newtons-london/newton-at-the-mint",
+    "type": "university",
+    "supports": "successfully prosecute a large number of counterfeiters, including ... William Chaloner"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Born prematurely; so small he could reportedly fit in a quart mug (family anecdote, hedged 'reportedly')",
+  "where": "narration",
+  "scene": "c1",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://nottingham.ac.uk/physics/about/history/isaac-newton.aspx",
+    "type": "university",
+    "supports": "born prematurely... his mother... is reported to have said that his body... could have fit inside a quart mug"
+   },
+   {
+    "url": "https://www.history.com/articles/9-things-you-may-not-know-about-isaac-newton",
+    "type": "news",
+    "supports": "Newton was born prematurely on Christmas Day 1642"
+   },
+   {
+    "url": "https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/OTHE00010",
+    "type": "primary",
+    "supports": "Conduitt memoranda: quart pot anecdote (pointer)"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Plague closed Cambridge in 1665; Newton returned home to Woolsthorpe and kept working (label/stamp 1665)",
+  "where": "narration",
+  "scene": "c2",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/9-things-you-may-not-know-about-isaac-newton",
+    "type": "news",
+    "supports": "Cambridge University closed its doors (1665), forcing Newton to return home to Woolsthorpe Manor"
+   },
+   {
+    "url": "https://www.history.com/articles/did-an-apple-really-fall-on-isaac-newtons-head",
+    "type": "news",
+    "supports": "outbreak of the bubonic plague, the school temporarily closed... Woolsthorpe Manor"
+   },
+   {
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/isaac-newton-4/",
+    "type": "library",
+    "supports": "plague years at Woolsthorpe (pointer)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Using prisms, Newton showed white light is a mixture of colours",
+  "where": "narration",
+  "scene": "c3",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.cabinet.ox.ac.uk/node/4307",
+    "type": "university",
+    "supports": "Newton's prism experiment"
+   },
+   {
+    "url": "https://catalogue.museogalileo.it/multimedia/PrismExperimentBis.html",
+    "type": "museum",
+    "supports": "Newton's prism experiment: white light composed of colours"
+   },
+   {
+    "url": "https://press.princeton.edu/node/5578",
+    "type": "publisher",
+    "supports": "Newton's theory that white light is a mixture of unaltered spectral colors"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Newton wrote over a million words on alchemy and generally kept quiet about it",
+  "where": "narration",
+  "scene": "c4",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/science/article/160404-isaac-newton-alchemy-mercury-recipe-chemistry-science",
+    "type": "news",
+    "supports": "Newton wrote more than one million words about alchemy"
+   },
+   {
+    "url": "https://press.princeton.edu/node/5578",
+    "type": "publisher",
+    "supports": "at least a million words... Newton generally kept quiet about his alchemical research"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Knighted 1705; Master of the Mint from 1699 until his death in 1727 (labels: KNIGHTED 1705, MASTER OF THE MINT)",
+  "where": "narration",
+  "scene": "c5",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/9-things-you-may-not-know-about-isaac-newton",
+    "type": "news",
+    "supports": "promoted to master of the mint, a post he held until his death in 1727; In 1705 knighted by Queen Anne"
+   },
+   {
+    "url": "https://www.aps.org/publications/apsnews/201103/physicshistory.cfm",
+    "type": "society",
+    "supports": "knighted by Queen Anne in 1705"
+   },
+   {
+    "url": "https://newtonandthemint.history.ox.ac.uk/newtons-london/newton-at-the-mint",
+    "type": "university",
+    "supports": "Master of the Mint at the end of 1699"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "No evidence the apple hit his head; Newton told Stukeley (1726, published 1752) a falling apple prompted his thinking on gravity",
+  "where": "narration",
+  "scene": "c6",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/did-an-apple-really-fall-on-isaac-newtons-head",
+    "type": "news",
+    "supports": "There's no evidence to suggest the fruit actually landed on his head"
+   },
+   {
+    "url": "https://www.scientificamerican.com/blog/observations/whats-the-real-story-with-newton-and-the-apple-see-for-yourself/",
+    "type": "news",
+    "supports": "occasion'd by the fall of an apple, as he sat in contemplative mood"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Answer: Sir Isaac Newton; portrait on the reveal card is an original stylised silhouette (labelled illustrative)",
+  "where": "label",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/9-things-you-may-not-know-about-isaac-newton",
+    "type": "news",
+    "supports": "Isaac Newton biography"
+   },
+   {
+    "url": "https://www.aps.org/publications/apsnews/201103/physicshistory.cfm",
+    "type": "society",
+    "supports": "Isaac Newton"
+   }
+  ]
+ }
+]
