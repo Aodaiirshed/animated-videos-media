@@ -1,0 +1,72 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 43.72,
+ "words": 124,
+ "wpm": 170.2,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.105,
+  "changed": [
+   {
+    "script": "versus",
+    "heard": "vs"
+   },
+   {
+    "script": "eightythree",
+    "heard": "83"
+   },
+   {
+    "script": "twoone",
+    "heard": "2 1"
+   },
+   {
+    "script": "eightyseventh",
+    "heard": "87th"
+   },
+   {
+    "script": "sealey",
+    "heard": "sealy"
+   },
+   {
+    "script": "twotwo",
+    "heard": "2 2"
+   },
+   {
+    "script": "it",
+    "heard": ""
+   },
+   {
+    "script": "into",
+    "heard": "in"
+   },
+   {
+    "script": "thorne",
+    "heard": "thorn"
+   },
+   {
+    "script": "fourtwo",
+    "heard": "4 2"
+   }
+  ],
+  "names_checked": [
+   "Grenada",
+   "Terry",
+   "Sealey",
+   "Trevor",
+   "Thorne",
+   "James",
+   "Clarkson",
+   "The"
+  ],
+  "names_not_heard": [],
+  "transcript": "To  win,  they  scored  against  themselves.  January  1994,  Barbados  vs.  Grenada.  One  strange  rule,  no  draws,  and  a  golden  goal  in  extra  time  counted  as  two.  Barbados  needed  to  win  by  two,  anything  less,  and  Grenada  went  through.  83  minutes  gone,  Barbados  lead  2 -1.  Not  enough.  So  in  the  87th  minute,  defender  Terry  Sealy  scores  in  his  own  net.  On  purpose.  2 -2.  Now  goes  to  extra  time  and  a  golden  goal  worth  two.  Grenada  attack  both  goals.  A  goal  at  either  end  sends  them  through.  Barbados  defend  both  nets  until  the  whistle.  Four  minutes  in  extra  time,  Trevor  Thorn  scores.  4 -2.  Barbados  go  through.  Grenada's  manager  James  Clarkson,  the  person  who  came  up  with  these  rules  must  be  a  candidate  for  a  madhouse."
+ },
+ "verdict": "PASS"
+}

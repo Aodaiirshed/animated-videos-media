@@ -1,0 +1,190 @@
+[
+ {
+  "id": "c1",
+  "text": "Barbados v Grenada, 1994 Caribbean Cup qualifier, January 1994 (27 Jan, National Stadium, Barbados)",
+  "where": "narration",
+  "scene": "ctx",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada",
+    "type": "article",
+    "supports": "27 January 1994, Barbados National Stadium, Caribbean Cup qualification"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/",
+    "type": "article",
+    "supports": "late January 1994, Bridgetown, qualifying group with Puerto Rico"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Rule: no drawn matches; extra-time golden goal counted as two goals",
+  "where": "narration",
+  "scene": "rule",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada",
+    "type": "article",
+    "supports": "first goal in extra time was a golden goal worth two goals"
+   },
+   {
+    "url": "https://www.planetfootball.com/nostalgia/when-barbados-grenada-both-tried-to-score-deliberate-own-goals",
+    "type": "article",
+    "supports": "every match must have a winner; golden goal counts as two"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/",
+    "type": "article",
+    "supports": "golden goals counted double"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Barbados needed to win by two goals; a smaller win sent Grenada through",
+  "where": "narration",
+  "scene": "need",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada",
+    "type": "article",
+    "supports": "Barbados needed to win by at least two goals"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/",
+    "type": "article",
+    "supports": "a Grenada win, or a Barbados win by one goal, would send Grenada through"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Barbados led 2-0, Grenada scored in the 83rd minute: 2-1",
+  "where": "narration",
+  "scene": "late",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada",
+    "type": "article",
+    "supports": "Grenada scored in 83rd minute, 2-1"
+   },
+   {
+    "url": "https://www.planetfootball.com/nostalgia/when-barbados-grenada-both-tried-to-score-deliberate-own-goals",
+    "type": "article",
+    "supports": "Grenada pulled one back in the 83rd minute"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/",
+    "type": "article",
+    "supports": "83rd minute, 2-1"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "87th minute: Barbados defender Terry Sealey deliberately scored an own goal, 2-2",
+  "where": "narration",
+  "scene": "og",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada",
+    "type": "article",
+    "supports": "87th minute, defender Terry Sealey, after passing with keeper Horace Stoute"
+   },
+   {
+    "url": "https://www.planetfootball.com/nostalgia/when-barbados-grenada-both-tried-to-score-deliberate-own-goals",
+    "type": "article",
+    "supports": "87th minute, Sealey and goalkeeper Stoute"
+   },
+   {
+    "url": "https://www.snopes.com/sports/soccer/barbados.asp",
+    "type": "book excerpt",
+    "supports": "Gardiner, Sports Law (2005): Sealy own goal, 87th minute"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Grenada attacked both goals (any goal sent them through); Barbados defended both nets for the last three minutes",
+  "where": "narration",
+  "scene": "chaos",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada",
+    "type": "article",
+    "supports": "Grenada tried to score in both goals for the last three minutes; Barbados defended both"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/",
+    "type": "article",
+    "supports": "Grenada attacked both ends, Barbados defended both nets"
+   },
+   {
+    "url": "https://www.planetfootball.com/nostalgia/when-barbados-grenada-both-tried-to-score-deliberate-own-goals",
+    "type": "article",
+    "supports": "Grenada attacked both ends"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Trevor Thorne scored the golden goal about four minutes into extra time; result 4-2; Barbados qualified",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada",
+    "type": "article",
+    "supports": "Trevor Thorne golden goal, 4-2 after extra time, Barbados advanced"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/",
+    "type": "article",
+    "supports": "after only four minutes of extra time, Thorne; 2-2 to 4-2; Barbados to the finals"
+   },
+   {
+    "url": "https://www.snopes.com/sports/soccer/barbados.asp",
+    "type": "book excerpt",
+    "supports": "Gardiner: after four minutes of extra time, Thorne scored the winner"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Quote: 'The person who came up with these rules must be a candidate for a madhouse.' \u2014 Grenada manager James Clarkson, post-match, 27 Jan 1994",
+  "where": "narration",
+  "scene": "quote",
+  "label": "quote",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada",
+    "type": "article",
+    "supports": "verbatim, press conference after the game",
+    "who": "James Clarkson (Grenada manager)",
+    "when": "post-match press conference, 27 Jan 1994"
+   },
+   {
+    "url": "https://www.planetfootball.com/nostalgia/when-barbados-grenada-both-tried-to-score-deliberate-own-goals",
+    "type": "article",
+    "supports": "verbatim ('a candidate for a madhouse'), said afterwards",
+    "who": "James Clarkson (Grenada manager)",
+    "when": "after the match, 27 Jan 1994"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/",
+    "type": "article",
+    "supports": "same quote ('the madhouse'), post-match verdict",
+    "who": "James Clarkson",
+    "when": "post-match, Jan 1994"
+   }
+  ]
+ }
+]
