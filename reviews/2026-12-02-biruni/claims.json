@@ -1,0 +1,184 @@
+[
+ {
+  "id": "c1",
+  "text": "Al-Biruni measured the size (radius) of the whole Earth from the top of a hill",
+  "where": "narration",
+  "scene": "s1",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/al_biruni_sh.pdf",
+    "type": "history-of-science",
+    "supports": "«He used trigonometry to calculate the radius of the Earth using measurements of the height of a hill and measurement of the dip in the horizon from the top of that hill.»"
+   },
+   {
+    "url": "https://arxiv.org/pdf/1312.7288",
+    "type": "paper",
+    "supports": "«he measured the high of a hill ... Then he climbed the hill and measured the angle of the dip of the horizon»"
+   },
+   {
+    "url": "https://iranicaonline.org/articles/biruni-abu-rayhan-iv",
+    "type": "encyclopedia",
+    "supports": "«his own method of determining the radius of the earth by means of the observation of the height of a mountain and carried it out at Nandana» (Tahdid pp. 221-26; Qanun 5.7)"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "About a thousand years ago (al-Biruni 973–1048; Tahdid before 1036; 'start of the 11th century'), a Muslim scholar, near the fort of Nandana in Punjab",
+  "where": "narration",
+  "scene": "s2",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/al_biruni_sh.pdf",
+    "type": "history-of-science",
+    "supports": "«Muslim scholar Al-Biruni was born» 973; «He carried it out at Nandana in Pind Dadan Khan (present-day Pakistan)»"
+   },
+   {
+    "url": "https://arxiv.org/pdf/1312.7288",
+    "type": "paper",
+    "supports": "«Al-Biruni (973–1048)»; «He did this when he was at the Fort of Nandana in Punjab»"
+   },
+   {
+    "url": "https://iranicaonline.org/articles/biruni-abu-rayhan-iv",
+    "type": "encyclopedia",
+    "supports": "Tahdid dated before 427/1036; «carried it out at Nandana in India»"
+   },
+   {
+    "url": "https://geogebra.org/m/AehHCy5h",
+    "type": "lesson",
+    "supports": "«from the top of a hill near Nandana Fort»; «At the start of the 11th century, Biruni measured the Earth»"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "His question: the Earth's radius (no satellites or circumnavigating ships then: framing, not a source claim)",
+  "where": "narration",
+  "scene": "s3",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/al_biruni_sh.pdf",
+    "type": "history-of-science",
+    "supports": "calculates «the radius of the Earth»"
+   },
+   {
+    "url": "https://iranicaonline.org/articles/biruni-abu-rayhan-iv",
+    "type": "encyclopedia",
+    "supports": "«determining the radius of the earth»"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "First he measured the hill's height from the ground with angles and calculation (trigonometry)",
+  "where": "narration",
+  "scene": "s4",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://arxiv.org/pdf/1312.7288",
+    "type": "paper",
+    "supports": "«measured the high of a hill by measuring the angles subtended by the hill at two points a known distance apart»"
+   },
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/al_biruni_sh.pdf",
+    "type": "history-of-science",
+    "supports": "«He used trigonometry ... measurements of the height of a hill»"
+   },
+   {
+    "url": "https://geogebra.org/m/AehHCy5h",
+    "type": "lesson",
+    "supports": "height of the hill «652 cubits and 3′18″ (or 321½ m)»"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Then from the summit he measured how far the horizon line dips below eye level (dip of the horizon), a very small angle (34′)",
+  "where": "narration",
+  "scene": "s5",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/al_biruni_sh.pdf",
+    "type": "history-of-science",
+    "supports": "«measurement of the dip in the horizon from the top of that hill»"
+   },
+   {
+    "url": "https://arxiv.org/pdf/1312.7288",
+    "type": "paper",
+    "supports": "«climbed the hill and measured the angle of the dip of the horizon»"
+   },
+   {
+    "url": "https://geogebra.org/m/AehHCy5h",
+    "type": "lesson",
+    "supports": "«the 34′ dip of the horizon that he claimed to have observed from the top of a hill near Nandana Fort»"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Trigonometry turned it into a radius of more than 6,300 km",
+  "where": "narration",
+  "scene": "s6",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/al_biruni_sh.pdf",
+    "type": "history-of-science",
+    "supports": "«He determined the radius of the earth's globe to be 6339.6 km»"
+   },
+   {
+    "url": "https://arxiv.org/pdf/1312.7288",
+    "type": "paper",
+    "supports": "«al-Biruni value of the radius was equal to 3928.77 English miles» (≈6,323 km) using 1 Arabic mile = 1.225947 English miles"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Very close to what we know today with satellites (mean radius ≈6,371 km)",
+  "where": "narration",
+  "scene": "s7",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/al_biruni_sh.pdf",
+    "type": "history-of-science",
+    "supports": "«very close to the real value today at the equator of 6378.1 km»"
+   },
+   {
+    "url": "https://arxiv.org/pdf/1312.7288",
+    "type": "paper",
+    "supports": "«compares favourably, being different of 2%, with the mean radius of curvature of the reference ellipsoid at the latitude of measurement»"
+   },
+   {
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+    "type": "reference-data",
+    "supports": "Earth volumetric mean radius 6371.0 km"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Name Abu al-Rayhan al-Biruni; lesson line «لم يملك أدوات عظيمة… ملك سؤالًا صادقًا، وعقلًا صبورًا» is our reflection (labelled «عِبرة» on screen), not a quote",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://arxiv.org/pdf/1312.7288",
+    "type": "paper",
+    "supports": "«Abū al-Rayhan Muhammad ibn Ahmad al-Bīrūnī»; «self-constructed instrument»"
+   },
+   {
+    "url": "https://iranicaonline.org/articles/biruni-abu-rayhan-iv",
+    "type": "encyclopedia",
+    "supports": "BĪRŪNĪ, ABŪ RAYḤĀN; «his own method»"
+   }
+  ]
+ }
+]

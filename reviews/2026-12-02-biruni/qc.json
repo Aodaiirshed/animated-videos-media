@@ -1,0 +1,252 @@
+{
+ "video": "/home/claude/work/biruni/final.mp4",
+ "channel": "daftarnoor",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 53.5,
+  "video_duration": 53.4,
+  "audio_duration": 53.5,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 50.90017318725586,
+  "f0_std": 50.22189712524414,
+  "f05_mean": 74.37550354003906,
+  "f0_to_05_diff": 24.32330322265625
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   2.25,
+   3.0,
+   3.5,
+   6.25,
+   6.75,
+   9.25,
+   9.75,
+   10.25,
+   12.25,
+   14.5,
+   15.0,
+   16.0,
+   16.5,
+   17.25,
+   18.75,
+   19.25,
+   22.75,
+   23.25,
+   24.0,
+   24.5,
+   26.0,
+   26.5,
+   27.0,
+   30.25,
+   30.75,
+   32.25,
+   33.5,
+   35.5,
+   36.0,
+   36.5,
+   37.0,
+   37.5,
+   38.0,
+   38.5,
+   39.75,
+   40.5,
+   41.0,
+   43.75,
+   44.25,
+   45.0,
+   46.75,
+   49.75,
+   50.25,
+   51.25
+  ],
+  "max_gap_s": 3.5,
+  "max_gap_at_s": 19.25,
+  "beats_per_10s": 8.41,
+  "gaps_over_limit": 2,
+  "mean_motion": 6.62,
+  "caption_rows_masked": [
+   7
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.3,
+  "true_peak_db": -1.8,
+  "lra": 2.7
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 53.5,
+   "expect": [
+    22,
+    62
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 53.5,
+   "expect": [
+    25,
+    55
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 50.9,
+    "std": 50.2
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 50.9,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 50.9,
+    "t0.5": 74.4
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 24.32,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": false,
+   "hard": false,
+   "value": {
+    "max_gap_s": 3.5,
+    "at_s": 19.25,
+    "beats_per_10s": 8.41
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.1,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.3,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.8,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": false,
+   "hard": false,
+   "value": 107.4,
+   "expect": [
+    110,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "visual_beat_cadence",
+  "narration_pace_wpm"
+ ],
+ "auto_score": 90.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "sheet.png",
+  "times_s": [
+   0.0,
+   8.03,
+   13.38,
+   18.73,
+   24.07,
+   29.43,
+   34.77,
+   40.12,
+   45.48,
+   50.83
+  ]
+ },
+ "comparison": {
+  "reference": "videos/v3/DaftarNoor_FatimaAlFihri_v2.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 15.0,
+   "beats_per_10s": -1.28,
+   "max_beat_gap_s": 0.25,
+   "integrated_lufs": 1.1,
+   "duration_s": -2.27
+  },
+  "verdict": "OK"
+ }
+}
