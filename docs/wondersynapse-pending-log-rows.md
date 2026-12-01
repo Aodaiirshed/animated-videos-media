@@ -18,3 +18,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-11-30 · for channel/topics-covered.md
 | 2026-11-30 | WonderSynapse | Why ears pop on a plane (Eustachian tube opens on swallow/yawn to equalise middle-ear pressure; cold blocks it) | videos/2026-11-30/wonder-ear-pop.mp4 |
+
+## 2026-12-01 · for channel/autopilot-log.md
+| 2026-12-01 15:45 | WONDER | hiccups | That hic isn't your stomach. | V3; TOPIC: hiccups 71/90; HOOK: contradiction; HOOKTEST: symptom; QC: 85.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 95.7); MUSIC: px_ambient-electronic-background-explainer, ducked ~19 dB under, heartbeat bed in womb scene, −14.5 LUFS; VOICE: Gemini Kore (cost not recorded, cache rerun $0); LEN 40 s (between arms); GPT review: none pending | YT WhF38E2YDVo live; TikTok + IG scheduled 18:00 | 2e841314-e795-4210-b689-c1ca5ff00ef5 | loop ending |
+
+## 2026-12-01 · for channel/topics-covered.md
+| 2026-12-01 | WonderSynapse | Why we hiccup (involuntary diaphragm spasm → glottis snaps shut = "hic"; vagus/phrenic reflex arc; stretched stomach trigger; fetal hiccups; purpose unknown) | videos/2026-12-01/wonder-hiccups.mp4 |

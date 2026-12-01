@@ -1,0 +1,308 @@
+[
+ {
+  "id": "c1",
+  "text": "A hiccup starts with an involuntary jerk (spasm) of the diaphragm",
+  "where": "narration+visual",
+  "scene": "diaphragm",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538225/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Episodes result from sudden, involuntary contractions of the diaphragm and intercostal muscles,"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Hiccups are repeated spasms or sudden movements of the diaphragm that you can't control."
+   },
+   {
+    "url": "https://medlineplus.gov/hiccups.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The first is an involuntary movement of your diaphragm."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The diaphragm is a dome-shaped breathing muscle under the lungs",
+  "where": "narration+label+visual",
+  "scene": "diaphragm",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/17672-hiccups",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Your diaphragm is a thin, dome-shaped muscle that separates your chest from your belly."
+   },
+   {
+    "url": "https://medlineplus.gov/hiccups.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The diaphragm is a muscle at the base of your lungs. It is the main muscle used for breathing."
+   },
+   {
+    "url": "https://utswmed.org/medblog/fetal-hiccups-pregnancy/",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "the diaphragm \u2013 a muscle below the lungs \u2013 moves down."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The diaphragm pulls down and you suddenly suck in air",
+  "where": "narration+visual",
+  "scene": "diaphragm",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/17672-hiccups",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Your diaphragm pulls down suddenly between breaths, making you quickly suck in air."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895902",
+    "type": "review",
+    "study_type": "case report with literature review (Cureus)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "The classic 'hic' sound is created when the sudden inspiration is interrupted by the closing glottis."
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Right after, the glottis (gap between the vocal cords) snaps shut and that closure makes the 'hic' sound",
+  "where": "narration+label+visual",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538225/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "followed by abrupt glottic closure that produces the characteristic 'hic' sound."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/17672-hiccups",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The glottis (space between your vocal cords) suddenly closes to stop more air from coming in."
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "This spasm causes your vocal cords to close briefly, producing a \"hic\" sound."
+   },
+   {
+    "url": "https://medlineplus.gov/hiccups.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The second part of a hiccup is a quick closing of your vocal cords."
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Hiccups are a reflex arc: vagus (and phrenic) nerves carry the incoming signal, processing in the brainstem, and the phrenic nerve fires the diaphragm",
+  "where": "narration+label+visual",
+  "scene": "loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538225/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "The afferent limb is composed of the vagus nerve, the phrenic nerve, and sympathetic fibers ... Central processing likely occurs through interactions among brainstem and midbrain structures ... The efferent limb consists primarily of the phrenic nerves innervating the diaphragm"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/17672-hiccups",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "These nerves, including your vagus nerve and phrenic nerve, make up a pathway that experts call a reflex arc."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895902",
+    "type": "review",
+    "study_type": "case report with literature review (Cureus)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Efferent impulses are sent from the phrenic nerve to the diaphragm, stimulating unilateral or bilateral contractions."
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Irritation in the chest or stomach area can trigger the reflex",
+  "where": "narration",
+  "scene": "loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://medlineplus.gov/hiccups.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "But they often happen when something irritates your diaphragm, such as: Eating too much; Drinking carbonated drinks; A bloated stomach"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538225/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Large meals, carbonated beverages, spicy foods, and alcohol commonly trigger gastric distension or irritation."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "A stretched stomach from eating fast or fizzy drinks can set hiccups off",
+  "where": "narration+visual",
+  "scene": "stomach",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538225/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Large meals, carbonated beverages, spicy foods, and alcohol commonly trigger gastric distension or irritation."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/17672-hiccups",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "A random hiccup might happen if you eat too fast or drink fizzy pop."
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Eating a large meal, drinking alcoholic or carbonated beverages, or getting excited suddenly may cause hiccups."
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Babies hiccup in the womb, before birth",
+  "where": "narration+visual",
+  "scene": "womb",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538225/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Singultus occurs across all age groups, including fetuses, infants, children, and adults."
+   },
+   {
+    "url": "https://utswmed.org/medblog/fetal-hiccups-pregnancy/",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Fetal hiccups are normal."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895902",
+    "type": "review",
+    "study_type": "case report with literature review (Cureus)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Hiccups are a nearly universal phenomenon experienced by humans, even as early as in utero"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Scientists still aren't sure what hiccups are for",
+  "where": "narration",
+  "scene": "womb",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538225/",
+    "type": "review",
+    "study_type": "StatPearls review",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "While no physiological function is attributed to singultus in adults, ... prenatal episodes may contribute to respiratory muscle training."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895902",
+    "type": "review",
+    "study_type": "case report with literature review (Cureus)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "It is unclear whether hiccups serve a beneficial function."
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "On screen: hiccups lasting more than 2 days -> talk to a doctor",
+  "where": "label",
+  "scene": "end",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/17672-hiccups",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "You should call a healthcare provider if your hiccups last longer than two days."
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Make an appointment to see your health care provider if your hiccups last more than 48 hours"
+   }
+  ]
+ }
+]
