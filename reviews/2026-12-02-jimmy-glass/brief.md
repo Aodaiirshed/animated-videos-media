@@ -2,8 +2,7 @@ Channel: SecretFootFiles
 # jimmy-glass — "Ten seconds left. And the goalkeeper ran forward." (2 Dec 2026)
 Topic: Jimmy Glass, Carlisle 2–1 Plymouth, 8 May 1999 — on-loan keeper's last-seconds goal keeps Carlisle in the League | pillar: careers changed by one moment / strange matches | evidence: GPT hook concept "the goalkeeper who became the striker" (2026-12-01 review) + recurring anniversary coverage (ITV 2024, FFT 2019, Sporting Life 2020); no outlier numbers read (n/a)
 Scores: cur 9 emo 8 rec 6 nov 7 vis 9 prog 9 pay 9 share 9 | evid 5 | total 71/90
-Runner-up: Ronaldinho's 2003 near-move to Man United (near-transfer; lost on visual potential, and used-players.md still unreadable from scheduled runs → repeat risk)
-Hook seed: with ten seconds left and relegation out of the League one kick away, the on-loan goalkeeper went up for a corner and scored.
+Runner-up: Ronaldinho's 2003 near-move to Man United (near-transfer; lost on visual potential, and used-players.md still unreadable from scheduled runs → repeat risk) | Hook seed: with ten seconds left and relegation out of the League one kick away, the on-loan goalkeeper went up for a corner and scored.
 Hooks: 1) "Ten seconds left. And the goalkeeper ran forward." (stakes/mystery) 2) "A goalkeeper on loan saved a whole club." (extraordinary fact) 3) "He played three games. He's still a legend." (contradiction) → used 1: 3 words to the first stop, image already moving on frame 0, gap only the video closes.
 Applied from GPT review 2026-12-01-barbados-own-goal: exposition as game state, not text (trapdoor league row, scoreboards, countdown); fixed geography (Carlisle gold always attack right, Plymouth grey, Scarborough red); quote over a moving replay, not a press-room still. CTA test: arm A (spoken share line "Send this to a keeper who never goes up.") today.
 ## Script by scene (Fenrir, 45.8 s VO, 46.5 s video)
