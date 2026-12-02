@@ -76,5 +76,11 @@
   "channel": "wondersynapse",
   "gpt_sha256": "62af8aed8d3098b44bc144df1be74167a476a65a0d8042662991bc72bb45e123",
   "recorded_at": "2026-12-02T13:15:49+00:00"
+ },
+ {
+  "folder": "2026-12-01-hm-newton",
+  "channel": "historicalmysteries",
+  "gpt_sha256": "5be3fbfe8183d5ec223c385bbd694eeac1dcc28e0578332b5a83f3be675b9fa5",
+  "recorded_at": "2026-12-02T17:18:59+00:00"
  }
 ]
