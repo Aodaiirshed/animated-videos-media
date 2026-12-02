@@ -1,0 +1,281 @@
+[
+ {
+  "id": "c1",
+  "text": "Seconds left when goalkeeper Glass went forward for a corner",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "1-1 with only ten seconds remaining, Glass came up for a corner"
+   },
+   {
+    "url": "https://itv.com/news/border/2024-05-08/25-years-on-since-that-jimmy-glass-goal",
+    "type": "article",
+    "supports": "ten seconds left"
+   },
+   {
+    "url": "https://www.yorkshirepost.co.uk/sport/remembering-day-jimmy-glass-cut-scarborough-down-size-1755540",
+    "type": "article",
+    "supports": "only seconds to go"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "8 May 1999, final day of the 1998-99 Third Division season",
+  "where": "narration",
+  "scene": "stakes",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "final match of the 1998-99 Football League Third Division season, 8 May 1999"
+   },
+   {
+    "url": "https://itv.com/news/border/2024-05-08/25-years-on-since-that-jimmy-glass-goal",
+    "type": "article",
+    "supports": "8 May 1999, Third Division"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/jimmy-glass-20-years-goal-which-sealed-greatest-escapes",
+    "type": "article",
+    "supports": "8 May 1999"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Carlisle needed to win to avoid relegation out of the Football League",
+  "where": "narration",
+  "scene": "stakes",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "which Carlisle needed to win to avoid relegation"
+   },
+   {
+    "url": "https://www.sportinglife.com/football/news/revisiting-glass-saves-carlisle/166049",
+    "type": "article",
+    "supports": "needed victory on final day... relegation from the Football League altogether"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Glass was at Carlisle on emergency loan (from Swindon Town)",
+  "where": "narration",
+  "scene": "loan",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/jimmy-glass-20-years-goal-which-sealed-greatest-escapes",
+    "type": "article",
+    "supports": "emergency loan"
+   },
+   {
+    "url": "https://itv.com/news/border/2024-05-08/25-years-on-since-that-jimmy-glass-goal",
+    "type": "article",
+    "supports": "emergency loan from Swindon Town"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/carlisle-united/on-this-day/feature/otd-jimmy-glass-enters-football-folklore_220383.html",
+    "type": "article",
+    "supports": "loan spell from Swindon Town"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Score 1-1 against Plymouth Argyle late on",
+  "where": "narration",
+  "scene": "level",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "With the score 1-1"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/carlisle-united/on-this-day/feature/otd-jimmy-glass-enters-football-folklore_220383.html",
+    "type": "article",
+    "supports": "being held to a 1-1 draw themselves"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Scarborough's match (1-1 v Peterborough) had already ended and their fans were on the pitch celebrating",
+  "where": "narration",
+  "scene": "scarb",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "had already finished before Glass scored, and their fans had already been celebrating on the pitch at the McCain Stadium"
+   },
+   {
+    "url": "https://www.yorkshirepost.co.uk/sport/remembering-day-jimmy-glass-cut-scarborough-down-size-1755540",
+    "type": "article",
+    "supports": "many invaded the pitch to celebrate a great escape; season ended a couple of minutes before Carlisle won the corner"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/carlisle-united/on-this-day/feature/otd-jimmy-glass-enters-football-folklore_220383.html",
+    "type": "article",
+    "supports": "full-time whistle at Scarborough, 1-1 draw"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Carlisle won a corner and Glass came forward into the box",
+  "where": "narration",
+  "scene": "corner",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "Carlisle won a corner... Glass came up from his own penalty area"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/jimmy-glass-20-years-goal-which-sealed-greatest-escapes",
+    "type": "article",
+    "supports": "injury-time corner"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/carlisle-united/on-this-day/feature/otd-jimmy-glass-enters-football-folklore_220383.html",
+    "type": "article",
+    "supports": "up for a corner"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "A header was saved and the rebound fell to Glass, who scored",
+  "where": "narration",
+  "scene": "rebound",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "volleying the ball in after the Plymouth goalkeeper had parried out Scott Dobie's goalbound header"
+   },
+   {
+    "url": "https://www.yorkshirepost.co.uk/sport/remembering-day-jimmy-glass-cut-scarborough-down-size-1755540",
+    "type": "article",
+    "supports": "latching on to a rebound and firing into the Plymouth net from close range"
+   },
+   {
+    "url": "https://itv.com/news/border/2024-05-08/25-years-on-since-that-jimmy-glass-goal",
+    "type": "article",
+    "supports": "the ball fell to me"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Carlisle won 2-1, stayed up; Scarborough relegated instead",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://itv.com/news/border/2024-05-08/25-years-on-since-that-jimmy-glass-goal",
+    "type": "article",
+    "supports": "a 2-1 win"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/jimmy-glass-20-years-goal-which-sealed-greatest-escapes",
+    "type": "article",
+    "supports": "dramatic 2-1 victory over Plymouth"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "Scarborough were relegated to the Football Conference instead"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Glass played only three games for Carlisle",
+  "where": "narration",
+  "scene": "after",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "one of only three games that he played for Carlisle"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/jimmy-glass-20-years-goal-which-sealed-greatest-escapes",
+    "type": "article",
+    "supports": "his third and final match for the club"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/carlisle-united/on-this-day/feature/otd-jimmy-glass-enters-football-folklore_220383.html",
+    "type": "article",
+    "supports": "only actually played three games for the club"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Glass later drove a taxi",
+  "where": "narration",
+  "scene": "after",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "type": "article",
+    "supports": "became a taxi driver in Dorset"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/jimmy-glass-20-years-goal-which-sealed-greatest-escapes",
+    "type": "article",
+    "supports": "drive a taxi and struggle like everyone else"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/carlisle-united/on-this-day/feature/otd-jimmy-glass-enters-football-folklore_220383.html",
+    "type": "article",
+    "supports": "driving a cab and living a normal life like me (BBC 2013)"
+   }
+  ]
+ },
+ {
+  "id": "q1",
+  "text": "\"I'll treasure it for as long as I live, but it's a goal for everyone who loves the sport. It's football's goal.\"",
+  "where": "narration",
+  "scene": "quote",
+  "label": "quote",
+  "who": "Jimmy Glass",
+  "when": "May 2019, to Press Association Sport (20th anniversary)",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/jimmy-glass-20-years-goal-which-sealed-greatest-escapes",
+    "type": "article",
+    "supports": "verbatim, PA Sport 2019",
+    "who": "Jimmy Glass",
+    "when": "May 2019, Press Association Sport interview (20 years after the goal)"
+   },
+   {
+    "url": "https://www.sportinglife.com/football/news/revisiting-glass-saves-carlisle/166049",
+    "type": "article",
+    "supports": "same quote, 2020",
+    "who": "Jimmy Glass",
+    "when": "May 2019, Press Association Sport interview (20 years after the goal)"
+   }
+  ]
+ }
+]

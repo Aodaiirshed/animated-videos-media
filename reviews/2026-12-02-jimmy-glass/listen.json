@@ -1,0 +1,47 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 45.8,
+ "words": 126,
+ "wpm": 165.0,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.048,
+  "changed": [
+   {
+    "script": "ten",
+    "heard": "10"
+   },
+   {
+    "script": "oneone",
+    "heard": "1 1"
+   },
+   {
+    "script": "twoone",
+    "heard": "2 1"
+   },
+   {
+    "script": "twenty",
+    "heard": "20"
+   }
+  ],
+  "names_checked": [
+   "Football",
+   "League",
+   "Jimmy",
+   "Glass",
+   "Plymouth",
+   "Scarborough",
+   "Carlisle"
+  ],
+  "names_not_heard": [],
+  "transcript": "10  seconds  left,  and  the  goalkeeper  ran  forward.  May  1999,  last  day  of  the  season.  Carlisle  need  a  win  or  they  fall  out  of  the  football  league.  Their  keeper,  Jimmy  Glass,  is  only  there  on  emergency  loan.  1 -1  with  Plymouth,  time  almost  gone.  At  Scarborough,  it's  over.  Their  fans  flood  the  pitch,  they  think  they're  safe.  Then  Carlisle  win  a  corner.  Glass  sprints  into  the  box.  A  header  is  saved,  the  rebound  drops  to  the  goalkeeper.  He  smashes  it  in!  2 -1!  Carlisle  stay  up!  Scarborough  go  down  instead!  He  played  just  three  games  for  Carlisle.  Later,  he  drove  a  taxi.  20  years  on,  he  said,  it's  a  goal  for  everyone  who  loves  the  sport.  It's  football's  goal.  Send  this  to  a  keeper  who  never  goes  up."
+ },
+ "verdict": "PASS"
+}
