@@ -1,0 +1,24 @@
+[
+ {"id":"d1","text":"الخيار الشَّرَك (decoy / asymmetric dominance): خيار ثالث أسوأ بوضوح من أحد الخيارين يُضاف فيجعل ذلك الخيار يبدو أجذب، وقد يرفع نسبة من يختارونه","where":"narration","scene":"reveal","label":"confirmed",
+  "sources":[
+   {"type":"paper","url":"https://people.duke.edu/~jch8/bio/Papers/HuberPaynePutoJMR%202014.pdf","supports":"Huber, Payne & Puto (2014) JMR 51:520-525, revisiting Huber, Payne & Puto (1982) JCR 9(1): decoy is 'clearly dominated by the target but not by the competitor'; 'the attraction effect does replicate' with 'predictable and important boundaries'"},
+   {"type":"university","url":"https://www.gsb.stanford.edu/insights/itamar-simonson-what-influences-shoppers","supports":"Stanford GSB (10 Dec 2014): decoy effect 'a longstanding marketing principle', first demonstrated in 1982 by Huber et al.; shredder study B rose from 21% to 36.2% when dominated option C added"},
+   {"type":"regulator","url":"https://www.gov.uk/government/publications/online-choice-architecture-how-digital-design-can-harm-competition-and-consumers","supports":"CMA (Apr 2022): decoys = 'The choice architect adds an option to the choice set to make the other option(s) look more attractive to the consumer.'"}]},
+ {"id":"d2","text":"أُثبت التأثير في تجارب منذ 1982 (أكثر من أربعين عاماً)، وقد يكون أضعف في الأسواق الحقيقية؛ لذلك تقول الرواية «قد تُغيّر»","where":"narration","scene":"science","label":"confirmed",
+  "sources":[
+   {"type":"paper","url":"https://people.duke.edu/~jch8/bio/Papers/HuberPaynePutoJMR%202014.pdf","supports":"1982 JCR demonstration study; authors: effect robust in lab, 'occurs rarely in the marketplace today, at least in its strict regularity-violating form'"},
+   {"type":"university","url":"https://www.gsb.stanford.edu/insights/itamar-simonson-what-influences-shoppers","supports":"first demonstrated in 1982; 'it sometimes doesn't come into play at all'"},
+   {"type":"consumer-body","url":"https://thedecisionlab.com/biases/decoy-effect","supports":"'In real shopping, the effect can be modest' (2025 grocery wine study, ~1% shift)"}]},
+ {"id":"d3","text":"هيئة المنافسة والأسواق البريطانية (CMA) صنّفت 'تكديس الخيارات والخيارات الشَّرَك' في تصميم الخيارات الإلكتروني ضمن الممارسات الضارة دائماً أو غالباً (ورقة نقاش، ليست حكماً ولا حظراً)","where":"narration","scene":"cma","label":"confirmed",
+  "sources":[
+   {"type":"regulator","url":"https://assets.publishing.service.gov.uk/media/624c27c68fa8f527710aaf58/Online_choice_architecture_discussion_paper.pdf","supports":"CMA155 (Apr 2022): 'some practices are almost always harmful (marked with *)'; Table 1 lists 'Choice overload and decoys*'"},
+   {"type":"consumer-body","url":"https://www.which.co.uk/policy-and-insight/article/decoy-offers-and-consumer-choice-arLiU9B2jXYW","supports":"Which? (21 Nov 2024): the CMA 'identified the use of decoys as a practice which is almost always harmful to consumers'; decoys not banned outright, Which? proposes adding them to DMCC Act Sch. 20"}]},
+ {"id":"d4","text":"قصة سامي وأسعار الفشار (3 / 6.5 / 7) مثال توضيحي معروف في شرح التأثير، لا أسعار سينما حقيقية ولا ادعاء عن نية سينما بعينها","where":"label","scene":"cinema","label":"confirmed",
+  "sources":[
+   {"type":"consumer-body","url":"https://thedecisionlab.com/biases/decoy-effect","supports":"popcorn illustration: small $3, medium $6.50, large $7; large looks 'much better deal than the medium'"},
+   {"type":"university","url":"https://www.gsb.stanford.edu/insights/itamar-simonson-what-influences-shoppers","supports":"decoy as a marketing principle where a dominated option makes the target look better"}]},
+ {"id":"d5","text":"نصيحة: عند ثلاثة أحجام، تجاهل الخيار الأوسط المقارب للأكبر واسأل عمّا تحتاجه فعلاً (نصيحة تحريرية مبنية على تعريف التأثير وضرره المحتمل)","where":"label","scene":"payoff","label":"confirmed",
+  "sources":[
+   {"type":"consumer-body","url":"https://www.which.co.uk/policy-and-insight/article/decoy-offers-and-consumer-choice-arLiU9B2jXYW","supports":"'the use of decoy options can lead to people choosing a more expensive option, causing financial harm'"},
+   {"type":"regulator","url":"https://www.gov.uk/government/publications/online-choice-architecture-how-digital-design-can-harm-competition-and-consumers","supports":"decoys make other options look more attractive; listed as usually harmful practice"}]}
+]

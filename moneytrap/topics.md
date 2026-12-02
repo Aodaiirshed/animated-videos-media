@@ -7,6 +7,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 |---|---|---|---|---|
 | 2026-11-30 | 01 | لماذا ينتهي السعر بالرقم 9؟ | price-ending-9 | reviews/2026-11-30-mt-price-ending-9 (pilot, approved) |
 | 2026-12-01 | 02 | لماذا الطابعة رخيصة والحبر غالٍ؟ | printer-ink | reviews/2026-12-01-mt-printer-ink |
+| 2026-12-02 | 03 | كيف يؤثر حجم الفشار المتوسط على اختيارك؟ | decoy-popcorn | reviews/2026-12-02-mt-decoy-popcorn |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

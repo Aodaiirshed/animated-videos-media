@@ -1,0 +1,65 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.127,
+  "t1": 2.449,
+  "narration": "الحجمُ الوسط… وُضِعَ كي لا تشتريَه!",
+  "visual": "Cinema counter, three popcorn buckets; the red-tagged middle one (6.5) hangs on a string in a red spotlight, lowered into place on «وُضِعَ», red stamp «لا تشترِه» on «تشتريه». Headline «الحجم الوسط… فخّ!» on frame 0."
+ },
+ {
+  "scene": "cinema",
+  "t0": 2.746,
+  "t1": 7.233,
+  "narration": "سامي في السينما. فُشارٌ صغيرٌ بثلاثة، وكبيرٌ بسبعة.",
+  "visual": "Marquee «سينما» with chasing bulbs, popcorn machine bursting on «فُشار», Sami walks in; small bucket + tag 3 slides in, large bucket + tag 7 drops in."
+ },
+ {
+  "scene": "think",
+  "t0": 7.445,
+  "t1": 11.86,
+  "narration": "الصغيرُ يكفيه تماماً… ثمّ رأى الوسط: بستّةٍ ونصف.",
+  "visual": "Thought bubble: small bucket + green check («يكفيه تماماً»); bubble pops, middle bucket rises behind the counter into a spotlight, tag 6.5 spins in; Sami surprised."
+ },
+ {
+  "scene": "choice",
+  "t0": 12.072,
+  "t1": 17.058,
+  "narration": "نصفٌ واحدٌ فقط فرقٌ عن الكبير؟ فاختارَ الكبير، وخرجَ سعيداً بالصفقة.",
+  "visual": "Tags 7 vs 6.5 with a bracket measuring the gap «+0.5»; large bucket glows, flies into Sami's hand; «صفقة!» + gold confetti; receipt slides up: «فُشار كبير» 7."
+ },
+ {
+  "scene": "reveal",
+  "t0": 17.313,
+  "t1": 23.983,
+  "narration": "لكنّ هذا الوسطَ اسمُه: الخيارُ الشَّرَك. لم يوضَع ليُباع، بل ليجعلَ الكبيرَ يبدو صفقةً لا تُفوَّت.",
+  "visual": "Signature: push-in on the middle bucket, it turns around and is a cardboard prop on an easel; «الخيار الشَّرَك» + «Decoy»; stamp «ليس للبيع»; the spotlight swings to the large bucket, label «صفقة» in quotes."
+ },
+ {
+  "scene": "science",
+  "t0": 24.237,
+  "t1": 30.473,
+  "narration": "وتجاربُ الباحثين منذ أكثرَ من أربعينَ عاماً أظهرت: إضافةُ خيارٍ أسوأ، قد تُغيّرُ ما نختارُه.",
+  "visual": "Lab grid; «تجارب الباحثين» with a year counter 1982 → 2026; balance scale أ vs ب level; a dimmer, worse ب drops in next to ب («خيار أسوأ»), the scale tips to ب, check mark. Source line Huber, Payne & Puto 1982."
+ },
+ {
+  "scene": "cma",
+  "t0": 30.727,
+  "t1": 35.732,
+  "narration": "وفي المتاجرِ الإلكترونيّة، تَعُدُّه هيئةُ المنافسةِ البريطانيّة ضارّاً في الغالب.",
+  "visual": "Regulator icon «هيئة المنافسة البريطانية · UK · CMA»; phone store «اختر الباقة» with 3 tiers 7 / 6.5 / 3, finger taps the top tier; stamp «ضارّ غالباً» on the middle tier. Source line CMA 2022."
+ },
+ {
+  "scene": "payoff",
+  "t0": 36.029,
+  "t1": 40.67,
+  "narration": "فحين ترى ثلاثةَ أحجام، تجاهَلِ الوسط، واسأل: ماذا أحتاجُ فعلاً؟",
+  "visual": "Back at the counter: three buckets pop in, the middle greys and sinks behind the counter («تجاهَل» stamp), gold card «ماذا أحتاج فعلاً؟», small bucket flies to Sami, he nods."
+ },
+ {
+  "scene": "outro",
+  "t0": 41.009,
+  "t1": 43.369,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Same story frame: Sami holds the small bucket (tag 3), the cardboard decoy falls flat on «الثمن»; brand «الفخ المالي» overlay on top, slogan lights word by word (no separate card)."
+ }
+]

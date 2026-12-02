@@ -1,0 +1,256 @@
+{
+ "video": "/home/claude/ep03/final.mp4",
+ "channel": "moneytrap",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 44.777,
+  "video_duration": 44.7,
+  "audio_duration": 44.777,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 42.65867233276367,
+  "f0_std": 52.67348861694336,
+  "f05_mean": 42.73344802856445,
+  "f0_to_05_diff": 5.771265506744385
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.75,
+   3.25,
+   4.5,
+   5.25,
+   6.5,
+   7.0,
+   7.5,
+   8.0,
+   8.5,
+   9.5,
+   10.0,
+   10.5,
+   12.0,
+   12.5,
+   13.25,
+   14.5,
+   15.0,
+   15.75,
+   16.25,
+   17.25,
+   18.0,
+   18.5,
+   19.0,
+   19.5,
+   20.75,
+   21.5,
+   22.0,
+   22.5,
+   23.0,
+   23.5,
+   24.25,
+   24.75,
+   25.75,
+   26.5,
+   27.5,
+   28.0,
+   29.25,
+   30.0,
+   30.75,
+   31.25,
+   32.5,
+   33.0,
+   33.75,
+   34.5,
+   35.0,
+   36.0,
+   36.75,
+   37.25,
+   38.0,
+   38.5,
+   39.0,
+   39.75,
+   40.25,
+   41.0,
+   41.5,
+   42.75,
+   43.25
+  ],
+  "max_gap_s": 1.5,
+  "max_gap_at_s": 10.5,
+  "beats_per_10s": 13.85,
+  "gaps_over_limit": 0,
+  "mean_motion": 3.67,
+  "caption_rows_masked": [
+   6
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.3,
+  "true_peak_db": -1.3,
+  "lra": 2.6
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 44.78,
+   "expect": [
+    27,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 44.78,
+   "expect": [
+    30,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 42.7,
+    "std": 52.7
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 42.7,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 42.7,
+    "t0.5": 42.7
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 5.77,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 1.5,
+    "at_s": 10.5,
+    "beats_per_10s": 13.85
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.077,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.3,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.3,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": false,
+   "hard": false,
+   "value": 123.1,
+   "expect": [
+    125,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "narration_pace_wpm"
+ ],
+ "auto_score": 95.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/ep03/sheet.png",
+  "times_s": [
+   0.0,
+   6.72,
+   11.19,
+   15.67,
+   20.15,
+   24.63,
+   29.11,
+   33.58,
+   38.06,
+   42.54
+  ]
+ }
+}
