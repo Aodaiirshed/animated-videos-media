@@ -82,5 +82,11 @@
   "channel": "historicalmysteries",
   "gpt_sha256": "5be3fbfe8183d5ec223c385bbd694eeac1dcc28e0578332b5a83f3be675b9fa5",
   "recorded_at": "2026-12-02T17:18:59+00:00"
+ },
+ {
+  "folder": "2026-12-02-biruni",
+  "channel": "daftarnoor",
+  "gpt_sha256": "86d24434f9a49b57f291e4199d39207f1abbaeefbe8fe9abf81b2cd214ac0219",
+  "recorded_at": "2026-12-02T20:16:18+00:00"
  }
 ]
