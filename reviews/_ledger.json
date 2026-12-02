@@ -64,5 +64,11 @@
   "channel": "secretfootfiles",
   "gpt_sha256": "d5cefb71dbff30c9f9804851bac1db4c75bee8ea982d640a3f4a7b9612155b09",
   "recorded_at": "2026-12-02T08:45:07+00:00"
+ },
+ {
+  "folder": "2026-12-01-mt-printer-ink",
+  "channel": "moneytrap",
+  "gpt_sha256": "14ebf444b31afad408540d922f5b0504f0051a95efd3dff727e938b3b88f7fb8",
+  "recorded_at": "2026-12-02T11:48:57+00:00"
  }
 ]
