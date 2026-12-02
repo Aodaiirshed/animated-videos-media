@@ -24,3 +24,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-01 · for channel/topics-covered.md
 | 2026-12-01 | WonderSynapse | Why we hiccup (involuntary diaphragm spasm → glottis snaps shut = "hic"; vagus/phrenic reflex arc; stretched stomach trigger; fetal hiccups; purpose unknown) | videos/2026-12-01/wonder-hiccups.mp4 |
+
+## 2026-12-02 · for channel/autopilot-log.md
+| 2026-12-02 16:50 | WONDER | goosebumps | Goosebumps are for missing fur. | V3; TOPIC: goosebumps 73/90; HOOK: contradiction; HOOKTEST: cutaway; QC: 86 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~19.5 dB under, −14.2 LUFS; VOICE: Gemini Kore $0.0203 (1 regen for hook length); LEN 45 s (long arm #2); GPT review: hiccups answered | YT WBpK7Tdcv3k; TikTok + IG scheduled 18:00 | ac76de6c-863b-457b-9fe5-8c59cd81ce96 | loop ending |
+
+## 2026-12-02 · for channel/topics-covered.md
+| 2026-12-02 | WonderSynapse | Why we get goosebumps (sympathetic nerve → arrector pili contracts → hair upright + bump; fur warmth/look bigger; vestigial in humans; mouse stem-cell finding hedged) | videos/2026-12-02/wonder-goosebumps.mp4 |

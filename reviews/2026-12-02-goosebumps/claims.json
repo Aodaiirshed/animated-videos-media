@@ -1,0 +1,226 @@
+[
+ {
+  "id": "c1",
+  "text": "Each hair grows from a follicle with its own tiny muscle (arrector pili) attached",
+  "where": "narration+label+visual",
+  "scene": "zoom",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.livescience.com/32349-what-causes-goose-bumps.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "Below the skin are thousands of tiny muscles called arrector pili \u2014 one for each hair on the body."
+   },
+   {
+    "url": "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "Goosebumps occur when tiny muscles in our skin's hair follicles, called arrector pili muscles, pull hair upright."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Cold, fear and strong emotion (including music) trigger goosebumps",
+  "where": "narration+visual",
+  "scene": "trigger",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/why-do-you-get-goosebumps",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Frisson, or psychogenic shivers, that occur in relation to external stimuli like music, movies / Intense or sudden feelings of fear, shock, anger or excitement"
+   },
+   {
+    "url": "https://www.livescience.com/32349-what-causes-goose-bumps.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "This physical reaction is common when we're cold, scared or even inspired."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Goosebumps are driven by the sympathetic (fight-or-flight) nervous system; sympathetic nerves connect to the muscle",
+  "where": "narration+label+visual",
+  "scene": "trigger",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/why-do-you-get-goosebumps",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "occurs whenever your sympathetic nervous system (or fight-or-flight mode) is triggered."
+   },
+   {
+    "url": "https://www.hsci.harvard.edu/goosebumps-hair-follicle-stem-cells",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "the cold triggers sympathetic neurons to send a nerve signal, and the muscle reacts by contracting."
+   },
+   {
+    "url": "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "a trio of cell types that work together to create goosebumps: arrector pili muscles, sympathetic nerves"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The muscle contracts and pulls the hair upright, raising a bump of skin",
+  "where": "narration+visual",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "tiny muscles in our skin's hair follicles, called arrector pili muscles, pull hair upright."
+   },
+   {
+    "url": "https://www.livescience.com/32349-what-causes-goose-bumps.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "the muscles raise their attached hairs, forming a goosebump"
+   },
+   {
+    "url": "https://health.clevelandclinic.org/why-do-you-get-goosebumps",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "In response, tiny muscles contract at the base of each hair follicle."
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "In furry animals raised fur helps keep them warm",
+  "where": "narration+visual",
+  "scene": "fur",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "For animals with thick fur, this response helps keep them warm."
+   },
+   {
+    "url": "https://www.livescience.com/32349-what-causes-goose-bumps.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "forming a thick layer of insulation to protect them from the elements"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Raised fur makes animals look bigger to a threat",
+  "where": "narration+visual",
+  "scene": "fur",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.livescience.com/32349-what-causes-goose-bumps.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "When furry animals feel threatened, this extra fur makes them look larger to potential aggressors"
+   },
+   {
+    "url": "https://health.clevelandclinic.org/why-do-you-get-goosebumps",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "The result is that they appear larger and more of a threat to other predators."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Humans have little body hair but kept the reflex (a leftover trait)",
+  "where": "narration+visual",
+  "scene": "human",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "Even though humans have evolved to have relatively little body hair, we still produce goosebumps when cold."
+   },
+   {
+    "url": "https://www.livescience.com/32349-what-causes-goose-bumps.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "It's an example of a vestigial trait, a characteristic that was useful in our long-haired ancestors and never disappeared."
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "In mice, the same sympathetic nerve and arrector pili muscle may also activate hair follicle stem cells that grow new hair (shown only in mice so far)",
+  "where": "narration+label+visual",
+  "scene": "mice",
+  "label": "preliminary",
+  "sources": [
+   {
+    "url": "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "the muscle and nerve cells involved in this response to cold trigger new hair growth by activating stem cells. / Mice exposed to the cold started to produce new hairs from their stem cells"
+   },
+   {
+    "url": "https://www.hsci.harvard.edu/goosebumps-hair-follicle-stem-cells",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "the cell types that cause goosebumps are also important for regulating the stem cells ... these findings in mice"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32679029/",
+    "type": "primary-study",
+    "study_type": "mouse experimental study",
+    "sample": "mice (n per experiment in paper)",
+    "year": 2020,
+    "supports": "Shwartz et al., Cell 2020: 'Cell Types Promoting Goosebumps Form a Niche to Regulate Hair Follicle Stem Cells' (title as cited by NIH)"
+   }
+  ]
+ }
+]
