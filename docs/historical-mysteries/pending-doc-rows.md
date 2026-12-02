@@ -65,3 +65,18 @@ Isaac Newton (checked 1 Dec 2026):
 - Apple: no evidence it hit his head; Newton told Stukeley in 1726, memoir published 1752. History.com apple + SciAm blog.
 - Knighted 1705 (Queen Anne); President of the Royal Society from 1703; never married.
 - Prism sources: https://www.cabinet.ox.ac.uk/node/4307 · https://catalogue.museogalileo.it/multimedia/PrismExperimentBis.html
+
+## 2026-12-02 · for history/topic-backlog.md "Used topics"
+- Herculaneum scrolls / PHerc. 1667 read by X-ray + AI in 2026 (hm-herculaneum, 2 Dec, MYSTERY)
+- Idea-bank candidates from GPT review 2 Dec (check the red lines before use): "this ruler vanished from his own capital"; "this inventor was also a secret codebreaker".
+
+## 2026-12-02 · for history/performance-log.md
+| 2026-12-02 | hm-herculaneum | This Burned Scroll Was Unreadable. Then AI Read It | new tech reads the past | mystery | adjacent | 47 s | QC 87.5 | voice: Gemini 3.8 Flash TTS Orus, 161 wpm | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-02 · for history/research-cache.md
+Herculaneum scrolls (checked 2 Dec 2026):
+- PHerc. 1667 (Naples), partly opened in the 1980s, deemed unreadable (Live Science: readability score zero; NatGeo: more than half destroyed in the 1980s). Read in full, announced 25 June 2026 in Naples (Seales, U. Kentucky; Nicolardi, Naples Federico II): synchrotron micro-CT at ESRF (BM18) + Diamond, virtual unrolling, ML ink detection. ~20 columns, ~1.5 m of Greek (UKY says ~22 columns/1.4 m). Preprint arXiv:2606.29085 (Angelotti et al.), not yet peer-reviewed (ESRF). https://www.esrf.fr/home/news/general/content-news/general/the-day-the-herculaneum-scrolls-began-speaking-again.html · https://archaeology.org/news/2026/06/29/entire-carbonized-herculaneum-scroll-virtually-unwrapped/ · https://livescience.com/archaeology/2-000-year-old-scrolls-buried-by-mount-vesuvius-eruption-finally-deciphered-with-help-from-ai
+- Text: unknown author, ethics/human behaviour, probably Stoic (mentions Aristocreon, Chrysippus's nephew; Diamond floats a Chrysippus link; NatGeo: possibly an Epicurean in debate). 2nd or late 3rd c. BC. Terms hormē (impulse), phronēsis (practical wisdom) (ESRF).
+- Diamond 2026: PHerc. 172 (Bodleian) >70 columns, end-title Philodemus "On Vices"; PHerc. 139 title "Philodemus, On Gods, Book 8". https://www.diamond.ac.uk/Home/News/LatestNews/2026/New-secrets-revealed-from-the-Herculaneum-scrolls.html
+- Background: AD 79 carbonised; Villa of the Papyri found 1750 (NatGeo), scrolls unearthed 1750s (UKY); opening methods (mercury, ether, papyrus sap) often destroyed them (NatGeo). >600 unopened (ESRF, Live Science, SciAm, UKY). 2023: Luke Farritor (UNL) found πορφύρας "purple", $40k First Letters prize; Youssef Nader the same word independently. https://www.scientificamerican.com/article/ai-reads-ancient-scroll-charred-by-mount-vesuvius-in-tech-first/ · https://research.uky.edu/news/grand-prize-discovery-made-2000-year-old-herculaneum-scrolls
+- Follow-ups: Philodemus "On Gods" book 8; what else might be in the villa's unexcavated lower floors.

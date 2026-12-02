@@ -1,0 +1,261 @@
+[
+ {
+  "id": "c1",
+  "text": "PHerc. 1667, deemed unreadable, was virtually unwrapped and read in full in 2026 using X-ray CT and AI ink detection (announced 25 June 2026, Naples)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://archaeology.org/news/2026/06/29/entire-carbonized-herculaneum-scroll-virtually-unwrapped/",
+    "type": "magazine",
+    "supports": "Entire carbonized scroll virtually unwrapped; deemed unreadable in the 1980s"
+   },
+   {
+    "url": "https://www.esrf.fr/home/news/general/content-news/general/the-day-the-herculaneum-scrolls-began-speaking-again.html",
+    "type": "research facility",
+    "supports": "deemed completely unreadable ... nearly 1.5 meters of continuous text"
+   },
+   {
+    "url": "https://livescience.com/archaeology/2-000-year-old-scrolls-buried-by-mount-vesuvius-eruption-finally-deciphered-with-help-from-ai",
+    "type": "news",
+    "supports": "announced June 25 ... deciphered with help from AI"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Vesuvius erupted in AD 79, burying Herculaneum and carbonising the scrolls",
+  "where": "narration",
+  "scene": "burial",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://research.uky.edu/news/grand-prize-discovery-made-2000-year-old-herculaneum-scrolls",
+    "type": "university",
+    "supports": "burned and carbonized by the catastrophic eruption of Mt. Vesuvius in 79 CE"
+   },
+   {
+    "url": "https://archaeology.org/news/2026/06/29/entire-carbonized-herculaneum-scroll-virtually-unwrapped/",
+    "type": "magazine",
+    "supports": "eruption of Mount Vesuvius in A.D. 79"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/herculaneum-scrolls-mount-vesuvius-ai",
+    "type": "magazine",
+    "supports": "baked into brittle, misshapen lumps"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Hundreds of scrolls were found in the 1750s in a villa library (Villa of the Papyri); early opening attempts often destroyed them",
+  "where": "narration",
+  "scene": "dig",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://research.uky.edu/news/grand-prize-discovery-made-2000-year-old-herculaneum-scrolls",
+    "type": "university",
+    "supports": "hundreds unearthed in the 1750s when excavations at the buried villa revealed an extravagant library"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/herculaneum-scrolls-mount-vesuvius-ai",
+    "type": "magazine",
+    "supports": "Villa of the Papyri was unearthed in 1750; unwrapping methods often destroyed the priceless papyrus"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/ai-reads-ancient-scroll-charred-by-mount-vesuvius-in-tech-first/",
+    "type": "magazine",
+    "supports": "Early attempts to open the papyri created a mess of fragments"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "PHerc. 1667 was partly opened in the 1980s and was then deemed unreadable",
+  "where": "narration",
+  "scene": "zero",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.esrf.fr/home/news/general/content-news/general/the-day-the-herculaneum-scrolls-began-speaking-again.html",
+    "type": "research facility",
+    "supports": "deemed completely unreadable when part of it was opened in the 1980s"
+   },
+   {
+    "url": "https://livescience.com/archaeology/2-000-year-old-scrolls-buried-by-mount-vesuvius-eruption-finally-deciphered-with-help-from-ai",
+    "type": "news",
+    "supports": "physically opened in the 1980s ... readability score of zero"
+   },
+   {
+    "url": "https://www.diamond.ac.uk/Home/News/LatestNews/2026/New-secrets-revealed-from-the-Herculaneum-scrolls.html",
+    "type": "research facility",
+    "supports": "unsuccessful attempts to physically open it in the 1980s"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "In 2023 student Luke Farritor's AI found the Greek word porphyras ('purple') in a still-rolled scroll (a different scroll from PHerc. 1667)",
+  "where": "narration",
+  "scene": "purple",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/ai-reads-ancient-scroll-charred-by-mount-vesuvius-in-tech-first/",
+    "type": "magazine",
+    "supports": "detected Greek letters ... including porphyras, meaning 'purple'"
+   },
+   {
+    "url": "https://research.uky.edu/news/grand-prize-discovery-made-2000-year-old-herculaneum-scrolls",
+    "type": "university",
+    "supports": "Farritor and Youssef Nader found 'purple dye' / 'clothes of purple'"
+   },
+   {
+    "url": "https://news.unl.edu/article/undergrad-s-scroll-decoding-discovery-grabs-worldwide-headlines",
+    "type": "university",
+    "supports": "undergrad's scroll decoding discovery"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The scroll was imaged by synchrotron X-ray micro-tomography (ESRF, Diamond), virtually unrolled, and machine-learning models detected the carbon ink",
+  "where": "narration",
+  "scene": "scan",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.ccs.uky.edu/ai-reads-an-entire-vesuvius-charred-scroll-for-the-first-time/",
+    "type": "university",
+    "supports": "phase-contrast X-ray micro-tomography at the ESRF ... models trained to detect the faint traces of carbon-based ink"
+   },
+   {
+    "url": "https://www.esrf.fr/home/news/general/content-news/general/the-day-the-herculaneum-scrolls-began-speaking-again.html",
+    "type": "research facility",
+    "supports": "scans at ESRF and Diamond Light Source; neural network analysis"
+   },
+   {
+    "url": "https://archaeology.org/news/2026/06/29/entire-carbonized-herculaneum-scroll-virtually-unwrapped/",
+    "type": "magazine",
+    "supports": "CT scan and then the papyrus was virtually unrolled; AI trained to identify ink"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "The full reading is in a preprint (arXiv:2606.29085), not yet peer-reviewed; about 20 columns, ~1.5 m of Greek text",
+  "where": "narration",
+  "scene": "columns",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.esrf.fr/home/news/general/content-news/general/the-day-the-herculaneum-scrolls-began-speaking-again.html",
+    "type": "research facility",
+    "supports": "Angelotti et al, arXiv:2606.29085 ... not peer-reviewed yet; approximately 20 columns"
+   },
+   {
+    "url": "https://www.diamond.ac.uk/Home/News/LatestNews/2026/New-secrets-revealed-from-the-Herculaneum-scrolls.html",
+    "type": "research facility",
+    "supports": "nearly 1.5 meters of text across 20 columns"
+   },
+   {
+    "url": "https://livescience.com/archaeology/2-000-year-old-scrolls-buried-by-mount-vesuvius-eruption-finally-deciphered-with-help-from-ai",
+    "type": "news",
+    "supports": "roughly 5 feet (1.5 meters) of continuous Greek text across 20 columns"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The text is likely a Stoic philosophical work (theory), dated to the 2nd or possibly late 3rd century BC, i.e. more than 2,000 years old",
+  "where": "narration",
+  "scene": "text",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://archaeology.org/news/2026/06/29/entire-carbonized-herculaneum-scroll-virtually-unwrapped/",
+    "type": "magazine",
+    "supports": "perhaps reflecting Stoic thought; second or late third century B.C."
+   },
+   {
+    "url": "https://www.esrf.fr/home/news/general/content-news/general/the-day-the-herculaneum-scrolls-began-speaking-again.html",
+    "type": "research facility",
+    "supports": "likely reflecting Stoic thought; second century B.C. or possibly late third"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/herculaneum-scrolls-mount-vesuvius-ai",
+    "type": "magazine",
+    "supports": "possible that the author was an Epicurean engaged in ideological debate"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "The author has not been identified (a Chrysippus link is only suggested)",
+  "where": "narration",
+  "scene": "author",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://archaeology.org/news/2026/06/29/entire-carbonized-herculaneum-scroll-virtually-unwrapped/",
+    "type": "magazine",
+    "supports": "The text, by an unknown author"
+   },
+   {
+    "url": "https://livescience.com/archaeology/2-000-year-old-scrolls-buried-by-mount-vesuvius-eruption-finally-deciphered-with-help-from-ai",
+    "type": "news",
+    "supports": "what may be a previously unknown work by a Stoic philosopher ... if the attribution holds up"
+   },
+   {
+    "url": "https://www.diamond.ac.uk/Home/News/LatestNews/2026/New-secrets-revealed-from-the-Herculaneum-scrolls.html",
+    "type": "research facility",
+    "supports": "potentially linked to the philosopher Chrysippus"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "More than 600 Herculaneum scrolls remain unopened",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.esrf.fr/home/news/general/content-news/general/the-day-the-herculaneum-scrolls-began-speaking-again.html",
+    "type": "research facility",
+    "supports": "More than 600 Herculaneum scrolls remain unopened"
+   },
+   {
+    "url": "https://livescience.com/archaeology/2-000-year-old-scrolls-buried-by-mount-vesuvius-eruption-finally-deciphered-with-help-from-ai",
+    "type": "news",
+    "supports": "More than 600 Herculaneum scrolls remain unopened"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/ai-reads-ancient-scroll-charred-by-mount-vesuvius-in-tech-first/",
+    "type": "magazine",
+    "supports": "more than 600 scrolls ... remain intact and unopened"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "On-screen labels: PHerc. 1667 \u00b7 NAPLES; AD 79; 1750s; 1980s; 2023 \u00b7 ANOTHER SCROLL; 20 COLUMNS; NOT YET PEER-REVIEWED; 600+ UNOPENED; reconstructions illustrative",
+  "where": "label",
+  "scene": "all",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.esrf.fr/home/news/general/content-news/general/the-day-the-herculaneum-scrolls-began-speaking-again.html",
+    "type": "research facility",
+    "supports": "scroll housed in Naples; 600 unopened; preprint"
+   },
+   {
+    "url": "https://www.diamond.ac.uk/Home/News/LatestNews/2026/New-secrets-revealed-from-the-Herculaneum-scrolls.html",
+    "type": "research facility",
+    "supports": "Naples; 20 columns"
+   }
+  ]
+ }
+]
