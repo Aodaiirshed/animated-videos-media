@@ -30,3 +30,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-02 · for channel/topics-covered.md
 | 2026-12-02 | WonderSynapse | Why we get goosebumps (sympathetic nerve → arrector pili contracts → hair upright + bump; fur warmth/look bigger; vestigial in humans; mouse stem-cell finding hedged) | videos/2026-12-02/wonder-goosebumps.mp4 |
+
+## 2026-12-03 · for channel/autopilot-log.md
+| 2026-12-03 18:10 | WONDER | knuckle-crack | Why can't you crack a knuckle twice? | V3; TOPIC: knuckle cracking 73/90; HOOK: unresolved question; HOOKTEST: symptom; QC: 86.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~18 dB under, crack SFX, −14.4 LUFS; VOICE: Gemini Kore $0.0077; LEN 37 s (short arm #3); GPT review: none pending | YT U1SWnCwKW0s live; TikTok + IG scheduled 18:20 | 53603392-8837-4358-9721-ad0de3bb8510 | loop ending |
+
+## 2026-12-03 · for channel/topics-covered.md
+| 2026-12-03 | WonderSynapse | Why knuckles crack and can't crack twice (joint pulled apart → synovial pressure drops → gas cavity forms; ~20 min refractory, hedged; 2015 MRI n=1; sound source debated; no arthritis link so far) | videos/2026-12-03/wonder-knuckle-crack.mp4 |

@@ -1,0 +1,226 @@
+[
+ {
+  "id": "c1",
+  "text": "Each knuckle (finger) joint is a joint enclosed in a capsule filled with slippery synovial fluid",
+  "where": "narration+label+visual",
+  "scene": "zoom",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.msdmanuals.com/home/bone,-joint,-and-muscle-disorders/biology-of-the-musculoskeletal-system/joints",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Joints also have a lining (synovial tissue) that encloses them to form the joint capsule. ... Hinge joints of the knees, fingers, and toes"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/synovial-fluid",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "It's in any joint where two bones move together, including your: Fingers, thumbs and knuckles. ... It's like the oil in a car's engine."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Pulling the joint surfaces apart drops the pressure in the synovial fluid",
+  "where": "narration+label+visual",
+  "scene": "pull",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+    "type": "primary-study",
+    "study_type": "real-time cine MRI, single participant",
+    "sample": "1 participant, 10 MCP joints",
+    "year": 2015,
+    "supports": "The resulting drop in synovial pressure allows dissolved gas to come out of solution."
+   },
+   {
+    "url": "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "As the joint surfaces suddenly separate, there is no more fluid available to fill the increasing joint volume"
+   },
+   {
+    "url": "https://www.health.harvard.edu/pain/does-cracking-knuckles-cause-arthritis",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "when you pull the bones apart, either by stretching the fingers ... creating negative pressure"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Dissolved gas comes out of the fluid and a gas bubble (cavity) forms when the joint cracks",
+  "where": "narration+label+visual",
+  "scene": "crack",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+    "type": "primary-study",
+    "study_type": "real-time cine MRI, single participant",
+    "sample": "1 participant, 10 MCP joints",
+    "year": 2015,
+    "supports": "The resulting drop in synovial pressure allows dissolved gas to come out of solution."
+   },
+   {
+    "url": "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "In every instance, the cracking and joint separation was associated with the rapid creation of a gas-filled cavity"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Scientists think the gas needs about twenty minutes before the same knuckle can crack again",
+  "where": "narration+label+visual",
+  "scene": "answer",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+    "type": "primary-study",
+    "study_type": "real-time cine MRI, single participant",
+    "sample": "1 participant, 10 MCP joints",
+    "year": 2015,
+    "supports": "Following cracking, the joint is in a refractory phase where no further cracking can occur until time has passed (approximately 20 minutes)."
+   },
+   {
+    "url": "https://www.cedars-sinai.org/blog/ask-a-doc-is-knuckle-cracking-bad.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "The nitrogen bubbles within the synovial fluid usually take 20 minutes to re-form in your joints before they can crack again."
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "According to a 2015 MRI study (one participant, 10 joints), the crack comes as the bubble (cavity) appears",
+  "where": "narration+label+visual",
+  "scene": "mri",
+  "label": "preliminary",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+    "type": "primary-study",
+    "study_type": "real-time cine MRI, single participant",
+    "sample": "1 participant, 10 MCP joints",
+    "year": 2015,
+    "supports": "rapid cavity inception at the time of joint separation and sound production after which the resulting cavity remained visible"
+   },
+   {
+    "url": "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "the cracking and joint separation was associated with the rapid creation of a gas-filled cavity ... the first time it had been observed (MRI)"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Exactly what makes the sound is still debated",
+  "where": "narration+label",
+  "scene": "debate",
+  "label": "debated",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+    "type": "primary-study",
+    "study_type": "real-time cine MRI, single participant",
+    "sample": "1 participant, 10 MCP joints",
+    "year": 2015,
+    "supports": "none have been validated; the underlying mechanism of cracking sounds remains unknown"
+   },
+   {
+    "url": "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "Scientists have debated the cause of joint cracking for decades."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Studies so far haven't linked habitual knuckle cracking to arthritis",
+  "where": "narration+label+visual",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/pain/does-cracking-knuckles-cause-arthritis",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "several studies that compared rates of hand arthritis among habitual knuckle-crackers and people who didn't ... it probably won't raise your risk for arthritis"
+   },
+   {
+    "url": "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "research also shows that habitual knuckle cracking does not appear to cause long-term harm"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+    "type": "primary-study",
+    "study_type": "real-time cine MRI, single participant",
+    "sample": "1 participant, 10 MCP joints",
+    "year": 2015,
+    "supports": "habitual knuckle cracking has not been shown to increase joint degeneration"
+   },
+   {
+    "url": "https://www.cedars-sinai.org/blog/ask-a-doc-is-knuckle-cracking-bad.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "It does not lead to arthritis."
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "On screen: Pain or swelling? Talk to a doctor. (not advice; signpost)",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/pain/does-cracking-knuckles-cause-arthritis",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "Chronic knuckle-cracking may lead to reduced grip strength ... at least two published reports of injuries"
+   },
+   {
+    "url": "https://www.cedars-sinai.org/blog/ask-a-doc-is-knuckle-cracking-bad.html",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "Ask a Doc: Is Knuckle Cracking Bad? (surgeon Q&A)"
+   }
+  ]
+ }
+]
