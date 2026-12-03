@@ -25,6 +25,7 @@ GPT review: none pending (latest reply 2026-12-01-hm-newton). Applied from 2026-
 New scenes in docs/historical-mysteries/src/Cur.tsx; Title/Tag/Stamp/ClueBadge from Nwt.tsx; new: Van, XrayPlate, Townhouses, Lady (original silhouette, ILLUSTRATIVE), Medal (generic, not the Nobel die). Captions exclude the reveal line; stills checked: no name/portrait before 44.3 s, no overlapping labels (clue-1 tags fixed on stills).
 ## QC
 qc_gate: {"verdict": "PASS", "auto_score": 100.0, "hard_fail": [], "soft_warn": [], "lufs": -14.5, "tp": -1.4, "dur": 46.19, "beats_per_10s": 11.68, "max_beat_gap_s": 1.75, "comparison": "OK"} (vs hm-franklin)
+Re-run after d60e8c3 (new HARD gate no_tiled_glitch_frames): PASS, 0 tiled frames although rendered at --concurrency=2 (prompt rule; next runs use 1).
 script_lint: LINT OK; SOFT `ending` (expected on GUESSWHO; no `late_answer` flag raised) + SOFT duration 53 s estimate (actual 46.2 s)
 Creative: hook 8.5 story 9 visuals 8 motion 8 captions 9 audio 8.5 accuracy 9.5 payoff 9 identity 8.5 shareability 8.5 = 87/100
 Weak spots: the van drifts slowly in 0–2 s (motion = wheels, glow, X-ray plate); c6 opens ~1.3 s on a sparse spotlight before the medals; medal glint is crude; reveal silhouette is deliberately generic; teal glow pushes the amber palette.

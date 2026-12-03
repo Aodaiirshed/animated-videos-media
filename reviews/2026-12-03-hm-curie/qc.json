@@ -1,5 +1,5 @@
 {
- "video": "/home/claude/out/final.mp4",
+ "video": "videos/2026-12-03/hm-curie.mp4",
  "channel": "historicalmysteries",
  "probe": {
   "width": 1080,
@@ -163,6 +163,17 @@
    "expect": "no freeze >=2 s"
   },
   {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
    "gate": "visual_beat_cadence",
    "pass": true,
    "hard": false,
@@ -236,7 +247,7 @@
  "auto_score": 100.0,
  "verdict": "PASS",
  "contact_sheet": {
-  "path": "/tmp/claude-0/-home-claude-animated-videos-media/37378488-2381-5719-8c8d-5267b608e274/scratchpad/hm/sheet.png",
+  "path": "/tmp/claude-0/-home-claude-animated-videos-media/37378488-2381-5719-8c8d-5267b608e274/scratchpad/hm/sheet2.png",
   "times_s": [
    0.0,
    6.93,
