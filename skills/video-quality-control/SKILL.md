@@ -13,7 +13,7 @@ python3 skills/video-quality-control/scripts/qc_gate.py final.mp4 --channel <ch>
    --narration <key>_narration.json --listen listen.json --sheet sheet.png --json qc.json \
    --compare tools/qc/baselines/<reference>.json
 ```
-- **HARD gates** (exit 1 → do not publish; fix and re-render): 1080×1920@30, duration in the channel's hard range, frame 0 not dark/empty, no fade-in on frame 0, no black frames ≥0.25 s, no frozen video ≥2 s, audio present and in sync (±0.25 s), −14 ±1 LUFS, true peak ≤ −1 dBTP, no mirrored text (English channels, needs tesseract+wordfreq), Historical Mysteries pace 155–170 wpm.
+- **HARD gates** (exit 1 → do not publish; fix and re-render): 1080×1920@30, duration in the channel's hard range, frame 0 not dark/empty, no fade-in on frame 0, no black frames ≥0.25 s, no tiled glitch frames (a frame captured as a grid of small copies — re-render with `--concurrency=1`), no frozen video ≥2 s, audio present and in sync (±0.25 s), −14 ±1 LUFS, true peak ≤ −1 dBTP, no mirrored text (English channels, needs tesseract+wordfreq), Historical Mysteries pace 155–170 wpm.
 - **SOFT gates** (lower the auto score; fix if cheap): nominal duration, a new visual beat at least every 3 s, motion within the first 0.5 s, frame 0 bright enough (luma ≥25), no silences >1.4 s.
 - **Regression** (`--compare`): flags an auto-score drop >5, beat density <75 % of the reference (slideshow risk) or a hard gate the reference passes. References: `tools/qc/README.md` lists them per channel.
 - Loudness fix that works: apply volume + `alimiter`, re-measure until −14 ±1 LUFS (single-pass loudnorm lands ~−16.6).

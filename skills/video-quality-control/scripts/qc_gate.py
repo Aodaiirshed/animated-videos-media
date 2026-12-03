@@ -10,7 +10,7 @@ Needs only ffmpeg/ffprobe, numpy and Pillow. Optional: tesseract + wordfreq for 
 (skipped, and reported as skipped, when missing).
 
 HARD gates (block publishing): format, duration (hard range), first frame not dark/empty, no fade-in on
-frame 0, no black frames, no frozen video >= 2 s, loudness -14 +/-1 LUFS, true peak <= -1 dBTP,
+frame 0, no black frames, no tiled glitch frames (a frame captured as a grid of small copies), no frozen video >= 2 s, loudness -14 +/-1 LUFS, true peak <= -1 dBTP,
 audio present and in sync with video length, mirrored text (when OCR is available).
 SOFT gates (reported, lower the auto score, never block on their own): nominal duration, visual beat
 cadence (a new visual beat at least every max_beat_gap_s), motion in the first 0.5 s, long audio
@@ -95,6 +95,28 @@ def freeze_intervals(path):
     if len(starts) > len(durs):  # freeze running until the end
         durs.append(-1.0)
     return [{"start": s, "dur": d} for s, d in zip(starts, durs)]
+
+
+def tiled_frames(path, thresh=4.0):
+    """Every frame (not sampled): the headless-Chrome capture glitch where one frame comes out as a grid of
+    small copies of the screen (seen 2 Dec Biruni, 3 Dec Abu Talha, renders at --concurrency=2). A tiled frame
+    repeats itself every 1/5 of the height, so its self-difference at that shift is tiny next to its own texture
+    (tiled ~1.8, normal frames >= 7.8 on 6 reels). Returns the frame indices that look tiled."""
+    w, h = 60, 960
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf", f"scale={w}:{h}", "-pix_fmt", "gray", "-f", "rawvideo", "-"],
+                       capture_output=True)
+    buf = np.frombuffer(r.stdout, dtype=np.uint8)
+    n = len(buf) // (w * h)
+    bad = []
+    for i in range(n):
+        f = buf[i * w * h:(i + 1) * w * h].reshape(h, w).astype(np.float32)
+        tex = np.abs(f[1:] - f[:-1]).mean() + 1e-6   # row-to-row texture (what the threshold was calibrated on)
+        per = np.abs(f[: h - h // 5] - f[h // 5:]).mean()           # the grid seen so far is 5 rows (period 384 px)
+        half = np.abs(f[: h - h // 10] - f[h // 10:]).mean() + 1e-6  # half a tile: large for a real grid
+        # tiled: per/tex ~1.8 and per/half <= 0.24; smooth gradients also have a low per/tex but per/half >= 1
+        if per / tex < thresh and per / half < 0.5:
+            bad.append(i)
+    return bad
 
 
 def loudness(path):
@@ -227,6 +249,10 @@ def analyse(path, channel, narration=None, sheet=None, listen=None):
     gates.append(gate("no_black_frames", not bl, True, bl, "none >=0.25 s"))
     fz = freeze_intervals(path)
     gates.append(gate("no_frozen_video_2s", not fz, True, fz, "no freeze >=2 s"))
+    tf = tiled_frames(path)
+    gates.append(gate("no_tiled_glitch_frames", not tf, True,
+                      {"frames": tf[:30], "count": len(tf), "times_s": [round(i / max(p["fps"], 1), 2) for i in tf[:30]]},
+                      "no frame rendered as a grid of small copies (render with --concurrency=1)"))
     fr = gray_frames(path)
     beats = beat_analysis(fr, prof["max_beat_gap_s"])
     gates.append(gate("visual_beat_cadence", beats["max_gap_s"] is not None and beats["max_gap_s"] <= prof["max_beat_gap_s"],

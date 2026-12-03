@@ -30,7 +30,7 @@ Rules that make it cinematic:
 
 ## 3. Preview, then render
 1. Render key stills (frame 0, each scene's sync frame, the signature moment) one at a time: `npx remotion still src/index.ts <comp> out/f<N>.png --frame=<N>`. Look at them — including whether any two labels/stamps overlap or touch the frame edge (qc_gate can't see that; it caused the Historical Mysteries dry run's readability fail). Fix there — a still costs seconds, a re-render minutes.
-2. Full render: `npx remotion render src/index.ts <comp> out.mp4 --muted --concurrency=2`, mux with the mix, then run video-quality-control.
+2. Full render: `npx remotion render src/index.ts <comp> out.mp4 --muted --concurrency=1`, mux with the mix, then run video-quality-control. **Never `--concurrency=2`** on this box: parallel Chrome tabs sometimes capture a frame as a grid of small copies of the screen (a one-frame "overlapping screens" flash the user saw in the 2 and 3 Dec Daftar Noor reels). 1 is just as fast here; qc_gate's `no_tiled_glitch_frames` HARD gate catches any that slip through.
 
 ## 4. Channel identity
 Read only `references/<channel>.md` — palette, type, signature devices and what each channel must never look like. Channels must not look alike: if a frame could belong to another channel, it is off-identity.

@@ -124,6 +124,12 @@ def make_video(path, kind):
         cmd = base + ["-f", "lavfi", "-i", "color=c=0x101820:size=1080x1920:rate=30:duration=36", "-f", "lavfi", "-i", tone,
                       "-vf", dt + ",hflip,noise=alls=8:allf=t", "-af", "loudnorm=I=-14:TP=-2",
                       "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", path]
+    elif kind == "tiled":  # the 2/3 Dec headless-Chrome glitch: every 10th frame is a 2x5 grid of copies of itself
+        g = "[b]scale=540:384,split=10" + "".join(f"[c{i}]" for i in range(10)) + ";" + \
+            "".join(f"[c{2*r}][c{2*r+1}]hstack[r{r}];" for r in range(5)) + "".join(f"[r{r}]" for r in range(5)) + "vstack=5[t];"
+        cmd = base + ["-f", "lavfi", "-i", "testsrc2=size=1080x1920:rate=30:duration=36", "-f", "lavfi", "-i", tone, "-filter_complex",
+                      "[0]split[a][b];" + g + "[a][t]overlay=enable='eq(mod(n\\,10)\\,5)',format=yuv420p[v]", "-map", "[v]", "-map", "1:a",
+                      "-af", "loudnorm=I=-14:TP=-2", "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", "-shortest", path]
     elif kind == "landscape":
         cmd = base + ["-f", "lavfi", "-i", "testsrc2=size=1920x1080:rate=25:duration=36", "-f", "lavfi", "-i", tone,
                       "-af", "loudnorm=I=-14:TP=-2", "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", path]
@@ -134,7 +140,8 @@ def t_video_gate(fast):
     G = "skills/video-quality-control/scripts/qc_gate.py"
     d = tempfile.mkdtemp()
     cases = {"good": [], "black_start": ["first_frame_not_dark_or_empty", "no_fade_in_on_frame0"],
-             "frozen_quiet": ["no_frozen_video_2s", "loudness_-14_lufs"], "landscape": ["format_1080x1920_30fps"], "mirrored": ["mirrored_text"]}
+             "frozen_quiet": ["no_frozen_video_2s", "loudness_-14_lufs"], "landscape": ["format_1080x1920_30fps"], "mirrored": ["mirrored_text"],
+             "tiled": ["no_tiled_glitch_frames"]}
     for k, expect in cases.items():
         p = os.path.join(d, k + ".mp4"); make_video(p, k)
         r = run([PY, G, p, "--channel", "wondersynapse"])

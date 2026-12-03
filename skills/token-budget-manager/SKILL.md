@@ -30,7 +30,7 @@ Stages in a daily run: `start → review → topic → script → factcheck → 
 | QC references | tools/qc/baselines/*.json | compare against them instead of re-measuring old videos |
 
 ## 4. Render economically (time is tokens too: the turn stays open)
-Stills before full renders; fix on stills. Re-render only failed scenes where the pipeline allows. `--concurrency=2` on this 2-CPU box.
+Stills before full renders; fix on stills. Re-render only failed scenes where the pipeline allows. `--concurrency=1` on this 2-CPU box (as fast as 2 here, and 2 causes tiled glitch frames — see cinematic-animation).
 
 ## 5. Don't spend money to save tokens
 No vidIQ credits, no paid APIs beyond the approved Gemini narration (shared $6/month cap, enforced by the backend). If a cheaper path lowers quality, take the quality path and say so.
