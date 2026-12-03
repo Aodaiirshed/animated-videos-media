@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.127,
+  "t1": 3.619,
+  "narration": "بطاقةُ سامي تُخصَمُ كلَّ شهر… وهو لم يشترِ شيئاً!",
+  "visual": "Frame 0: gold bank card shaking, «-9.99 تمّ الخصم» notifications stacking on every charge, coins leave the card; empty shopping cart rolls in on «لم يشترِ»"
+ },
+ {
+  "scene": "signup",
+  "t0": 3.915,
+  "t1": 8.415,
+  "narration": "قبلَ شهرين، رأى عرضاً: شهرٌ مجّانيٌّ كامل… فقط أدخِل بطاقتَك.",
+  "visual": "«⏪ قبل شهرين» rewind chip; phone rises with a movie app; gift box + «شهرٌ مجّاني» glow on «مجّاني»; full-month ring on «كامل»; card form slides up and Sami's card flies into it on «بطاقتك»"
+ },
+ {
+  "scene": "forget",
+  "t0": 8.627,
+  "t1": 11.137,
+  "narration": "شاهدَ حلقتين، ثمّ نسيَ الأمرَ تماماً.",
+  "visual": "TV with two episode tiles filling and ticking ✓ on «شاهد/حلقتين»; thought bubble with the app bursts on «نسي»; TV switches off, Sami walks away, phone gathers dust"
+ },
+ {
+  "scene": "charge",
+  "t0": 11.349,
+  "t1": 14.773,
+  "narration": "انتهى الشَّهرُ، فتحوّلتِ التَّجربةُ وحدَها إلى اشتراكٍ مدفوع.",
+  "visual": "Trial calendar races 1→30 with an hourglass; signature: the «مجّاني» tag flips by itself into a red «مدفوع» tag; gears start turning («بدون أي ضغطة منك»); the card is pulled into a «اشتراك شهري» slot, ka-ching"
+ },
+ {
+  "scene": "reveal",
+  "t0": 15.027,
+  "t1": 20.239,
+  "narration": "وهنا اللعبة: التجديدُ التلقائيُّ لا يحتاجُ موافقتَك ليستمرّ… يكفي أن تنسى.",
+  "visual": "«وهنا اللعبة»; big «تجديد تلقائي» switch flips ON, a belt of month blocks carries coins and speeds up; «هل توافق؟» dialog appears and slides away unanswered («لا حاجة»); Sami asleep, «يكفي أن تنسى»"
+ },
+ {
+  "scene": "science",
+  "t0": 20.536,
+  "t1": 25.917,
+  "narration": "في تجربةٍ على أكثرَ من مليونِ قارئٍ لصحيفةٍ أوروبيّة، ظلَّ كثيرون يدفعون لاشتراكٍ لم يريدوه.",
+  "visual": "«تجربة ميدانية على القرّاء» + 1,000,000+ counter; reader grid fills; about half the icons turn gold with coins rising on «يدفعون»; stack of unread newspapers «لم تُقرأ»; source line"
+ },
+ {
+  "scene": "twist",
+  "t0": 26.171,
+  "t1": 29.259,
+  "narration": "والمفاجأة: خسرتِ الصحيفةُ مشتركين على المدى البعيد.",
+  "visual": "«المفاجأة!»; newspaper building dims as subscribers walk out of the door; red ↓ tag; road to the horizon on «المدى البعيد»"
+ },
+ {
+  "scene": "law",
+  "t0": 29.514,
+  "t1": 34.259,
+  "narration": "وفي أمريكا، يُلزِمُ القانونُ الشركاتِ بشروطٍ واضحة… وإلغاءٍ سهل.",
+  "visual": "«القانون الأمريكي · FTC · ROSCA», gavel strikes on «يلزم»; terms paper turns into three clear lines (when you pay / how much / how to cancel) ✓; red «إلغاء» button, one tap → «تمّ الإلغاء ✓»"
+ },
+ {
+  "scene": "payoff",
+  "t0": 34.514,
+  "t1": 39.497,
+  "narration": "فحين تبدأ تجربةً مجّانيّة، ضع تذكيراً قبل نهايتها، وراجِع كشفَ بطاقتك.",
+  "visual": "Phone calendar with the trial span in gold; a bell drops on the day before the end; banner «تذكير: ألغِ التجربة»; card statement slides in, magnifier finds a forgotten subscription line"
+ },
+ {
+  "scene": "outro",
+  "t0": 39.836,
+  "t1": 42.299,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Brand overlay «الفخ المالي» on the story frame; card goes back into a wallet and locks; closed gift with «مجّاني؟» tag; slogan words light up as spoken"
+ }
+]

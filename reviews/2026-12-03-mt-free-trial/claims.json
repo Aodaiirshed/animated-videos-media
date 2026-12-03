@@ -1,0 +1,29 @@
+[
+ {"id":"t1","text":"كثير من التجارب المجانية تتحول تلقائياً إلى اشتراك مدفوع إذا لم يُلغِها المستهلك قبل نهايتها (المشهد charge؛ قصة سامي توضيحية)","where":"narration","scene":"charge","label":"confirmed",
+  "sources":[
+   {"type":"regulator","url":"https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions","supports":"FTC consumer advice (updated Sep 2024): 'If you don't cancel on time, you'll probably be charged.'"},
+   {"type":"regulator","url":"https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version","supports":"UK DBT response (2 Apr 2026): unwanted subscriptions include ~3.6m 'rolled-over free or discounted trials'; regime covers trials that auto-renew"},
+   {"type":"law-firm","url":"https://www.whitecase.com/insight-alert/click-cancel-uks-new-subscription-contract-regime","supports":"White & Case (16 Apr 2026): 'a free trial arrangement, where the contract begins with a free trial period, but the consumer is automatically charged if they do not cancel'"}]},
+ {"id":"t2","text":"التجديد التلقائي يستمر ما لم يتحرك المستهلك؛ الجمود/عدم الانتباه (inertia) يجعل كثيرين يستمرون في الدفع","where":"narration","scene":"reveal","label":"confirmed",
+  "sources":[
+   {"type":"paper","url":"https://econpapers.repec.org/RePEc:ecl:stabus:4077","supports":"Miller, Sahni & Strulov-Shlain, 'Sophisticated Consumers with Inertia' (Stanford GSB WP, 2023): 'Roughly half of auto-renewal contract takers continue to a full pay subscription after the promotional period'; 'half of the readers are inert'"},
+   {"type":"university","url":"https://www.gsb.stanford.edu/insights/auto-renew-snags-new-subscribers-its-not-good-way-keep-them","supports":"Stanford GSB Insights (1 Mar 2023): 'Around half of the people who took an auto-renewal contract ended up paying for a subscription they didn't want.'"}]},
+ {"id":"t3","text":"تجربة ميدانية على أكثر من مليون قارئ لصحيفة أوروبية كبرى: كثيرون استمروا يدفعون لاشتراك لم يريدوه (لا نذكر نسبة لأن نسخ الدراسة تختلف في الأرقام)","where":"narration","scene":"science","label":"confirmed",
+  "sources":[
+   {"type":"university","url":"https://www.gsb.stanford.edu/insights/auto-renew-snags-new-subscribers-its-not-good-way-keep-them","supports":"'large European newspaper publisher', 'more than 2 million potential new newspaper subscribers'; around half paid for a subscription they didn't want"},
+   {"type":"paper","url":"https://marketing.wharton.upenn.edu/wp-content/uploads/2026/02/Strulov-Shlain-Avner-PAPER-Subscriptions.pdf","supports":"2026 version: randomized field experiment with 'over a million readers' (N=1,389,869), 2018-2020"}]},
+ {"id":"t4","text":"على المدى البعيد، أدى عرض التجديد التلقائي إلى عدد مشتركين أقل للصحيفة (الأرقام تختلف بين النسختين 10% و23%، فلا نذكر رقماً)","where":"narration","scene":"twist","label":"confirmed",
+  "sources":[
+   {"type":"paper","url":"https://econpapers.repec.org/RePEc:ecl:stabus:4077","supports":"2023 abstract: 'the share of subscribers, at all, for two years after the promo is 10% lower'"},
+   {"type":"paper","url":"https://marketing.wharton.upenn.edu/wp-content/uploads/2026/02/Strulov-Shlain-Avner-PAPER-Subscriptions.pdf","supports":"2026 abstract: auto-renewal 'lowers subscriptions take-up by 35% and total subscribers by 23% over 20 months'"},
+   {"type":"university","url":"https://www.gsb.stanford.edu/insights/auto-renew-snags-new-subscribers-its-not-good-way-keep-them","supports":"'At the two-year mark, any benefits from auto-renew had vanished'"}]},
+ {"id":"t5","text":"في الولايات المتحدة يُلزم القانون (ROSCA) البائع بالإفصاح الواضح عن الشروط وبطريقة إلغاء سهلة؛ التجربة المجانية نفسها مشروعة","where":"narration","scene":"law","label":"confirmed",
+  "sources":[
+   {"type":"regulator","url":"https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions","supports":"FTC: 'Businesses must make canceling simple for you. It's the law.'"},
+   {"type":"regulator","url":"https://www.ftc.gov/system/files/documents/public_statements/1598063/negative_option_policy_statement-10-22-2021-tobureau.pdf","supports":"FTC Enforcement Policy Statement on Negative Option Marketing (Oct 2021): ROSCA requires clear and conspicuous disclosure of material terms, express informed consent, and simple mechanisms to stop recurring charges"}]},
+ {"id":"t6","text":"نصيحة: ضع تذكيراً قبل نهاية التجربة وراجع كشف البطاقة","where":"label","scene":"payoff","label":"confirmed",
+  "sources":[
+   {"type":"regulator","url":"https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions","supports":"'Mark your calendar' ... remind you to cancel before the trial ends; 'Monitor your credit and debit card statements.'"},
+   {"type":"regulator","url":"https://competitionandmarkets.blog.gov.uk/2020/05/13/how-free-is-this-trial-tips-for-avoiding-unexpected-charges/","supports":"CMA/ASA (13 May 2020): 'set yourself a reminder to cancel, perhaps using your phone'"},
+   {"type":"consumer-body","url":"https://www.bbb.org/consumer/online-shopping/free-trials-and-subscriptions","supports":"BBB: 'Know the cancellation date and put it on your calendar'; 'Always check your bank and credit card statements'"}]}
+]
