@@ -1,0 +1,246 @@
+{
+ "video": "/root/work/n20/final.mp4",
+ "channel": "daftarnoor",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 38.0,
+  "video_duration": 37.966667,
+  "audio_duration": 38.0,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 86.39551544189453,
+  "f0_std": 35.670597076416016,
+  "f05_mean": 82.7615966796875,
+  "f0_to_05_diff": 7.128210067749023
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   0.75,
+   2.25,
+   3.0,
+   3.5,
+   4.5,
+   5.25,
+   5.75,
+   6.5,
+   8.75,
+   9.25,
+   10.0,
+   10.5,
+   11.25,
+   12.75,
+   14.5,
+   15.5,
+   16.0,
+   18.0,
+   20.0,
+   21.25,
+   22.25,
+   22.75,
+   23.25,
+   23.75,
+   24.25,
+   24.75,
+   25.25,
+   28.5,
+   29.5,
+   30.25,
+   30.75,
+   31.25,
+   32.25,
+   32.75,
+   34.25,
+   35.0,
+   36.0,
+   36.5,
+   37.0,
+   37.5
+  ],
+  "max_gap_s": 3.25,
+  "max_gap_at_s": 25.25,
+  "beats_per_10s": 10.79,
+  "gaps_over_limit": 1,
+  "mean_motion": 7.4,
+  "caption_rows_masked": []
+ },
+ "loudness": {
+  "integrated_lufs": -14.4,
+  "true_peak_db": -1.3,
+  "lra": 2.5
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 38.0,
+   "expect": [
+    22,
+    62
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 38.0,
+   "expect": [
+    25,
+    55
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 86.4,
+    "std": 35.7
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 86.4,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 86.4,
+    "t0.5": 82.8
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 7.13,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": false,
+   "hard": false,
+   "value": {
+    "max_gap_s": 3.25,
+    "at_s": 25.25,
+    "beats_per_10s": 10.79
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.033,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.4,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.3,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": false,
+   "hard": false,
+   "value": 92.5,
+   "expect": [
+    110,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "visual_beat_cadence",
+  "narration_pace_wpm"
+ ],
+ "auto_score": 90.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/root/work/n20/sheet.png",
+  "times_s": [
+   0.0,
+   5.7,
+   9.5,
+   13.3,
+   17.1,
+   20.9,
+   24.7,
+   28.5,
+   32.3,
+   36.1
+  ]
+ },
+ "comparison": {
+  "reference": "videos/v3/DaftarNoor_FatimaAlFihri_v2.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 15.0,
+   "beats_per_10s": 1.1,
+   "max_beat_gap_s": 0.0,
+   "integrated_lufs": 1.0,
+   "duration_s": -17.77
+  },
+  "verdict": "OK"
+ }
+}

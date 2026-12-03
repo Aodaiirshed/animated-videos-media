@@ -1,0 +1,250 @@
+[
+ {
+  "id": "c1",
+  "text": "A household put out its lamp on purpose so the guest could eat",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3798",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3798",
+    "grading": "sahih",
+    "supports": "ثُمَّ قَامَتْ كَأَنَّهَا تُصْلِحُ سِرَاجَهَا فَأَطْفَأَتْهُ، فَجَعَلاَ يُرِيَانِهِ أَنَّهُمَا يَأْكُلاَنِ"
+   },
+   {
+    "url": "https://hadithunlocked.com/muslim:2054a",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2054a",
+    "grading": "sahih",
+    "supports": "فَأَطْفِئِي السِّرَاجَ وَأَرِيهِ أَنَّا نَأْكُلُ ... وَأَكَلَ الضَّيْفُ"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "A hungry man came; the Prophet asked who would host him",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadithunlocked.com/muslim:2054a",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2054a",
+    "grading": "sahih",
+    "supports": "إِنِّي مَجْهُودٌ ... مَنْ يُضِيفُ هَذَا اللَّيْلَةَ رَحِمَهُ اللَّهُ"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:3798",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3798",
+    "grading": "sahih",
+    "supports": "مَنْ يَضُمُّ أَوْ يُضِيفُ هَذَا"
+   },
+   {
+    "url": "https://hadithunlocked.com/bukhari:4889",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4889",
+    "grading": "sahih",
+    "supports": "أَصَابَنِي الْجَهْدُ"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "A man of the Ansar took him; the house had only the children's food",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3798",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3798",
+    "grading": "sahih",
+    "supports": "فَقَالَ رَجُلٌ مِنَ الأَنْصَارِ أَنَا ... مَا عِنْدَنَا إِلاَّ قُوتُ صِبْيَانِي"
+   },
+   {
+    "url": "https://hadithunlocked.com/muslim:2054a",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2054a",
+    "grading": "sahih",
+    "supports": "فَقَامَ رَجُلٌ مِنَ الأَنْصَارِ ... لاَ إِلاَّ قُوتُ صِبْيَانِي"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "They put the children to sleep, put out the lamp, and made the guest think they were eating with him",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3798",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3798",
+    "grading": "sahih",
+    "supports": "وَنَوَّمَتْ صِبْيَانَهَا ... فَأَطْفَأَتْهُ، فَجَعَلاَ يُرِيَانِهِ أَنَّهُمَا يَأْكُلاَنِ"
+   },
+   {
+    "url": "https://hadithunlocked.com/muslim:2054b",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2054b",
+    "grading": "sahih",
+    "supports": "نَوِّمِي الصِّبْيَةَ وَأَطْفِئِي السِّرَاجَ"
+   },
+   {
+    "url": "https://hadithunlocked.com/bukhari:4889",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4889",
+    "grading": "sahih",
+    "supports": "فَنَوِّمِيهِمْ ... فَأَطْفِئِي السِّرَاجَ"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "They spent the night hungry",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3798",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3798",
+    "grading": "sahih",
+    "supports": "فَبَاتَا طَاوِيَيْنِ"
+   },
+   {
+    "url": "https://hadithunlocked.com/bukhari:4889",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4889",
+    "grading": "sahih",
+    "supports": "وَنَطْوِي بُطُونَنَا اللَّيْلَةَ"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The next morning a verse was revealed about them: 59:9 «ويؤثرون على أنفسهم ولو كان بهم خصاصة»",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3798",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3798",
+    "grading": "sahih",
+    "supports": "فَلَمَّا أَصْبَحَ غَدَا إِلَى رَسُولِ اللَّهِ ... فَأَنْزَلَ اللَّهُ {وَيُؤْثِرُونَ عَلَى أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ}"
+   },
+   {
+    "url": "https://hadithunlocked.com/muslim:2054b",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2054b",
+    "grading": "sahih",
+    "supports": "فَنَزَلَتْ هَذِهِ الآيَةُ {وَيُؤْثِرُونَ عَلَى أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ}"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Verse text quoted: Qur'an al-Hashr 59:9",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://quran.com/59/9",
+    "type": "quran",
+    "supports": "وَيُؤْثِرُونَ عَلَىٰ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:3798",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3798",
+    "grading": "sahih",
+    "supports": "verse quoted in full after فَأَنْزَلَ اللَّهُ"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The Ansari host is named Abu Talha",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadithunlocked.com/muslim:2054c",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2054c",
+    "grading": "sahih",
+    "supports": "رَجُلٌ مِنَ الأَنْصَارِ يُقَالُ لَهُ أَبُو طَلْحَةَ"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-4490.html",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2054c",
+    "grading": "sahih",
+    "supports": "«...فقام رجل من الأنصار يقال له أبو طلحة، فانطلق به إلى رحله وساق الحديث بنحو حديث جرير»"
+   },
+   {
+    "url": "https://hadithunlocked.com/muslim:2054a",
+    "type": "commentary",
+    "supports": "Nawawi / al-Qurtubi al-Mufhim and Ibn Allan: «في رواية: يقال له أبو طلحة» (other names were also suggested by later scholars)"
+   },
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/5911",
+    "type": "encyclopedia",
+    "supports": "HadeethEnc entry on the hadith (agreed upon) and its explanation"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "«سراجٌ أُطفئ ليلةً… فأضاء ذكره قرونًا» is our reflection (عِبرة label), not a report",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3798",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3798",
+    "grading": "sahih",
+    "supports": "the story is recorded in al-Bukhari's chapter on the Ansar and recited in 59:9 ever since"
+   },
+   {
+    "url": "https://hadithunlocked.com/muslim:2054b",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2054b",
+    "grading": "sahih",
+    "supports": "verse revealed about them"
+   }
+  ]
+ }
+]
