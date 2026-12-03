@@ -1,0 +1,250 @@
+{
+ "video": "/home/claude/out/final.mp4",
+ "channel": "secretfootfiles",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 42.533333,
+  "video_duration": 42.533333,
+  "audio_duration": 42.525,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 30.72420883178711,
+  "f0_std": 33.091495513916016,
+  "f05_mean": 31.270545959472656,
+  "f0_to_05_diff": 4.786789894104004
+ },
+ "beats": {
+  "beats": [
+   1.75,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.25,
+   5.75,
+   7.75,
+   10.75,
+   11.75,
+   13.25,
+   15.25,
+   16.5,
+   17.0,
+   17.5,
+   18.0,
+   20.25,
+   21.25,
+   22.5,
+   23.0,
+   23.75,
+   24.5,
+   26.25,
+   27.25,
+   28.0,
+   29.5,
+   30.0,
+   30.5,
+   33.25,
+   34.75,
+   35.25,
+   37.25,
+   39.25,
+   40.25,
+   40.75,
+   41.25
+  ],
+  "max_gap_s": 3.0,
+  "max_gap_at_s": 7.75,
+  "beats_per_10s": 8.71,
+  "gaps_over_limit": 0,
+  "mean_motion": 5.48,
+  "caption_rows_masked": [
+   10
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.3,
+  "true_peak_db": -1.2,
+  "lra": 2.2
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 42.53,
+   "expect": [
+    30,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 42.53,
+   "expect": [
+    35,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 30.7,
+    "std": 33.1
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 30.7,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 30.7,
+    "t0.5": 31.3
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 4.79,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 3.0,
+    "at_s": 7.75,
+    "beats_per_10s": 8.71
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.008,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.3,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.2,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "mirrored_text",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": false,
+   "hard": false,
+   "value": 149.5,
+   "expect": [
+    155,
+    195
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "narration_pace_wpm"
+ ],
+ "auto_score": 95.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/work/cantona/sheet.png",
+  "times_s": [
+   0.0,
+   6.38,
+   10.63,
+   14.89,
+   19.14,
+   23.39,
+   27.65,
+   31.9,
+   36.15,
+   40.41
+  ]
+ },
+ "comparison": {
+  "reference": "videos/v3/SecretFootFiles_Adriano_v2.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 19.4,
+   "beats_per_10s": 4.05,
+   "max_beat_gap_s": -1.75,
+   "integrated_lufs": 0.9,
+   "duration_s": -13.17
+  },
+  "verdict": "OK"
+ }
+}

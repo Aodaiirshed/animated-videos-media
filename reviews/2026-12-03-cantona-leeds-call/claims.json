@@ -1,0 +1,260 @@
+[
+ {
+  "id": "c1",
+  "text": "Leeds phoned Manchester United asking to buy defender Denis Irwin",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/news/59999",
+    "type": "article",
+    "supports": "Fotherby rang Edwards about Denis Irwin"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/why-did-leeds-sell-eric-cantona-to-manchester-united",
+    "type": "article",
+    "supports": "Fotherby called Edwards to enquire about Irwin"
+   },
+   {
+    "url": "https://www.manutd.com/en/news/detail/born-is-the-king-eric-cantona-anniversary-of-debut",
+    "type": "article",
+    "supports": "Fotherby called Edwards about Irwin"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The call ended with Leeds selling Eric Cantona to United",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/news/59999",
+    "type": "article",
+    "supports": "deal rushed through after the calls"
+   },
+   {
+    "url": "https://www.manutd.com/en/news/detail/born-is-the-king-eric-cantona-anniversary-of-debut",
+    "type": "article",
+    "supports": "Fotherby returned Edwards' call and the deal was swiftly agreed"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/why-did-leeds-sell-eric-cantona-to-manchester-united",
+    "type": "article",
+    "supports": "Leeds sold Cantona to United"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "November 1992; Leeds were reigning English champions and Cantona played a starring role in the title",
+  "where": "narration",
+  "scene": "context",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/en/news/58731",
+    "type": "article",
+    "supports": "Leeds United were the defending league champions; Cantona played a starring role in Leeds' title triumph"
+   },
+   {
+    "url": "https://www.premierleague.com/news/59999",
+    "type": "article",
+    "supports": "reigning champions Leeds United; signing 26 Nov 1992"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/why-did-leeds-sell-eric-cantona-to-manchester-united",
+    "type": "article",
+    "supports": "helped them pip Manchester United to the league title"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Leeds director Bill Fotherby phoned United chairman Martin Edwards wanting Denis Irwin; Edwards said no",
+  "where": "narration",
+  "scene": "call",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/news/59999",
+    "type": "article",
+    "supports": "Edwards said there was no chance"
+   },
+   {
+    "url": "https://www.manutd.com/en/news/detail/born-is-the-king-eric-cantona-anniversary-of-debut",
+    "type": "article",
+    "supports": "enquiry about Irwin rebuffed"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/why-did-leeds-sell-eric-cantona-to-manchester-united",
+    "type": "article",
+    "supports": "Fotherby called Edwards to enquire about Irwin"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Alex Ferguson was with Edwards and urged him to ask about Cantona (narrated as paraphrase, not a quote card)",
+  "where": "narration",
+  "scene": "idea",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/features/why-did-leeds-sell-eric-cantona-to-manchester-united",
+    "type": "article",
+    "supports": "Ferguson was sat opposite Edwards and passed him a note: Ask about Cantona"
+   },
+   {
+    "url": "https://www.manutd.com/en/news/detail/born-is-the-king-eric-cantona-anniversary-of-debut",
+    "type": "article",
+    "supports": "Ferguson impulsively urged his chairman to enquire about Cantona"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The deal was done within a day; reported fee around \u00a31m",
+  "where": "narration",
+  "scene": "deal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.manutd.com/en/news/detail/born-is-the-king-eric-cantona-anniversary-of-debut",
+    "type": "article",
+    "supports": "agreed within an hour of the call back, completed after lunchtime the following day"
+   },
+   {
+    "url": "https://www.premierleague.com/news/59999",
+    "type": "article",
+    "supports": "thought to be around \u00a31million"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/why-did-leeds-sell-eric-cantona-to-manchester-united",
+    "type": "article",
+    "supports": "Edwards later revealed United only paid \u00a31m (announced \u00a31.2m)"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "United had not been league champions for 25 years at the time (26-year wait ended May 1993)",
+  "where": "narration",
+  "scene": "drought",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/en/news/58731",
+    "type": "article",
+    "supports": "Manchester United ended a 26-year-wait for a top-flight crown"
+   },
+   {
+    "url": "https://11v11.com/competitions/premier-league/1993/",
+    "type": "article",
+    "supports": "ending their 26-year wait for an eighth league title"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "United won the 1992-93 Premier League",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/en/news/58731",
+    "type": "article",
+    "supports": "inaugural Premier League champions by a margin of 10 points"
+   },
+   {
+    "url": "https://11v11.com/competitions/premier-league/1993/",
+    "type": "article",
+    "supports": "Manchester United claimed the honour as inaugural champions"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Cantona won four league titles in five seasons at United",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/news/59999",
+    "type": "article",
+    "supports": "four titles across the Premier League's first five seasons"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/why-did-leeds-sell-eric-cantona-to-manchester-united",
+    "type": "article",
+    "supports": "he added four more titles"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Leeds finished 17th in 1992-93 and won no away league game",
+  "where": "narration",
+  "scene": "leeds",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/en/news/58731",
+    "type": "article",
+    "supports": "failed to win an away match all season as they finished 17th"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Leeds_United_A.F.C._season",
+    "type": "article",
+    "supports": "17th; away record W0 D7 L14"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "On-screen scoreboard/table: Leeds 17th, United champions 1992-93; no shirt numbers or crests shown",
+  "where": "label",
+  "scene": "leeds",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/en/news/58731",
+    "type": "article",
+    "supports": "17th; United champions"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Leeds_United_A.F.C._season",
+    "type": "article",
+    "supports": "final table 17th"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "On-screen season row: United champions 1992-93, 1993-94, 1995-96, 1996-97; not 1994-95 (Blackburn)",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/en/news/60236",
+    "type": "article",
+    "supports": "1994/95 Season Review: Blackburn's glory"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1994%E2%80%9395_FA_Premier_League",
+    "type": "article",
+    "supports": "Blackburn Rovers champions, Manchester United runners-up"
+   },
+   {
+    "url": "https://www.premierleague.com/news/59999",
+    "type": "article",
+    "supports": "four titles across the Premier League's first five seasons"
+   }
+  ]
+ }
+]

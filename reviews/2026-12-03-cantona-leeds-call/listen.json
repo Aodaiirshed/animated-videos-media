@@ -1,0 +1,74 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 41.73,
+ "words": 104,
+ "wpm": 149.5,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Cantona (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.077,
+  "changed": [
+   {
+    "script": "cantona",
+    "heard": "contana"
+   },
+   {
+    "script": "cantona",
+    "heard": "contana"
+   },
+   {
+    "script": "fotherby",
+    "heard": "fatherby"
+   },
+   {
+    "script": "denis",
+    "heard": "dennis"
+   },
+   {
+    "script": "cantona",
+    "heard": "contana"
+   },
+   {
+    "script": "twentyfive",
+    "heard": "25"
+   },
+   {
+    "script": "cantona",
+    "heard": "contana"
+   },
+   {
+    "script": "seventeenth",
+    "heard": "17th"
+   }
+  ],
+  "names_checked": [
+   "United",
+   "Eric",
+   "Cantona",
+   "England",
+   "Bill",
+   "Fotherby",
+   "United's",
+   "Martin",
+   "Edwards",
+   "Denis",
+   "Irwin",
+   "Alex",
+   "Ferguson",
+   "May"
+  ],
+  "names_not_heard": [
+   "Cantona"
+  ],
+  "transcript": "Leeds  rang  United  to  buy  a  defender.  They  ended  up  selling  them  Eric  Contana.  November  1992,  Leeds  are  the  champions  of  England  and  Contana  helped  win  it.  Their  director,  Bill  Fatherby,  phones  United's  chairman,  Martin  Edwards.  He  wants  Dennis  Irwin.  Edwards  says  no.  But  Alex  Ferguson  is  in  the  room  and  he  has  an  idea.  Ask  about  Contana.  Within  a  day  the  deal  is  done,  a  reported  one  million  pounds.  United  hadn't  been  champions  for  25  years.  That  may,  they  were.  And  Contana  won  four  titles  in  five  seasons.  Leeds,  17th.  Not  one  away  win  all  season,  all  because  they  asked  for  a  defender."
+ },
+ "verdict": "FAIL"
+}
