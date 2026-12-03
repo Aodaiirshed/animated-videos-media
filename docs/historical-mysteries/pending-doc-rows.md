@@ -80,3 +80,18 @@ Herculaneum scrolls (checked 2 Dec 2026):
 - Diamond 2026: PHerc. 172 (Bodleian) >70 columns, end-title Philodemus "On Vices"; PHerc. 139 title "Philodemus, On Gods, Book 8". https://www.diamond.ac.uk/Home/News/LatestNews/2026/New-secrets-revealed-from-the-Herculaneum-scrolls.html
 - Background: AD 79 carbonised; Villa of the Papyri found 1750 (NatGeo), scrolls unearthed 1750s (UKY); opening methods (mercury, ether, papyrus sap) often destroyed them (NatGeo). >600 unopened (ESRF, Live Science, SciAm, UKY). 2023: Luke Farritor (UNL) found πορφύρας "purple", $40k First Letters prize; Youssef Nader the same word independently. https://www.scientificamerican.com/article/ai-reads-ancient-scroll-charred-by-mount-vesuvius-in-tech-first/ · https://research.uky.edu/news/grand-prize-discovery-made-2000-year-old-herculaneum-scrolls
 - Follow-ups: Philodemus "On Gods" book 8; what else might be in the villa's unexcavated lower floors.
+
+## 2026-12-03 · for history/topic-backlog.md "Used topics"
+- Marie Curie: WWI X-ray cars, Flying University, governess pact, polonium, contaminated notebooks, two Nobels (hm-curie, 3 Dec, GUESSWHO)
+
+## 2026-12-03 · for history/performance-log.md
+| 2026-12-03 | hm-curie | Guess Who: She Took X-Ray Machines to War | famous people's hidden truths | guesswho | adjacent | 46 s | QC 87 | voice: Gemini 3.8 Flash TTS Orus, 168.5 wpm | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-03 · for history/research-cache.md
+Marie Curie (checked 3 Dec 2026):
+- WWI: fleet of X-ray vehicles ("petites Curies"), ~200 radiological posts; learned to drive and repair cars; to the front Oct 1914 with Irène (17) and a military doctor. IEEE doesn't say she drove them to the front. https://spectrum.ieee.org/the-institute/ieee-history/how-marie-curie-helped-save-a-million-soldiers-during-world-war-i · Nobel: https://nobelprize.org/prizes/physics/1903/marie-curie/article ("radiological cars")
+- Warsaw: women barred from the University of Warsaw; "floating university" classes at night at changing locations to avoid the czar's police (AIP); risk of prison/Siberia (AIP polgirl2). Governess pact for Bronya's medical studies in Paris; governess to the Zorawski family, Szczuki, 1886–1889 (PSL). https://history.aip.org/exhibits/curie/brief/01_poland/poland_3.html · https://history.aip.org/exhibits/curie/polgirl2.htm · https://explore.psl.eu/en/discover/virtual-exhibits/marie-curie-1867-1934/warsaw-paris-1867-1891
+- Glowing tubes: Autobiographical Notes pp.186–7, "feebly luminous silhouettes of the bottles or capsules"; "faint, fairy lights". https://history.aip.org/exhibits/curie/brief/06_quotes/quotes_08.html
+- Polonium named July 1898 after her birth country; radium Dec 1898 (BnF, Nobel). First woman Nobel (1903); only person with Nobels in two sciences (Physics 1903, Chemistry 1911).
+- BnF: archives show traces of contamination, consulted under a very strict protocol, plastic covers; exhibited notebooks ≈ natural background (2 nSv/10 min). "Lead-lined boxes + waiver" = CS Monitor 2011 only (not confirmed by BnF). Ra-226 half-life 1,601 years (CS Monitor). https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs · https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive
+- Smithsonian X-ray article fetch failed (client error); use IEEE instead.
