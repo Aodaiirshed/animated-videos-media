@@ -1,0 +1,174 @@
+[
+ {
+  "id": "c1",
+  "text": "In WWI Curie developed mobile X-ray vehicles ('petites Curies') and went to the battlefront with them (Oct 1914, with daughter Irène)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://spectrum.ieee.org/the-institute/ieee-history/how-marie-curie-helped-save-a-million-soldiers-during-world-war-i",
+    "type": "news",
+    "supports": "amassed a fleet of vehicles equipped with X-ray machines ... petites Curies ... made her trip to the battlefront in October 1914"
+   },
+   {
+    "url": "https://nobelprize.org/prizes/physics/1903/marie-curie/article",
+    "type": "official",
+    "supports": "developed radiological cars – which later became known as 'petites Curies'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "In Russian-ruled Warsaw she attended the clandestine 'floating/flying university', classes at night in changing places to avoid the czar's police",
+  "where": "narration",
+  "scene": "c1",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://history.aip.org/exhibits/curie/brief/01_poland/poland_3.html",
+    "type": "museum",
+    "supports": "classes met at night, at changing locations to avoid detection by the czar's police"
+   },
+   {
+    "url": "https://history.aip.org/exhibits/curie/polgirl2.htm",
+    "type": "museum",
+    "supports": "forbidden by the government and might bring imprisonment or deportation to Siberia"
+   },
+   {
+    "url": "https://www.zmescience.com/science/flying-universities-poland",
+    "type": "news",
+    "supports": "Flying University; Marie Curie among its students"
+   },
+   {
+    "url": "https://explore.psl.eu/en/discover/virtual-exhibits/marie-curie-1867-1934/warsaw-paris-1867-1891",
+    "type": "university",
+    "supports": "secret underground classes held in apartments ... the 'floating university'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "She worked as a governess to help pay for sister Bronya's medical studies in Paris (the sisters' pact)",
+  "where": "narration",
+  "scene": "c2",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://history.aip.org/exhibits/curie/brief/01_poland/poland_3.html",
+    "type": "museum",
+    "supports": "Maria would work as a governess to help pay for Bronya's medical studies in Paris"
+   },
+   {
+    "url": "https://history.aip.org/exhibits/curie/polgirl2.htm",
+    "type": "museum",
+    "supports": "Maria and Bronya made a pact ... worked as a well-paid governess"
+   },
+   {
+    "url": "https://explore.psl.eu/en/discover/virtual-exhibits/marie-curie-1867-1934/warsaw-paris-1867-1891",
+    "type": "university",
+    "supports": "The two sisters made a pact – Maria would accept a job as a governess and save money to pay for her sister's education in France"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Radium samples glowed in the dark lab at night; she wrote the glowing tubes 'looked like faint, fairy lights' (Marie Curie, writing about the shed years)",
+  "where": "narration",
+  "scene": "c3",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive",
+    "type": "news",
+    "supports": "One of our joys was to go into our workroom at night ... The glowing tubes looked like faint, fairy lights"
+   },
+   {
+    "url": "https://history.aip.org/exhibits/curie/brief/06_quotes/quotes_08.html",
+    "type": "museum",
+    "supports": "Autobiographical Notes pp.186-7: One of our joys was to go into our workroom at night ... feebly luminous silhouettes of the bottles or capsules"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Polonium (1898) was named after Curie's birth country, Poland",
+  "where": "narration",
+  "scene": "c4",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://nobelprize.org/prizes/physics/1903/marie-curie/article",
+    "type": "official",
+    "supports": "added to the Periodic Table as polonium, named after Curie's birth country"
+   },
+   {
+    "url": "https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs",
+    "type": "archive",
+    "supports": "polonium named July 1898, radium December 1898"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "More than a century later some of her notebooks/archives still show traces of radium contamination; consulted only under a strict protocol. ('lead-lined boxes + waiver' is NOT said: BnF doesn't confirm it)",
+  "where": "narration",
+  "scene": "c5",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs",
+    "type": "archive",
+    "supports": "présentent donc des traces de contamination ... selon un protocole de suivi très strict"
+   },
+   {
+    "url": "https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive",
+    "type": "news",
+    "supports": "her papers ... still radioactive; radium-226 half life 1,601 years"
+   },
+   {
+    "url": "https://www.opovo.com.br/agencia/bbc/2025/06/21/a-busca-pelas-impressoes-digitais-radioativas-de-marie-curie-em-paris.html",
+    "type": "news",
+    "supports": "BBC 2025: search for Marie Curie's radioactive fingerprints in Paris"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Only person awarded Nobel Prizes in two scientific categories (Physics 1903, Chemistry 1911); first woman Nobel laureate",
+  "where": "narration",
+  "scene": "c6",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://nobelprize.org/prizes/physics/1903/marie-curie/article",
+    "type": "official",
+    "supports": "was and still is the only person to be awarded Nobel Prizes in two scientific categories"
+   },
+   {
+    "url": "https://www.britannica.com/question/What-awards-did-Marie-Curie-win",
+    "type": "encyclopedia",
+    "supports": "Nobel Prize in Physics 1903 and Chemistry 1911"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "On-screen stamps: 1914 (X-ray cars), 1898 (polonium), 1903 / 1911 (Nobels), Ra-226 half-life about 1,600 years",
+  "where": "label",
+  "scene": "hook,c4,c5,c6",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://spectrum.ieee.org/the-institute/ieee-history/how-marie-curie-helped-save-a-million-soldiers-during-world-war-i",
+    "type": "news",
+    "supports": "October 1914"
+   },
+   {
+    "url": "https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive",
+    "type": "news",
+    "supports": "radium-226 half life of 1,601 years"
+   }
+  ]
+ }
+]
