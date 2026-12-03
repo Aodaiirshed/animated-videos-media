@@ -1,0 +1,201 @@
+[
+ {
+  "id": "c1",
+  "text": "A second man asked the same and was told 'Ukkasha has preceded you to it'",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadithprophet.com/hadith-37012.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "6541",
+    "grading": "sahih",
+    "supports": "ثم قام إليه رجل آخر فقال: ادع الله أن يجعلني منهم، قال: سبقك بها عكاشة"
+   },
+   {
+    "url": "https://sounah.com/hadith/8814/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "216",
+    "grading": "sahih",
+    "supports": "ثُمَّ قَامَ رَجُلٌ مِنَ الأَنْصَارِ فَقَالَ ... سَبَقَكَ بِهَا عُكَّاشَةُ"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The nations were shown to the Prophet; he saw a multitude that filled the horizon",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadithprophet.com/hadith-37012.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "6541",
+    "grading": "sahih",
+    "supports": "عرضت علي الأمم ... فإذا سواد كثير"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-4592.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "5752",
+    "grading": "sahih",
+    "supports": "عُرِضَتْ عَلَيَّ الأُمَمُ ... سَوَادًا كَثِيرًا سَدَّ الأُفُقَ"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "He was told: this is your Ummah, and with them 70,000 enter Paradise without reckoning or punishment",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadithprophet.com/hadith-37012.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "6541",
+    "grading": "sahih",
+    "supports": "هؤلاء أمتك وهؤلاء سبعون ألفا قدامهم لا حساب عليهم ولا عذاب"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-4592.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "5752",
+    "grading": "sahih",
+    "supports": "هَذِهِ أُمَّتُكَ ... سَبْعُونَ ألْفًا يَدْخُلُونَ الجَنَّةَ بغيرِ حِسَابٍ"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-4592.html",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "220",
+    "grading": "sahih",
+    "supports": "ومعهم سبعون ألفا يدخلون الجنة بغير حساب ولا عذاب"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Description: they do not take omens, do not seek ruqya, do not seek cauterisation, and rely on their Lord",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://surahquran.com/Hadith-4592.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "5752",
+    "grading": "sahih",
+    "supports": "هُمُ الَّذِينَ لا يَتَطَيَّرُونَ، ولَا يَسْتَرْقُونَ، ولَا يَكْتَوُونَ، وعلَى رَبِّهِمْ يَتَوَكَّلُونَ"
+   },
+   {
+    "url": "https://hadithprophet.com/hadith-37012.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "6541",
+    "grading": "sahih",
+    "supports": "كانوا لا يكتوون ولا يسترقون ولا يتطيرون وعلى ربهم يتوكلون"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Ukkasha ibn Mihsan stood and asked him to pray that he be among them; he said 'O Allah, make him one of them'",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadithprophet.com/hadith-37012.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "6541",
+    "grading": "sahih",
+    "supports": "فقام عكاشة بن محصن فقال: ادع الله أن يجعلني منهم، قال: اللهم اجعله منهم"
+   },
+   {
+    "url": "https://sounah.com/hadith/8814/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "216",
+    "grading": "sahih",
+    "supports": "فَقَامَ عُكَّاشَةُ بْنُ مِحْصَنٍ الأَسَدِيُّ يَرْفَعُ نَمِرَةً عَلَيْهِ ... اللَّهُمَّ اجْعَلْهُ مِنْهُمْ"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-21509.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "5811",
+    "grading": "sahih",
+    "supports": "ادْعُ اللهَ أنْ يَجْعَلَنِي منهمْ / اللَّهُمَّ اجْعَلْهُ منهمْ"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Another man then stood asking the same; the reply was 'Ukkasha has preceded you to it'",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadithprophet.com/hadith-37012.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "6541",
+    "grading": "sahih",
+    "supports": "ثم قام إليه رجل آخر ... سبقك بها عكاشة"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-4592.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "5752",
+    "grading": "sahih",
+    "supports": "فَقَامَ آخَرُ فَقَالَ: أمِنْهُمْ أنَا؟ قَالَ: سَبَقَكَ بهَا عُكَاشَةُ"
+   },
+   {
+    "url": "https://sounah.com/hadith/8814/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "216",
+    "grading": "sahih",
+    "supports": "سَبَقَكَ بِهَا عُكَّاشَةُ"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Lesson line 'Ukkasha did not delay… hasten while the door is open' is our reflection, labelled عِبرة on screen (the event it draws on is sahih)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadithprophet.com/hadith-37012.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "6541",
+    "grading": "sahih",
+    "supports": "فقام عكاشة ... ثم قام إليه رجل آخر ... سبقك بها عكاشة"
+   },
+   {
+    "url": "https://sounah.com/hadith/8814/",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "216",
+    "grading": "sahih",
+    "supports": "سَبَقَكَ بِهَا عُكَّاشَةُ"
+   }
+  ]
+ }
+]
