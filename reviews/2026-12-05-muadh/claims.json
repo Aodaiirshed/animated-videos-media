@@ -1,0 +1,127 @@
+[
+ {
+  "id": "c1",
+  "text": "The Prophet took Mu'adh's hand and said: By Allah, I love you (twice)",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://en.tohed.com/hadith/abu-dawud/1522/",
+    "type": "hadith",
+    "collection": "Sunan Abi Dawud",
+    "number": "1522",
+    "grading": "sahih",
+    "supports": "أخذ بيده وقال: يا معاذ، والله إني لأحبك، والله إني لأحبك",
+    "grader": "al-Albani, Sahih Abi Dawud"
+   },
+   {
+    "url": "https://hadithprophet.com/hadith-53902.html",
+    "type": "hadith",
+    "collection": "Sunan al-Nasa'i",
+    "number": "1303",
+    "grading": "sahih",
+    "supports": "أخذ بيدي رسول الله ﷺ فقال: إني لأحبك يا معاذ",
+    "grader": "al-Albani"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-113542.html",
+    "type": "hadith",
+    "collection": "Musnad Ahmad",
+    "number": "22119",
+    "grading": "sahih",
+    "supports": "أخذه بيده وقال: يا معاذ والله إني لأحبك (قالها مرتين في رواية أبي داود)",
+    "grader": "Shu'ayb al-Arna'ut"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Then he said: I advise you, O Mu'adh, never leave saying at the end of every prayer",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://en.tohed.com/hadith/abu-dawud/1522/",
+    "type": "hadith",
+    "collection": "Sunan Abi Dawud",
+    "number": "1522",
+    "grading": "sahih",
+    "supports": "أوصيك يا معاذ لا تدعن في دبر كل صلاة تقول",
+    "grader": "al-Albani"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-113542.html",
+    "type": "hadith",
+    "collection": "Musnad Ahmad",
+    "number": "22119",
+    "grading": "sahih",
+    "supports": "أوصيك يا معاذ، لا تدعن في دبر كل صلاة أن تقول",
+    "grader": "Shu'ayb al-Arna'ut"
+   },
+   {
+    "url": "https://hadithprophet.com/hadith-53902.html",
+    "type": "hadith",
+    "collection": "Sunan al-Nasa'i",
+    "number": "1303",
+    "grading": "sahih",
+    "supports": "أوصيك يا معاذ لا تدع أن تقول في كل صلاة"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The supplication: O Allah, help me to remember You, thank You and worship You well",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://en.tohed.com/hadith/abu-dawud/1522/",
+    "type": "hadith",
+    "collection": "Sunan Abi Dawud",
+    "number": "1522",
+    "grading": "sahih",
+    "supports": "اللهم أعني على ذكرك وشكرك وحسن عبادتك",
+    "grader": "al-Albani"
+   },
+   {
+    "url": "https://hadeethenc.com/en/browse/hadith/3518",
+    "type": "hadith",
+    "collection": "Sunan Abi Dawud / al-Nasa'i / Ahmad",
+    "number": "1522",
+    "grading": "sahih",
+    "supports": "اللهم أعني على ذكرك وشكرك وحسن عبادتك",
+    "grader": "HadeethEnc"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Mu'adh passed the advice to his student al-Sunabihi, who passed it to Abu Abd al-Rahman",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://en.tohed.com/hadith/abu-dawud/1522/",
+    "type": "hadith",
+    "collection": "Sunan Abi Dawud",
+    "number": "1522",
+    "grading": "sahih",
+    "supports": "وأوصى بذلك معاذ الصنابحي، وأوصى به الصنابحي أبا عبد الرحمن",
+    "grader": "al-Albani"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-113542.html",
+    "type": "hadith",
+    "collection": "Sahih Abi Dawud (al-Albani)",
+    "number": "1522",
+    "grading": "sahih",
+    "supports": "same matn and chain via al-Sunabihi and Abu Abd al-Rahman al-Hubuli (Nasa'i 1303 has the same chain: Uqba ibn Muslim ← Abu Abd al-Rahman al-Hubuli ← al-Sunabihi ← Mu'adh)",
+    "grader": "al-Albani"
+   }
+  ]
+ }
+]
