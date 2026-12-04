@@ -4,5 +4,7 @@
   "engine:edge": {
     "الله": "اللّٰه"
   },
-  "engine:gemini": {}
+  "engine:gemini": {
+    "دُبُرِ": "دُبْرِ"
+  }
 }
