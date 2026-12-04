@@ -1,6 +1,6 @@
 ---
 name: viral-topic-research
-description: Evidence-based topic selection for the four short-form channels (WonderSynapse, SecretFootFiles, Daftar Noor, Historical Mysteries). Use at the topic-picking stage of every daily production run, and whenever choosing, scoring or comparing video ideas, backlog entries or competitor outliers — even if the request just says "pick today's topic".
+description: Evidence-based topic selection for the five short-form channels (WonderSynapse, SecretFootFiles, Daftar Noor, Historical Mysteries). Use at the topic-picking stage of every daily production run, and whenever choosing, scoring or comparing video ideas, backlog entries or competitor outliers — even if the request just says "pick today's topic".
 ---
 
 # Viral topic research
@@ -28,6 +28,11 @@ Scores: cur 9 emo 7 rec 8 nov 8 vis 9 prog 8 pay 9 share 8 | evid 7 | total 73/9
 Runner-up: <title> (total, why it lost)
 Hook seed: <one verifiable fact>
 ```
+
+## Growth V4 — evidence before production
+- At selection, use the current channel learnings + latest competitor scan, or mark the missing input and fall back to the repo/known topic log. Do not invent a scan. If the leading topic has no demand evidence, prefer a strong sourced candidate; if none exists, label the choice an exploratory test and state why. Claim verification is not demand verification.
+- Compare public outliers with ordinary posts by similar creators, not celebrity-scale raw views. Track source, date, relevant audience and whether the actual opening was viewed. Do not copy wording or footage. Weekly reviewer refreshes the bank using free sources; daily runs use it, without duplicated research or paid credits.
+- For top two candidates articulate the viewer's existing question, visual proof, reason to share and exact payoff; prefer the one that makes a compelling promise in the first frame. Existing channel pillars and assigned experiment arms stay in force.
 
 ## Why the rules
 - One-line evidence per candidate keeps the choice auditable by GPT reviews and the weekly analytics pass; otherwise we can never learn which signal predicted performance.
