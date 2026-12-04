@@ -1,0 +1,15 @@
+{
+  "channel": "moneytrap",
+  "updated": "2026-12-04",
+  "rules": "Use existing sample rules; only matched-age comparisons support decisions. Missing data stays n/a.",
+  "learnings": [
+    {
+      "date": "2026-12-04",
+      "finding": "No connected per-video Money Trap metrics verified in GPT audit; collect manual upload URLs and age-matched 48h/D7 metrics when available. Keep manual delivery.",
+      "metric": "data gap",
+      "n": null,
+      "status": "confounder",
+      "source": "Growth V4 audit; connector coverage"
+    }
+  ]
+}
