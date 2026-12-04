@@ -13,9 +13,11 @@ Windsor `get_data` for tiktok_organic, instagram, youtube on each connected acco
 ## 2. Compute (script, not prose arithmetic)
 Save rows to CSV (columns in `references/metrics.md`), then:
 ```
-python3 skills/analytics-learning/scripts/analyze.py metrics.csv --baseline-days 14 [--arm-col LEN|HOOKTEST|TYPE] --out report.json
+python3 skills/analytics-learning/scripts/analyze.py metrics.csv --baseline-days 14 --age-window D7 [--arm-col LEN|HOOKTEST|TYPE] --out report.json
 ```
 It gives per-channel/platform medians, each video vs its account's prior-14-day median, per-arm comparisons with n, and a verdict per test using the decision rule below. Use its numbers in the log; don't re-derive them by hand.
+
+For Growth V4, add `snapshot_age_hours` to each row and run separate reports with `--age-window 48h` or `--age-window D7`. This filters to 48±6 or 168±24 hours and deduplicates by channel/platform/video. Do not treat a current cumulative metric as a historical snapshot. Capture actual timestamps; if age or metric is unavailable, mark n/a and exclude from matched tests. No evidence of age matching = exploratory only. Keep platform metric definitions separate; do not mix raw Shorts views with engaged views. Record metric denominators and traffic-source changes. Keep existing assigned test arms, complete them before adding new tests; sample rules are heuristic, not statistical proof. Check retention and share/follow guardrails before proposing a winner. Do not change strategy without owner approval.
 
 ## 3. Diagnose by where people left
 - High skip / big 0–1 s drop → frame 0 or first line (shorts-retention §1, cinematic-animation frame-0 rules).
