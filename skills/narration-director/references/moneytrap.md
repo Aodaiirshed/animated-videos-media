@@ -1,0 +1,2 @@
+# Money Trap — narration
+Use the existing approved narrator configuration in tools/narration/channels.json (Sadaltager, fallback as configured). Natural conversational MSA, smart and curious, never advertising or shouting. Distinguish spoken numbers clearly; verify pronunciation of names, currency and numbers in actual audio. Use selective tashkeel and rewrite problematic clauses before regenerating. Preserve existing pace limits and budget, voice + SFX only, no music. Do not change speed/voice configuration.
