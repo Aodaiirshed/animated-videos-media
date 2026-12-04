@@ -36,3 +36,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-03 · for channel/topics-covered.md
 | 2026-12-03 | WonderSynapse | Why knuckles crack and can't crack twice (joint pulled apart → synovial pressure drops → gas cavity forms; ~20 min refractory, hedged; 2015 MRI n=1; sound source debated; no arthritis link so far) | videos/2026-12-03/wonder-knuckle-crack.mp4 |
+
+## 2026-12-04 · for channel/autopilot-log.md
+| 2026-12-04 15:55 | WONDER | head-rush | Stand up fast, and your blood drops. | V3; TOPIC: head rush on standing 71/90; HOOK: extraordinary fact; HOOKTEST: cutaway; QC: 85.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 95.7, soft pace 186 wpm); MUSIC: px_ambient-electronic-background-explainer, ducked ~17 dB under, heartbeat + monitor pings, −14.4 LUFS; VOICE: Gemini Kore $0.0187 (1 regen for length); LEN 45.1 s (long arm #3); GPT review: none pending | YT ebMiazbv1xI live; TikTok + IG scheduled 18:00 | 5eaf1e02-5bdc-4d18-a6c4-bc764b942163 | loop ending |
+
+## 2026-12-04 · for channel/topics-covered.md
+| 2026-12-04 | WonderSynapse | Head rush when standing up (up to ~1 L pools below the heart → pressure dips → less blood to brain; carotid + aortic-arch baroreceptors → faster heart + vessel squeeze, but the reflex needs a few seconds) | videos/2026-12-04/wonder-head-rush.mp4 |

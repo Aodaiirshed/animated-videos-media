@@ -1,0 +1,258 @@
+[
+ {
+  "id": "c1",
+  "text": "On standing, gravity pools roughly 0.5-1 litre (up to a litre) of blood in the legs and abdomen",
+  "where": "narration+label+visual",
+  "scene": "pool",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html",
+    "type": "review",
+    "study_type": "narrative clinical review",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "Approximately 500 to 1,000 mL of blood pools in the splanchnic circulation and lower extremities when a person stands"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103784",
+    "type": "review",
+    "study_type": "narrative review",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "HUT is accompanied by a transfer of 0.5–1.0 L of blood towards the venous capacitance system below the diaphragm"
+   },
+   {
+    "url": "https://msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/dizziness-or-light-headedness-when-standing-up",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Normally, when people stand, gravity causes blood to pool in the veins of the legs and trunk."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Less blood returns to the heart, so blood pressure briefly dips",
+  "where": "narration+visual",
+  "scene": "heart",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "Blood pressure drops because there's less blood flowing back to the heart."
+   },
+   {
+    "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html",
+    "type": "review",
+    "study_type": "narrative clinical review",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "causing a decrease in venous return and cardiac output"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/9385-orthostatic-hypotension",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "As a result, your blood pressure briefly drops."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The brain briefly gets less blood flow, causing light-headedness; vision can blur",
+  "where": "narration+label+visual",
+  "scene": "brain",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/dizziness-or-light-headedness-when-standing-up",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Low blood flow to the brain causes the dizziness and other symptoms."
+   },
+   {
+    "url": "https://www.health.harvard.edu/heart-health/after-standing-a-fall-in-blood-pressure",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "causing a brief delay in blood flow to the brain"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "Lightheadedness or dizziness upon standing / Blurry vision"
+   },
+   {
+    "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html",
+    "type": "review",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "Dimmed vision / Blurry vision (symptom table)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Pressure sensors (baroreceptors) sit in the carotid arteries in the neck and in the aortic arch by the heart",
+  "where": "narration+label+visual",
+  "scene": "sensors",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/heart-health/after-standing-a-fall-in-blood-pressure",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "They're located in the aortic arch (the top of the heart's main blood vessel) and the carotid arteries, which run up either side of the neck."
+   },
+   {
+    "url": "https://iu.pressbooks.pub/humanphys/?p=133",
+    "type": "textbook",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "baroreceptors in the aortic arch and carotid sinus detect less stretch"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "special cells (baroreceptors) near the heart and neck arteries sense this lower blood pressure"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The sensors signal the brain (cardiovascular centres in the medulla)",
+  "where": "narration+visual",
+  "scene": "reflex",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "The baroreceptors send signals to the brain."
+   },
+   {
+    "url": "https://iu.pressbooks.pub/humanphys/?p=133",
+    "type": "textbook",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": null,
+    "supports": "medulla receives the signal that blood pressure is low"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The reflex makes the heart beat faster and blood vessels constrict, restoring blood pressure",
+  "where": "narration+label+visual",
+  "scene": "reflex",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "This tells the heart to beat faster and pump more blood, which evens out blood pressure."
+   },
+   {
+    "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html",
+    "type": "review",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "which elevates the heart rate, bolsters contractility, and increases peripheral resistance through vasoconstriction."
+   },
+   {
+    "url": "https://msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/dizziness-or-light-headedness-when-standing-up",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "the nervous system quickly increases the heart rate and constricts blood vessels, which rapidly returns blood pressure to normal"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "The reflex needs a few seconds to take full effect; on standing quickly the pressure drop comes first (transient dip within ~15 s, lowest ~10 s), briefly reducing brain blood flow - the head rush",
+  "where": "narration+label+visual",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103784",
+    "type": "review",
+    "study_type": "narrative review",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "needs 2–3 s to be initiated with a maximal effect occurring at 10 s after standing / leads to an initial blood pressure drops with a nadir around 10 s"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17199559/",
+    "type": "review",
+    "study_type": "narrative review",
+    "sample": "n/a",
+    "year": 2007,
+    "supports": "IOH (initial orthostatic hypotension) is defined as a transient BP decrease within 15 s after standing"
+   },
+   {
+    "url": "https://www.health.harvard.edu/heart-health/after-standing-a-fall-in-blood-pressure",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "causing a brief delay in blood flow to the brain"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "On screen: often dizzy or faint when you stand? Talk to a doctor",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/9385-orthostatic-hypotension",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "You should call a healthcare provider if you often get dizzy when you stand up."
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "It's important to see a health care provider for frequent symptoms of orthostatic hypotension."
+   }
+  ]
+ }
+]
