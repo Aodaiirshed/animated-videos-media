@@ -58,6 +58,7 @@ def verdict(a, b, metric):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("csv"); ap.add_argument("--baseline-days", type=int, default=14)
+    ap.add_argument("--age-window", choices=["48h", "D7"], help="Growth V4: use only matched-age metric snapshots (48h ±6h or D7 ±24h); missing ages excluded")
     ap.add_argument("--arm-col"); ap.add_argument("--metric", default="pct_viewed"); ap.add_argument("--out")
     a = ap.parse_args()
     rows = []
@@ -68,7 +69,22 @@ def main():
         row["_date"] = dt.date.fromisoformat(row["date"][:10])
         row["shares_per_k"] = per_k(row, "shares"); row["saves_per_k"] = per_k(row, "saves"); row["follows_per_k"] = per_k(row, "follows")
         rows.append(row)
-    rep = {"baselines": {}, "videos": [], "tests": {}}
+    input_n = len(rows)
+    if a.age_window:
+        center, tol = (48, 6) if a.age_window == "48h" else (168, 24)
+        # Keep at most one snapshot per platform/video, closest to the target age.
+        chosen = {}
+        for r in rows:
+            age = num(r.get("snapshot_age_hours"))
+            if age is None or not center - tol <= age <= center + tol:
+                continue
+            if not r.get("video"):
+                continue
+            k = (r["channel"], r["platform"], r["video"])
+            if k not in chosen or abs(age-center) < abs(num(chosen[k].get("snapshot_age_hours"))-center):
+                chosen[k] = r
+        rows = list(chosen.values())
+    rep = {"baselines": {}, "videos": [], "tests": {}, "snapshot_filter": {"window": a.age_window, "input_rows": input_n, "included_rows": len(rows), "excluded_rows": input_n-len(rows), "note": "Without an age window, results are exploratory only unless input ages were matched externally."}}
     keys = sorted({(r["channel"], r["platform"]) for r in rows})
     for ch, pf in keys:
         grp = sorted([r for r in rows if r["channel"] == ch and r["platform"] == pf], key=lambda r: r["_date"])
@@ -99,7 +115,7 @@ def main():
     s = json.dumps(rep, ensure_ascii=False, indent=1, default=str)
     if a.out:
         open(a.out, "w", encoding="utf-8").write(s)
-    print(json.dumps({"baselines": rep["baselines"], "tests": rep["tests"]}, ensure_ascii=False, indent=1))
+    print(json.dumps({"baselines": rep["baselines"], "tests": rep["tests"], "snapshot_filter": rep["snapshot_filter"]}, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":
