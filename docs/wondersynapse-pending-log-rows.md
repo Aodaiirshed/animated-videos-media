@@ -42,3 +42,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-04 · for channel/topics-covered.md
 | 2026-12-04 | WonderSynapse | Head rush when standing up (up to ~1 L pools below the heart → pressure dips → less blood to brain; carotid + aortic-arch baroreceptors → faster heart + vessel squeeze, but the reflex needs a few seconds) | videos/2026-12-04/wonder-head-rush.mp4 |
+
+## 2026-12-05 · for channel/autopilot-log.md
+| 2026-12-05 18:00 | WONDER | eye-floaters | That squiggle isn't on your eye. | V3; TOPIC: eye floaters 73/90; HOOK: contradiction; HOOKTEST: cutaway (made 4 Dec); QC: 87 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~19.4 dB under, −14.2 LUFS; VOICE: Gemini Kore $0.0197 (1 regen for length); LEN 46 s (long arm #3); GPT review: none pending; made 4 Dec, held after duplicate 4 Dec run, posted 5 Dec at user's request | TikTok + IG scheduled 18:00 (vidIQ); YT scheduled 18:00 via Metricool 454174164 | 63820c30-136d-4f3f-90bb-58b6af1c62f1 | loop ending |
+
+## 2026-12-05 · for channel/topics-covered.md
+| 2026-12-05 | WonderSynapse | Eye floaters (collagen clumps in a liquefying vitreous cast shadows on the retina; move with the gel; sudden shower + flashes can signal a retinal tear → eye doctor) | videos/2026-12-04/wonder-floaters.mp4 |

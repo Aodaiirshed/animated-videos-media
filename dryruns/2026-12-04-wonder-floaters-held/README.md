@@ -8,3 +8,4 @@ Topic: eye floaters 73/90 (cur 9 emo 6 rec 9 nov 8 vis 10 prog 8 pay 9 share 8 |
 Voice: Gemini Kore, $0.0197 total (1 regen to reach the long arm), backend jobs 20261204T134153-wondersynaps-4647e760 + one rerun.
 Claims: NEI + Mayo Clinic + Yale Medicine (claims.json, CLAIMS OK). Not yet in topics-covered.md — add it only when posted.
 To post later: same pipeline (vidiq_video_upload from the raw URL above; uploadId 25629212-b635-476f-9135-88b59eaf998b was imported 4 Dec).
+UPDATE 4 Dec (user): scheduled for 5 Dec 18:00 Asia/Jerusalem instead of a new video — vidIQ post 63820c30 (TikTok + IG), Metricool 454174164 (YouTube). Review pack: reviews/2026-12-05-eye-floaters.
