@@ -4,13 +4,15 @@
     "wondersynapse",
     "secretfootfiles",
     "daftarnoor",
-    "historicalmysteries"
+    "historicalmysteries",
+    "moneytrap"
   ],
   "fact_sections": {
     "wondersynapse": null,
     "secretfootfiles": "football",
     "daftarnoor": "islamic",
-    "historicalmysteries": "history"
+    "historicalmysteries": "history",
+    "moneytrap": "consumer"
   },
   "stages": {
     "start": {
@@ -55,6 +57,10 @@
       "historicalmysteries": [
         "historical-fact-checker/SKILL.md",
         "historical-fact-checker/references/history.md"
+      ],
+      "moneytrap": [
+        "historical-fact-checker/SKILL.md",
+        "historical-fact-checker/references/consumer.md"
       ]
     },
     "narration": {
