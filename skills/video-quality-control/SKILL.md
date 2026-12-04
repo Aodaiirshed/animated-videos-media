@@ -29,6 +29,9 @@ python3 skills/video-quality-control/scripts/qc_gate.py final.mp4 --channel <ch>
 Score /10 each (e.g. WonderSynapse: hook, script, pacing, animation, motion, camera and scenes, audio, curiosity, readability, accuracy). **Hard fail whatever the total:** hook <8, accuracy <9, any glitch, unreadable caption, clipped audio, dark/empty first frame, or any machine HARD gate. Target ≥85. On a fail, fix the weakest scene and re-render once.
 Anchor the score: a category that the machine gate flagged can't score above 7 unless you looked and documented why it's fine.
 
+## Growth V4: separate technical quality from audience appeal
+Watch the final MP4 at normal speed where possible, then the first 5 seconds muted and with sound. If playback is unavailable, disclose that and inspect sampled frames and audio separately; do not claim a full playback review. Record one concrete weakness, whether every scene advances the promise, and the opening's visual clarity. Technical PASS and creative self-scores do not establish retention. Weekly compare QC/creative subscores with matched-age performance once sufficient data exists; investigate weak predictive value without relaxing hard gates. Never publish a known render glitch. Use existing render and voice settings.
+
 ## 4. Before saying "done"
 Follow `skills/vendor/verification-before-completion/SKILL.md`: state the evidence (verdict line from qc_gate, the score table, what you looked at). Never write "QC passed" without the command output in this session.
 
