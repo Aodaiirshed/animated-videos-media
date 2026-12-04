@@ -36,5 +36,8 @@ Carry them into the topic/script/animation stages explicitly (one line each in t
 ## 5. After posting/delivery: the review pack
 Push `reviews/<date>-<slug>/brief.md` (line 1 `Channel: <WonderSynapse | SecretFootFiles | Daftar Noor | Historical Mysteries>`, ≤60 lines — template in `references/brief-template.md`) and `sheet.png` (the qc_gate contact sheet), commit `reviews: <slug> review pack`. One new folder per video. Include `qc.json` and `claims.json` when they exist — GPT can then audit numbers instead of guessing.
 
+## Growth V4 delivery verification
+For every platform, record requested time, timezone, returned post ID, actual verified published/scheduled/delivered status and URL (if available). API acceptance is not publication proof. If a scheduler ignores the requested time, record the discrepancy; do not blindly retry or double-post, and propose the supported alternative to the owner. Historical Mysteries and Money Trap remain manual as configured. No new paid credits, automatic uploads, platform accounts, schedules or voice changes. Metadata must match the video promise; prefer natural platform-specific text over tag stuffing. Check required AI disclosure and asset/music rights; do not claim licensed rights without evidence. Include the Growth V4 fields from the brief template in new review packs only. A missing metric or playback is explicitly n/a, not inferred.
+
 ## Test
 `bash tools/test_review_loop.sh` (offline, throwaway copy) must print ALL PASS before any change to review_loop.py.
