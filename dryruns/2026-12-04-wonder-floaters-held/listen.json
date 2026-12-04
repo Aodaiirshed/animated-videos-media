@@ -1,0 +1,31 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 45.14,
+ "words": 133,
+ "wpm": 176.8,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.015,
+  "changed": [
+   {
+    "script": "fibres",
+    "heard": "fibers"
+   },
+   {
+    "script": "fibres",
+    "heard": "fibers"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "That  squiggle  isn't  on  your  eye.  It's  floating  inside  it,  and  you've  never  really  seen  it.  Look  at  a  blue  sky  or  a  white  wall,  and  there  it  is,  a  drifting  thread.  Try  to  look  straight  at  it,  and  it  darts  away.  Your  eye  is  filled  with  a  clear  gel  called  the  vitreous,  held  together  by  collagen  fibers.  With  age,  the  gel  turns  more  liquid,  and  the  fibers  clump  into  strands.  Light  passes  through,  and  each  clump  casts  a  shadow  on  your  retina.  That  shadow  is  what  you  see.  The  gel  moves  with  your  eye,  so  the  shadow  slides  away  and  keeps  drifting  when  you  stop.  Most  floaters  are  harmless,  but  a  sudden  shower  of  new  ones  with  flashes  can  signal  a  retinal  tear.  You're  not  seeing  the  squiggle.  You're  seeing  its  shadow."
+ },
+ "verdict": "PASS"
+}

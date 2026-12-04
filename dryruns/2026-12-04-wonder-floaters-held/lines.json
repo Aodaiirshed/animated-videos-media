@@ -1,0 +1,52 @@
+[
+ [
+  "hook",
+  "That squiggle isn't on your eye.",
+  0.15
+ ],
+ [
+  "inside",
+  "It's floating inside it. And you've never really seen it.",
+  0.4
+ ],
+ [
+  "sky",
+  "Look at a blue sky, or a white wall, and there it is, a drifting thread.",
+  0.15
+ ],
+ [
+  "chase",
+  "Try to look straight at it, and it darts away.",
+  0.3
+ ],
+ [
+  "gel",
+  "Your eye is filled with a clear gel called the vitreous, held together by collagen fibres.",
+  0.2
+ ],
+ [
+  "clump",
+  "With age, the gel turns more liquid, and the fibres clump into strands.",
+  0.35
+ ],
+ [
+  "reveal",
+  "Light passes through, and each clump casts a shadow on your retina. That shadow is what you see.",
+  0.45
+ ],
+ [
+  "dart",
+  "The gel moves with your eye, so the shadow slides away, and keeps drifting when you stop.",
+  0.3
+ ],
+ [
+  "warn",
+  "Most floaters are harmless. But a sudden shower of new ones, with flashes, can signal a retinal tear.",
+  0.3
+ ],
+ [
+  "end",
+  "You're not seeing the squiggle. You're seeing its shadow.",
+  0.4
+ ]
+]

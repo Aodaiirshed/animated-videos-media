@@ -1,0 +1,268 @@
+[
+ {
+  "id": "c1",
+  "text": "Floaters are inside the eye, in the gel-like vitreous (not on the surface)",
+  "where": "narration+visual",
+  "scene": "hook/inside",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.yalemedicine.org/conditions/eye-floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "caused by tiny clumps or strands within the clear, gel-like vitreous fluid"
+   },
+   {
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "tiny strands of your vitreous (the gel-like fluid that fills your eye) stick together"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Floaters are most noticeable against a plain bright background such as a blue sky",
+  "where": "narration+visual",
+  "scene": "sky",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "most noticeable when you look at a plain bright background, such as a blue sky or a white wall"
+   },
+   {
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "more when you look at something bright, like white paper or a blue sky"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Floaters seem to dart away when you try to look straight at them",
+  "where": "narration+visual",
+  "scene": "chase",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Floaters appear to dart away when you try to look at them directly"
+   },
+   {
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "when you try to look at them directly, they seem to move away"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The eye is filled with a clear gel called the vitreous, made of water, collagen fibres and hyaluronan, between the lens and the retina",
+  "where": "narration+label+visual",
+  "scene": "gel",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "made primarily of water, collagen (a type of protein) and hyaluronan ... fills the space in your eye between the lens and retina"
+   },
+   {
+    "url": "https://www.yalemedicine.org/conditions/eye-floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "clear, gel-like vitreous fluid that fills the eye ... collagen fibers within the vitreous gel"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "With age the vitreous liquefies and its collagen fibres clump into strands",
+  "where": "narration+label+visual",
+  "scene": "clump",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "As you age, the vitreous ... liquifies and contracts ... collagen fibers within the vitreous form clumps and strings"
+   },
+   {
+    "url": "https://www.yalemedicine.org/conditions/eye-floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "The most common cause of eye floaters is the natural aging process ... collagen fibers within the vitreous gel can clump together"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Light passing through the eye is blocked by the clumps, which cast shadows on the retina; the shadow is what you see",
+  "where": "narration+label+visual",
+  "scene": "reveal/end",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "clumps cast shadows on your retina"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "These scattered pieces block some of the light ... This casts tiny shadows on your retina"
+   },
+   {
+    "url": "https://www.yalemedicine.org/conditions/eye-floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "When light passes through the eye, these clumps cast shadows on the retina"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Floaters move as the eye moves and keep drifting when the eye stops",
+  "where": "narration+visual",
+  "scene": "dart",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Floaters move as your eyes move ... When your eyes stop moving, floaters keep drifting"
+   },
+   {
+    "url": "https://www.yalemedicine.org/conditions/eye-floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "move when the eyes move and may drift away when you try to look at them directly"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Most floaters are harmless and common",
+  "where": "narration",
+  "scene": "warn",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.yalemedicine.org/conditions/eye-floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "For most people, floaters are harmless"
+   },
+   {
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Almost everyone develops floaters as they get older ... they often don't need treatment"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "A sudden shower of new floaters with flashes of light can signal a retinal tear",
+  "where": "narration+label",
+  "scene": "warn",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "A sudden onset of new floaters ... Flashes of light ... could be caused by a retinal tear"
+   },
+   {
+    "url": "https://www.yalemedicine.org/conditions/eye-floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "A sudden increase in the number of floaters ... flashes ... seek immediate medical attention"
+   },
+   {
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "A lot of new floaters that appear suddenly, sometimes with flashes of light"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "On-screen: sudden new floaters, flashes or a dark curtain in your vision -> see an eye doctor right away",
+  "where": "label",
+  "scene": "warn/end",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "A dark shadow (like a curtain) ... go to your eye doctor or the emergency room right away"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/eye-floaters/symptoms-causes/syc-20372346",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "contact an eye specialist immediately ... A gray curtain or blurry area"
+   }
+  ]
+ }
+]
