@@ -1,6 +1,6 @@
 # Project skills (Claude Agent Skills, SKILL.md format)
 
-Channel-aware skills for the four-channel production system. Version-controlled here so that **every
+Channel-aware skills for the five-channel production system. Version-controlled here so that **every
 scheduled run gets the same skills from git**, independent of what is installed in any one chat session.
 
 | skill | stage | what it adds (measurable part) |
@@ -9,7 +9,7 @@ scheduled run gets the same skills from git**, independent of what is installed 
 | shorts-retention | script | best-of-3 hooks, structure; `scripts/script_lint.py` |
 | arabic-storytelling | script (Daftar Noor only) | natural MSA, selective tashkeel, RTL; `scripts/arabic_lint.py` |
 | medical-fact-checker | factcheck (WonderSynapse) | claims ledger; `scripts/claims_check.py` |
-| historical-fact-checker | factcheck (other three) | history / football / islamic sections; same validator |
+| historical-fact-checker | factcheck (other four) | history / football / islamic / consumer sections; same validator |
 | narration-director | narration | direction for the approved voices; `scripts/listen_check.py` (wpm + Whisper names) |
 | cinematic-animation | animation | scene spec, beat cadence, kit v3 usage, pinned Remotion docs |
 | video-quality-control | qc | `scripts/qc_gate.py` on real frames/audio + Standard v3 score + regression vs reference |
@@ -32,6 +32,8 @@ Narrators are **not** configured here (tools/narration/channels.json, user-appro
 This does not rely on the Skill tool, plugins or account-level skill installs, which a scheduled session
 may not have. In an interactive Claude Code session that registers this repo, `.claude/skills/` exposes the
 same folders (symlinks) to the Skill tool.
+
+Growth V4: Money Trap is registered as `moneytrap`, uses the existing approved narrator and remains manual delivery. Existing schedules, voice profiles, fact-check and QC gates remain unchanged. See `docs/growth-v4.md` for scope and verification.
 
 ## Tests
 `python3 tools/tests/test_skills.py` (offline, ~1.5 min) — structure, router, linters, guards (approved
