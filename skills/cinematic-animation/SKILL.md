@@ -1,6 +1,6 @@
 ---
 name: cinematic-animation
-description: Plan and build premium, original Remotion animation for the four channels with kit v3 (or the Sahaba engine for Daftar Noor) — real scenes with camera, depth, lighting and motivated motion instead of image-and-zoom slideshows. Use at the storyboard and scene-building stage of every production run, and whenever writing or fixing Remotion scene components, frame 0, transitions, captions or visual identity.
+description: Plan and build premium, original Remotion animation for the five channels with kit v3 (or the Sahaba engine for Daftar Noor) — real scenes with camera, depth, lighting and motivated motion instead of image-and-zoom slideshows. Use at the storyboard and scene-building stage of every production run, and whenever writing or fixing Remotion scene components, frame 0, transitions, captions or visual identity.
 ---
 
 # Cinematic animation
@@ -17,6 +17,9 @@ Rules that make it cinematic:
 - **Frame 0 is the hook image already in motion** — never a fade-in, a title card or a dark/empty frame. The gate checks luma and motion at 0–0.5 s.
 - Show, don't caption: text on screen is captions + at most a few labels/stamps. Labels ≥34 px at 1080 px.
 - Plan one **signature moment** per video (a cutaway, a match-cut, a reveal stamp) that someone would screenshot.
+
+## Growth V4: creative differentiation
+Each beat must add a visible fact, causal step, decision, emotion or clue; decorative motion does not count. Before coding, plan a clear 0–5 s visual sequence and one story-specific signature reveal. Choose the technique that clarifies this story (cutaway, match cut, scale comparison, tactical reconstruction, evidence board or character decision), not a random effect. Reuse helpers, never interchangeable story scenes. Preserve channel visual restrictions; do not force cuts during a meaningful reveal. Check mobile safe areas and readable text against actual rendered frames.
 
 ## 2. Build with kit v3 (`kit-v3.tgz` → `kitv3/`)
 - `src/lib.tsx` helpers: `Scenes` (word-timed scene sequencing with crossfade), `Cam` (camera move: from/to, x, y, rot), `Particles`, `Grain`, `Vignette`, `Captions` (word-synced, `rtl` for Arabic), `lerp`, `ease`/`inOut`, `wordTime`/`sceneFrom`/`localF` to sync motion to a spoken word.
