@@ -1,0 +1,207 @@
+[
+ {
+  "id": "c1",
+  "text": "A man was found dead on Somerton Beach, Adelaide, on 1 December 1948",
+  "where": "narration",
+  "scene": "date",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/",
+    "type": "news",
+    "supports": "found on Somerton Beach in Adelaide, Australia, on December 1, 1948"
+   },
+   {
+    "url": "https://indaily.com.au/news/local/2022/07/27/somerton-mans-identity-revealed-professor-says",
+    "type": "news",
+    "supports": "found dead on Somerton Beach on December 1, 1948"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "All labels on his clothes had been removed",
+  "where": "narration",
+  "scene": "hook2",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/",
+    "type": "news",
+    "supports": "all of the tags on his clothing had been deliberately removed"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Somerton_Man",
+    "type": "encyclopedia",
+    "supports": "All labels on his clothes had been removed"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "No identification; poison suspected (coroner: 'death resulted from poison') but no foreign substance found",
+  "where": "narration",
+  "scene": "noid",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/",
+    "type": "news",
+    "supports": "coroner Thomas Erskine Cleland ... death resulted from poison ... experts could not pinpoint a cause of death"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Somerton_Man",
+    "type": "encyclopedia",
+    "supports": "tests found no foreign substance; Dwyer: death could not have been natural"
+   },
+   {
+    "url": "https://www.abc.net.au/news/2026-07-06/sa-police-report-coroner-into-somerton-man-case-very-soon/106869302",
+    "type": "news",
+    "supports": "Abbott: very unlikely that you can see a cause of death"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "A rolled scrap reading 'Tamam Shud' was found in a fob pocket sewn inside his trouser pocket; Persian for 'ended'/'finished'",
+  "where": "narration",
+  "scene": "scrap",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Somerton_Man",
+    "type": "encyclopedia",
+    "supports": "found in a fob pocket sewn within the dead man's trouser pocket ... translated as 'ended' or 'finished'"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/",
+    "type": "news",
+    "supports": "rolled up in his pants pocket ... 'Tamám Shud' ... Persian for 'it's finished'"
+   },
+   {
+    "url": "https://indaily.com.au/news/local/2022/07/27/somerton-mans-identity-revealed-professor-says",
+    "type": "news",
+    "supports": "scrap of paper ... 'ended' or 'finished'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The scrap was torn from the last page of a copy of the Rubaiyat of Omar Khayyam (poems)",
+  "where": "narration",
+  "scene": "book",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/",
+    "type": "news",
+    "supports": "Rubáiyát of Omar Khayyám ... the torn fragment matched a gap on the last page"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Somerton_Man",
+    "type": "encyclopedia",
+    "supports": "1941 edition of Edward FitzGerald's translation ... Whitcombe and Tombs"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The copy turned up in a man's car (handed in after a police appeal)",
+  "where": "narration",
+  "scene": "car",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/",
+    "type": "news",
+    "supports": "a local man ... found tossed into the back of his car"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Somerton_Man",
+    "type": "encyclopedia",
+    "supports": "found in an open-roof car parked in Jetty Road, Glenelg; located following a public appeal by police"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "In the back of the book: a nurse's phone number and five lines of capital letters (one struck out)",
+  "where": "narration",
+  "scene": "code",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Somerton_Man",
+    "type": "encyclopedia",
+    "supports": "five lines of text, in capital letters. The second line has been struck out ... telephone number ... belonging to a nurse named Jessica Ellen 'Jo' Thomson"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/",
+    "type": "news",
+    "supports": "a suspected code and the phone number of a nurse, Jessie 'Jo' Thomson"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The letters have never been decoded",
+  "where": "narration",
+  "scene": "code2",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Somerton_Man",
+    "type": "encyclopedia",
+    "supports": "has not been deciphered or interpreted in a way that satisfies authorities on the case"
+   },
+   {
+    "url": "https://indaily.com.au/news/local/2022/07/27/somerton-mans-identity-revealed-professor-says",
+    "type": "news",
+    "supports": "code ... is yet to be cracked"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "In 2022, DNA researchers think he was Carl 'Charles' Webb (Abbott, Fitzpatrick), an engineer/instrument maker from Melbourne, born 1905; next line: police haven't confirmed",
+  "where": "narration",
+  "scene": "dna",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/",
+    "type": "news",
+    "supports": "Carl 'Charles' Webb, an electrical engineer from Melbourne ... the state coroner has yet to confirm"
+   },
+   {
+    "url": "https://indaily.com.au/news/local/2022/07/27/somerton-mans-identity-revealed-professor-says",
+    "type": "news",
+    "supports": "Abbott 99.9 per cent confident; Forensic Science SA is yet to corroborate"
+   },
+   {
+    "url": "https://www.abc.net.au/news/2022-08-02/somerton-man-who-was-carl-charles-webb/101288890",
+    "type": "news",
+    "supports": "The Somerton Man has been named ... Carl 'Charles' Webb"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Police/Forensic Science SA had not confirmed the identification as of July 2026; SAPOL coronial investigation ongoing",
+  "where": "narration",
+  "scene": "official",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.abc.net.au/news/2026-07-06/sa-police-report-coroner-into-somerton-man-case-very-soon/106869302",
+    "type": "news",
+    "supports": "SA Police is yet to present its findings to the coroner ... complex and ongoing"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Somerton_Man",
+    "type": "encyclopedia",
+    "supports": "South Australia Police and Forensic Science South Australia have not verified the result"
+   }
+  ]
+ }
+]

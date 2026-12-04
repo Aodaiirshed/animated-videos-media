@@ -95,3 +95,17 @@ Marie Curie (checked 3 Dec 2026):
 - Polonium named July 1898 after her birth country; radium Dec 1898 (BnF, Nobel). First woman Nobel (1903); only person with Nobels in two sciences (Physics 1903, Chemistry 1911).
 - BnF: archives show traces of contamination, consulted under a very strict protocol, plastic covers; exhibited notebooks ≈ natural background (2 nSv/10 min). "Lead-lined boxes + waiver" = CS Monitor 2011 only (not confirmed by BnF). Ra-226 half-life 1,601 years (CS Monitor). https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs · https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive
 - Smithsonian X-ray article fetch failed (client error); use IEEE instead.
+
+## 2026-12-04 · for history/topic-backlog.md "Used topics"
+- Somerton Man / "Tamam Shud" / 2022 Carl Webb DNA claim (hm-somerton, 4 Dec, MYSTERY)
+
+## 2026-12-04 · for history/performance-log.md
+| 2026-12-04 | hm-somerton | The Somerton Man: Two Words, Five Lines, No Name | unsolved identities | mystery | core | 49 s | QC 87.5 | voice: Gemini 3.8 Flash TTS Orus, 167 wpm | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-04 · for history/research-cache.md
+Somerton Man / Tamam Shud (checked 4 Dec 2026):
+- Found dead on Somerton Beach, Adelaide, 1 Dec 1948 (seen on the night of 30 Nov); all clothing labels removed; coroner Cleland: "death resulted from poison" but couldn't say by whom; no foreign substance found. https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/ · https://en.wikipedia.org/wiki/Somerton_Man
+- "Tamam Shud" scrap in a fob pocket sewn within the trouser pocket ("ended"/"finished"), torn from the last page of a 1941 Whitcombe & Tombs edition of FitzGerald's Rubaiyat; copy found in a car (Jetty Road, Glenelg; timing disputed, finder pseudonymous). Back of book: phone number of nurse Jessica "Jo" Thomson (Smithsonian: "Jessie") + five lines of capitals, line 2 struck out; never satisfactorily deciphered (2014 analysis: likely shorthand). Suitcase at Adelaide station, labels removed, "T. Keane" items.
+- 2022: Derek Abbott + Colleen Fitzpatrick named Carl "Charles" Webb (b. 1905 Footscray; electrical engineer/instrument maker, Melbourne). Exhumed May 2021. https://indaily.com.au/news/local/2022/07/27/somerton-mans-identity-revealed-professor-says
+- ABC 6 Jul 2026: SAPOL coronial investigation "complex and ongoing", report to the coroner pending; coroner decides on an inquest; Abbott "99.99 per cent sure". https://www.abc.net.au/news/2026-07-06/sa-police-report-coroner-into-somerton-man-case-very-soon/106869302 → re-check before any follow-up video (coroner findings were expected late 2026).
+- Not used: DNA source (death mask vs hair vs plaster bust, sources differ); digitalis theory.
