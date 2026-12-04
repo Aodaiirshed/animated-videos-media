@@ -1,0 +1,59 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 49.6,
+ "words": 123,
+ "wpm": 148.8,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Trautmann (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.057,
+  "changed": [
+   {
+    "script": "trautmann",
+    "heard": "troutman"
+   },
+   {
+    "script": "altmann",
+    "heard": "altman"
+   },
+   {
+    "script": "three one seventeen",
+    "heard": "3 1 17"
+   },
+   {
+    "script": "xray",
+    "heard": "x ray"
+   }
+  ],
+  "names_checked": [
+   "Cup",
+   "Trautmann",
+   "German",
+   "Lancashire",
+   "Manchester",
+   "City",
+   "Manchester's",
+   "Alexander",
+   "Altmann",
+   "Birmingham",
+   "Peter",
+   "Murphy's",
+   "Xray",
+   "Footballer",
+   "Year"
+  ],
+  "names_not_heard": [
+   "Trautmann"
+  ],
+  "transcript": "He  won  the  cup  with  a  broken  neck.  When  he  signed,  the  fans  wanted  him  gone.  Bert  Troutman,  a  German  paratrooper  prisoner  of  war  in  Lancashire.  After  the  war,  he  stayed.  In  1949,  Manchester  City  signed  him.  Protest  letters  poured  in.  Then  Manchester's  rabbi,  Alexander  Altman,  spoke  up.  Don't  punish  one  man  for  his  nation's  crimes.  Seven  years  later,  the  FA  Cup  final.  City  lead  Birmingham  3 -1.  17  minutes  left.  He  dives  at  Peter  Murphy's  feet.  A  knee  hits  his  neck.  No  substitutes  allowed.  So  he  plays  on  in  a  fog  and  keeps  saving.  City  win  the  cup.  Three  days  later,  an  x -ray.  His  neck  was  broken.  He  became  the  first  foreigner  voted  footballer  of  the  year.  The  keeper  they  didn't  want."
+ },
+ "verdict": "FAIL"
+}

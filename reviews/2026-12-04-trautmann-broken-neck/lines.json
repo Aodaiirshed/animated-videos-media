@@ -1,0 +1,13 @@
+[
+["hook", "He won the Cup with a broken neck.", 0.1],
+["twist", "When he signed, the fans wanted him gone.", 0.2],
+["context", "Bert Trautmann. A German paratrooper, prisoner of war in Lancashire. After the war, he stayed.", 0.1],
+["signing", "In 1949, Manchester City signed him. Protest letters poured in.", 0.1],
+["rabbi", "Then Manchester's rabbi, Alexander Altmann, spoke up. Don't punish one man for his nation's crimes.", 0.2],
+["final", "Seven years later, the FA Cup final. City lead Birmingham three, one.", 0.1],
+["collision", "Seventeen minutes left, he dives at Peter Murphy's feet. A knee hits his neck.", 0.15],
+["nosubs", "No substitutes allowed. So he plays on, in a fog, and keeps saving.", 0.15],
+["payoff", "City win the Cup. Three days later, an X-ray. His neck was broken.", 0.25],
+["legacy", "He became the first foreigner voted Footballer of the Year.", 0.15],
+["loop", "The keeper they didn't want.", 0.3]
+]

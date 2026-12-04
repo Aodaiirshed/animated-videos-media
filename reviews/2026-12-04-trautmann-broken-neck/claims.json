@@ -1,0 +1,280 @@
+[
+ {
+  "id": "c1",
+  "text": "Trautmann won the 1956 FA Cup final playing with a broken neck",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.rnz.co.nz/news/world/214943/death-of-fa-cup-hero-who-played-with-broken-neck",
+    "type": "article",
+    "supports": "played with broken neck, City's 3-1 lead"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/trautmann-had-real-pow-factor-1.548320",
+    "type": "article",
+    "supports": "played the final 17 minutes with a broken neck"
+   },
+   {
+    "url": "https://history.co.uk/this-day-in-history/05-may/bert-trautmann-breaks-neck-during-fa-cup-final",
+    "type": "article",
+    "supports": "win 3-1 ... neck was actually broken"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "His signing by Manchester City provoked protests",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://channel4.com/news/bert-trautmann-manchester-city-broken-neck",
+    "type": "article",
+    "supports": "The move led to protests in Manchester"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/trautmann-had-real-pow-factor-1.548320",
+    "type": "article",
+    "supports": "letters of protest began descending upon Maine Road"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bert_Trautmann",
+    "type": "article",
+    "supports": "bombarded the club with protest letters"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "German paratrooper held as POW in Lancashire; stayed in England after the war",
+  "where": "narration",
+  "scene": "context",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.lrb.co.uk/blog/2019/april/bert",
+    "type": "article",
+    "supports": "As a paratrooper; sent to a POW camp in Lancashire; stayed in Britain"
+   },
+   {
+    "url": "https://www.mancity.com/mancitylegends/trautmann-bert",
+    "type": "article",
+    "supports": "became a paratrooper; Camp 50 Ashton in Makerfield; declined repatriation and stayed in England"
+   },
+   {
+    "url": "https://www.rnz.co.nz/news/world/214943/death-of-fa-cup-hero-who-played-with-broken-neck",
+    "type": "article",
+    "supports": "held as a prisoner of war until 1948 in Lancashire"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Signed for Manchester City in 1949; protest letters poured in",
+  "where": "narration",
+  "scene": "signing",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.mancity.com/mancitylegends/trautmann-bert",
+    "type": "article",
+    "supports": "On 7th October 1949 ... signed"
+   },
+   {
+    "url": "https://www.lrb.co.uk/blog/2019/april/bert",
+    "type": "article",
+    "supports": "signed for Manchester City in October 1949"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/trautmann-had-real-pow-factor-1.548320",
+    "type": "article",
+    "supports": "Oct 1949; letters of protest"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Manchester's rabbi Alexander Altmann publicly urged that one man not be punished for his nation's crimes (narrated as paraphrase)",
+  "where": "narration",
+  "scene": "rabbi",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://channel4.com/news/bert-trautmann-manchester-city-broken-neck",
+    "type": "article",
+    "supports": "rabbi of Manchester, Alexander Altmann, intervened to insist one man should not be held responsible for the sins of his nation"
+   },
+   {
+    "url": "https://www.lrb.co.uk/blog/2019/april/bert",
+    "type": "article",
+    "supports": "Altmann: we would not try to punish an individual German who is unconnected with these crimes"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bert_Trautmann",
+    "type": "article",
+    "supports": "Altmann ... open letter to the Manchester Evening Chronicle"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Seven years later (1956) FA Cup final, City led Birmingham 3-1",
+  "where": "narration",
+  "scene": "final",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.thenationalnews.com/sport/trautmann-had-real-pow-factor-1.548320",
+    "type": "article",
+    "supports": "1956 FA Cup final; City leading 3-1 after 73 minutes"
+   },
+   {
+    "url": "https://channel4.com/news/bert-trautmann-manchester-city-broken-neck",
+    "type": "article",
+    "supports": "With Man City leading 3-1"
+   },
+   {
+    "url": "https://www.rnz.co.nz/news/world/214943/death-of-fa-cup-hero-who-played-with-broken-neck",
+    "type": "article",
+    "supports": "City's 3-1 lead, 1956 FA Cup final at Wembley"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "With 17 minutes left he dived at Peter Murphy's feet and was hit in the neck by Murphy's knee",
+  "where": "narration",
+  "scene": "collision",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.rnz.co.nz/news/world/214943/death-of-fa-cup-hero-who-played-with-broken-neck",
+    "type": "article",
+    "supports": "dive at the feet of ... Peter Murphy with 17 minutes left"
+   },
+   {
+    "url": "https://www.mancity.com/mancitylegends/trautmann-bert",
+    "type": "article",
+    "supports": "with 17 minutes to play ... hit on the neck by Peter Murphy's right knee"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bert_Trautmann",
+    "type": "article",
+    "supports": "hit in the neck by Murphy's right knee"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "No substitutes were allowed; he played on, later describing it as a fog, and made saves",
+  "where": "narration",
+  "scene": "nosubs",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.rnz.co.nz/news/world/214943/death-of-fa-cup-hero-who-played-with-broken-neck",
+    "type": "article",
+    "supports": "no substitutes were allowed; made crucial saves"
+   },
+   {
+    "url": "https://www.mancity.com/mancitylegends/trautmann-bert",
+    "type": "article",
+    "supports": "No substitutes were permitted; in a kind of fog"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/trautmann-had-real-pow-factor-1.548320",
+    "type": "article",
+    "supports": "three further stunning saves; as though I was standing in thick fog (Trautmann, 2008 interview)"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "City won the Cup; three days later an X-ray showed his neck was broken",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://channel4.com/news/bert-trautmann-manchester-city-broken-neck",
+    "type": "article",
+    "supports": "three days before X-rays confirmed he'd actually broken his neck"
+   },
+   {
+    "url": "https://www.rnz.co.nz/news/world/214943/death-of-fa-cup-hero-who-played-with-broken-neck",
+    "type": "article",
+    "supports": "Three days later an X-ray revealed he had dislocated five vertebrae, one fractured"
+   },
+   {
+    "url": "https://www.mancity.com/mancitylegends/trautmann-bert",
+    "type": "article",
+    "supports": "discovered 3 days later that he had broken his neck"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "1956 Footballer of the Year, the first foreigner to win it",
+  "where": "narration",
+  "scene": "legacy",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://channel4.com/news/bert-trautmann-manchester-city-broken-neck",
+    "type": "article",
+    "supports": "footballer of the year award - the first time won by a foreigner"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/trautmann-had-real-pow-factor-1.548320",
+    "type": "article",
+    "supports": "first foreigner to be named Footballer of the Year"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bert_Trautmann",
+    "type": "article",
+    "supports": "FWA Footballer of the Year shortly before the match"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Label: 17 MIN LEFT \u00b7 3-1 scoreboard 1956",
+  "where": "label",
+  "scene": "final",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.thenationalnews.com/sport/trautmann-had-real-pow-factor-1.548320",
+    "type": "article",
+    "supports": "3-1 after 73 minutes"
+   },
+   {
+    "url": "https://www.rnz.co.nz/news/world/214943/death-of-fa-cup-hero-who-played-with-broken-neck",
+    "type": "article",
+    "supports": "17 minutes left; 3-1"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Label: 3 DAYS LATER X-RAY",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://channel4.com/news/bert-trautmann-manchester-city-broken-neck",
+    "type": "article",
+    "supports": "three days"
+   },
+   {
+    "url": "https://www.mancity.com/mancitylegends/trautmann-bert",
+    "type": "article",
+    "supports": "3 days later"
+   }
+  ]
+ }
+]

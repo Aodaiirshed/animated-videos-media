@@ -1,0 +1,276 @@
+{
+ "video": "/home/claude/out/sff-trautmann-broken-neck.mp4",
+ "channel": "secretfootfiles",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 49.966667,
+  "video_duration": 49.966667,
+  "audio_duration": 49.946,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 32.636436462402344,
+  "f0_std": 33.19662857055664,
+  "f05_mean": 33.650508880615234,
+  "f0_to_05_diff": 4.486419677734375
+ },
+ "beats": {
+  "beats": [
+   1.25,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.25,
+   7.5,
+   8.75,
+   10.75,
+   11.5,
+   14.5,
+   15.0,
+   15.5,
+   16.0,
+   16.5,
+   18.25,
+   20.25,
+   20.75,
+   21.75,
+   23.0,
+   23.5,
+   24.75,
+   25.25,
+   25.75,
+   27.75,
+   28.25,
+   29.0,
+   29.75,
+   30.25,
+   30.75,
+   31.25,
+   31.75,
+   33.25,
+   35.0,
+   35.75,
+   37.25,
+   38.25,
+   39.0,
+   40.25,
+   40.75,
+   41.5,
+   42.25,
+   42.75,
+   43.5,
+   44.5,
+   45.0,
+   45.5,
+   47.75,
+   48.75
+  ],
+  "max_gap_s": 3.0,
+  "max_gap_at_s": 11.5,
+  "beats_per_10s": 10.0,
+  "gaps_over_limit": 0,
+  "mean_motion": 7.18,
+  "caption_rows_masked": [
+   10
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.3,
+  "true_peak_db": -1.2,
+  "lra": 2.1
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 49.97,
+   "expect": [
+    30,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 49.97,
+   "expect": [
+    35,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 32.6,
+    "std": 33.2
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 32.6,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 32.6,
+    "t0.5": 33.7
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 4.49,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 3.0,
+    "at_s": 11.5,
+    "beats_per_10s": 10.0
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.021,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.3,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.2,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "mirrored_text",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "skipped": "wordfreq not installed"
+   },
+   "expect": "skipped"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": false,
+   "hard": false,
+   "value": 148.8,
+   "expect": [
+    155,
+    195
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "narration_pace_wpm"
+ ],
+ "auto_score": 95.7,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "sheet.png",
+  "times_s": [
+   0.0,
+   7.5,
+   12.49,
+   17.49,
+   22.49,
+   27.48,
+   32.48,
+   37.48,
+   42.47,
+   47.47
+  ]
+ },
+ "comparison": {
+  "reference": "videos/v3/SecretFootFiles_Adriano_v2.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 20.1,
+   "beats_per_10s": 5.34,
+   "max_beat_gap_s": -1.75,
+   "integrated_lufs": 0.9,
+   "duration_s": -5.73
+  },
+  "verdict": "OK"
+ }
+}
