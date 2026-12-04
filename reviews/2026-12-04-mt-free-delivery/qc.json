@@ -1,0 +1,252 @@
+{
+ "video": "/home/claude/mt/mix/final.mp4",
+ "channel": "moneytrap",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 44.503,
+  "video_duration": 44.4,
+  "audio_duration": 44.503,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 43.26051712036133,
+  "f0_std": 53.97592544555664,
+  "f05_mean": 43.89963150024414,
+  "f0_to_05_diff": 7.919506072998047
+ },
+ "beats": {
+  "beats": [
+   1.75,
+   2.25,
+   2.75,
+   3.5,
+   4.25,
+   6.0,
+   6.5,
+   7.25,
+   8.0,
+   9.75,
+   10.25,
+   10.75,
+   11.25,
+   11.75,
+   12.5,
+   13.25,
+   14.0,
+   15.0,
+   15.75,
+   16.5,
+   17.25,
+   18.0,
+   20.0,
+   21.25,
+   21.75,
+   23.0,
+   23.5,
+   24.75,
+   25.25,
+   26.0,
+   27.75,
+   28.25,
+   28.75,
+   29.25,
+   29.75,
+   30.25,
+   32.5,
+   34.25,
+   34.75,
+   35.25,
+   36.0,
+   36.5,
+   38.25,
+   39.0,
+   40.0,
+   41.0,
+   41.75,
+   42.5,
+   43.0
+  ],
+  "max_gap_s": 2.25,
+  "max_gap_at_s": 30.25,
+  "beats_per_10s": 11.01,
+  "gaps_over_limit": 0,
+  "mean_motion": 4.21,
+  "caption_rows_masked": [
+   8
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.1,
+  "true_peak_db": -1.7,
+  "lra": 2.1
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 44.5,
+   "expect": [
+    27,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 44.5,
+   "expect": [
+    30,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 43.3,
+    "std": 54.0
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 43.3,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 43.3,
+    "t0.5": 43.9
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 7.92,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 2.25,
+    "at_s": 30.25,
+    "beats_per_10s": 11.01
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.103,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.1,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.7,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 129.3,
+   "expect": [
+    125,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/mt/ep05/sheet.png",
+  "times_s": [
+   0.0,
+   6.68,
+   11.13,
+   15.58,
+   20.03,
+   24.48,
+   28.93,
+   33.38,
+   37.83,
+   42.28
+  ]
+ }
+}

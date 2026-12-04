@@ -1,0 +1,79 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 3.242,
+  "narration": "اشترى سامي شيئاً لا يحتاجُه… فقط ليحصلَ على التوصيلِ المجّاني!",
+  "visual": "Frame 0: gold «توصيل مجّاني» tag swinging in a spotlight, charger already falling into Sami's cart; red ✕ ring on «لا»; delivery scooter rolls in on «التوصيل»"
+ },
+ {
+  "scene": "cart",
+  "t0": 3.533,
+  "t1": 6.267,
+  "narration": "سلّتُه بخمسةٍ وثمانين، والتوصيلُ بعشرة.",
+  "visual": "Phone checkout: 3 items slide in on «سلّته»; «المشتريات 85» pops on the number; «التوصيل +10» shakes red; a coin flies from Sami"
+ },
+ {
+  "scene": "nudge",
+  "t0": 6.475,
+  "t1": 10.116,
+  "narration": "ثمّ ظهرت رسالة: أضِف خمسةَ عشرَ فقط… والتوصيلُ مجّاني.",
+  "visual": "Notification banner drops on «رسالة»: «أضِف [15] والتوصيل مجّاني»; threshold bar fills to 85 %, missing 15 % pulses; «مجّاني!» badge"
+ },
+ {
+  "scene": "add",
+  "t0": 10.324,
+  "t1": 13.106,
+  "narration": "فأضافَ شاحناً بخمسةٍ وعشرين، لا يحتاجُه.",
+  "visual": "Shelf scrolls; charger + tag 25 arc into the cart on «شاحناً»; bar hits 100 → green + confetti; hard cut on «لا» to a drawer already holding 3 chargers, the 4th drops in («شاحنٌ… رابع!») — signature moment"
+ },
+ {
+  "scene": "math",
+  "t0": 13.314,
+  "t1": 16.368,
+  "narration": "فدفعَ مئةً وعشرة… بدلَ خمسةٍ وتسعين.",
+  "visual": "Balance scale: red 110 «مع الشاحن» vs gold 95 «بلا شاحن»; «دفع زيادة +15» on «وتسعين»"
+ },
+ {
+  "scene": "reveal",
+  "t0": 16.66,
+  "t1": 21.03,
+  "narration": "وهنا اللعبة: حدُّ التوصيلِ المجّاني يدفعُنا إلى تكبيرِ السلّة.",
+  "visual": "«اللعبة» title punch + gold flash; finish ribbon «حدّ التوصيل المجّاني»; Sami walks a moving floor, arrow pushes, cart grows 1→1.45 with new boxes on «تكبير»"
+ },
+ {
+  "scene": "science",
+  "t0": 21.28,
+  "t1": 24.705,
+  "narration": "ودراساتُ التسويق تؤكّد: هذه العروضُ ترفعُ قيمةَ الطلبات.",
+  "visual": "Two papers (Marketing Science / HBS) pop on «ودراسات»; «قيمة الطلب» receipt unrolls longer + green ▲ on «ترفع» (illustrative, no numbers); source line"
+ },
+ {
+  "scene": "cost",
+  "t0": 24.955,
+  "t1": 29.823,
+  "narration": "فالتوصيلُ له تكلفةٌ دائماً… تُغطّيها الحدودُ، أو الاشتراكات، أو أرباحُ البائع.",
+  "visual": "Scooter drives in, red «تكلفة» tag; three sources pop on their words (الحدّ الأدنى / اشتراك / ربح البائع), coins stream from each into the delivery box"
+ },
+ {
+  "scene": "legit",
+  "t0": 30.073,
+  "t1": 35.723,
+  "narration": "العرضُ نفسُه مشروع؛ أمّا الرسومُ الإجباريّةُ المخفيّةُ حتى الدفع، فحظرَتها بريطانيا.",
+  "visual": "Right: green panel «شرطٌ واضح» free delivery over [100] ✓ on «مشروع». Left: checkout where «رسوم إلزامية +?» drips in on «المخفيّة», red «محظور» stamp on «فحظرتها», «بريطانيا» badge, DMCC source line"
+ },
+ {
+  "scene": "payoff",
+  "t0": 35.973,
+  "t1": 40.693,
+  "narration": "فقبلَ أن تضيفَ شيئاً لتصلَ إلى الحدّ، قارِن سعرَه برسومِ التوصيل… وادفعِ الأقلّ.",
+  "visual": "Scale: extra product (charger, 25) vs delivery fee (10); «قارِن قبل أن تضيف»; 10 glows + ✓ on «الأقلّ», charger fades"
+ },
+ {
+  "scene": "outro",
+  "t0": 41.027,
+  "t1": 43.103,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Story frame: Sami, small cart, scooter arrives, parcel lands on «قبل», tag 10 spins + gold flash on «الثمن»; «الفخ المالي» + spoken slogan overlay"
+ }
+]

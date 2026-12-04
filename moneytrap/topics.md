@@ -9,6 +9,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-01 | 02 | لماذا الطابعة رخيصة والحبر غالٍ؟ | printer-ink | reviews/2026-12-01-mt-printer-ink |
 | 2026-12-02 | 03 | كيف يؤثر حجم الفشار المتوسط على اختيارك؟ | decoy-popcorn | reviews/2026-12-02-mt-decoy-popcorn |
 | 2026-12-03 | 04 | كيف تجعلك التجربة المجانية تدفع المال؟ | free-trial | reviews/2026-12-03-mt-free-trial |
+| 2026-12-04 | 05 | هل التوصيل المجاني مجاني فعلاً؟ | free-delivery | reviews/2026-12-04-mt-free-delivery |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟
