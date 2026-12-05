@@ -1,0 +1,22 @@
+[
+ {"id":"c1","text":"قصة سامي توضيحية: الاشتراك سهل والإلغاء صعب (عقبات الإلغاء/obstruction) ممارسة موثّقة لدى الجهات الرقابية","where":"label","scene":"hook","label":"confirmed","sources":[
+  {"type":"regulator","url":"https://www.oecd.org/en/blogs/2024/09/six-dark-patterns-used-to-manipulate-you-when-shopping-online.html","supports":"OECD (2024): 'It is often easy to sign up for a service, but when it comes time to cancel'; 'significantly harder to exit a service than it was to enter.'"},
+  {"type":"regulator","url":"https://ised-isde.canada.ca/site/office-consumer-affairs/en/types-dark-patterns","supports":"ISED Canada, Obstruction: 'making it easy to create an account or sign up for a service, but making it difficult to delete the account or cancel the subscription.'"}]},
+ {"id":"c2","text":"عقبات سامي (زر إلغاء مخفي، رسالة عاطفية 'ستخسر كل شيء'، طلب الاتصال هاتفياً) أمثلة توضيحية مركّبة من ممارسات موثّقة، لا من شركة بعينها","where":"label","scene":"steps","label":"confirmed","sources":[
+  {"type":"regulator","url":"https://www.oecd.org/en/blogs/2024/09/six-dark-patterns-used-to-manipulate-you-when-shopping-online.html","supports":"OECD: 'the cancellation process hidden in complex links and buried in the fine print.'"},
+  {"type":"regulator","url":"https://ised-isde.canada.ca/site/office-consumer-affairs/en/types-dark-patterns","supports":"ISED: emotive language 'also known as confirmshaming'"},
+  {"type":"law-firm","url":"https://stripe.com/resources/more/mandatory-cancellation-button-germany","supports":"Stripe on §312k BGB: extra hurdles such as 'phone confirmations' are not allowed after the cancel button"}]},
+ {"id":"c3","text":"الجهات الرقابية تسمّي هذه الممارسات 'الأنماط المظلمة' (dark patterns)، ومنها صعوبة إلغاء الاشتراكات","where":"narration","scene":"reveal","label":"confirmed","sources":[
+  {"type":"regulator","url":"https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers","supports":"FTC (15 Sep 2022): dark patterns incl. 'making it difficult for consumers to cancel subscriptions or charges'"},
+  {"type":"regulator","url":"https://www.oecd.org/en/blogs/2024/09/six-dark-patterns-used-to-manipulate-you-when-shopping-online.html","supports":"OECD 'six dark patterns' list incl. '6. Cancellation hurdles' and '4. Subscription traps'"}]},
+ {"id":"c4","text":"في دراسة على نوادٍ رياضية، ظلّ أعضاء الاشتراك الشهري يدفعون أكثر من شهرين في المتوسط بين آخر زيارة والإلغاء (2.31 شهراً)","where":"narration","scene":"science","label":"confirmed","sources":[
+  {"type":"paper","url":"https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf","supports":"DellaVigna & Malmendier (2006) AER 96(3), Table 1: 'Interval between last attendance and termination 2.31 full months'"},
+  {"type":"paper","url":"https://www.nber.org/system/files/working_papers/w10819/w10819.pdf","supports":"NBER w10819 version of the same study (same data)"},
+  {"type":"news","url":"https://timharford.com/2023/11/netflix-and-bill-the-high-price-of-a-subscription-lifestyle/","supports":"Harford (FT, 2023): monthly members 'let more than two months elapse between the last visit and the moment they got round to cancelling'"}]},
+ {"id":"c5","text":"الاشتراك ممارسة مشروعة؛ ألمانيا تُلزم مواقع العقود الطويلة بزر إلغاء واضح منذ 1 يوليو 2022 (§312k BGB)","where":"narration","scene":"legit","label":"confirmed","sources":[
+  {"type":"consumer-body","url":"https://www.test.de/Gesetz-fuer-faire-Verbrauchervertraege-Langlaufende-Vertraege-werden-fairer-5600636-0/","supports":"Stiftung Warentest: 'Seit Juli 2022 müssen Websites ... eine leicht auffindbare und gut lesbare Kündigungsschaltfläche haben'"},
+  {"type":"company","url":"https://stripe.com/resources/more/mandatory-cancellation-button-germany","supports":"Stripe: §312k BGB 'came into effect on July 1, 2022'; 'The button must be highly visible'"}]},
+ {"id":"c6","text":"نصيحة: ابحث عن طريقة الإلغاء قبل الاشتراك؛ إن لم تجدها فلا تشترك (رأي تحريري مبني على أن صعوبة الإلغاء ممارسة موثقة)","where":"label","scene":"payoff","label":"confirmed","sources":[
+  {"type":"regulator","url":"https://www.oecd.org/en/blogs/2024/09/six-dark-patterns-used-to-manipulate-you-when-shopping-online.html","supports":"cancellation hurdles / subscription traps documented"},
+  {"type":"regulator","url":"https://ised-isde.canada.ca/site/office-consumer-affairs/en/types-dark-patterns","supports":"obstruction: hard to cancel 'in hopes that you will abandon the task'"}]}
+]

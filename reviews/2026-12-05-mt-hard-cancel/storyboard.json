@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "t0": 0.125,
+  "t1": 3.965,
+  "narration": "اشتركَ سامي بنقرةٍ واحدة… لكنّ الإلغاءَ كان متاهة!",
+  "visual": "Frame 0: phone with glowing gold «اشترك» button, finger tapping, ripple; ✓ on «بنقرة»; badge «نقرة واحدة». On «لكن» the phone flies off and a 2.5D gold maze tilts in; Sami's token wanders; red «إلغاء» exit flares + shake on «متاهة»."
+ },
+ {
+  "id": "hunt",
+  "t0": 4.257,
+  "t1": 7.99,
+  "narration": "بحثَ عن زرِّ الإلغاء، فوجدَه مخبّأً في آخرِ القائمة.",
+  "visual": "Settings menu scrolls fast (motion blur) under Sami's magnifier; «أين زرّ الإلغاء؟» on «زر»; «مخبّأ في الأسفل» on «مخبأ»; on «آخر» the lens lands on a tiny grey «إلغاء» link and enlarges it."
+ },
+ {
+  "id": "steps",
+  "t0": 8.198,
+  "t1": 13.687,
+  "narration": "ثمّ سؤال: لماذا تُغادرُنا؟ ثمّ تحذير: ستخسرُ كلَّ شيء! ثمّ: اتّصلْ بنا.",
+  "visual": "Three hurdle cards slam in on «سؤال»/«تحذير»/«اتصل», each pushing the previous one back in depth: survey radios; red warning + cracking heart on «ستخسر»; ringing phone + hold spinner. Progress dots fill but the end stays «…»."
+ },
+ {
+  "id": "quit",
+  "t0": 13.937,
+  "t1": 16.75,
+  "narration": "فتعبَ سامي… وبقيَ يدفعُ كلَّ شهر.",
+  "visual": "Sami slumps (sweat, eyes shut), phone slips from his hand; wall calendar flips month after month on «يدفع كل شهر», a coin leaves for «الاشتراك» each month, stamp «تمّ الخصم»."
+ },
+ {
+  "id": "reveal",
+  "t0": 17.042,
+  "t1": 23.789,
+  "narration": "وهنا اللعبة: دخولٌ سهل… وخروجٌ صعب. والجهاتُ الرقابيّةُ تسمّيها: الأنماطَ المظلمة.",
+  "visual": "Signature: a huge gold doorway swings open (arrows in, «دخول سهل») vs a tiny red door that gets three padlocks + chains («خروج صعب»); doors recede, «الجهات الرقابية» shield badge; dark vignette spreads as «الأنماط المظلمة / Dark Patterns» lands. Source FTC 2022 · OECD 2024."
+ },
+ {
+  "id": "science",
+  "t0": 24.039,
+  "t1": 29.858,
+  "narration": "وفي دراسةٍ على أنديةٍ رياضيّة، ظلَّ الأعضاءُ يدفعون أكثرَ من شهرين بعد آخرِ زيارة.",
+  "visual": "Study sheet + gym membership card that gathers dust; RTL timeline «آخر زيارة» (dumbbell pin) → red bar grows with coins falling → «الإلغاء»; badge «أكثر من شهرين». Source DellaVigna & Malmendier, AER 2006."
+ },
+ {
+  "id": "legit",
+  "t0": 30.108,
+  "t1": 34.87,
+  "narration": "الاشتراكُ نفسُه مشروع؛ لكنّ ألمانيا ألزمَت المواقعَ بزرِّ إلغاءٍ واضح.",
+  "visual": "«الاشتراك» card + green ✓ «مشروع»; it shrinks aside on «لكن»; German flag + «ألمانيا», «بالقانون» stamp on «ألزمت»; phone with a pulsing red «ألغِ الآن» button, finger presses on «واضح» → «تمّ الإلغاء ✓». Source §312k BGB, 1 Jul 2022."
+ },
+ {
+  "id": "payoff",
+  "t0": 35.12,
+  "t1": 39.933,
+  "narration": "فقبلَ أن تشترك، ابحثْ أوّلاً عن زرِّ الإلغاء… فإن لم تجدْه، فلا تشترك.",
+  "visual": "«ابحث عن المخرج أولاً»: two plan screens; the lens finds «إلغاء في أيّ وقت» on the right (✓), finds only «؟» on the left → stamp «لا تشترك» on «فلا تشترك»."
+ },
+ {
+  "id": "outro",
+  "t0": 40.267,
+  "t1": 42.732,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Callback to the hook maze: Sami's token now walks straight out of the exit; «خرجت ✓»; logo «الفخ المالي» + spoken slogan words lighting up, gold flash on «الثمن»."
+ }
+]

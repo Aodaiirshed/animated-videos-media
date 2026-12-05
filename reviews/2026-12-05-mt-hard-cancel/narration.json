@@ -1,0 +1,37 @@
+{
+ "channel": "moneytrap",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadaltager",
+ "speed_or_rate": 1.05,
+ "delivery_instructions": "راوٍ عربي واثق وطبيعي بالفصحى المبسطة، نبرة ذكية فيها لمسة كشف وفضول. إيقاع حيوي.",
+ "duration_s": 43.232,
+ "voice_stem_levels": {
+  "lufs": -16.0,
+  "true_peak_db": -1.5
+ },
+ "auto_qc": {
+  "duration_s": 51.86,
+  "issues": [],
+  "pass": true
+ },
+ "fallback_used": false,
+ "fallback_log": [],
+ "cache_hits": 0,
+ "quota_today": {
+  "gemini": 0,
+  "chirp": 0
+ },
+ "month_spend_usd": 0,
+ "monthly_cap_usd": 6.0,
+ "licensing": "Gemini API free tier: Google claims no ownership of output; free-tier inputs/outputs may be used by Google and human-reviewed (scripts are public anyway). Low daily request quota.",
+ "backend": "github-actions",
+ "backend_job_id": "20261205T115026-moneytrap-9f9dc47c",
+ "narration_cost_usd": 0.02237,
+ "backend_cache_hit": false,
+ "shared_month_spend_usd": 0.46022,
+ "words_per_minute": 123.5,
+ "pronunciation_issues": "listen-check required (auto QC cannot hear mispronunciations)",
+ "tempo_T": 1.2,
+ "hybrid": "take1 + science line from take2 (20261205T115536-moneytrap-c65f5386)"
+}
