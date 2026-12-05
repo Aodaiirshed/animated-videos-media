@@ -106,5 +106,11 @@
   "channel": "historicalmysteries",
   "gpt_sha256": "d98beefc1a933ba01e81a31634abd11033a4de1665a77efeff4297f0cfc3dd0a",
   "recorded_at": "2026-12-05T17:18:20+00:00"
+ },
+ {
+  "folder": "2026-12-05-muadh",
+  "channel": "daftarnoor",
+  "gpt_sha256": "c2655c2a1687af0b5758b2c7f8bc40e4fdf7de70a4c925992c2b1d970d47faa2",
+  "recorded_at": "2026-12-05T20:15:41+00:00"
  }
 ]
