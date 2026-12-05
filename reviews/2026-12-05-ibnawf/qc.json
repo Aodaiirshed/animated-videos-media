@@ -1,0 +1,267 @@
+{
+ "video": "/home/claude/work/sahaba/out/sahaba-23-ibnawf.mp4",
+ "channel": "daftarnoor",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 47.7,
+  "video_duration": 47.666667,
+  "audio_duration": 47.7,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 46.0919303894043,
+  "f0_std": 43.13743209838867,
+  "f05_mean": 46.056461334228516,
+  "f0_to_05_diff": 3.544105052947998
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   0.75,
+   3.0,
+   3.5,
+   4.25,
+   5.25,
+   6.25,
+   7.75,
+   9.5,
+   10.0,
+   11.75,
+   12.25,
+   13.25,
+   14.75,
+   16.5,
+   17.0,
+   17.5,
+   19.5,
+   20.5,
+   21.0,
+   22.0,
+   23.0,
+   23.5,
+   24.25,
+   25.25,
+   25.75,
+   26.25,
+   26.75,
+   28.5,
+   29.0,
+   30.75,
+   32.25,
+   32.75,
+   33.25,
+   33.75,
+   34.25,
+   34.75,
+   35.25,
+   35.75,
+   36.25,
+   37.25,
+   37.75,
+   38.25,
+   38.75,
+   39.5,
+   40.25,
+   41.0,
+   41.5,
+   42.75
+  ],
+  "max_gap_s": 5.0,
+  "max_gap_at_s": 42.75,
+  "beats_per_10s": 10.26,
+  "gaps_over_limit": 1,
+  "mean_motion": 5.43,
+  "caption_rows_masked": [
+   7
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.3,
+  "true_peak_db": -1.5,
+  "lra": 2.9
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 47.7,
+   "expect": [
+    22,
+    62
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 47.7,
+   "expect": [
+    25,
+    55
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 46.1,
+    "std": 43.1
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 46.1,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 46.1,
+    "t0.5": 46.1
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 3.54,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": false,
+   "hard": false,
+   "value": {
+    "max_gap_s": 5.0,
+    "at_s": 42.75,
+    "beats_per_10s": 10.26
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.033,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.3,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.5,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": false,
+   "hard": false,
+   "value": 106.8,
+   "expect": [
+    110,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "visual_beat_cadence",
+  "narration_pace_wpm"
+ ],
+ "auto_score": 90.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/n23/sheet.png",
+  "times_s": [
+   0.0,
+   7.16,
+   11.93,
+   16.7,
+   21.46,
+   26.24,
+   31.01,
+   35.77,
+   40.55,
+   45.32
+  ]
+ },
+ "comparison": {
+  "reference": "videos/v3/DaftarNoor_FatimaAlFihri_v2.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 15.0,
+   "beats_per_10s": 0.57,
+   "max_beat_gap_s": 1.75,
+   "integrated_lufs": 1.1,
+   "duration_s": -8.07
+  },
+  "verdict": "OK"
+ }
+}

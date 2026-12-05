@@ -1,0 +1,218 @@
+[
+ {
+  "id": "c1",
+  "text": "Sa'd offered Abd al-Rahman half his wealth; Abd al-Rahman asked to be shown the market (hook)",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://en.tohed.com/hadith/bukhari/2049",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2049",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "أُقَاسِمُكَ مَالِي نِصْفَيْنِ … دُلُّونِي عَلَى السُّوقِ"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:2048",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2048",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "Sa'd offers half his wealth; Abd al-Rahman asks for a market where trade is practised"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Abd al-Rahman ibn Awf came to Madinah as an emigrant; the Prophet made him a brother of Sa'd ibn al-Rabi'",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://surahquran.com/Hadith-411.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2048",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih); page grading [صحيح]",
+    "supports": "لما قدمنا المدينة آخى رسول الله ﷺ بيني وبين سعد بن الربيع"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:3937",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3937",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "the Prophet established a bond of brotherhood between him and Sa'd bin Ar-Rabi' al-Ansari"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/bukhari/2049",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2049",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "قدم عبد الرحمن بن عوف المدينة فآخى النبي ﷺ بينه وبين سعد بن الربيع"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Sa'd said: I am the wealthiest of the Ansar; I will divide my wealth with you in two halves",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://surahquran.com/Hadith-411.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2048",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih); page grading [صحيح]",
+    "supports": "إني أكثر الأنصار مالا، فأقسم لك نصف مالي"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-414.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3780",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih); page grading [صحيح]",
+    "supports": "فأقسم مالي نصفين"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/bukhari/2049",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2049",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "أُقَاسِمُكَ مَالِي نِصْفَيْنِ"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:2048",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2048",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "I am the richest of the Ansar … half of my wealth"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Abd al-Rahman replied: May Allah bless you in your family and wealth; show me the market",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://en.tohed.com/hadith/bukhari/2049",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2049",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "بَارَكَ اللهُ لَكَ فِي أَهْلِكَ وَمَالِكَ، دُلُّونِي عَلَى السُّوقِ"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-420.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2049",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih); page grading [صحيح]",
+    "supports": "بارك الله لك في أهلك ومالك، دلوني على السوق"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-414.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3780",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih); page grading [صحيح]",
+    "supports": "بارك الله لك في أهلك ومالك، أين سوقكم؟"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "He went to the market, traded, and came back having earned some dried curd (aqit) and ghee",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://en.tohed.com/hadith/bukhari/2049",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2049",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "فَرَبِحَ … أَقِطًا وَسَمْنًا"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-411.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2048",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih); page grading [صحيح]",
+    "supports": "فغدا إليه عبد الرحمن فأتى بأقط وسمن"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Shortly afterwards he came having married, with a dower of the weight of a date-stone of gold",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://surahquran.com/Hadith-411.html",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2048",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih); page grading [صحيح]",
+    "supports": "فما لبث أن جاء عبد الرحمن عليه أثر صفرة … زنة نواة من ذهب"
+   },
+   {
+    "url": "https://en.tohed.com/hadith/bukhari/2049",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "2049",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "نَوَاةً مِنْ ذَهَبٍ"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:3937",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3937",
+    "grading": "sahih",
+    "grader": "al-Bukhari (Sahih)",
+    "supports": "a piece of gold about the weight of a date stone"
+   },
+   {
+    "url": "https://surahquran.com/Hadith-18300.html",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "1427",
+    "grading": "sahih",
+    "grader": "Muslim (Sahih)",
+    "supports": "كم أصدقتها؟ فقلت نواة (من ذهب في حديث إسحاق)"
+   }
+  ]
+ }
+]

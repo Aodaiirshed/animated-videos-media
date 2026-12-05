@@ -1,0 +1,35 @@
+{
+ "channel": "daftarnoor",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadaltager",
+ "speed_or_rate": 1.05,
+ "delivery_instructions": "راوٍ عربي دافئ وطبيعي بالفصحى المبسطة، أسلوب قصصي تعليمي هادئ وجذاب. ليس مذيع أخبار، وبلا مبالغة مسرحية. وقفات قصيرة قبل اللحظات المؤثرة.",
+ "duration_s": 46.08,
+ "voice_stem_levels": {
+  "lufs": -16.1,
+  "true_peak_db": -1.5
+ },
+ "auto_qc": {
+  "duration_s": 46.08,
+  "issues": [],
+  "pass": true
+ },
+ "fallback_used": false,
+ "fallback_log": [],
+ "cache_hits": 0,
+ "quota_today": {
+  "gemini": 0,
+  "chirp": 0
+ },
+ "month_spend_usd": 0,
+ "monthly_cap_usd": 6.0,
+ "licensing": "Gemini API free tier: Google claims no ownership of output; free-tier inputs/outputs may be used by Google and human-reviewed (scripts are public anyway). Low daily request quota.",
+ "backend": "github-actions",
+ "backend_job_id": "20261205T202516-daftarnoor-813ac7d1",
+ "narration_cost_usd": 0.01057,
+ "backend_cache_hit": false,
+ "shared_month_spend_usd": 0.49503,
+ "words_per_minute": 113.8,
+ "pronunciation_issues": "listen-check required (auto QC cannot hear mispronunciations)"
+}
