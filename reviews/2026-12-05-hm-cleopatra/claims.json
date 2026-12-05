@@ -1,0 +1,183 @@
+[
+ {
+  "id": "tomb",
+  "text": "Cleopatra's tomb has never been found (2025 Taposiris Magna sunken port is not linked to the tomb)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/history/article/cleopatra-tomb-port-taposiris-magna",
+    "type": "news",
+    "supports": "even though we have not discovered the tomb of Cleopatra (Sept 2025)"
+   },
+   {
+    "url": "https://www.livescience.com/archaeology/ancient-egyptians/how-did-cleopatra-really-die",
+    "type": "news",
+    "supports": "hasn't found the queen's mausoleum (Nov 2026)"
+   }
+  ]
+ },
+ {
+  "id": "throne18",
+  "text": "She took the throne at about 18 (51 BC), nominally with her brother Ptolemy XIII",
+  "where": "narration",
+  "scene": "c1b",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/cleopatra",
+    "type": "encyclopedia",
+    "supports": "In 51 B.C. ... the Egyptian throne passed to 18-year-old Cleopatra"
+   },
+   {
+    "url": "https://www.worldhistory.org/Cleopatra_VII",
+    "type": "encyclopedia",
+    "supports": "When she was 18 years old, her father died, leaving her the throne"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/cleopatra-tomb-port-taposiris-magna",
+    "type": "news",
+    "supports": "ascended the throne at 18"
+   }
+  ]
+ },
+ {
+  "id": "greeks",
+  "text": "Her family were Macedonian Greeks descended from Alexander the Great's general Ptolemy",
+  "where": "narration",
+  "scene": "c2b",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/cleopatra",
+    "type": "encyclopedia",
+    "supports": "dynasty of Macedonian rulers founded by Ptolemy, who served as general under Alexander the Great"
+   },
+   {
+    "url": "https://www.worldhistory.org/Cleopatra_VII",
+    "type": "encyclopedia",
+    "supports": "The Ptolemaic line, of Macedonian-Greek ethnicity ... Ptolemy I Soter"
+   },
+   {
+    "url": "https://musea-archive.univ-angers.fr/exhibits/show/out-of-the-gynaeceum--a-new-lo/cleopatra--femme-fatale-",
+    "type": "university",
+    "supports": "princess of Macedonian origin and Greek culture"
+   }
+  ]
+ },
+ {
+  "id": "languages",
+  "text": "An ancient writer (Plutarch) says she spoke many languages, while the kings before her had not even tried to learn Egyptian. Said as Plutarch's account; her actual fluency is debated (Musea).",
+  "where": "narration",
+  "scene": "c3",
+  "label": "confirmed",
+  "who": "Plutarch, Life of Antony 27.4",
+  "when": "c. 100 AD",
+  "sources": [
+   {
+    "url": "https://cts.perseids.org/read/greekLit/tlg0007/tlg058/perseus-eng2/27.1-27.4",
+    "type": "primary",
+    "supports": "she knew the speech of many other peoples also, although the kings of Egypt before her had not even made an effort to learn the native language"
+   },
+   {
+    "url": "https://www.worldhistory.org/Cleopatra_VII",
+    "type": "encyclopedia",
+    "supports": "earlier Ptolemies ... without ever learning the Egyptian language; Cleopatra was fluent in Egyptian"
+   },
+   {
+    "url": "https://www.history.com/articles/cleopatra",
+    "type": "encyclopedia",
+    "supports": "She spoke as many as a dozen languages ... according to Plutarch"
+   }
+  ]
+ },
+ {
+  "id": "beauty",
+  "text": "Plutarch says her beauty was not incomparable; her conversation and the sweetness of her voice captivated people",
+  "where": "narration",
+  "scene": "c4",
+  "label": "confirmed",
+  "who": "Plutarch, Life of Antony 27.2-3",
+  "when": "c. 100 AD",
+  "sources": [
+   {
+    "url": "https://cts.perseids.org/read/greekLit/tlg0007/tlg058/perseus-eng2/27.1-27.4",
+    "type": "primary",
+    "supports": "her beauty ... was in itself not altogether incomparable ... converse with her had an irresistible charm ... sweetness also in the tones of her voice"
+   },
+   {
+    "url": "https://www.worldhistory.org/Cleopatra_VII",
+    "type": "encyclopedia",
+    "supports": "the ancient writers uniformly praise her intelligence and charm over her physical attributes"
+   },
+   {
+    "url": "https://musea-archive.univ-angers.fr/exhibits/show/out-of-the-gynaeceum--a-new-lo/cleopatra--femme-fatale-",
+    "type": "university",
+    "supports": "a voice whose timbre itself was a source of pleasure"
+   }
+  ]
+ },
+ {
+  "id": "moon",
+  "text": "She lived closer in time to the Moon landing (1969) than to the building of the Great Pyramid (c. 2560 BC); she died 30 BC",
+  "where": "narration",
+  "scene": "c5",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html",
+    "type": "news",
+    "supports": "born ~2,500 years after the Great Pyramid ... ~2,000 years before the first lunar landing"
+   },
+   {
+    "url": "https://britannica.com/one-good-fact/how-was-ancient-egypt-ancient-even-to-cleopatra",
+    "type": "encyclopedia",
+    "supports": "pyramid finished in the early 25th century BCE; Cleopatra born 70 BCE"
+   }
+  ]
+ },
+ {
+  "id": "rome",
+  "text": "She won over Julius Caesar, then Mark Antony, and lost to Octavian, later Augustus, Rome's first emperor (Actium 31 BC)",
+  "where": "narration",
+  "scene": "c6",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/cleopatra",
+    "type": "encyclopedia",
+    "supports": "romantic liaisons and military alliances with ... Julius Caesar and Mark Antony ... Octavian's forces soundly defeated those of Antony and Cleopatra"
+   },
+   {
+    "url": "https://www.livescience.com/archaeology/ancient-egyptians/how-did-cleopatra-really-die",
+    "type": "news",
+    "supports": "lost the Battle of Actium to Octavian, who would later become Rome's first emperor, Augustus"
+   },
+   {
+    "url": "https://www.worldhistory.org/Cleopatra_VII",
+    "type": "encyclopedia",
+    "supports": "Octavian would defeat Cleopatra and Antony in the Battle of Actium in 31 BCE"
+   }
+  ]
+ },
+ {
+  "id": "asp",
+  "text": "(description only) The snake-bite story may be a legend: according to most historians today, the means of her death is uncertain",
+  "where": "label",
+  "scene": "pack",
+  "label": "disputed",
+  "sources": [
+   {
+    "url": "https://www.livescience.com/archaeology/ancient-egyptians/how-did-cleopatra-really-die",
+    "type": "news",
+    "supports": "most historians today doubt that a snake was involved at all"
+   },
+   {
+    "url": "https://www.history.com/articles/cleopatra",
+    "type": "encyclopedia",
+    "supports": "The means of her death is uncertain"
+   }
+  ]
+ }
+]

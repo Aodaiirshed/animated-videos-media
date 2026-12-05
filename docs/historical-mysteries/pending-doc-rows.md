@@ -109,3 +109,19 @@ Somerton Man / Tamam Shud (checked 4 Dec 2026):
 - 2022: Derek Abbott + Colleen Fitzpatrick named Carl "Charles" Webb (b. 1905 Footscray; electrical engineer/instrument maker, Melbourne). Exhumed May 2021. https://indaily.com.au/news/local/2022/07/27/somerton-mans-identity-revealed-professor-says
 - ABC 6 Jul 2026: SAPOL coronial investigation "complex and ongoing", report to the coroner pending; coroner decides on an inquest; Abbott "99.99 per cent sure". https://www.abc.net.au/news/2026-07-06/sa-police-report-coroner-into-somerton-man-case-very-soon/106869302 → re-check before any follow-up video (coroner findings were expected late 2026).
 - Not used: DNA source (death mask vs hair vs plaster bust, sources differ); digitalis theory.
+
+## 2026-12-05 · for history/topic-backlog.md "Used topics"
+- Cleopatra VII: lost tomb, Greek dynasty, Plutarch on languages/voice, Moon-landing time fact (hm-cleopatra, 5 Dec, GUESSWHO)
+- Backlog candidates from GPT review 4 Dec (score before use, MYSTERY): Rosetta Stone (decipherment); Antikythera mechanism ("new tech reads the past"). Voynich already used.
+
+## 2026-12-05 · for history/performance-log.md
+| 2026-12-05 | hm-cleopatra | Guess Who: Her Tomb Has Never Been Found | famous people's hidden truths | guesswho | adjacent | 47 s | QC 87.5 | voice: Gemini 3.8 Flash TTS Orus, 170 wpm | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-05 · for history/research-cache.md
+Cleopatra VII (checked 5 Dec 2026):
+- Tomb not found; Sept 2025 Martinez/Ballard sunken port off Taposiris Magna, "may have been" used in her time, not linked to the tomb. https://www.nationalgeographic.com/history/article/cleopatra-tomb-port-taposiris-magna · Live Science Nov 2026: Goddio "hasn't found the queen's mausoleum" https://www.livescience.com/archaeology/ancient-egyptians/how-did-cleopatra-really-die
+- Throne at 18 in 51 BC with Ptolemy XIII (10 per History.com, 12 per WHE: don't give his age); birth 70/69 BC. https://www.history.com/articles/cleopatra · https://www.worldhistory.org/Cleopatra_VII
+- Macedonian-Greek dynasty founded by Ptolemy (general of Alexander), 305–30 BC = 275 years ("nearly 300" is loose). History.com · WHE · https://musea-archive.univ-angers.fr/exhibits/show/out-of-the-gynaeceum--a-new-lo/cleopatra--femme-fatale-
+- Plutarch, Antony 27 (Perrin): beauty "not altogether incomparable"; "converse with her had an irresistible charm"; "sweetness also in the tones of her voice"; "kings of Egypt before her had not even made an effort to learn the native language". Musea disputes how well she spoke Egyptian; "nine/a dozen languages" is not Plutarch's number. https://cts.perseids.org/read/greekLit/tlg0007/tlg058/perseus-eng2/27.1-27.4
+- Moon landing vs pyramid: pyramid c. 2560 BC (Britannica: early 25th c. BCE), she died 30 BC. https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html · https://britannica.com/one-good-fact/how-was-ancient-egypt-ancient-even-to-cleopatra
+- Death: asp doubted ("most historians today doubt that a snake was involved", Live Science); Plutarch "no one knows" quote NOT verified (it's in Antony 85–86; check before use).
