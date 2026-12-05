@@ -1,0 +1,46 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 45.84,
+ "words": 113,
+ "wpm": 147.9,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.062,
+  "changed": [
+   {
+    "script": "midflight an",
+    "heard": "mid flight and"
+   },
+   {
+    "script": "faroff",
+    "heard": "far off"
+   },
+   {
+    "script": "quarterfinal",
+    "heard": "quarter final"
+   }
+  ],
+  "names_checked": [
+   "Bergkamp",
+   "World",
+   "Cup",
+   "America",
+   "I'm",
+   "Arsenal",
+   "European",
+   "France",
+   "Marseille",
+   "Boer"
+  ],
+  "names_not_heard": [],
+  "transcript": "He  refused  to  fly  ever  again,  and  he  was  one  of  the  world's  best  strikers.  Dennis  Bergkamp,  the  1994  World  Cup  in  America.  Mid -flight  and  engine  cut  out,  then  came  a  bomb  scare.  In  his  own  words,  I'm  simply  not  flying  again.  Ever.  At  Arsenal,  it  cost  him.  They  took  a  tenth  off  his  wages  because  he  wouldn't  fly.  He  drove.  He  took  trains.  Far  off  European  away  games,  he  missed.  Then,  1998.  A  World  Cup  in  France.  No  plane  needed.  Quarter -final  in  Marseille.  Argentina.  One  all.  Time  almost  up.  Frank  De  Boer  sends  it  long.  Three  touches.  Control.  Cut  inside.  Goal.  The  man  who  wouldn't  fly  brought  the  ball  down  from  the  sky."
+ },
+ "verdict": "PASS"
+}

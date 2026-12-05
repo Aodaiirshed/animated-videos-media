@@ -1,0 +1,257 @@
+[
+ {
+  "id": "c1",
+  "text": "Bergkamp refused to fly again",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.caughtoffside.com/2013/09/26/dennis-bergkamp-confirms-fear-of-flying-will-prevent-him-ever-managing-arsenal/",
+    "type": "article",
+    "supports": "\"I'm simply not flying again. Ever.\" (autobiography)"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/1786891-dennis-bergkamp-reveals-why-he-wont-ever-manage-arsenal",
+    "type": "article",
+    "supports": "same quote; fear escalated around 1994 World Cup"
+   },
+   {
+    "url": "https://www.stuyspec.com/article/dennis-bergkamp-the-non-flying-dutchman",
+    "type": "article",
+    "supports": "nicknamed the Non-Flying Dutchman"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "He was one of the world's best strikers (late 1990s)",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.arsenal.com/feature/remembering-bergkamps-iconic-world-cup-98-goal-aw52T3z9rlfp",
+    "type": "article",
+    "supports": "Arsenal legend; iconic World Cup 98 goal"
+   },
+   {
+    "url": "https://www.theringer.com/2022/8/31/23326849/22-goals-dennis-bergkamp-1998-holland-world-cup",
+    "type": "article",
+    "supports": "22 Goals episode on his genius"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-dennis-bergkamp-s-perfect-goal-in-1998-1.3479066",
+    "type": "article",
+    "supports": "'perfect goal'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "At the 1994 World Cup in America, an engine of the Dutch team's plane cut out mid-flight",
+  "where": "narration",
+  "scene": "context",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/hold-the-back-page-1.590021",
+    "type": "article",
+    "supports": "'at the 1994 World Cup, where the engine of the plane cut out during flight'"
+   },
+   {
+    "url": "https://www.stuyspec.com/article/dennis-bergkamp-the-non-flying-dutchman",
+    "type": "article",
+    "supports": "'the plane's motor temporarily broke down midway'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Then there was a bomb scare (joke about a bomb / bomb threat) on a flight",
+  "where": "narration",
+  "scene": "scare",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.stuyspec.com/article/dennis-bergkamp-the-non-flying-dutchman",
+    "type": "article",
+    "supports": "journalist joked about having a bomb in his bag"
+   },
+   {
+    "url": "https://www.theringer.com/2022/8/31/23326849/22-goals-dennis-bergkamp-1998-holland-world-cup",
+    "type": "article",
+    "supports": "'a flight is delayed by a bomb threat' in America"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "\"I'm simply not flying again. Ever.\"",
+  "where": "narration",
+  "scene": "vow",
+  "label": "quote",
+  "sources": [
+   {
+    "url": "https://www.caughtoffside.com/2013/09/26/dennis-bergkamp-confirms-fear-of-flying-will-prevent-him-ever-managing-arsenal/",
+    "type": "article",
+    "supports": "verbatim; autobiography Stillness and Speed serialised in the Independent",
+    "who": "Dennis Bergkamp",
+    "when": "2013 autobiography Stillness and Speed"
+   },
+   {
+    "url": "https://fanatix.com/news/arsenal-legend-dennis-bergkamp-says-fear-of-flying-cost-him-wages/151492",
+    "type": "article",
+    "supports": "verbatim",
+    "who": "Dennis Bergkamp",
+    "when": "2013 autobiography Stillness and Speed"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/1786891-dennis-bergkamp-reveals-why-he-wont-ever-manage-arsenal",
+    "type": "article",
+    "supports": "verbatim block quote",
+    "who": "Dennis Bergkamp",
+    "when": "2013 autobiography Stillness and Speed"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Arsenal deducted a tenth from his wage demands because he didn't fly",
+  "where": "narration",
+  "scene": "cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://fanatix.com/news/arsenal-legend-dennis-bergkamp-says-fear-of-flying-cost-him-wages/151492",
+    "type": "article",
+    "supports": "'if I said a million they automatically deducted a hundred grand because you don't fly'"
+   },
+   {
+    "url": "https://www.caughtoffside.com/2013/09/26/dennis-bergkamp-confirms-fear-of-flying-will-prevent-him-ever-managing-arsenal/",
+    "type": "article",
+    "supports": "accepted reduced salary 'because you don't fly'"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/1786891-dennis-bergkamp-reveals-why-he-wont-ever-manage-arsenal",
+    "type": "article",
+    "supports": "same quote"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "He travelled by car or train and missed European away games",
+  "where": "narration",
+  "scene": "roads",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/hold-the-back-page-1.590021",
+    "type": "article",
+    "supports": "'travel overland by car or train... often forced him to miss the game'; missed Salonika 1997"
+   },
+   {
+    "url": "https://fanatix.com/news/arsenal-legend-dennis-bergkamp-says-fear-of-flying-cost-him-wages/151492",
+    "type": "article",
+    "supports": "'missed away matches in Europe'"
+   },
+   {
+    "url": "https://www.stuyspec.com/article/dennis-bergkamp-the-non-flying-dutchman",
+    "type": "article",
+    "supports": "'would travel by car or train'"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "1998 World Cup was in France, reachable without flying",
+  "where": "narration",
+  "scene": "turn",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.theringer.com/2022/8/31/23326849/22-goals-dennis-bergkamp-1998-holland-world-cup",
+    "type": "article",
+    "supports": "France accessible by ground transportation from England"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/dennis-bergkamp-one-one-i-never-expected-be-arsenal-11-years",
+    "type": "article",
+    "supports": "Bergkamp: 'I can drive everywhere'"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Quarter-final v Argentina in Marseille (Stade Velodrome), 4 July 1998, 1-1 late",
+  "where": "narration",
+  "scene": "final",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.arsenal.com/feature/remembering-bergkamps-iconic-world-cup-98-goal-aw52T3z9rlfp",
+    "type": "article",
+    "supports": "July 4, 1998, Stade Velodrome; Lopez equalised; clock ticked into 90th minute"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-dennis-bergkamp-s-perfect-goal-in-1998-1.3479066",
+    "type": "article",
+    "supports": "July 4th 1998, penultimate-minute winner"
+   },
+   {
+    "url": "https://www.theringer.com/2022/8/31/23326849/22-goals-dennis-bergkamp-1998-holland-world-cup",
+    "type": "article",
+    "supports": "Marseille; last gasp of regular time"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Frank de Boer's long pass; three touches: control, cut inside, finish; 2-1",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/features/dennis-bergkamp-one-one-i-never-expected-be-arsenal-11-years",
+    "type": "article",
+    "supports": "Bergkamp: 'eye contact with Frank de Boer'"
+   },
+   {
+    "url": "https://www.theringer.com/2022/8/31/23326849/22-goals-dennis-bergkamp-1998-holland-world-cup",
+    "type": "article",
+    "supports": "Frank de Boer long high pass; touched it three times"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-dennis-bergkamp-s-perfect-goal-in-1998-1.3479066",
+    "type": "article",
+    "supports": "three perfect touches"
+   },
+   {
+    "url": "https://www.arsenal.com/feature/remembering-bergkamps-iconic-world-cup-98-goal-aw52T3z9rlfp",
+    "type": "article",
+    "supports": "three perfect touches"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Scoreboard NED 1-1 ARG then 2-1; '4 JULY 1998' and '1994 USA' on screen",
+  "where": "label",
+  "scene": "final",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-dennis-bergkamp-s-perfect-goal-in-1998-1.3479066",
+    "type": "article",
+    "supports": "date, score"
+   },
+   {
+    "url": "https://www.arsenal.com/feature/remembering-bergkamps-iconic-world-cup-98-goal-aw52T3z9rlfp",
+    "type": "article",
+    "supports": "date, score"
+   }
+  ]
+ }
+]
