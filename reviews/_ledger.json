@@ -88,5 +88,17 @@
   "channel": "daftarnoor",
   "gpt_sha256": "86d24434f9a49b57f291e4199d39207f1abbaeefbe8fe9abf81b2cd214ac0219",
   "recorded_at": "2026-12-02T20:16:18+00:00"
+ },
+ {
+  "folder": "2026-12-04-head-rush",
+  "channel": "wondersynapse",
+  "gpt_sha256": "22bbdd21aa6a52a8a2dfe8713c24903abe021e35ab164f68b6e393487cda9d51",
+  "recorded_at": "2026-12-05T13:15:23+00:00"
+ },
+ {
+  "folder": "2026-12-05-eye-floaters",
+  "channel": "wondersynapse",
+  "gpt_sha256": "0e47d9e5b2a82c612db1dadce2f24330f881a2f85a0077bec03730727e545457",
+  "recorded_at": "2026-12-05T13:15:23+00:00"
  }
 ]
