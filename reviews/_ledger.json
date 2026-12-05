@@ -100,5 +100,11 @@
   "channel": "wondersynapse",
   "gpt_sha256": "0e47d9e5b2a82c612db1dadce2f24330f881a2f85a0077bec03730727e545457",
   "recorded_at": "2026-12-05T13:15:23+00:00"
+ },
+ {
+  "folder": "2026-12-04-hm-somerton",
+  "channel": "historicalmysteries",
+  "gpt_sha256": "d98beefc1a933ba01e81a31634abd11033a4de1665a77efeff4297f0cfc3dd0a",
+  "recorded_at": "2026-12-05T17:18:20+00:00"
  }
 ]
