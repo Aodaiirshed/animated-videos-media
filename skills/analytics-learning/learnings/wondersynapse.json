@@ -1,39 +1,9 @@
-{
- "channel": "wondersynapse",
- "updated": "2026-11-29",
- "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.",
- "learnings": [
-  {
-   "date": "2026-11-29",
-   "finding": "v3 medical pilot (Sleep Paralysis, 52.8 s) beat the old-format YouTube median: 57.6% viewed vs 55.7%, 4.5 vs 1.1 subs/1k, 896 vs 522 views.",
-   "metric": "youtube pct_viewed, subs/1k",
-   "n": 1,
-   "status": "hint",
-   "source": "docs/weekly-review-2026-11-29.md"
-  },
-  {
-   "date": "2026-11-29",
-   "finding": "Instagram: brain-freeze and wrinkly-fingers each 1,323 views (5.7x old median), skip 32% / 27%; high-recognition medical topics carry IG.",
-   "metric": "instagram views, skip",
-   "n": 2,
-   "status": "hint",
-   "source": "docs/weekly-review-2026-11-29.md"
-  },
-  {
-   "date": "2026-11-29",
-   "finding": "TikTok distribution fell from ~900-1,900 to 37-162 views/day from 25 Nov; TikTok numbers are confounded - don't judge formats on TikTok alone until it recovers.",
-   "metric": "tiktok daily views",
-   "n": null,
-   "status": "confounder",
-   "source": "docs/weekly-review-2026-11-29.md"
-  },
-  {
-   "date": "2026-11-29",
-   "finding": "Sleep Paralysis TikTok curve: 64% left at 1 s, 45% at 3 s - the first second is the biggest loss; prioritise a recognisable frame 0 (GPT review 29 Nov agrees).",
-   "metric": "tiktok retention curve",
-   "n": 1,
-   "status": "hint",
-   "source": "docs/weekly-review-2026-11-29.md"
-  }
- ]
-}
+{"channel": "wondersynapse", "updated": "2026-12-06", "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.","learnings":[
+ {"date":"2026-12-06","finding":"v3 beats old format: IG views 234->1,328, skip 38%->30%; YT views 422->839. Keep v3.","metric":"instagram/youtube views, skip_rate","n":10,"status":"decided","source":"weekly review 2026-12-06"},
+ {"date":"2026-12-06","finding":"TikTok views 449->142 under v3 though watch rose (19%->22% viewed): distribution, not retention; don't judge formats on TikTok views.","metric":"tiktok views, pct_viewed","n":10,"status":"confounder","source":"weekly review 2026-12-06"},
+ {"date":"2026-12-06","finding":"YT curves lose most viewers at 10-30% of runtime (~5-15 s): get inside the body by ~5 s, cut setup lines.","metric":"youtube retention curve","n":2,"status":"hint","source":"weekly review 2026-12-06"},
+ {"date":"2026-12-06","finding":"Best TikTok opening: Knuckle Crack kept 77% at 1 s, 61% at 3 s (Sleep Paralysis 64%/45%) - opened on the viewer's own habit + its sound.","metric":"tiktok retention curve","n":1,"status":"hint","source":"weekly review 2026-12-06"},
+ {"date":"2026-12-06","finding":"Prefer 'a habit you do daily -> what it does inside you' (knuckles 2,269 IG views, top; competitor outliers: mouth breathing, nose picking).","metric":"instagram views, avg_watch_s","n":2,"status":"hint","source":"weekly review 2026-12-06"},
+ {"date":"2026-12-06","finding":"HOOKTEST cutaway 5 vs symptom 3: tie on IG/TT; symptom leads YT % viewed 62% vs 49%. Alternate to 6 per arm.","metric":"pct_viewed","n":8,"status":"hint","source":"weekly review 2026-12-06"},
+ {"date":"2026-12-06","finding":"LEN long 4 vs short 3: IG long 38% vs 35%, TT short 34% vs 23% viewed. Alternate to 6 per arm.","metric":"pct_viewed","n":7,"status":"hint","source":"weekly review 2026-12-06"}
+]}

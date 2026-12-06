@@ -1,15 +1,4 @@
-{
- "channel": "historicalmysteries",
- "updated": "2026-11-29",
- "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.",
- "learnings": [
-  {
-   "date": "2026-11-29",
-   "finding": "YouTube-only, posted manually by the user; no per-video analytics connected yet - every metric n/a until he shares them.",
-   "metric": "data gap",
-   "n": null,
-   "status": "confounder",
-   "source": "channel strategy"
-  }
- ]
-}
+{"channel": "historicalmysteries", "updated": "2026-12-06", "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.","learnings":[
+ {"date":"2026-12-06","finding":"No analytics connected: FORMAT TEST can't be judged until the user shares YouTube Studio numbers.","metric":"data gap","n":null,"status":"confounder","source":"weekly review 2026-12-06"},
+ {"date":"2026-12-06","finding":"Title shapes from outliers: 'X That Makes No Sense' 182x, 'Stay out of <place>' 121x, 'How one person solved it' 47x.","metric":"competitor youtube views","n":null,"status":"hint","source":"weekly review 2026-12-06"}
+]}
