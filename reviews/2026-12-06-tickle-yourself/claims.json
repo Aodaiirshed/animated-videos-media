@@ -1,0 +1,185 @@
+[
+ {
+  "id": "c1",
+  "text": "Your brain anticipates the touch your own movement will cause (sees your own tickle coming)",
+  "where": "narration",
+  "scene": "hook,end",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.britannica.com/story/why-cant-you-tickle-yourself",
+    "type": "institution",
+    "study_type": "encyclopedia explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "a part of your brain monitors the movement and anticipates the sensations that it will cause"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/why-cant-a-person-tickle/",
+    "type": "institution",
+    "study_type": "expert answer (S-J Blakemore)",
+    "sample": "n/a",
+    "year": 2003,
+    "supports": "the cerebellum predicts the sensation and this prediction is used to cancel the response"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Self-produced touch feels much less ticklish than the same touch from someone else",
+  "where": "narration",
+  "scene": "try,other",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://gwern.net/doc/psychology/neuroscience/1999-blakemore.pdf",
+    "type": "primary-study",
+    "study_type": "psychophysics experiment",
+    "sample": "n=16",
+    "year": 1999,
+    "supports": "Subjects rated the self-administered tactile stimulus as significantly less Tickly"
+   },
+   {
+    "url": "https://www.britannica.com/story/why-cant-you-tickle-yourself",
+    "type": "institution",
+    "study_type": "encyclopedia explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "it dials down the sensory response"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The cerebellum sits at the back of the brain, below the cerebrum",
+  "where": "narration|label|visual",
+  "scene": "predict",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/body/23418-cerebellum",
+    "type": "institution",
+    "study_type": "patient page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "cerebellum location at the back of the brain"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538167/",
+    "type": "textbook",
+    "study_type": "StatPearls Neuroanatomy, Cerebellum",
+    "sample": "n/a",
+    "year": null,
+    "supports": "cerebellum lies in the posterior cranial fossa behind the brainstem"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Scientists think the cerebellum uses the movement plan (efference copy) to predict what you will feel",
+  "where": "narration|visual",
+  "scene": "predict",
+  "label": "debated",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/why-cant-a-person-tickle/",
+    "type": "institution",
+    "study_type": "expert answer (S-J Blakemore)",
+    "sample": "n/a",
+    "year": 2003,
+    "supports": "the cerebellum predicts the sensation"
+   },
+   {
+    "url": "https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf",
+    "type": "primary-study",
+    "study_type": "fMRI",
+    "sample": "n=6",
+    "year": 1999,
+    "supports": "The cerebellum contributes to somatosensory cortical activity during self-produced tactile stimulation"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1038/2870",
+    "type": "primary-study",
+    "study_type": "fMRI",
+    "sample": "n/a",
+    "year": 1998,
+    "supports": "In the cerebellum, less activity was associated with a movement that generated a tactile stimulus than with a movement that did not"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The prediction turns down the brain's touch areas (somatosensory cortex), so your own touch feels weaker",
+  "where": "narration|label|visual",
+  "scene": "cancel",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://link.springer.com/article/10.1038/2870",
+    "type": "primary-study",
+    "study_type": "fMRI",
+    "sample": "n/a",
+    "year": 1998,
+    "supports": "More activity was found in somatosensory cortex when the stimulus was externally produced"
+   },
+   {
+    "url": "https://www.britannica.com/story/why-cant-you-tickle-yourself",
+    "type": "institution",
+    "study_type": "encyclopedia explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "cerebellum ... sends signals to suppress the somatosensory response"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Another person's touch cannot be predicted, so the full signal arrives and it tickles",
+  "where": "narration|visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/why-cant-a-person-tickle/",
+    "type": "institution",
+    "study_type": "expert answer (S-J Blakemore)",
+    "sample": "n/a",
+    "year": 2003,
+    "supports": "prediction is used to cancel the response of other brain areas to the tickle"
+   },
+   {
+    "url": "https://www.britannica.com/story/why-cant-you-tickle-yourself",
+    "type": "institution",
+    "study_type": "encyclopedia explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Your brain knows that the fingers poking you ... are your own fingers"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "In one small study (n=16), which may not generalise, a robot delayed people's own touch, and at a fifth of a second (200 ms) it was rated as ticklish as someone else's touch",
+  "where": "narration|label|visual",
+  "scene": "robot,delay",
+  "label": "preliminary",
+  "sources": [
+   {
+    "url": "https://gwern.net/doc/psychology/neuroscience/1999-blakemore.pdf",
+    "type": "primary-study",
+    "study_type": "psychophysics, robot interface, delays 0/100/200/300 ms",
+    "sample": "n=16",
+    "year": 1999,
+    "supports": "There was no significant difference between ratings at 200- and 300-msec delay and in the externally produced tactile stimuli condition"
+   },
+   {
+    "url": "https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf",
+    "type": "primary-study",
+    "study_type": "fMRI (intro summarises the psychophysics)",
+    "sample": "n=6",
+    "year": 1999,
+    "supports": "progressive increase in the tickly rating as the delay was increased between 0 ms and 200 ms"
+   }
+  ]
+ }
+]

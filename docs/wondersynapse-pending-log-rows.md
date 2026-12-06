@@ -48,3 +48,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-05 · for channel/topics-covered.md
 | 2026-12-05 | WonderSynapse | Eye floaters (collagen clumps in a liquefying vitreous cast shadows on the retina; move with the gel; sudden shower + flashes can signal a retinal tear → eye doctor) | videos/2026-12-04/wonder-floaters.mp4 |
+
+## 2026-12-06 · for channel/autopilot-log.md
+| 2026-12-06 15:45 | WONDER | tickle-yourself | Your brain sees your own tickle coming. | V3; TOPIC: can't tickle yourself 73/90; HOOK: extraordinary fact; HOOKTEST: cutaway; QC: 86.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 100 after tail trim); MUSIC: px_ambient-electronic-background-explainer, ducked ~28 dB under (below 15–20 target), tap/sparkle SFX, −14.3 LUFS; VOICE: Gemini Kore $0.0078; LEN 36.2 s (short arm #4); GPT review: none pending | YT zP9VaBfhceA (private until 18:00); TikTok + IG scheduled 18:00 | ca232c74-e17d-40ca-9ead-1cb775616771 | loop ending |
+
+## 2026-12-06 · for channel/topics-covered.md
+| 2026-12-06 | WonderSynapse | Why you can't tickle yourself (cerebellum predicts the touch from the movement plan → somatosensory cortex turned down; others' touch unpredicted → full signal; 1999 robot study n=16: 200 ms delay ≈ external touch) | videos/2026-12-06/wonder-tickle.mp4 |
