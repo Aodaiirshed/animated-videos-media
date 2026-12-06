@@ -118,5 +118,11 @@
   "channel": "moneytrap",
   "gpt_sha256": "32967eeb0d5301be121c36793bb467837fa820af7acb2e246f783a98844e6b8c",
   "recorded_at": "2026-12-06T11:48:09+00:00"
+ },
+ {
+  "folder": "2026-12-05-ibnawf",
+  "channel": "daftarnoor",
+  "gpt_sha256": "0ff5a53986a20c06bd4f881391a6e9690d10ced4ccb3bab15820d2c8c74664aa",
+  "recorded_at": "2026-12-06T20:15:19+00:00"
  }
 ]
