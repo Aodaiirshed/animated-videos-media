@@ -1,0 +1,62 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 48.44,
+ "words": 117,
+ "wpm": 144.9,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.077,
+  "changed": [
+   {
+    "script": "rickie",
+    "heard": "ricky"
+   },
+   {
+    "script": "ten",
+    "heard": "10"
+   },
+   {
+    "script": "fifteen",
+    "heard": "15"
+   },
+   {
+    "script": "twenty",
+    "heard": "20"
+   },
+   {
+    "script": "macclesfield",
+    "heard": "macklesfield"
+   },
+   {
+    "script": "thirtyone",
+    "heard": "31"
+   },
+   {
+    "script": "callup",
+    "heard": "call up"
+   },
+   {
+    "script": "ten",
+    "heard": "10"
+   }
+  ],
+  "names_checked": [
+   "England",
+   "Lambert",
+   "Liverpool",
+   "Liverpool's",
+   "Macclesfield",
+   "Rovers"
+  ],
+  "names_not_heard": [],
+  "transcript": "He  put  lids  on  beetroot  jars.  Then  he  scored  for  England.  Ricky  Lambert,  a  Liverpool  boy  in  Liverpool's  academy  from  the  age  of  10  at  15,  they  let  him  go.  In  his  words,  I  thought  it  was  the  end  of  the  world.  Blackpool  released  him  too.  No  club,  no  contract.  So  a  beetroot  factory.  20  pounds  a  day  putting  lids  on  jars.  Then  Macklesfield,  Stockport,  Rochdale,  Bristol  Rovers,  Southampton,  goal  after  goal.  August  2013,  31  years  old.  His  first  England  call -up.  Wembley,  Scotland.  He  comes  off  the  bench.  First  touch?  A  header.  The  winner.  10  months  later,  the  club  that  let  him  go  bought  him  back.  Liverpool,  from  beetroot  jars  to  the  shirt  he  always  dreamed  of."
+ },
+ "verdict": "PASS"
+}

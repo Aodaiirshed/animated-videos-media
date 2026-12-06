@@ -1,0 +1,297 @@
+[
+ {
+  "id": "c1",
+  "text": "Lambert worked in a beetroot factory putting lids on jars",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://itv.com/news/update/2013-08-15/from-beetroot-to-wembley-the-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "takes a job putting the lids on jars of beetroot"
+   },
+   {
+    "url": "https://www.liverpoolfc.com/news/first-team/164262-the-remarkable-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "\u00a320 per day to attach lids to jars"
+   },
+   {
+    "url": "https://www.tribalfootball.com/articles/southampton-striker-lambert-liverpool-rejection-was-end-world-3974395",
+    "type": "article",
+    "supports": "I was putting lids on jars, getting paid \u00a320 a day"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "He later scored for England",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://itv.com/news/update/2013-08-15/from-beetroot-to-wembley-the-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "scored with the first touch of his international career"
+   },
+   {
+    "url": "https://www.foxnews.com/sports/released-by-liverpool-at-15-england-striker-lambert-completes-return-to-anfield",
+    "type": "article",
+    "supports": "scoring the winning goal ... against Scotland"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Liverpool-born, in Liverpool's academy from age 10",
+  "where": "narration",
+  "scene": "context",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.thefa.com/news/2013/dec/28/rickie-lambert-how-i-became-an-england-player",
+    "type": "article",
+    "supports": "I was 10 years old when I joined Liverpool"
+   },
+   {
+    "url": "https://legacy.liverpoolfc.com/news/first-team/164263-lambert-facts-beetroot-and-penalties",
+    "type": "article",
+    "supports": "joined the Reds' youth ranks at the age of 10; born in Westvale, Kirkby"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Released by Liverpool at 15",
+  "where": "narration",
+  "scene": "cut",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.foxnews.com/sports/released-by-liverpool-at-15-england-striker-lambert-completes-return-to-anfield",
+    "type": "article",
+    "supports": "discarded him as a player when he was 15"
+   },
+   {
+    "url": "https://itv.com/news/update/2013-08-15/from-beetroot-to-wembley-the-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "rejected by hometown club Liverpool at 15"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "\"I thought it was the end of the world.\"",
+  "where": "narration",
+  "scene": "quote",
+  "label": "quote",
+  "who": "Rickie Lambert",
+  "when": "2 June 2014, on signing for Liverpool",
+  "sources": [
+   {
+    "url": "https://www.liverpoolfc.com/news/first-team/164262-the-remarkable-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "\"I thought it was the end of the world.\"",
+    "who": "Rickie Lambert",
+    "when": "2 June 2014 (day he signed for Liverpool; AP from Miami, England camp)"
+   },
+   {
+    "url": "https://www.tribalfootball.com/articles/southampton-striker-lambert-liverpool-rejection-was-end-world-3974395",
+    "type": "article",
+    "supports": "\"I thought it was the end of the world.\" said on Monday",
+    "who": "Rickie Lambert",
+    "when": "2 June 2014 (day he signed for Liverpool; AP from Miami, England camp)"
+   },
+   {
+    "url": "https://www.foxnews.com/sports/released-by-liverpool-at-15-england-striker-lambert-completes-return-to-anfield",
+    "type": "article",
+    "supports": "AP 2 June 2014: \"...it was the end of the world for me.\"",
+    "who": "Rickie Lambert",
+    "when": "2 June 2014 (day he signed for Liverpool; AP from Miami, England camp)"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Released by Blackpool, no club, no contract",
+  "where": "narration",
+  "scene": "blackpool",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://itv.com/news/update/2013-08-15/from-beetroot-to-wembley-the-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "then released by Blackpool at 18 ... Unable to find a club"
+   },
+   {
+    "url": "https://legacy.liverpoolfc.com/news/first-team/164263-lambert-facts-beetroot-and-penalties",
+    "type": "article",
+    "supports": "deemed surplus to requirements"
+   },
+   {
+    "url": "https://www.tribalfootball.com/articles/southampton-striker-lambert-liverpool-rejection-was-end-world-3974395",
+    "type": "article",
+    "supports": "I didn't have a contract"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Beetroot factory, \u00a320 a day, putting lids on jars",
+  "where": "narration",
+  "scene": "factory",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.liverpoolfc.com/news/first-team/164262-the-remarkable-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "\u00a320 per day to attach lids to jars"
+   },
+   {
+    "url": "https://www.foxnews.com/sports/released-by-liverpool-at-15-england-striker-lambert-completes-return-to-anfield",
+    "type": "article",
+    "supports": "earning just 20 pounds a day"
+   },
+   {
+    "url": "https://legacy.liverpoolfc.com/news/first-team/164263-lambert-facts-beetroot-and-penalties",
+    "type": "article",
+    "supports": "Merseyside beetroot factory earning \u00a320 a day"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Clubs: Macclesfield, Stockport, Rochdale, Bristol Rovers, Southampton; prolific scorer",
+  "where": "narration",
+  "scene": "climb",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.foxnews.com/sports/released-by-liverpool-at-15-england-striker-lambert-completes-return-to-anfield",
+    "type": "article",
+    "supports": "Macclesfield, Stockport, Rochdale and Bristol Rovers before ending up at Southampton in 2009"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rickie_Lambert",
+    "type": "article",
+    "supports": "career and goals by club"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "First England call-up August 2013 aged 31",
+  "where": "narration",
+  "scene": "callup",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rickie_Lambert",
+    "type": "article",
+    "supports": "On 8 August 2013 ... called up ... at the age of 31"
+   },
+   {
+    "url": "https://itv.com/news/update/2013-08-15/from-beetroot-to-wembley-the-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "The 31-year-old makes his debut"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Debut at Wembley v Scotland off the bench",
+  "where": "narration",
+  "scene": "debut",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://itv.com/news/update/2013-08-15/from-beetroot-to-wembley-the-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "debut as a 66th-minute substitute"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rickie_Lambert",
+    "type": "article",
+    "supports": "14 August 2013, Wembley, sub for Rooney"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "First touch, a header, the winner (3-2)",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rickie_Lambert",
+    "type": "article",
+    "supports": "first touch ... from a header ... 3-2 win"
+   },
+   {
+    "url": "https://www.uefa.com/news-media/news/0253-0d7f04b4ff5c-c0afeb98c265-1000--lambert-heads-england-to-victory-against-scotland",
+    "type": "article",
+    "supports": "Lambert heads England to victory against Scotland"
+   },
+   {
+    "url": "https://www.ibtimes.com/video-england-3-2-scotland-highlights-lambert-heads-winner-dream-debut-1386127",
+    "type": "article",
+    "supports": "Lambert heads winner on dream debut"
+   },
+   {
+    "url": "https://www.foxnews.com/sports/released-by-liverpool-at-15-england-striker-lambert-completes-return-to-anfield",
+    "type": "article",
+    "supports": "winning goal ... with his first touch at Wembley"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Ten months later Liverpool signed him (2 June 2014)",
+  "where": "narration",
+  "scene": "return",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.foxnews.com/sports/released-by-liverpool-at-15-england-striker-lambert-completes-return-to-anfield",
+    "type": "article",
+    "supports": "completed his move ... to Liverpool (2 June 2014), reported \u00a34m"
+   },
+   {
+    "url": "https://www.liverpoolfc.com/news/first-team/164262-the-remarkable-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "sealed an emotional switch ... on June 2"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rickie_Lambert",
+    "type": "article",
+    "supports": "On 2 June 2014 ... confirmed as a Liverpool player"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "text": "He always dreamed of playing for Liverpool",
+  "where": "narration",
+  "scene": "loop",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rickie_Lambert",
+    "type": "article",
+    "supports": "I have always dreamt of playing for Liverpool"
+   },
+   {
+    "url": "https://www.liverpoolfc.com/news/first-team/164262-the-remarkable-rise-of-rickie-lambert",
+    "type": "article",
+    "supports": "raised as a passionate Reds fan"
+   },
+   {
+    "url": "https://www.thefa.com/news/2013/dec/28/rickie-lambert-how-i-became-an-england-player",
+    "type": "article",
+    "supports": "I was a massive Liverpool fan"
+   }
+  ]
+ }
+]
