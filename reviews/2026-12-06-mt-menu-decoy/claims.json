@@ -1,0 +1,19 @@
+[
+ {"id":"c1","text":"قصة سامي والقائمة والأسعار (100، 50) مثال توضيحي، لا مطعم بعينه؛ وضع طبق باهظ جداً في القائمة ممارسة موصوفة لتشكيل إدراك الزبون للأسعار الأخرى","where":"label","scene":"menu","label":"confirmed",
+  "sources":[
+   {"type":"university","url":"https://magazine.lafayette.edu/summer2018/2018/06/26/the-power-of-nudge/","supports":"Lafayette College economist Joaquín Gómez-Miñambres: 'The exorbitant dish could be a so-called \"decoy,\" simply there to shape customers' perceptions'"},
+   {"type":"news","url":"https://www.cnbc.com/2016/01/27/restaurants-dont-expect-you-to-buy-the-priciest-item.html","supports":"CNBC (2016): 'a selection on the menu is vastly over-priced to diminish the sticker shock of other selections'; 'the expensive item is a decoy.'"}]},
+ {"id":"c2","text":"perhaps: الطبق الباهظ قد يكون طُعماً (decoy) يجعل الطبق الأرخص يبدو معقولاً بالمقارنة؛ قد لا يهمّ المطعم أن يُطلب","where":"narration","scene":"reveal","label":"theory",
+  "sources":[
+   {"type":"university","url":"https://magazine.lafayette.edu/summer2018/2018/06/26/the-power-of-nudge/","supports":"'Suddenly, by virtue of comparison, the $55 dish seems far more reasonable than it did just seconds earlier.'"},
+   {"type":"news","url":"https://www.cnbc.com/2016/01/27/restaurants-dont-expect-you-to-buy-the-priciest-item.html","supports":"'The restaurant doesn't necessarily care whether or not you order it'"}]},
+ {"id":"c3","text":"في تجربة بمطعم أمريكي (CIA، Hyde Park، نيويورك)، أنفق الزبائن الذين رأوا الأسعار أرقاماً بلا رمز الدولار أكثر من الذين رأوا رمز الدولار. لا تُذكر نسبة (مصدر واحد للنسبة)","where":"narration","scene":"science","label":"confirmed",
+  "sources":[
+   {"type":"paper","url":"https://ecommons.cornell.edu/entities/publication/1ca7d603-ee0c-4721-9003-91ca4f87cfa2","supports":"Yang, Kimes & Sessarego (2009), Cornell: 'guests given the numeral-only menu spent significantly more than those who received a menu with prices showing a dollar sign'"},
+   {"type":"university","url":"https://news.cornell.edu/stories/2009/12/beware-menus-dont-use-dollar-signs","supports":"Cornell Chronicle (9 Dec 2009): 201 diners at a Culinary Institute of America café spent more when the menu did not use dollar signs"},
+   {"type":"university","url":"https://magazine.lafayette.edu/summer2018/2018/06/26/the-power-of-nudge/","supports":"'Research shows that removing currency symbols influences diners to spend more.'"}]},
+ {"id":"c4","text":"تصميم القائمة تسويق مشروع وليس غشاً؛ النصيحة: قيّم كل طبق بسعره لا بالمقارنة (نصيحة تحريرية)","where":"label","scene":"payoff","label":"confirmed",
+  "sources":[
+   {"type":"university","url":"https://magazine.lafayette.edu/summer2018/2018/06/26/the-power-of-nudge/","supports":"Behavioral economist frames these menu choices as nudges shaping perception by comparison (anchor/decoy)"},
+   {"type":"news","url":"https://www.cnbc.com/2016/01/27/restaurants-dont-expect-you-to-buy-the-priciest-item.html","supports":"Describes menu pricing choices as standard restaurant design strategy (decoy/anchor), not as unlawful practice"}]}
+]

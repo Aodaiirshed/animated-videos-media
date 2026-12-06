@@ -11,6 +11,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-03 | 04 | كيف تجعلك التجربة المجانية تدفع المال؟ | free-trial | reviews/2026-12-03-mt-free-trial |
 | 2026-12-04 | 05 | هل التوصيل المجاني مجاني فعلاً؟ | free-delivery | reviews/2026-12-04-mt-free-delivery |
 | 2026-12-05 | 06 | لماذا يصعب إلغاء بعض الاشتراكات؟ | hard-cancel | reviews/2026-12-05-mt-hard-cancel |
+| 2026-12-06 | 07 | كيف تؤثر قائمة المطعم على اختياراتك؟ | menu-decoy | reviews/2026-12-06-mt-menu-decoy |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

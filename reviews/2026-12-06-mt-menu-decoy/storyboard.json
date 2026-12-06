@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hook",
+  "t0": 0.136,
+  "t1": 2.688,
+  "narration": "هذا الطبقُ الباهظ… ربّما ليسَ هنا لِتطلبَه!",
+  "visual": "Frame 0: 2.5D restaurant menu under a gold spotlight, the top dish «طبق الشيف الملكي» in a glowing gold box with price 100 (LTR), cheaper rows blurred; Sami looks up. On «الباهظ» sparkles + Sami surprised; «اطلبه الآن» button pops, a red ⊘ lands on «ليس»."
+ },
+ {
+  "id": "menu",
+  "t0": 3.006,
+  "t1": 8.776,
+  "narration": "فتحَ سامي قائمةَ المطعم، فوجدَ في أعلاها طبقاً بمئةٍ كاملة، وتحتَه أطباقٌ أرخص.",
+  "visual": "Restaurant with hanging lamps; a red menu cover swings open on «فتح»; top box scales in on «أعلاها», 100 pulses on «بمئة/كاملة»; three cheaper rows (50/40/30) slide in on «وتحته»; badge «أرخص بكثير؟»."
+ },
+ {
+  "id": "choice",
+  "t0": 9.004,
+  "t1": 14.118,
+  "narration": "فتركَه طبعاً… وطلبَ طبقاً بخمسين، وهو مقتنعٌ أنّه وفّرَ المال.",
+  "visual": "Top box greys out on «فتركه»; a finger taps the 50 row which turns green on «بخمسين»; thought bubble 100 (struck) ← 50 on «مقتنع»; badge «وفّرتُ المال!»."
+ },
+ {
+  "id": "reveal",
+  "t0": 14.391,
+  "t1": 20.799,
+  "narration": "وهنا اللعبة: الطبقُ الباهظُ قد يكونُ طُعماً، يجعلُ طبقَ الخمسينَ يبدو رخيصاً بجانبِه.",
+  "visual": "Signature: the 100 dish drops on a fishing hook as bait (title «هذه هي اللعبة»), stamp «طُعم» on «طعما»; the 50 dish slides in beside it and visibly shrinks on «رخيصاً», badge «يبدو رخيصاً», dashed comparison line on «بجانبه». Source line."
+ },
+ {
+  "id": "sign",
+  "t0": 21.072,
+  "t1": 24.788,
+  "narration": "وانظرْ إلى الأسعار: لا رمزَ عملةٍ بجانبِها، أرقامٌ فقط.",
+  "visual": "Menu blurs; gold lens magnifies «مشاوي مشكّلة 50» with an empty dashed slot where a currency would be; chips $, ر.س, د.إ, € get crossed out and drift off on «لا رمز»; badge «أرقام فقط»."
+ },
+ {
+  "id": "science",
+  "t0": 25.015,
+  "t1": 30.4,
+  "narration": "ففي تجربةٍ بمطعمٍ أمريكيّ، أنفقَ الزبائنُ أكثرَ حين اختفى رمزُ الدولار من القائمة.",
+  "visual": "«تجربة في مطعم»: two mini menus «مع رمز الدولار» ($50…) vs «بلا رمز» (50…); the $ floats away from the second on «اختفى»; receipts print, the no-symbol receipt runs longer and glows on «أكثر»; badge «أنفقوا أكثر». Source line (no number shown)."
+ },
+ {
+  "id": "payoff",
+  "t0": 30.673,
+  "t1": 37.578,
+  "narration": "تصميمُ القائمةِ ليسَ غِشّاً؛ لكن قبلَ أن تطلب، احكمْ على كلِّ طبقٍ بسعرِه هو… لا بما بجانبِه.",
+  "visual": "Menu returns; badge «ليس غشّاً ✓»; on «احكم» a dark card «تجاهَل المقارنة» slides over the 100 box; the 50 row highlights with «هل يستحقّ سعره؟»; other rows blur on «بجانبه»."
+ },
+ {
+  "id": "outro",
+  "t0": 37.942,
+  "t1": 40.348,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Callback: same menu, now a fishing hook hangs over the 100 price and a «طُعم» stamp; the cover closes on «الثمن»; logo «الفخ المالي» + slogan words lighting up."
+ }
+]
