@@ -125,3 +125,20 @@ Cleopatra VII (checked 5 Dec 2026):
 - Plutarch, Antony 27 (Perrin): beauty "not altogether incomparable"; "converse with her had an irresistible charm"; "sweetness also in the tones of her voice"; "kings of Egypt before her had not even made an effort to learn the native language". Musea disputes how well she spoke Egyptian; "nine/a dozen languages" is not Plutarch's number. https://cts.perseids.org/read/greekLit/tlg0007/tlg058/perseus-eng2/27.1-27.4
 - Moon landing vs pyramid: pyramid c. 2560 BC (Britannica: early 25th c. BCE), she died 30 BC. https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html · https://britannica.com/one-good-fact/how-was-ancient-egypt-ancient-even-to-cleopatra
 - Death: asp doubted ("most historians today doubt that a snake was involved", Live Science); Plutarch "no one knows" quote NOT verified (it's in Antony 85–86; check before use).
+
+## 2026-12-06 · for history/topic-backlog.md "Used topics"
+- Antikythera mechanism: 1901 find, 1902 gears, CT inscriptions, eclipses/Olympics dials, 2025 jamming preprint (hm-antikythera, 6 Dec, MYSTERY)
+
+## 2026-12-06 · for history/performance-log.md
+| 2026-12-06 | hm-antikythera | Antikythera Mechanism: Did This Ancient Computer Work? | new tech reads the past | mystery | adjacent | 43 s | QC 86.5 | voice: Gemini 3.8 Flash TTS Orus, 158.6 wpm | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-06 · for history/research-cache.md
+Antikythera mechanism (checked 6 Dec 2026):
+- Found by sponge divers from Symi, wreck excavated late 1900–1901; wreck c. 60–70 BC; device end of 2nd c. BC (Nature 2006) / c. 200 BC (Freeth, SciAm) / ~100 BC workshop (Jones). Gearwheels noticed 1902 at the National Archaeological Museum, Athens; Rehm 1905–06 first identified it as an astronomical calculator. https://www.history.com/articles/antikythera-mechanism-ancient-computer-secrets · https://www.scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets · https://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979
+- 82 fragments; 30 distinct gears (Price & Karakalos X-rays, 1970s, SciAm); "over 30" (CHM). Triangular teeth (Smithsonian).
+- Nature 2006 (Freeth et al.): X-ray tomography doubled the deciphered inscriptions; eclipses from Babylonian cycles; "more complex than any known device for at least a millennium afterwards". https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract . SciAm: CT in 2005 (X-Tek), "thousands of new text characters" (single source for the year and count).
+- Dials: Sun, Moon, five planets, eclipses (saros 223), Moon phase ball, 4-year Olympiad dial (History, Smithsonian). "Oldest known analogue computer" (Glasgow).
+- Builder: Archimedes idea (Freeth), one high-end workshop (Jones), Rhodes/Hipparchus/Posidonius/Corinth (Smithsonian) → theory only.
+- 2024: Woan & Bayley (Glasgow), Horological Journal: calendar ring most likely 354 holes (lunar). https://www.gla.ac.uk/news/headline_1086643_en.html
+- 2025: Szigety & Arenas (Univ. Nacional de Mar del Plata), arXiv 2504.00327, not peer-reviewed: simulated jamming/disengagement with triangular teeth; could only be cranked ~4 months ahead; "either never functioned or actual errors smaller"; corrosion may have warped parts; "toy" is speculation. https://arxiv.org/abs/2504.00327 · https://archaeology.org/news/2025/04/15/new-study-suggests-antikythera-mechanism-had-design-flaws/ · https://www.sciencealert.com/mysterious-antikythera-mechanism-may-actually-be-a-toy-study-says
+- Follow-ups: 354-day lunar calendar; Cicero on Archimedes' sphere; the 1900 sponge-diver find (Elias Stadiatis).

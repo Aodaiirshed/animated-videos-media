@@ -1,0 +1,227 @@
+[
+ {
+  "id": "c1",
+  "text": "Divers recovered the mechanism from a shipwreck off the Greek island of Antikythera (1900-1901)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/antikythera-mechanism-ancient-computer-secrets",
+    "type": "news",
+    "supports": "sponge divers from Symi; excavation in late 1900 and 1901; wreck around 60 B.C."
+   },
+   {
+    "url": "https://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979",
+    "type": "news",
+    "supports": "divers retrieved these scraps from the Antikythera wreck from 1900 to 1901"
+   },
+   {
+    "url": "https://www.gla.ac.uk/news/headline_1086643_en.html",
+    "type": "university",
+    "supports": "discovered in 1901 by divers exploring a sunken shipwreck near the Aegean island of Antikythera"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "It is over two thousand years old and is called the oldest known analogue computer",
+  "where": "narration",
+  "scene": "hook2",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.gla.ac.uk/news/headline_1086643_en.html",
+    "type": "university",
+    "supports": "the oldest known analogue computer; second century BCE"
+   },
+   {
+    "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+    "type": "journal",
+    "supports": "Nature 2006: constructed around the end of the second century BC"
+   },
+   {
+    "url": "https://www.history.com/articles/antikythera-mechanism-ancient-computer-secrets",
+    "type": "news",
+    "supports": "often regarded as the world's first analog computer; built roughly 2,100 years ago"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "In 1902, at the National Archaeological Museum in Athens, gearwheels were noticed in the lump",
+  "where": "narration",
+  "scene": "gears",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/antikythera-mechanism-ancient-computer-secrets",
+    "type": "news",
+    "supports": "in 1902 a Greek politician noticed coin-sized gearwheels at the National Archaeological Museum"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets",
+    "type": "news",
+    "supports": "Freeth: recovered 1900-1901; fragments later studied in Athens; gears visible on the fragments"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "82 fragments; about 30 surviving bronze gears",
+  "where": "narration",
+  "scene": "frags",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets",
+    "type": "news",
+    "supports": "split into 82 fragments; X-rays found 30 distinct gears"
+   },
+   {
+    "url": "https://www.history.com/articles/antikythera-mechanism-ancient-computer-secrets",
+    "type": "news",
+    "supports": "the original lump split into 82 separate fragments"
+   },
+   {
+    "url": "https://www.computerhistory.org/revolution/calculators/1/42",
+    "type": "museum",
+    "supports": "over 30 gears"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "X-ray CT scans revealed hidden inscriptions, including on its covers",
+  "where": "narration",
+  "scene": "scan2",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+    "type": "journal",
+    "supports": "high-resolution X-ray tomography ... double the number of deciphered inscriptions"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets",
+    "type": "news",
+    "supports": "2005 X-ray CT revealed thousands of new text characters, inscriptions on front and back covers"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979",
+    "type": "news",
+    "supports": "CT scans of the fragments ... hidden inscriptions"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Hand-cranked; predicted eclipses, showed Moon phases, Sun/Moon/planet positions and the Olympic Games timing",
+  "where": "narration",
+  "scene": "crank",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/antikythera-mechanism-ancient-computer-secrets",
+    "type": "news",
+    "supports": "sun, moon and five planets, eclipses, moon phases, dates of the ancient Olympics"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979",
+    "type": "news",
+    "supports": "phase of the Moon; timing of lunar and solar eclipses; athletic festivals including the Olympics"
+   },
+   {
+    "url": "https://archaeology.org/news/2025/04/15/new-study-suggests-antikythera-mechanism-had-design-flaws/",
+    "type": "news",
+    "supports": "hand crank and series of interlocking bronze gears; eclipses and movements of planets"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Nothing this complex is known for over a thousand years afterwards",
+  "where": "narration",
+  "scene": "gap",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+    "type": "journal",
+    "supports": "technically more complex than any known device for at least a millennium afterwards"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979",
+    "type": "news",
+    "supports": "Nothing as sophisticated, or even close, appears again for more than a thousand years"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "One theory links the design to Archimedes; the maker is unknown",
+  "where": "narration",
+  "scene": "who",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/antikythera-mechanism-ancient-computer-secrets",
+    "type": "news",
+    "supports": "Freeth thinks Archimedes probably had the idea; Jones suggests one high-end workshop"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets",
+    "type": "news",
+    "supports": "may well be based on a design by Archimedes"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979",
+    "type": "news",
+    "supports": "Rhodes, Hipparchus, Posidonius, Corinth, Archimedes all floated"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "A 2025 computer model (Szigety & Arenas, Univ. Nacional de Mar del Plata; arXiv preprint, not yet peer-reviewed) suggested the gears would jam; could only be cranked about four months ahead",
+  "where": "narration",
+  "scene": "twist2",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://archaeology.org/news/2025/04/15/new-study-suggests-antikythera-mechanism-had-design-flaws/",
+    "type": "news",
+    "supports": "teeth may have routinely disengaged, causing the machine to jam; could only be cranked about four months into the future"
+   },
+   {
+    "url": "https://www.sciencealert.com/mysterious-antikythera-mechanism-may-actually-be-a-toy-study-says",
+    "type": "news",
+    "supports": "numerous instances of gear jamming; yet to be peer-reviewed"
+   },
+   {
+    "url": "https://arxiv.org/abs/2504.00327",
+    "type": "preprint",
+    "supports": "arXiv 2504.00327 Szigety & Arenas 2025"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Corrosion may have warped the components, so the measurements may be off",
+  "where": "narration",
+  "scene": "rust",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://archaeology.org/news/2025/04/15/new-study-suggests-antikythera-mechanism-had-design-flaws/",
+    "type": "news",
+    "supports": "current measurements may be off; corrosion may have warped the components"
+   },
+   {
+    "url": "https://www.sciencealert.com/mysterious-antikythera-mechanism-may-actually-be-a-toy-study-says",
+    "type": "news",
+    "supports": "either the mechanism never functioned or its actual errors were smaller"
+   }
+  ]
+ }
+]
