@@ -1,0 +1,182 @@
+[
+ {
+  "id": "c1",
+  "text": "Hanzala (al-Usayyidi, a scribe of the Prophet) said of himself «نافق حنظلة»",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/5846",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2750a",
+    "grading": "sahih",
+    "grader": "Muslim (Sahih); Riyad al-Salihin via HadeethEnc: صحيح",
+    "supports": "قلت: نافق حنظلة"
+   },
+   {
+    "url": "https://sunnah.com/tirmidhi:2514",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi",
+    "number": "2514",
+    "grading": "sahih",
+    "grader": "al-Tirmidhi: حسن صحيح; Darussalam: Sahih",
+    "supports": "حنظلة الأسيدي، وكان من كتاب النبي ﷺ … نافق حنظلة"
+   },
+   {
+    "url": "https://sunnah.com/muslim:2750b",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2750b",
+    "grading": "sahih",
+    "grader": "Muslim (Sahih)",
+    "supports": "يا رسول الله نافق حنظلة"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "He told Abu Bakr: with the Prophet ﷺ, reminded of the Fire and Paradise, it is as if we see it",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/5846",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2750a",
+    "grading": "sahih",
+    "grader": "Muslim (Sahih); Riyad al-Salihin via HadeethEnc: صحيح",
+    "supports": "لقيني أبو بكر… نكون عند رسول الله ﷺ يذكرنا بالنار والجنة حتى كأنا رأي عين"
+   },
+   {
+    "url": "https://sunnah.com/tirmidhi:2514",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi",
+    "number": "2514",
+    "grading": "sahih",
+    "grader": "al-Tirmidhi: حسن صحيح; Darussalam: Sahih",
+    "supports": "يذكرنا بالنار والجنة كأنا رأي عين"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "When we leave, we are busy with wives, children and estates, and forget much (narrated as Hanzala's words, paraphrased عافسنا → انشغلنا)",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/5846",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2750a",
+    "grading": "sahih",
+    "grader": "Muslim (Sahih); Riyad al-Salihin via HadeethEnc: صحيح",
+    "supports": "عافسنا الأزواج والأولاد والضيعات فنسينا كثيرا"
+   },
+   {
+    "url": "https://sunnah.com/tirmidhi:2514",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi",
+    "number": "2514",
+    "grading": "sahih",
+    "grader": "al-Tirmidhi: حسن صحيح; Darussalam: Sahih",
+    "supports": "عافسنا الأزواج والضيعة نسينا كثيرا"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Abu Bakr answered: by Allah, we experience the same",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/5846",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2750a",
+    "grading": "sahih",
+    "grader": "Muslim (Sahih); Riyad al-Salihin via HadeethEnc: صحيح",
+    "supports": "قال أبو بكر: فوالله إنا لنلقى مثل هذا"
+   },
+   {
+    "url": "https://sunnah.com/tirmidhi:2514",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi",
+    "number": "2514",
+    "grading": "sahih",
+    "grader": "al-Tirmidhi: حسن صحيح; Darussalam: Sahih",
+    "supports": "قال أبو بكر: فوالله إنا لكذلك"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The Prophet ﷺ said: if you remained as you are with me and in remembrance, the angels would shake your hands",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/5846",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2750a",
+    "grading": "sahih",
+    "grader": "Muslim (Sahih); Riyad al-Salihin via HadeethEnc: صحيح",
+    "supports": "لو تدومون على ما تكونون عندي وفي الذكر لصافحتكم الملائكة على فرشكم وفي طرقكم"
+   },
+   {
+    "url": "https://sunnah.com/tirmidhi:2514",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi",
+    "number": "2514",
+    "grading": "sahih",
+    "grader": "al-Tirmidhi: حسن صحيح; Darussalam: Sahih",
+    "supports": "لو تدومون على الحال الذي تقومون بها من عندي لصافحتكم الملائكة"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "«ولكن يا حنظلة ساعة وساعة»",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/5846",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2750a",
+    "grading": "sahih",
+    "grader": "Muslim (Sahih); Riyad al-Salihin via HadeethEnc: صحيح",
+    "supports": "ولكن يا حنظلة ساعة وساعة، ثلاث مرات"
+   },
+   {
+    "url": "https://sunnah.com/tirmidhi:2514",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi",
+    "number": "2514",
+    "grading": "sahih",
+    "grader": "al-Tirmidhi: حسن صحيح; Darussalam: Sahih",
+    "supports": "يا حنظلة ساعة وساعة وساعة"
+   },
+   {
+    "url": "https://sunnah.com/muslim:2750b",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "2750b",
+    "grading": "sahih",
+    "grader": "Muslim (Sahih)",
+    "supports": "يا حنظلة ساعة وساعة"
+   }
+  ]
+ }
+]
