@@ -1,0 +1,36 @@
+[
+ {"id":"c1","text":"قصة سامي واللعبة والأرقام على الشاشة (حزمة الجواهر، أسعار القطع) مثال توضيحي، لا تطبيق بعينه؛ التطبيقات المجانية تربح عادةً من الإعلانات أو من المشتريات داخل التطبيق","where":"label","scene":"download","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://developer.apple.com/app-store/business-models/","supports":"Apple Developer: freemium 'users pay nothing to download your app and are offered optional in-app purchases'; 'Free with display advertising... you earn revenue when presenting them.'"},
+   {"type":"regulator","url":"https://webarchive.library.unt.edu/web/20170119012008mp_/https://www.consumer.ftc.gov/articles/0018-understanding-mobile-apps","supports":"FTC 'Understanding Mobile Apps': 'Some sell advertising space within the app... so they distribute the app for free'; 'Some apps allow you to buy more features within the app itself.'"},
+   {"type":"consumer-body","url":"https://www.aarp.org/personal-technology/free-app-actual-cost/","supports":"AARP '5 Ways You Pay for Free Apps': 'Advertisers often pick up the tab when you're using an app for free'; 'Sale of digital goods... you pay for stuff inside an app.'"}]},
+ {"id":"c2","text":"الإعلانات داخل التطبيق المجاني: المعلن يدفع، ومطوّر التطبيق يربح من عرض الإعلانات على المستخدم","where":"narration","scene":"ads","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://developer.apple.com/app-store/business-models/","supports":"'Display advertisements are part of the app experience and you earn revenue when presenting them.'"},
+   {"type":"regulator","url":"https://webarchive.library.unt.edu/web/20170119012008mp_/https://www.consumer.ftc.gov/articles/0018-understanding-mobile-apps","supports":"'The app developers can earn money from the ads, so they distribute the app for free to reach as many users as possible.'"},
+   {"type":"consumer-body","url":"https://www.aarp.org/personal-technology/free-app-actual-cost/","supports":"'Advertisers often pick up the tab when you're using an app for free.'"}]},
+ {"id":"c3","text":"قد تُجمع معلومات عن المستخدم وتُستخدم لعرض إعلانات موجّهة حسب اهتماماته (بصيغة 'قد')","where":"narration","scene":"data","label":"confirmed",
+  "sources":[
+   {"type":"regulator","url":"https://webarchive.library.unt.edu/web/20170119012008mp_/https://www.consumer.ftc.gov/articles/0018-understanding-mobile-apps","supports":"'Some provide location data to ad networks, which may combine it with other information in their databases to target ads based on your interests and your location.'"},
+   {"type":"regulator","url":"https://ftc.gov/news-events/news/press-releases/2024/09/ftc-staff-report-finds-large-social-media-video-streaming-companies-have-engaged-vast-surveillance","supports":"FTC staff report (Sep 2024): business models 'incentivized mass collection of user data to monetize, especially through targeted advertising'; tracking used 'to facilitate advertising to users based on preferences and interests.'"},
+   {"type":"law-firm","url":"https://www.mintz.com/insights-center/viewpoints/54731/2024-09-26-ftc-staff-report-warns-privacy-risks-social-media","supports":"Mintz summary of the FTC report: 'mass user data collection to monetize users' personal information.'"}]},
+ {"id":"c4","text":"الطريق الثاني: متجر داخل اللعبة (فريميوم) يبيع محتوى رقمياً، كثيراً بعملة افتراضية (جواهر/عملات) تُشترى بالمال؛ المشتريات داخل الألعاب مصدر دخل كبير","where":"narration","scene":"reveal","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://developer.apple.com/app-store/business-models/","supports":"Freemium: 'optional in-app purchases for premium features, additional content, subscriptions, or digital goods'; 'You earn revenue from the sales of in-app purchases.'"},
+   {"type":"consumer-body","url":"https://www.forbrukerradet.no/siste-nytt/loot-boxes-how-the-gaming-industry-manipulates-and-exploits-consumers/","supports":"Norwegian Consumer Council (2022): 'in-game purchases... have become a major source of revenue' for the industry."},
+   {"type":"regulator","url":"https://commission.europa.eu/news-and-media/news/european-commission-hosts-stakeholders-talks-application-cpc-networks-key-principles-games-virtual-2025-06-03_en","supports":"European Commission (3 Jun 2025): CPC Network Key Principles on in-game virtual currencies, 'adopted in March 2025'."}]},
+ {"id":"c5","text":"العملة الافتراضية تُصعّب معرفة كم تنفق من المال الحقيقي (بصيغة 'يصعب')","where":"narration","scene":"gems","label":"confirmed",
+  "sources":[
+   {"type":"consumer-body","url":"https://www.forbrukerradet.no/report-on-virtual-currencies-in-gaming-getting-played/","supports":"Norwegian Consumer Council 'Getting played' (2024): 'It can become difficult to keep track of how much money one is spending.'"},
+   {"type":"consumer-body","url":"https://www.forbrukerradet.no/siste-nytt/loot-boxes-how-the-gaming-industry-manipulates-and-exploits-consumers/","supports":"'Using layers of virtual currencies to mask or distort real-world monetary costs.'"},
+   {"type":"law-firm","url":"https://www.twobirds.com/en/insights/2025/european-move-towards-protecting-users-from-harmful-practices-in-video-games-eu-consumer-protection","supports":"Bird & Bird on the CPC principles: 'Traders should not engage in practices that could mislead consumers by obscuring the price.'"}]},
+ {"id":"c6","text":"هيئات حماية المستهلك الأوروبية (شبكة CPC، مبادئ مارس 2025) طلبت عرض أسعار العناصر بالمال الحقيقي إلى جانب العملة الافتراضية وتسعيراً واضحاً (مبادئ توجيهية، صيغة 'طلبت' لا 'ألزمت')","where":"narration","scene":"rule","label":"confirmed",
+  "sources":[
+   {"type":"regulator","url":"https://commission.europa.eu/news-and-media/news/european-commission-hosts-stakeholders-talks-application-cpc-networks-key-principles-games-virtual-2025-06-03_en","supports":"Key Principles call for 'clear and transparent pricing and pre-contractual information' and 'avoiding practices hiding the costs of in-game digital content.'"},
+   {"type":"law-firm","url":"https://www.twobirds.com/en/insights/2025/european-move-towards-protecting-users-from-harmful-practices-in-video-games-eu-consumer-protection","supports":"'any item sold in in-game shops must show both in-game currency and real-world currency'; prices 'must be provided in real-world money to allow consumers to make informed purchasing decisions.'"}]},
+ {"id":"c7","text":"المجاني ليس خدعة بل نموذج عمل مشروع (إعلانات/فريميوم)؛ النصيحة: حوّل سعر الجواهر إلى مال حقيقي قبل الشراء (نصيحة تحريرية)","where":"label","scene":"payoff","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://developer.apple.com/app-store/business-models/","supports":"Apple presents free-with-ads and freemium as standard App Store business models."},
+   {"type":"regulator","url":"https://webarchive.library.unt.edu/web/20170119012008mp_/https://www.consumer.ftc.gov/articles/0018-understanding-mobile-apps","supports":"FTC explains 'Why are some apps free?' as ordinary ad and in-app-purchase revenue, not fraud."},
+   {"type":"law-firm","url":"https://www.twobirds.com/en/insights/2025/european-move-towards-protecting-users-from-harmful-practices-in-video-games-eu-consumer-protection","supports":"Real-world price indication lets consumers 'make informed purchasing decisions' (basis for the convert-to-money advice)."}]}
+]

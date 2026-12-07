@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "t0": 0.125,
+  "t1": 2.446,
+  "narration": "تطبيقٌ مجّاني… مَن يدفعُ ثمنَه إذن؟",
+  "visual": "Frame 0: phone on the app-store page of «لعبة الجواهر» with a swinging gold «مجاني» price tag; a stream of gold coins already flows out of the back of the phone toward the top-right. On «مجّاني» the tag pulses; on «مَن» a red ؟ silhouette pops at the end of the coin pipe; on «ثمنه» the coins speed up and the ؟ glows."
+ },
+ {
+  "id": "download",
+  "t0": 2.738,
+  "t1": 7.212,
+  "narration": "نَزَّلَ سامي لعبةً مجّانيّة، يلعبُها كلَّ يوم، ولم يدفعْ فلساً واحداً.",
+  "visual": "Download bar fills on «نزّل», the screen becomes a match-3 board on «لعبة»; a calendar flips 1→7 on «كل يوم»; a wallet showing 0 and a green ✓ on «لم يدفع… واحداً»."
+ },
+ {
+  "id": "ads",
+  "t0": 7.421,
+  "t1": 13.411,
+  "narration": "لكنْ بينَ كلِّ مرحلةٍ وأخرى… إعلان. والمُعلِنُ يدفعُ للتطبيقِ مقابلَ انتباهِك.",
+  "visual": "«انتهت المرحلة ✓» banner on «مرحلة», then a red soda ad slides over the board on «إعلان» (skip countdown); camera pulls the phone left as «المُعلِن» shop pops on «والمعلن»; coins flow from the advertiser into the app on «للتطبيق»; a dashed gold beam from Sami's eyes to the ad + «انتباهك» badge."
+ },
+ {
+  "id": "data",
+  "t0": 13.661,
+  "t1": 17.678,
+  "narration": "وقد تُجمَعُ معلوماتٌ عنك، لتظهرَ لك إعلاناتٌ تناسبُ اهتماماتِك.",
+  "visual": "A gold folder «ملفٌّ عنك» opens on «تُجمع»; data chips (location, ball, clock, search) fly from Sami's phone into it on «تجمع/معلومات»; a matching football ad card appears on «إعلانات»; the ball chip travels from the folder to the ad + «تناسب اهتماماتك»."
+ },
+ {
+  "id": "reveal",
+  "t0": 17.928,
+  "t1": 23.567,
+  "narration": "أمّا الطريقُ الثاني فأذكى: سوقٌ داخلَ اللعبة، لا يبيعُ بالمال… بل بالجواهر.",
+  "visual": "«الطريق الثاني ② أذكى» plate; an in-game shop with a striped awning «سوق اللعبة» slides up on «سوق»; items priced with banknotes get struck red on «بالمال»; on «بالجواهر» every price tag flips (3D) from cash to a gem price + gem burst (signature moment)."
+ },
+ {
+  "id": "gems",
+  "t0": 23.817,
+  "t1": 29.501,
+  "narration": "تشتري الجواهرَ مرّةً، ثمّ تُنْفِقُها شيئاً فشيئاً، فيصعبُ أن ترى السعرَ الحقيقي.",
+  "visual": "A 20 banknote goes into a gem bag once on «مرة», balance pill 500 appears; on «تنفقها / شيئاً / فشيئاً» gems fly one by one to chest, crown, sword (−75, −150, −50; balance 225); on «فيصعب… الحقيقي» the 20 banknote blurs, red ؟ + «أين السعر الحقيقي؟»."
+ },
+ {
+  "id": "rule",
+  "t0": 29.751,
+  "t1": 35.26,
+  "narration": "ولهذا طلبتْ هيئاتُ حمايةِ المستهلكِ في أوروبا عرضَ السعرِ بالمالِ الحقيقيِّ أيضاً.",
+  "visual": "Consumer-protection seal (shield + ring of 12 gold stars lights up on «أوروبا»), «حماية المستهلك»; item card shows the gem price 150 on «عرض السعر», then «= 6» banknote slides in on «بالمال الحقيقي», ✓ on «أيضاً». Source line."
+ },
+ {
+  "id": "payoff",
+  "t0": 35.51,
+  "t1": 41.485,
+  "narration": "المجّانيُّ ليسَ خدعة، بل نموذجُ عمل. لكن قبلَ زرِّ الشراء، حوِّلِ الجواهرَ إلى مال.",
+  "visual": "App icon with two inflows «إعلانات» (coins) and «مشتريات» (gems) on «نموذج عمل», «ليس خدعة ✓» badge on «خدعة»; then a «شراء ·150 gems» button with a finger hovering on «زرّ الشراء»; converter arrow 150 gems → 6 banknote on «حوّل… مال»; Sami nods."
+ },
+ {
+  "id": "outro",
+  "t0": 41.818,
+  "t1": 43.999,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Callback to the hook: the same free app with the «مجاني» tag, now both pipes visible (coins left, gems right); logo «الفخ المالي»; slogan words light up word by word; gold flash on «الثمن»."
+ }
+]
