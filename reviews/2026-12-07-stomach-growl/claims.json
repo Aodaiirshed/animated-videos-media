@@ -1,0 +1,334 @@
+[
+ {
+  "id": "c1",
+  "text": "Stomach growling is produced by the gut's housekeeping (cleaning) wave between meals",
+  "where": "narration",
+  "scene": "hook,end",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html",
+    "type": "textbook",
+    "study_type": "university physiology textbook (R. Bowen, Colorado State)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Migrating motor complexes can be noisy and are the cause of 'growling'... thought to serve a 'housekeeping' role"
+   },
+   {
+    "url": "https://time.com/3966643/stomach-growling/",
+    "type": "institution",
+    "study_type": "health journalism quoting gastroenterologist J. Tack",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "the gastrointestinal contractions you feel are your gut's way of cleansing your empty stomach"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Growling comes from the small intestine as often as from the stomach",
+  "where": "narration+visual",
+  "scene": "where",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+    "type": "institution",
+    "study_type": "expert answer (M.A.W. Andrews, physiology professor)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "growling doesn't only come from the stomach but, just as often, can be heard coming from the small intestines"
+   },
+   {
+    "url": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html",
+    "type": "textbook",
+    "study_type": "university physiology textbook (R. Bowen, Colorado State)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Peristalsis originates in the stomach and propagates through the small intestine"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Muscular contractions of the gut wall move gas and liquid, making the sound",
+  "where": "narration+visual",
+  "scene": "mech",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://iffgd.org/wp-content/uploads/234-A-Noisy-Tummy-What-Does-it-Mean.pdf",
+    "type": "institution",
+    "study_type": "IFFGD patient factsheet (D. Brenner MD)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "A muscular contraction of the intestinal wall; the presence of liquid ...; the presence of gas within the intestines"
+   },
+   {
+    "url": "https://www.health.harvard.edu/digestive-health/stomach-growling-and-other-digestive-noise",
+    "type": "institution",
+    "study_type": "Harvard Health (R. Shmerling MD)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "thought to occur as gas moves around propelled by the muscular contractions of the intestinal walls"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Some time (about two hours) after a meal, a strong contraction wave starts in the stomach and travels the length of the small intestine",
+  "where": "narration+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+    "type": "institution",
+    "study_type": "expert answer (M.A.W. Andrews, physiology professor)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "activity also increases after the stomach and small intestines have been empty for approximately two hours"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545309/",
+    "type": "review",
+    "study_type": "StatPearls review, Physiology, Motilin",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "The MMC moves from the stomach to the terminal ileum"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137267/",
+    "type": "review",
+    "study_type": "narrative review (Takahashi, J Smooth Muscle Res)",
+    "sample": "n/a",
+    "year": 2014,
+    "supports": "Phase III ... short burst of regular high-amplitude contractions"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The wave sweeps undigested leftovers and bacteria toward the large intestine",
+  "where": "narration+visual",
+  "scene": "clean",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545309/",
+    "type": "review",
+    "study_type": "StatPearls review, Physiology, Motilin",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "The MMC facilitates the transportation of undigested foods, aids bacterial transport from the small intestine into the large intestine"
+   },
+   {
+    "url": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html",
+    "type": "textbook",
+    "study_type": "university physiology textbook (R. Bowen, Colorado State)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "sweep residual undigested material through the digestive tube"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Its housekeeping role is what scientists think it does; name: migrating motor complex",
+  "where": "narration+label",
+  "scene": "name",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html",
+    "type": "textbook",
+    "study_type": "university physiology textbook (R. Bowen, Colorado State)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "It is thought to serve a 'housekeeping' role"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137267/",
+    "type": "review",
+    "study_type": "narrative review (Takahashi, J Smooth Muscle Res)",
+    "sample": "n/a",
+    "year": 2014,
+    "supports": "a mechanical and chemical cleansing of the empty stomach in preparation for the next meal"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "The cycle repeats every 1.5 to 2 hours while fasting, until a meal",
+  "where": "narration+label",
+  "scene": "repeat",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html",
+    "type": "textbook",
+    "study_type": "university physiology textbook (R. Bowen, Colorado State)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "the cycle recurs every 1.5 to 2 hours"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545309/",
+    "type": "review",
+    "study_type": "StatPearls review, Physiology, Motilin",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "occurs at 1.5- to 2-hour intervals"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+    "type": "institution",
+    "study_type": "expert answer (M.A.W. Andrews, physiology professor)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "repeat every one to two hours until the next meal is ingested"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The gut hormone motilin helps trigger the wave",
+  "where": "narration+label",
+  "scene": "motilin",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545309/",
+    "type": "review",
+    "study_type": "StatPearls review, Physiology, Motilin",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "Motilin is the hormone that is cyclically released during the fasted state"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137267/",
+    "type": "review",
+    "study_type": "narrative review (Takahashi, J Smooth Muscle Res)",
+    "sample": "n/a",
+    "year": 2014,
+    "supports": "Plasma motilin level is closely associated with the appearance of gastric phase III contractions"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+    "type": "institution",
+    "study_type": "expert answer (M.A.W. Andrews, physiology professor)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "can also be induced using an intravenous infusion of the hormone motilin"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Eating stops the wave",
+  "where": "narration+visual",
+  "scene": "stop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html",
+    "type": "textbook",
+    "study_type": "university physiology textbook (R. Bowen, Colorado State)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "ingestion of food will abolish a migrating motor complex"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+    "type": "institution",
+    "study_type": "expert answer (M.A.W. Andrews, physiology professor)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "After feeding, the MMCs subside"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Growling does not always mean hunger",
+  "where": "narration",
+  "scene": "end",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/digestive-health/stomach-growling-and-other-digestive-noise",
+    "type": "institution",
+    "study_type": "Harvard Health (R. Shmerling MD)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "a noisy abdomen does not necessarily mean you are hungry"
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+    "type": "institution",
+    "study_type": "expert answer (M.A.W. Andrews, physiology professor)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "it can occur at any time, on an empty or full stomach"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "On-screen: loud gut noises with pain, vomiting or diarrhea -> talk to a doctor",
+  "where": "label",
+  "scene": "stop,end",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/digestive-health/stomach-growling-and-other-digestive-noise",
+    "type": "institution",
+    "study_type": "Harvard Health (R. Shmerling MD)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "see your doctor for evaluation, especially if you also have abdominal pain"
+   },
+   {
+    "url": "https://iffgd.org/wp-content/uploads/234-A-Noisy-Tummy-What-Does-it-Mean.pdf",
+    "type": "institution",
+    "study_type": "IFFGD patient factsheet (D. Brenner MD)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "your healthcare provider should be made aware of these sounds if you are also experiencing diarrhea, pain or other symptoms"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Anatomy shown: stomach upper left of abdomen leading via duodenum into coiled small intestine framed by the large intestine",
+  "where": "visual",
+  "scene": "all",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545309/",
+    "type": "review",
+    "study_type": "StatPearls review, Physiology, Motilin",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "The MMC moves from the stomach to the terminal ileum"
+   },
+   {
+    "url": "https://training.seer.cancer.gov/ugi/anatomy/intestine.html",
+    "type": "institution",
+    "study_type": "NIH NCI SEER training module, small intestine anatomy",
+    "sample": "n/a",
+    "year": null,
+    "supports": "small intestine extends from the pyloric sphincter of the stomach to the ileocecal valve where it empties into the large intestine"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/22135-small-intestine",
+    "type": "institution",
+    "study_type": "Cleveland Clinic anatomy page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "small intestine between the stomach and large intestine (duodenum, jejunum, ileum)"
+   }
+  ]
+ }
+]

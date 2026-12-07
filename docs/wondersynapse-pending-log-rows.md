@@ -54,3 +54,10 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-06 · for channel/topics-covered.md
 | 2026-12-06 | WonderSynapse | Why you can't tickle yourself (cerebellum predicts the touch from the movement plan → somatosensory cortex turned down; others' touch unpredicted → full signal; 1999 robot study n=16: 200 ms delay ≈ external touch) | videos/2026-12-06/wonder-tickle.mp4 |
+
+## 2026-12-07 · for channel/autopilot-log.md
+| 2026-12-07 15:45 | WONDER | stomach-growl | That growl is a cleaning crew. | V3; TOPIC: stomach growl 74/90; HOOK: extraordinary fact; HOOKTEST: symptom; QC: 87 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~18.9 dB under, synth growl/bubble SFX, −14.0 LUFS; VOICE: Gemini Kore $0.0097; LEN 44.1 s (long arm #5); CTA test: YouTube-only "Subscribe for more body mysteries" 25.4–26.9 s; GPT review: tickle-yourself answered | YT OWMRznx1IYI (private until 18:00); TikTok + IG scheduled 18:00 | e811ffc1-43f0-416e-a0c6-739806214452 | loop ending |
+
+## 2026-12-07 · for channel/topics-covered.md
+| 2026-12-07 | WonderSynapse | Why your stomach growls (muscle squeezes push gas + liquid; small intestine as often as stomach; migrating motor complex = between-meal housekeeping wave stomach → ileum every 1.5–2 h, motilin helps trigger, eating stops it; growl ≠ always hunger) | videos/2026-12-07/wonder-stomach-growl.mp4 |
+
