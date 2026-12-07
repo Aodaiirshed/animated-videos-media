@@ -1,0 +1,145 @@
+[
+ {
+  "id": "louisiana",
+  "text": "Napoleon's sale of Louisiana (1803) doubled the size of the United States",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.monticello.org/the-louisiana-purchase",
+    "type": "museum",
+    "supports": "would double the size of the United States; Napoleon agreed; $15 million, ~827,000 sq mi"
+   },
+   {
+    "url": "https://www.history.com/articles/louisiana-purchase",
+    "type": "encyclopedia",
+    "supports": "thereby doubling the size of the young republic; about 828,000 square miles"
+   }
+  ]
+ },
+ {
+  "id": "corsica",
+  "text": "Born in Corsica (15 Aug 1769) about 15 months after France acquired the island from Genoa (1768)",
+  "where": "narration",
+  "scene": "c1b",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/6-things-you-should-know-about-napoleon",
+    "type": "encyclopedia",
+    "supports": "born on Corsica on August 15, 1769, just 15 months after France had purchased the island from Genoa"
+   },
+   {
+    "url": "https://www.britannica.com/biography/Napoleon-I",
+    "type": "encyclopedia",
+    "supports": "born on Corsica shortly after the island's cession to France by the Genoese; August 15, 1769, Ajaccio"
+   }
+  ]
+ },
+ {
+  "id": "novella",
+  "text": "In 1795, aged 26, he wrote the romance story Clisson et Eugenie (a soldier in love); unpublished in his lifetime",
+  "where": "narration",
+  "scene": "c2b",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/even-napoleon-had-unpublished-manuscript-and-now-its-auction-180960400/",
+    "type": "news",
+    "supports": "fall of 1795, Napoleon was 26; officer Clisson's passionate love affair with Eugenie; still in his possession when he died in 1821; published 2007/2009"
+   },
+   {
+    "url": "https://m.csmonitor.com/Books/chapter-and-verse/2009/0511/the-latest-hot-romance-novel-by-napoleon",
+    "type": "news",
+    "supports": "2009 English publication of Napoleon's romance novella Clisson and Eugenie"
+   }
+  ]
+ },
+ {
+  "id": "rosetta",
+  "text": "A French soldier found the Rosetta Stone in 1799 during Napoleon's Egyptian campaign",
+  "where": "narration",
+  "scene": "c3c",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/this-day-in-history/july-15/rosetta-stone-found",
+    "type": "encyclopedia",
+    "supports": "found by a French soldier (Pierre Bouchard), likely 15 July 1799, during Napoleon Bonaparte's Egyptian campaign"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations",
+    "type": "news",
+    "supports": "Pierre-Francois Bouchard's men (French soldiers) found it at the Rosetta fort on 19 July 1799; Napoleon led French forces into Egypt in 1798"
+   }
+  ]
+ },
+ {
+  "id": "crown",
+  "text": "In 1804, aged 35, he crowned himself emperor",
+  "where": "narration",
+  "scene": "c4b",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/6-things-you-should-know-about-napoleon",
+    "type": "encyclopedia",
+    "supports": "in 1804, at age 35, he crowned himself emperor"
+   },
+   {
+    "url": "https://www.history.com/this-day-in-history/december-2/napoleon-crowned-emperor",
+    "type": "encyclopedia",
+    "supports": "2 Dec 1804 Notre-Dame coronation, Napoleon crowned himself"
+   },
+   {
+    "url": "https://www.worldhistory.org/Napoleon_Bonaparte/",
+    "type": "encyclopedia",
+    "supports": "crowned Emperor of the French in 1804"
+   }
+  ]
+ },
+ {
+  "id": "height",
+  "text": "The 'tiny Napoleon' is a myth: recorded as 5 ft 2 in French measure, about 5 ft 6-7 in (c. 1.67-1.70 m), probably average for a Frenchman of his time; British caricatures (Gillray's 'Little Boney', 1803) helped spread the image",
+  "where": "narration",
+  "scene": "c5c",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.britannica.com/story/was-napoleon-short",
+    "type": "encyclopedia",
+    "supports": "closer to 5'6\" or 5'7\"; average or taller; Gillray's Little Boney c. 1803"
+   },
+   {
+    "url": "https://www.history.com/articles/napoleon-complex-short",
+    "type": "encyclopedia",
+    "supports": "around 1.67 m, probably of average height; Gillray 'Little Boney' 1803"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history",
+    "type": "news",
+    "supports": "about five foot six, confirmed at autopsy; Gillray never saw him; historians disagree on how he compared"
+   }
+  ]
+ },
+ {
+  "id": "exile",
+  "text": "Exiled to Elba (1814), escaped (1815), lost at Waterloo (1815), died on St Helena (1821)",
+  "where": "narration",
+  "scene": "c6d",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/6-things-you-should-know-about-napoleon",
+    "type": "encyclopedia",
+    "supports": "Elba, landed in France March 1815, exiled to Saint Helena, died there six years later"
+   },
+   {
+    "url": "https://www.worldhistory.org/Napoleon_Bonaparte/",
+    "type": "encyclopedia",
+    "supports": "Elba exile, Hundred Days, Waterloo defeat, death on Saint Helena 1821"
+   }
+  ]
+ }
+]

@@ -142,3 +142,19 @@ Antikythera mechanism (checked 6 Dec 2026):
 - 2024: Woan & Bayley (Glasgow), Horological Journal: calendar ring most likely 354 holes (lunar). https://www.gla.ac.uk/news/headline_1086643_en.html
 - 2025: Szigety & Arenas (Univ. Nacional de Mar del Plata), arXiv 2504.00327, not peer-reviewed: simulated jamming/disengagement with triangular teeth; could only be cranked ~4 months ahead; "either never functioned or actual errors smaller"; corrosion may have warped parts; "toy" is speculation. https://arxiv.org/abs/2504.00327 · https://archaeology.org/news/2025/04/15/new-study-suggests-antikythera-mechanism-had-design-flaws/ · https://www.sciencealert.com/mysterious-antikythera-mechanism-may-actually-be-a-toy-study-says
 - Follow-ups: 354-day lunar calendar; Cicero on Archimedes' sphere; the 1900 sponge-diver find (Elias Stadiatis).
+
+## 2026-12-07 · for history/topic-backlog.md "Used topics"
+- Napoleon Bonaparte: Louisiana sale, Corsica 1768/69, Clisson et Eugénie, Rosetta Stone, self-coronation, height myth, Elba/Waterloo/St Helena (hm-napoleon, 7 Dec, GUESSWHO)
+
+## 2026-12-07 · for history/performance-log.md
+| 2026-12-07 | hm-napoleon | Guess Who: His Land Sale Doubled America's Size | famous people's hidden truths | guesswho | adjacent | 47 s | QC 87 | voice: Gemini 3.8 Flash TTS Orus, 162.4 wpm (gen 2 + 1 line spliced from gen 3) | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-07 · for history/research-cache.md
+Napoleon (checked 7 Dec 2026):
+- Louisiana: Monticello "would double the size of the United States", $15M, ~827,000 sq mi, Napoleon agreed on Barbé-Marbois's advice; History.com $11.25M + $3.75M claims, ~828,000 sq mi, treaty dated 30 Apr / signed 2 May 1803. https://www.monticello.org/the-louisiana-purchase · https://www.history.com/articles/louisiana-purchase
+- Born Ajaccio 15 Aug 1769, "15 months after France had purchased the island from Genoa"; never lost his Corsican accent (History.com only). https://www.history.com/articles/6-things-you-should-know-about-napoleon · https://www.britannica.com/biography/Napoleon-I
+- Clisson et Eugénie: autumn 1795, aged 26, 22 pages (Smithsonian) / 40 pages (CSM); unpublished in his lifetime, full text 2007, English 2009. https://www.smithsonianmag.com/smart-news/even-napoleon-had-unpublished-manuscript-and-now-its-auction-180960400/ · https://m.csmonitor.com/Books/chapter-and-verse/2009/0511/the-latest-hot-romance-novel-by-napoleon
+- Rosetta Stone: French soldier(s) under Pierre-François Bouchard, July 1799 (15 July History.com / 19 July NatGeo). https://www.history.com/this-day-in-history/july-15/rosetta-stone-found · https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations
+- Coronation 2 Dec 1804, Notre-Dame, placed the crown on his own head, aged 35. https://www.history.com/this-day-in-history/december-2/napoleon-crowned-emperor · https://www.worldhistory.org/Napoleon_Bonaparte/
+- Height: 5'2" French (French inch 2.71 cm) ≈ 5'6"–5'7" (1.67–1.70 m), average or above (Britannica, History.com); NatGeo: historians disagree; Gillray "Little Boney" 1803; "le petit caporal" = affection. https://www.britannica.com/story/was-napoleon-short · https://www.history.com/articles/napoleon-complex-short · https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history
+- Elba Apr 1814, landed 1 Mar 1815, Waterloo 18 Jun 1815, St Helena, died 5 May 1821 (WHE, History.com).
