@@ -1,0 +1,286 @@
+[
+ {
+  "id": "c1",
+  "text": "RFC Liege cut his wages by 75% (new contract at a quarter of his wage)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jean-Marc_Bosman",
+    "type": "article",
+    "supports": "cut Bosman's wages by 75%"
+   },
+   {
+    "url": "https://fifpro.org/en/articles/2020/03/how-jean-marc-bosman-changed-footballs-transfer-system",
+    "type": "article",
+    "supports": "reduced his salary to 25 percent of his previous income"
+   },
+   {
+    "url": "https://qz.com/575496/20-years-ago-this-man-transformed-the-economics-of-soccer-hes-now-broke",
+    "type": "article",
+    "supports": "offered a new contract at a quarter of his former salary"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "He sued his club (Liege), then brought UEFA into the case",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://fifpro.org/en/articles/2020/03/how-jean-marc-bosman-changed-footballs-transfer-system",
+    "type": "article",
+    "supports": "sued eight days after the suspension; added UEFA one year later"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jean-Marc_Bosman",
+    "type": "article",
+    "supports": "took his case to the European Court of Justice ... sued for restraint of trade"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bosman_ruling",
+    "type": "article",
+    "supports": "case caption: ... and Union des associations européennes de football (UEFA) v Jean-Marc Bosman (C-415/93)"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Jean-Marc Bosman, Belgian, RFC Liege, contract expiring in 1990",
+  "where": "narration",
+  "scene": "context",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jean-Marc_Bosman",
+    "type": "article",
+    "supports": "When his contract with RFC Liège had expired ... in 1990"
+   },
+   {
+    "url": "https://fifpro.org/en/articles/2020/03/how-jean-marc-bosman-changed-footballs-transfer-system",
+    "type": "article",
+    "supports": "when his contract was about to expire in the summer of 1990"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "French club Dunkirk (USL Dunkerque) wanted to sign him",
+  "where": "narration",
+  "scene": "dunkirk",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jean-Marc_Bosman",
+    "type": "article",
+    "supports": "attempted to join French club Dunkerque in 1990"
+   },
+   {
+    "url": "https://fifpro.org/en/articles/2020/03/how-jean-marc-bosman-changed-footballs-transfer-system",
+    "type": "article",
+    "supports": "The French club came to an agreement with Liege"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Liege demanded four times what they had paid for him; the move collapsed",
+  "where": "narration",
+  "scene": "block",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.inkl.com/news/jean-marc-bosman-i-think-i-did-something-good-i-gave-players-rights",
+    "type": "article",
+    "supports": "they were demanding four times the price at which they had bought me (Bosman to the Guardian, Dec 2015)"
+   },
+   {
+    "url": "https://qz.com/575496/20-years-ago-this-man-transformed-the-economics-of-soccer-hes-now-broke",
+    "type": "article",
+    "supports": "Liege was demanding four times what they'd paid for Bosman in the first place"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jean-Marc_Bosman",
+    "type": "article",
+    "supports": "Liège refused to agree to the transfer"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "He was suspended and could not play",
+  "where": "narration",
+  "scene": "suspend",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jean-Marc_Bosman",
+    "type": "article",
+    "supports": "as a result, his club suspended him"
+   },
+   {
+    "url": "https://fifpro.org/en/articles/2020/03/how-jean-marc-bosman-changed-footballs-transfer-system",
+    "type": "article",
+    "supports": "Liege suspended Bosman for the entire season"
+   },
+   {
+    "url": "https://www.inkl.com/news/jean-marc-bosman-i-think-i-did-something-good-i-gave-players-rights",
+    "type": "article",
+    "supports": "I was suspended by the Belgian federation because I didn't want to sign"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "The legal fight took about five years",
+  "where": "narration",
+  "scene": "court",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://fifpro.org/en/articles/2020/03/how-jean-marc-bosman-changed-footballs-transfer-system",
+    "type": "article",
+    "supports": "It took five years"
+   },
+   {
+    "url": "https://qz.com/575496/20-years-ago-this-man-transformed-the-economics-of-soccer-hes-now-broke",
+    "type": "article",
+    "supports": "It took almost five years"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/19024/10100299/jean-marc-bosman-speaks-to-sky-sports-20-years-on-from-landmark-ruling",
+    "type": "article",
+    "supports": "a five-year legal battle with his club RFC Liege"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "15 December 1995, the European Court of Justice ruled in his favour",
+  "where": "narration",
+  "scene": "ruling",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jean-Marc_Bosman",
+    "type": "article",
+    "supports": "15 December 1995 ... European Court of Justice"
+   },
+   {
+    "url": "https://fifpro.org/en/articles/2020/03/how-jean-marc-bosman-changed-footballs-transfer-system",
+    "type": "article",
+    "supports": "On 15 December 1995 the European Court of Justice ruled"
+   },
+   {
+    "url": "https://www.herodote.net/15_decembre_1995-evenement-19951215.php",
+    "type": "article",
+    "supports": "15 décembre 1995: arrêt Bosman"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Out-of-contract players can leave for free; quotas on EU players ended",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jean-Marc_Bosman",
+    "type": "article",
+    "supports": "free to move when their contracts had expired ... EU clubs could hire any number of European Union players"
+   },
+   {
+    "url": "https://fifpro.org/en/articles/2020/03/how-jean-marc-bosman-changed-footballs-transfer-system",
+    "type": "article",
+    "supports": "precluded that a club had to pay a fee ... after expiry of his contract; prohibit any limit on the number of EU citizens per club"
+   },
+   {
+    "url": "https://qz.com/575496/20-years-ago-this-man-transformed-the-economics-of-soccer-hes-now-broke",
+    "type": "article",
+    "supports": "switch to another team within the EU without paying a transfer fee ... removed restriction on the number of foreign players"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Mbappe joined Real Madrid on a free transfer (2024) after his PSG contract expired",
+  "where": "narration",
+  "scene": "mbappe",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.aljazeera.com/sports/2024/6/3/real-madrid-sign-frances-kylian-mbappe-on-free-transfer-after-psg-exit",
+    "type": "article",
+    "supports": "Real Madrid sign France's Kylian Mbappe on free transfer after PSG exit"
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/40121124/kylian-mbappe-completes-real-madrid-transfer-psg-exit",
+    "type": "article",
+    "supports": "completes Real Madrid transfer after PSG exit (contract expired)"
+   },
+   {
+    "url": "https://www.euronews.com/business/2024/06/05/mbappe-joins-real-madrid-in-the-most-expensive-free-transfer-in-history",
+    "type": "article",
+    "supports": "most expensive free transfer in history"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Bosman's own career never recovered",
+  "where": "narration",
+  "scene": "cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.inkl.com/news/jean-marc-bosman-i-think-i-did-something-good-i-gave-players-rights",
+    "type": "article",
+    "supports": "after that no one would touch him ... Me, on the other hand, I earn nothing now"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jean-Marc_Bosman",
+    "type": "article",
+    "supports": "retired in August 1996; compensation largely spent on legal fees"
+   },
+   {
+    "url": "https://qz.com/575496/20-years-ago-this-man-transformed-the-economics-of-soccer-hes-now-broke",
+    "type": "article",
+    "supports": "20 years ago this man transformed the economics of soccer. He's now broke"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Quote: 'Everyone made money, except me.'",
+  "where": "narration",
+  "scene": "quote",
+  "label": "quote",
+  "sources": [
+   {
+    "url": "https://www.taipeitimes.com/News/sport/archives/2015/12/16/2003634915",
+    "type": "article",
+    "supports": "\"Everyone made money, except me. Somewhere the stars of football are flaunting my money.\" ... in an interview with Belgian newspaper Le Soir (AFP)",
+    "who": "Jean-Marc Bosman, interview with Le Soir (via AFP)",
+    "when": "Dec 2015"
+   },
+   {
+    "url": "https://www.scmp.com/sport/soccer/article/1891300/jean-marc-bosman-made-generation-footballers-multi-millionaires-20",
+    "type": "article",
+    "supports": "\"Everyone made money, except me. Somewhere the stars of football are flaunting my money!\" in an interview with Belgian newspaper Le Soir (AFP)",
+    "who": "Jean-Marc Bosman, interview with Le Soir (via AFP)",
+    "when": "Dec 2015"
+   },
+   {
+    "url": "https://worldsoccertalk.com/2015/12/14/bosman-anniversary-finds-namesake-penniless-amid-players-increased-freedoms",
+    "type": "article",
+    "supports": "same AFP text: \"Everyone made money, except me.\"",
+    "who": "Jean-Marc Bosman (Le Soir via AFP)",
+    "when": "Dec 2015"
+   }
+  ]
+ }
+]

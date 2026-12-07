@@ -1,0 +1,65 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 42.93,
+ "words": 114,
+ "wpm": 159.3,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.088,
+  "changed": [
+   {
+    "script": "seventyfive percent",
+    "heard": "75"
+   },
+   {
+    "script": "them",
+    "heard": "him"
+   },
+   {
+    "script": "jeanmarc bosman",
+    "heard": "jean marc boseman"
+   },
+   {
+    "script": "at",
+    "heard": "that"
+   },
+   {
+    "script": "fifteenth",
+    "heard": "15th"
+   },
+   {
+    "script": "mbappé",
+    "heard": "mbappe"
+   },
+   {
+    "script": "bosman's",
+    "heard": "boseman's"
+   }
+  ],
+  "names_checked": [
+   "UEFA",
+   "Bosman",
+   "Liège",
+   "French",
+   "Dunkirk",
+   "December",
+   "European",
+   "Court",
+   "Justice",
+   "Mbappé",
+   "Real",
+   "Madrid",
+   "Bosman's"
+  ],
+  "names_not_heard": [],
+  "transcript": "His  club  cut  his  wages  by  75%.  So  he  sued  him.  Then  he  sued  UEFA.  Jean -Marc  Boseman.  Belgium  1990.  His  contract  that  Liège  was  running  out.  A  French  club,  Dunkirk,  wanted  him.  But  Liège  demanded  four  times  what  they'd  paid  for  him.  The  move  collapsed.  Then  he  was  suspended.  He  couldn't  play.  Five  years  in  court.  15th  of  December  1995.  The  European  Court  of  Justice  ruled  for  him.  Contract  over.  You  leave  for  free.  And  no  more  limits  on  EU  players.  It's  why  Mbappe  joined  Real  Madrid  on  a  free.  But  Boseman's  own  career  never  recovered.  In  his  words,  everyone  made  money.  Except  me.  Send  this  to  a  mate  who's  out  of  contract."
+ },
+ "verdict": "PASS"
+}
