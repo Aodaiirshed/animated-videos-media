@@ -37,7 +37,7 @@ QC creative (10-still sheet + first 2.1 s at 4 fps): Hook 8.5 · Script 9 · Pac
 - gemini-3.8-flash-tts · Sadaltager (1.05) via GitHub Actions. Take 1 63.7 s (too long → 10 words cut). Take 2 51.9 s: «سُرُجًا» heard «سروجاً» (would mean "saddles") → «شموع». Take 3 (job 20261207T203228-daftarnoor-d2b49156) flagged «بطليموس» («بطلميموس») and «لظنّه» («لضمنه») where take 2 was clean, so the final splices take 2 (s1–s3, s7–reveal; re-fetched from cache at $0) with take 3 (s4–s6). Pauses capped 0.42 s. Audio: public/vo/haytham/ in daftarnoor/sahaba-engine.tgz (per-scene wavs; full stems left out to keep the tgz <100 MiB).
 - Final stem listen_check (Whisper medium): WER 3.4 %, 102.2 wpm, names not heard: none (ابن الهيثم، إقليدس، بطليموس، البصرة، المناظر، لظنّه checked). Mix -14.3 LUFS, TP -2.1; wind 0.22 under the voice.
 - Subtitle sync: Whisper-medium word stamps per scene, 1:1 in all 10 scenes.
-- Cost: narration_cost_usd $0.0260 (take 1 $0.01411 + take 3 $0.01188; take 2 job 20261207T202749 counted in take 1's run, cache re-fetch $0); shared_month_spend_usd $0.708. fallback_used: false. No pron/ar.json change.
+- Cost: narration_cost_usd ≈$0.0377 for 3 takes (take 1 $0.01411, job 20261207T202749-daftarnoor-a8b9cbda; take 2 ≈$0.0118 from the month-spend delta; take 3 $0.01188; take 2 re-fetched from cache at $0); shared_month_spend_usd $0.708. fallback_used: false. No pron/ar.json change.
 - Retention vs the pre-Gemini median: pending analytics.
 ## Questions for GPT
 1. Does the cut-away seen from above (s4–s6) read instantly on a phone, or would a side view of the room explain "right → left" faster?
