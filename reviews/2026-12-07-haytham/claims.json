@@ -1,0 +1,205 @@
+[
+ {
+  "id": "c1",
+  "text": "A small aperture into a dark room (Ibn al-Haytham's dark-chamber experiments) challenged the >1000-year-old idea that the eye emits rays (Euclid c. 300 BC, Ptolemy 2nd c. AD -> Ibn al-Haytham early 11th c.)",
+  "where": "narration",
+  "scene": "s1",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://www.aramcoworld.com/articles/2023/ibn-al-haytham-testing-is-believing",
+    "type": "magazine (history of science)",
+    "supports": "candles facing «a window that opens into a dark recess»; «Light, he postulated, travels into our eye through the pupil»"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Book_of_Optics",
+    "type": "encyclopedia",
+    "supports": "«proposed the modern intromission theory ... vision takes place by light entering the eye»; names Euclid and Ptolemy as emission theorists"
+   },
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf",
+    "type": "Dictionary of Scientific Biography (A.I. Sabra)",
+    "supports": "dark chamber «al-bayt al-muzlim» in Optics book I ch. 3; emission of rays «Exitus ergo radiorum est superfluus et otiosus»"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Since Euclid and Ptolemy, scholars held that the eye sends out a ray in order to see (extramission)",
+  "where": "narration",
+  "scene": "s2",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Book_of_Optics",
+    "type": "encyclopedia",
+    "supports": "Euclid and Ptolemy held the emission (extramission) theory"
+   },
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf",
+    "type": "DSB (Sabra)",
+    "supports": "rejects the mathematicians' visual-ray emission as futile and superfluous"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Ibn al-Haytham (al-Hasan ibn al-Haytham), a scholar born in Basra (965, d. Cairo c. 1040), tested instead of accepting",
+  "where": "narration",
+  "scene": "s3",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf",
+    "type": "DSB (Sabra)",
+    "supports": "«al-Baṣrī (of Baṣra, Iraq)» «(b. 965; d. Cairo, ca. 1040)»"
+   },
+   {
+    "url": "https://www.aramcoworld.com/articles/2023/ibn-al-haytham-testing-is-believing",
+    "type": "magazine",
+    "supports": "«Born in 965 CE in Basra»; title: Testing is Believing"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Experiment: a dark room, an aperture in its wall, several candles/lamps placed in front of it; each lamp makes its own light on the opposite wall (on the straight line through the aperture; order reversed)",
+  "where": "narration",
+  "scene": "s4-s5",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://www.aramcoworld.com/articles/2023/ibn-al-haytham-testing-is-believing",
+    "type": "magazine",
+    "supports": "«placing candles at various distinct locations»; each spot «appears directly opposite one [particular] candle along a straight line passing through the window»"
+   },
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf",
+    "type": "DSB (Sabra)",
+    "supports": "«the order of the images on the inside wall is the reverse of the order of the candles outside»"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The lamp on the right made its light on the left of the wall (order of images reversed through the aperture)",
+  "where": "narration",
+  "scene": "s6",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf",
+    "type": "DSB (Sabra)",
+    "supports": "«the order of the images on the inside wall is the reverse of the order of the candles outside»"
+   },
+   {
+    "url": "https://www.iosart.com/photography-art-or-science/v3_slide0009.htm",
+    "type": "history-of-photography slide",
+    "supports": "«arranged three candles in a row and put a screen with a small hole between the candles and the wall» «the candle to the right made an image to the left on the wall»"
+   },
+   {
+    "url": "https://www.aramcoworld.com/articles/2023/ibn-al-haytham-testing-is-believing",
+    "type": "magazine",
+    "supports": "image «flipped upside down and backward—because light travels in straight lines»"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Light travels in straight lines; we see because light from objects enters the eye, not because something leaves it (Ibn al-Haytham's conclusion in the Optics)",
+  "where": "narration",
+  "scene": "s7",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Book_of_Optics",
+    "type": "encyclopedia",
+    "supports": "«vision takes place by light entering the eye»"
+   },
+   {
+    "url": "https://www.aramcoworld.com/articles/2023/ibn-al-haytham-testing-is-believing",
+    "type": "magazine",
+    "supports": "«Light, he postulated, travels into our eye through the pupil»; flipped image «because light travels in straight lines»"
+   },
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf",
+    "type": "DSB (Sabra)",
+    "supports": "emission of rays from the eye «superfluus et otiosus»"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "He wrote it in Kitab al-Manazir (7 books); its Latin translation (De aspectibus / Perspectiva, late 12th–early 13th c.) was read in Europe for centuries (Roger Bacon, Witelo, Kepler, Descartes)",
+  "where": "narration",
+  "scene": "s8",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf",
+    "type": "DSB (Sabra)",
+    "supports": "«in seven books»; «a Latin translation of the late twelfth or early thirteenth century, entitled Perspectiva or De aspectibus»; «such later mathematicians as Witelo, Kepler, and Descartes»"
+   },
+   {
+    "url": "https://www.aramcoworld.com/articles/2023/ibn-al-haytham-testing-is-believing",
+    "type": "magazine",
+    "supports": "Latin translation «De aspectibus»; Roger Bacon «cited Ibn al-Haytham extensively»"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Book_of_Optics",
+    "type": "encyclopedia",
+    "supports": "translated at the end of the 12th or beginning of the 13th century as Perspectiva"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Quote (Ibn al-Haytham, al-Shukuk 'ala Batlamyus, c. 1025–1028): «فطالب الحق ليس هو الناظر في كتب المتقدمين، المسترسل مع طبعه في حسن الظن بهم، بل طالب الحق هو المتهم لظنه فيهم…» — narration quotes «طالبُ الحقِّ ليس هو الناظرَ في كتبِ المتقدِّمين… بل المتَّهِمُ لظنِّه فيهم» (ellipses mark omitted words)",
+  "where": "narration",
+  "scene": "s9",
+  "label": "historical",
+  "who": "Ibn al-Haytham",
+  "when": "al-Shukuk 'ala Batlamyus (Doubts concerning Ptolemy), 11th c.",
+  "sources": [
+   {
+    "url": "https://www.goodreads.com/work/quotes/25324200",
+    "type": "Arabic quote page of al-Shukuk ala Batlamyus",
+    "supports": "«فطالب الحق ليس هو الناظر في كتب المتقدمين,المسترسل مع طبعه في حسن الظن بهم» … «بل طالب الحق هو المتهم لظنه فيهم»"
+   },
+   {
+    "url": "https://usul.ai/t/mafhum-manhaj-cilmi/53",
+    "type": "Arabic article",
+    "supports": "«طالب الحق ليس هو الناظر في كتب الأقدمين» (variant الأقدمين)"
+   },
+   {
+    "url": "https://www.harvardmagazine.com/2003/09/ibn-al-haytham-html",
+    "type": "magazine (Sabra translation)",
+    "supports": "«The seeker after truth is not one who studies the writings of the ancients and ... puts his trust in them, but rather the one who suspects his faith in them»"
+   },
+   {
+    "url": "https://www.themarginalian.org/2022/11/14/alhazen-truth/",
+    "type": "essay quoting the Doubts",
+    "supports": "same English passage from Doubts Concerning Ptolemy"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Closing reflection «فلا تقبل فكرة لأنها قديمة… واسأل أولًا: ما الدليل؟» is our lesson, tagged «عِبرة» on screen, not attributed",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://www.harvardmagazine.com/2003/09/ibn-al-haytham-html",
+    "type": "magazine",
+    "supports": "«submits to argument and demonstration» (the lesson paraphrases the spirit of the quote)"
+   },
+   {
+    "url": "https://www.goodreads.com/work/quotes/25324200",
+    "type": "quote page",
+    "supports": "same passage, Arabic"
+   }
+  ]
+ }
+]
