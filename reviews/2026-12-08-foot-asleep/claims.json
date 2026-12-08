@@ -1,0 +1,250 @@
+[
+ {
+  "id": "c1",
+  "text": "A limb 'falls asleep' when sitting in one position puts pressure on a nerve; the nerve can't pass signals normally (numbness)",
+  "where": "narration",
+  "scene": "hook,numb",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://kidshealth.org/NemoursEMR/en/parents/foot-asleep.html",
+    "type": "institution",
+    "study_type": "patient education (Nemours KidsHealth)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "the nerves in the area are temporarily compressed, or squashed ... These nerves can't send messages back to the brain normally"
+   },
+   {
+    "url": "https://health.clevelandclinic.org/worry-pins-needles",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "a limb rests too long in a certain position putting pressure on a nerve ... because the pathways for nerve signals are blocked"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Crossing the legs presses the common fibular (peroneal) nerve against the other knee where it runs just under the skin below the outer knee (fibular head/neck)",
+  "where": "narration+visual",
+  "scene": "pin",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://medlineplus.gov/ency/article/000791.htm",
+    "type": "institution",
+    "study_type": "NIH/NLM MedlinePlus encyclopedia",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Crossing the legs regularly [cause]; Avoid crossing your legs or putting long-term pressure on the back or side of the knee"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3662609",
+    "type": "primary-study",
+    "study_type": "case report with anatomical discussion (Reife & Coulis 2013)",
+    "sample": "n=1",
+    "year": 2013,
+    "supports": "The CPN extends around the neck of the fibula where it is superficial ... the most common cause of which is habitual leg crossing"
+   },
+   {
+    "url": "https://depts.washington.edu/neurolog/images/emg-resources/Fibular_Peroneal_Neuropathy.pdf",
+    "type": "review",
+    "study_type": "narrative review (Marciniak 2013, PM&R Clin N Am)",
+    "sample": "n/a",
+    "year": 2013,
+    "supports": "travels superficially at the lateral fibula ... 1 to 2 cm distal to the fibular head ... individuals who habitually cross their legs"
+   },
+   {
+    "url": "https://neuromuscular.wustl.edu/nanatomy/cp.htm",
+    "type": "textbook",
+    "study_type": "university neuromuscular anatomy reference (WashU)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Behind head & along fibula: Covered only by skin & subcutaneous tissue; Etiologies: Crossed legs"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The pressure also squeezes the blood supply to the nerve",
+  "where": "narration+visual",
+  "scene": "squeeze",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/symptoms/pins-and-needles/",
+    "type": "institution",
+    "study_type": "NHS patient page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "It happens when the blood supply to the nerves is cut off."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/24932-paresthesia",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "body positioning that puts pressure on a nerve or limits blood flow"
+   },
+   {
+    "url": "https://betterhealth.vic.gov.au/health/conditionsandtreatments/pins-and-needles",
+    "type": "institution",
+    "study_type": "Victorian govt health page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "presses against the nerves or reduces the blood supply to the local area"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Signals from the foot can't get through, so the brain hears nothing from that foot: numbness",
+  "where": "narration+visual",
+  "scene": "numb",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://betterhealth.vic.gov.au/health/conditionsandtreatments/pins-and-needles",
+    "type": "institution",
+    "study_type": "Victorian govt health page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "the messages are interrupted, which can cause pins and needles"
+   },
+   {
+    "url": "https://kidshealth.org/NemoursEMR/en/parents/foot-asleep.html",
+    "type": "institution",
+    "study_type": "patient education (Nemours KidsHealth)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "These nerves can't send messages back to the brain normally"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "When pressure is released and blood returns, the nerve restarts and fires a burst of signals, felt as pins and needles",
+  "where": "narration+visual",
+  "scene": "payoff,reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/worry-pins-needles",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "the nerve signals start firing off all at once"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/24932-paresthesia",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "happens when you change position and release the pressure on the nerve or blood vessels"
+   },
+   {
+    "url": "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/69879285",
+    "type": "review",
+    "study_type": "review (Mogyoros et al., Muscle Nerve 2000;23:310-320)",
+    "sample": "n/a",
+    "year": 2000,
+    "supports": "paresthesias ... due to ectopic impulse activity in cutaneous afferents; Postischemic ... paresthesias occur when hyperpolarization by the Na+/K+ pump is transiently prevented"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The tingling is a normal, harmless sign of recovery, not damage, and it fades within minutes (occasional, posture-related)",
+  "where": "narration",
+  "scene": "loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/worry-pins-needles",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The sensation of pins and needles is usually harmless and temporary"
+   },
+   {
+    "url": "https://betterhealth.vic.gov.au/health/conditionsandtreatments/pins-and-needles",
+    "type": "institution",
+    "study_type": "Victorian govt health page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The occasional bout of pins and needles is a harmless event. This usually resolves within minutes."
+   },
+   {
+    "url": "https://www.nhs.uk/symptoms/pins-and-needles/",
+    "type": "institution",
+    "study_type": "NHS patient page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "It only lasts a few minutes."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "On-screen: numbness/pins and needles that keep coming back, last a long time or happen without pressure -> talk to a doctor",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/symptoms/pins-and-needles/",
+    "type": "institution",
+    "study_type": "NHS patient page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "see a GP if you keep getting it or it lasts a long time"
+   },
+   {
+    "url": "https://betterhealth.vic.gov.au/health/conditionsandtreatments/pins-and-needles",
+    "type": "institution",
+    "study_type": "Victorian govt health page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Always see your doctor if you experience frequent or persistent bouts of pins and needles."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/24932-paresthesia",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "But when it won't go away or happens often ... paresthesia that isn't posture/body position-related"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Label 'SIGNAL BLOCKED' / 'NO SIGNAL' on the compressed segment; signal pulses travel foot -> spinal cord -> brain along the sensory nerve",
+  "where": "label+visual",
+  "scene": "numb",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/worry-pins-needles",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "because the pathways for nerve signals are blocked"
+   },
+   {
+    "url": "https://kidshealth.org/NemoursEMR/en/parents/foot-asleep.html",
+    "type": "institution",
+    "study_type": "patient education (Nemours KidsHealth)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "These nerves can't send messages back to the brain normally"
+   }
+  ]
+ }
+]

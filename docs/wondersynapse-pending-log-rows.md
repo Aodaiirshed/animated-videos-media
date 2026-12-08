@@ -61,3 +61,8 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 ## 2026-12-07 · for channel/topics-covered.md
 | 2026-12-07 | WonderSynapse | Why your stomach growls (muscle squeezes push gas + liquid; small intestine as often as stomach; migrating motor complex = between-meal housekeeping wave stomach → ileum every 1.5–2 h, motilin helps trigger, eating stops it; growl ≠ always hunger) | videos/2026-12-07/wonder-stomach-growl.mp4 |
 
+## 2026-12-08 · for channel/autopilot-log.md
+| 2026-12-08 15:55 | WONDER | foot-asleep | Your foot isn't asleep. Its nerve just went silent. | V3; TOPIC: foot falls asleep 72/90; HOOK: contradiction; HOOKTEST: cutaway; QC: 87 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~19.6 dB under, ticks/power-down/heartbeat/crackle SFX, −13.5 LUFS; VOICE: Gemini Kore $0.015 (1 regen for length); LEN 36.5 s (short arm #5); CTA test #2: YouTube-only overlay 30.85–32.35 s; GPT review: none pending | YT v1AxJrQqL9E (private until 18:00); TikTok + IG scheduled 18:00 | bdecc022-3d4c-44d3-b69c-21a6e0d919fd | loop ending |
+
+## 2026-12-08 · for channel/topics-covered.md
+| 2026-12-08 | WonderSynapse | Why your foot falls asleep (crossed legs pin the common fibular nerve at the fibular neck against the other knee; pressure on nerve + its blood supply blocks signals = numb; release → nerve restarts, burst of signals = pins and needles; harmless, fades in minutes) | videos/2026-12-08/wonder-foot-asleep.mp4 |
