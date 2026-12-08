@@ -158,3 +158,19 @@ Napoleon (checked 7 Dec 2026):
 - Coronation 2 Dec 1804, Notre-Dame, placed the crown on his own head, aged 35. https://www.history.com/this-day-in-history/december-2/napoleon-crowned-emperor · https://www.worldhistory.org/Napoleon_Bonaparte/
 - Height: 5'2" French (French inch 2.71 cm) ≈ 5'6"–5'7" (1.67–1.70 m), average or above (Britannica, History.com); NatGeo: historians disagree; Gillray "Little Boney" 1803; "le petit caporal" = affection. https://www.britannica.com/story/was-napoleon-short · https://www.history.com/articles/napoleon-complex-short · https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history
 - Elba Apr 1814, landed 1 Mar 1815, Waterloo 18 Jun 1815, St Helena, died 5 May 1821 (WHE, History.com).
+
+## 2026-12-08 · for history/topic-backlog.md "Used topics"
+- Dyatlov Pass 1959: tent cut from inside, socks, cedar/fire, May ravine, "compelling natural force", 2021 slab-avalanche theory, Frozen snow code, critics (hm-dyatlov, 8 Dec, MYSTERY)
+
+## 2026-12-08 · for history/performance-log.md
+| 2026-12-08 | hm-dyatlov | Dyatlov Pass: Why Did 9 Hikers Cut Their Tent From Inside? | unexplained events | mystery | core | 47 s | QC 87.5 | voice: Gemini 3.8 Flash TTS Orus, 168.3 wpm (1 take, re-split locally) | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-08 · for history/research-cache.md
+Dyatlov Pass (checked 8 Dec 2026):
+- 10 set out (9 students + instructor per NatGeo); Yuri Yudin turned back 28 Jan (EPFL) / ~5 days in, sciatica (History). Departure 23 Jan (History, NatGeo) vs 27 Jan (EPFL, Nature): conflict, not used. Night of 1–2 Feb 1959; tent found 26 Feb; route Category III, temperatures as low as −30 °C. https://longread.epfl.ch/en/dossier/q · https://www.eurekalert.org/news-releases/923224
+- Tent cut from inside (seamstress, History; "appeared cut open from the inside", NatGeo; "slashed open from the inside", Live Science); boots/clothes neatly arranged inside (History); many fled in socks or bare feet (NatGeo caption). https://www.history.com/articles/dyatlov-pass-incident-soviet-hiker-death-mystery · https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov
+- Two under an old Siberian cedar beside fire remains; three between tree and tent; last four two months later (May, Mansi hunter, History) in a ravine under thick snow (EPFL). Chest and skull fractures (EPFL). Verdict "compelling natural force" (EPFL, History; NatGeo "unknown").
+- 2019 reopened, prosecutor proposed avalanche (History, EPFL); NatGeo: concluded 2019 avalanche primarily responsible. Year of conclusion varies by source.
+- Gaume (EPFL) & Puzrin (ETH Zurich), Communications Earth & Environment, 28 Jan 2021: slab avalanche, cut into slope as trigger, katabatic wind load, release ≥9 h later; average slope <30°; Frozen snow code adapted for body-impact sims (NatGeo; TechCrunch "got permission to use and modify the code"); GM cadaver crash data. https://techcrunch.com/2021/01/29/frozen-cg-snow-and-crash-test-cadavers-offer-hints-for-60-year-old-russian-mystery-deaths/ · https://www.livescience.com/dyatlov-pass-incident-slab-avalanche-hypothesis.html
+- Critics: no avalanche debris seen, slope too shallow, no snowfall that night, injuries atypical, 9-h gap (EPFL, NatGeo). 2022 follow-up (same authors, Commun Earth Environ 3, 63): Jan 2022 expedition found two slab avalanches ~3 km away; "the case itself remains open". https://www.nature.com/articles/s43247-022-00393-x
+- Footprints downhill: NOT in the 5 sources read; don't use without a source. Follow-ups: Yudin, the sole survivor; the Mansi hunters.
