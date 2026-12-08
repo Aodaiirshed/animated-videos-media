@@ -1,0 +1,269 @@
+[
+ {
+  "id": "c1",
+  "text": "The hikers' tent was cut open from the inside",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/dyatlov-pass-incident-soviet-hiker-death-mystery",
+    "type": "news",
+    "supports": "a seamstress observed someone had made the cut from the inside"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+    "type": "news",
+    "supports": "the tent appeared cut open from the inside"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Nine hikers died; the group was in the northern Ural Mountains, Russia (USSR), night of 1-2 February 1959",
+  "where": "narration",
+  "scene": "place",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/923224",
+    "type": "university",
+    "supports": "night of 1 to 2 February 1959, northern Ural Mountains, nine hikers"
+   },
+   {
+    "url": "https://www.history.com/articles/dyatlov-pass-incident-soviet-hiker-death-mystery",
+    "type": "news",
+    "supports": "nine continued; tent pitched around February 1, 1959"
+   },
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "night of 1 to 2 February"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Searchers found the tent weeks later (26 Feb 1959) with boots and clothing left inside",
+  "where": "narration",
+  "scene": "tent",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "On 26 February, they found the group's tent"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+    "type": "news",
+    "supports": "photo caption: investigators examine the tent on February 26, 1959"
+   },
+   {
+    "url": "https://www.history.com/articles/dyatlov-pass-incident-soviet-hiker-death-mystery",
+    "type": "news",
+    "supports": "boots, clothes and equipment found neatly arranged in the tent"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Many hikers fled in socks or bare feet",
+  "where": "narration",
+  "scene": "socks",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+    "type": "news",
+    "supports": "many team members had fled in socks or bare feet"
+   },
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "two bodies clad only in socks and underwear"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Two were found under a cedar tree beside the remains of a fire; the last four were found in May in a ravine under snow",
+  "where": "narration",
+  "scene": "cedar",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "beneath an old Siberian cedar tree; two months later remaining four bodies in a ravine beneath thick snow"
+   },
+   {
+    "url": "https://www.history.com/articles/dyatlov-pass-incident-soviet-hiker-death-mystery",
+    "type": "news",
+    "supports": "first two bodies beside the remains of a fire; that May a Mansi hunter found four bodies"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Some had chest and skull fractures",
+  "where": "narration",
+  "scene": "verdict",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "serious injuries, such as fractures to the chest and skull"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+    "type": "news",
+    "supports": "blunt-force injuries atypical of avalanche victims"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "The Soviet investigation concluded a 'compelling natural force' caused the deaths",
+  "where": "narration",
+  "scene": "verdict",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "concluding that a 'compelling natural force' had caused the death"
+   },
+   {
+    "url": "https://www.history.com/articles/dyatlov-pass-incident-soviet-hiker-death-mystery",
+    "type": "news",
+    "supports": "compelling natural force"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Theory (2021, Gaume EPFL / Puzrin ETH Zurich, Commun. Earth Environ.): a small slab avalanche; cut into slope, wind-drifted snow load, delayed release hours later",
+  "where": "narration",
+  "scene": "theory",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/923224",
+    "type": "university",
+    "supports": "Commun. Earth Environ. 28 Jan 2021; cut into slope as trigger; katabatic wind built extra load; delayed release"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+    "type": "news",
+    "supports": "study proposes slab avalanche; nine-hour gap modelled"
+   },
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "avalanche at least nine hours after the cut"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "To simulate the avalanche's impact on the body, Gaume adapted Frozen's snow simulation code",
+  "where": "narration",
+  "scene": "frozen",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+    "type": "news",
+    "supports": "modified the film's snow animation code ... to simulate the impacts that avalanches would have on the human body"
+   },
+   {
+    "url": "https://techcrunch.com/2021/01/29/frozen-cg-snow-and-crash-test-cadavers-offer-hints-for-60-year-old-russian-mystery-deaths/",
+    "type": "news",
+    "supports": "met with Disney's snow simulation specialist and got permission to use and modify the code"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Critics: searchers saw no avalanche debris and the slope is too gentle; the case remains debated",
+  "where": "narration",
+  "scene": "doubt",
+  "label": "disputed",
+  "sources": [
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "no obvious evidence of an avalanche or debris; slope too shallow; no one really knows what happened"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+    "type": "news",
+    "supports": "slope seemed too mild; case will likely never be fully closed"
+   },
+   {
+    "url": "https://www.nature.com/articles/s43247-022-00393-x",
+    "type": "journal",
+    "supports": "2022 follow-up by the same authors found avalanche traces nearby but 'the case itself remains open'"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "On-screen: temperatures could drop to about -30 C on the route",
+  "where": "label",
+  "scene": "socks",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "temperatures falling as low as -30C"
+   },
+   {
+    "url": "https://www.eurekalert.org/news-releases/923224",
+    "type": "university",
+    "supports": "Category III route, as low as -30C"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "On-screen '9+ HOURS': the modelled slab release came at least nine hours after the cut (theory)",
+  "where": "label",
+  "scene": "theory_d",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://longread.epfl.ch/en/dossier/q",
+    "type": "university",
+    "supports": "avalanche at least nine hours after the cut into the slope"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+    "type": "news",
+    "supports": "the nine-hour gap between cutting into the slope and the avalanche"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "text": "On-screen 'AVERAGE SLOPE < 30\u00b0' (EPFL); critics call it too shallow, the authors assume a locally steeper ~28\u00b0 slope (debated)",
+  "where": "label",
+  "scene": "doubt_b",
+  "label": "disputed",
+  "sources": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/923224",
+    "type": "university",
+    "supports": "average slope above the tent less than 30 degrees"
+   },
+   {
+    "url": "https://www.nature.com/articles/s43247-022-00393-x",
+    "type": "journal",
+    "supports": "critics: slope is flat; authors assume locally at least 28 degrees"
+   }
+  ]
+ }
+]
