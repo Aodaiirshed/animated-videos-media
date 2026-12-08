@@ -1,0 +1,347 @@
+[
+ {
+  "id": "c1",
+  "text": "On the day of the 1998 World Cup final, Ronaldo had a seizure/convulsion",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+    "type": "article",
+    "supports": "convulsion... seizure... fit, about 2pm at the team hotel"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/what-really-happened-ronaldo-1998-world-cup-final-his-own-words",
+    "type": "article",
+    "supports": "Ronaldo: 'After that, I had a convulsion.'"
+   },
+   {
+    "url": "https://amp.foxsports.com/stories/soccer/world-cup-france-wins-but-what-happened-to-ronaldo",
+    "type": "article",
+    "supports": "seizure earlier in the day"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "He still played the final",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+    "type": "article",
+    "supports": "modified sheet 8.18pm with Ronaldo starting"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/football/my-favourite-world-cup-moment-the-ronaldo-mystery-at-france-98-1.737445",
+    "type": "article",
+    "supports": "yellow team sheet reinstated Ronaldo"
+   },
+   {
+    "url": "https://amp.foxsports.com/stories/soccer/world-cup-france-wins-but-what-happened-to-ronaldo",
+    "type": "article",
+    "supports": "another team sheet... with Ronaldo's name on it"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Ronaldo was 21, playing for Brazil, France 1998",
+  "where": "narration",
+  "scene": "context",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+    "type": "article",
+    "supports": "at the age of 21"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/football/my-favourite-world-cup-moment-the-ronaldo-mystery-at-france-98-1.737445",
+    "type": "article",
+    "supports": "Just 21 at the 1998 tournament"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/what-really-happened-ronaldo-1998-world-cup-final-his-own-words",
+    "type": "article",
+    "supports": "21-year-old striker"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "After lunch at the team hotel, Roberto Carlos screamed for help",
+  "where": "narration",
+  "scene": "hotel",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+    "type": "article",
+    "supports": "rooms at the Chateau de Grande Romaine at about 2pm after lunch; Roberto Carlos screaming for help"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/what-really-happened-ronaldo-1998-world-cup-final-his-own-words",
+    "type": "article",
+    "supports": "cry for help from Roberto Carlos; Ronaldo: rest after lunch"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The first team sheet was submitted without Ronaldo (Edmundo instead)",
+  "where": "narration",
+  "scene": "sheet",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+    "type": "article",
+    "supports": "first sheet 7.48pm listed Edmundo and not Ronaldo"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/football/my-favourite-world-cup-moment-the-ronaldo-mystery-at-france-98-1.737445",
+    "type": "article",
+    "supports": "Des Lynam showed the sheet with Edmundo"
+   },
+   {
+    "url": "https://amp.foxsports.com/stories/soccer/world-cup-france-wins-but-what-happened-to-ronaldo",
+    "type": "article",
+    "supports": "another team sheet was submitted"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Tests at a Paris clinic showed nothing",
+  "where": "narration",
+  "scene": "clinic",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+    "type": "article",
+    "supports": "Lilas clinic in Paris at 5pm; tests showed nothing"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/what-really-happened-ronaldo-1998-world-cup-final-his-own-words",
+    "type": "article",
+    "supports": "exams didn't show anything was abnormal"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/football/my-favourite-world-cup-moment-the-ronaldo-mystery-at-france-98-1.737445",
+    "type": "article",
+    "supports": "Medical examinations came back negative"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "At the stadium he told coach Zagallo he was fine/wanted to play and was reinstated",
+  "where": "narration",
+  "scene": "zagallo",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+    "type": "article",
+    "supports": "arrived 8.10pm, told Zagallo he wanted to play"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/what-really-happened-ronaldo-1998-world-cup-final-his-own-words",
+    "type": "article",
+    "supports": "Ronaldo: approached Zagallo at the stadium, 'I'm fine... I want to play'"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "France won 3-0, Zidane scored twice",
+  "where": "narration",
+  "scene": "final",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+    "type": "article",
+    "supports": "Zidane two headers, Petit third"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/football/my-favourite-world-cup-moment-the-ronaldo-mystery-at-france-98-1.737445",
+    "type": "article",
+    "supports": "canter to a 3-0 win"
+   },
+   {
+    "url": "https://amp.foxsports.com/stories/soccer/world-cup-france-wins-but-what-happened-to-ronaldo",
+    "type": "article",
+    "supports": "Petit injury-time goal"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "In 1999 his knee gave way (21 Nov 1999 v Lecce, tendon rupture)",
+  "where": "narration",
+  "scene": "knee",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://thesefootballtimes.co/2016/09/20/the-heartbreak-of-ronaldo-at-internazionale/",
+    "type": "article",
+    "supports": "ruptured a tendon in his right knee on 21 November 1999 against Lecce"
+   },
+   {
+    "url": "https://www.besoccer.com/new/the-seven-minutes-that-changed-ronaldo-s-career-and-the-history-of-football-820876",
+    "type": "article",
+    "supports": "partially ruptured patellar tendon"
+   },
+   {
+    "url": "https://www.givemesport.com/1674297-ronaldos-devastating-knee-injury-just-six-minutes-into-inter-milan-return-in-2000?amp",
+    "type": "article",
+    "supports": "November 1999, surgery"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "He came back (12 April 2000 v Lazio) and the knee went again after seven minutes",
+  "where": "narration",
+  "scene": "again",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://thesefootballtimes.co/2016/09/20/the-heartbreak-of-ronaldo-at-internazionale/",
+    "type": "article",
+    "supports": "12 April 2000... lasted just seven minutes"
+   },
+   {
+    "url": "https://www.besoccer.com/new/the-seven-minutes-that-changed-ronaldo-s-career-and-the-history-of-football-820876",
+    "type": "article",
+    "supports": "after seven minutes, came on 59th minute (GiveMeSport says six)"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "He barely played for about two years",
+  "where": "narration",
+  "scene": "out",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.givemesport.com/1674297-ronaldos-devastating-knee-injury-just-six-minutes-into-inter-milan-return-in-2000?amp",
+    "type": "article",
+    "supports": "kept him away from the pitch for two years"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2016/09/20/the-heartbreak-of-ronaldo-at-internazionale/",
+    "type": "article",
+    "supports": "missed the entirety of the 2000-01 season"
+   },
+   {
+    "url": "https://www.besoccer.com/new/the-seven-minutes-that-changed-ronaldo-s-career-and-the-history-of-football-820876",
+    "type": "article",
+    "supports": "returned 17 months later"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "2002 World Cup: eight goals, Golden Boot",
+  "where": "narration",
+  "scene": "wc2002",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/news/ronaldo-double-gives-brazil-fifth-world-cup-triumph-1.428234",
+    "type": "article",
+    "supports": "won the Golden Boot finishing with eight goals"
+   },
+   {
+    "url": "https://nzherald.co.nz/sport/football/football-world-cup/soccer-ronaldo-fulfills-his-destiny-four-years-on/HVBXIETBTNOTZJDGJRPD4VELT4",
+    "type": "article",
+    "supports": "Golden Boot as top scorer with eight"
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/world-cup-ronaldo-puts-paris-agony-behind-him-in-2002",
+    "type": "article",
+    "supports": "eight goals during the 2002 World Cup"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "text": "He scored both goals in the 2002 final v Germany (2-0)",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/news/ronaldo-double-gives-brazil-fifth-world-cup-triumph-1.428234",
+    "type": "article",
+    "supports": "Brazil 2 Germany 0, goals 67 and ~79 min"
+   },
+   {
+    "url": "https://nzherald.co.nz/sport/football/football-world-cup/soccer-ronaldo-fulfills-his-destiny-four-years-on/HVBXIETBTNOTZJDGJRPD4VELT4",
+    "type": "article",
+    "supports": "scoring both goals"
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/world-cup-ronaldo-puts-paris-agony-behind-him-in-2002",
+    "type": "article",
+    "supports": "two precise finishes in the final"
+   }
+  ]
+ },
+ {
+  "id": "c14",
+  "text": "Four years after 1998 he was world champion",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/news/ronaldo-double-gives-brazil-fifth-world-cup-triumph-1.428234",
+    "type": "article",
+    "supports": "Brazil won a record fifth World Cup... erased the memory of his 1998 final nightmare"
+   },
+   {
+    "url": "https://nzherald.co.nz/sport/football/football-world-cup/soccer-ronaldo-fulfills-his-destiny-four-years-on/HVBXIETBTNOTZJDGJRPD4VELT4",
+    "type": "article",
+    "supports": "fulfils his destiny four years on"
+   }
+  ]
+ },
+ {
+  "id": "c15",
+  "text": "On-screen: TEAM SHEET with EDMUNDO, scoreboards FRANCE 3-0 BRAZIL and BRAZIL 2-0 GERMANY, 1998 / 2002 (no shirt numbers shown)",
+  "where": "label",
+  "scene": "multiple",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+    "type": "article",
+    "supports": "Edmundo on sheet; 3-0"
+   },
+   {
+    "url": "https://www.irishtimes.com/news/ronaldo-double-gives-brazil-fifth-world-cup-triumph-1.428234",
+    "type": "article",
+    "supports": "30 June 2002, 2-0"
+   },
+   {
+    "url": "https://www.thenationalnews.com/sport/football/my-favourite-world-cup-moment-the-ronaldo-mystery-at-france-98-1.737445",
+    "type": "article",
+    "supports": "Edmundo sheet; 3-0"
+   },
+   {
+    "url": "https://nzherald.co.nz/sport/football/football-world-cup/soccer-ronaldo-fulfills-his-destiny-four-years-on/HVBXIETBTNOTZJDGJRPD4VELT4",
+    "type": "article",
+    "supports": "2-0 final"
+   }
+  ]
+ }
+]

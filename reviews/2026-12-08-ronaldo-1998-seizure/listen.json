@@ -1,0 +1,40 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 46.52,
+ "words": 114,
+ "wpm": 147.0,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.044,
+  "changed": [
+   {
+    "script": "twentyoneyearold",
+    "heard": "21 year old"
+   },
+   {
+    "script": "threenil",
+    "heard": "3 0"
+   }
+  ],
+  "names_checked": [
+   "Cup",
+   "Roberto",
+   "Carlos",
+   "Paris",
+   "Golden",
+   "Boot",
+   "World",
+   "Germany"
+  ],
+  "names_not_heard": [],
+  "transcript": "World  Cup  final  day,  he  had  a  seizure  and  he  still  played.  Ronaldo,  Brazil's  21 -year -old  superstar,  France,  1998.  After  lunch  in  the  team  hotel,  Roberto  Carlos  screamed  for  help.  Brazil's  team  sheet  went  in  without  him.  Tests  at  a  Paris  clinic  showed  nothing.  At  the  stadium,  he  told  the  coach  he  was  fine.  He  was  back  in.  France  won  3 -0.  Zidane  scored  twice.  In  1999,  his  knee  gave  way.  He  came  back.  Seven  minutes  in,  it  went  again.  He  barely  played  for  two  years.  Then  came  2002.  Eight  goals,  the  golden  boot.  And  in  the  World  Cup  final  against  Germany,  he  scored  both  goals.  Four  years  after  that  hotel  room,  he  was  world  champion."
+ },
+ "verdict": "PASS"
+}
