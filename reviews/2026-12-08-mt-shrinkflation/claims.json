@@ -1,0 +1,31 @@
+[
+ {"id":"c1","text":"قصة سامي والأرقام على الشاشة (كيس رقائق ٢٥٠غ→٢٠٠غ بسعر ١٠) مثال توضيحي لا منتج بعينه؛ تقليص الكمية مع بقاء السعر ممارسة موثقة تسمى shrinkflation/downsizing","where":"label","scene":"situation","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://www.bls.gov/opub/btn/volume-12/measuring-shrinkflation-and-its-impact-on-inflation.htm","supports":"BLS: 'The concept is known as downsizing or shrinkflation'; 'the price they pay at the register remains the same.'"},
+   {"type":"official","url":"https://www.gao.gov/products/gao-25-107451","supports":"GAO (Jul 2025): shrinkflation 'occurs when an item's quantity decreases without a commensurate price drop.'"},
+   {"type":"official","url":"https://www.stlouisfed.org/publications/page-one-economics/2022/12/01/beyond-inflation-numbers-shrinkflation-and-skimpflation","supports":"St. Louis Fed: businesses reduce 'the size or quantity of their products while charging the same or an even higher price.'"}]},
+ {"id":"c2","text":"تصغير الكمية بدل رفع السعر لأن المستهلكين أقل حساسية لتغيّر الحجم من تغيّر السعر","where":"narration","scene":"reveal","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://www.bls.gov/opub/btn/volume-12/measuring-shrinkflation-and-its-impact-on-inflation.htm","supports":"BLS: 'consumers are more sensitive to price change than size change.'"},
+   {"type":"peer-reviewed","url":"https://ideas.repec.org/a/eee/jouret/v90y2014i1p1-12.html","supports":"Cakir & Balagtas (2014), Journal of Retailing 90(1): 'Consumers are less responsive to package size than to package price' (Chicago ice cream 1998-2007; size elasticity ~1/4 of price elasticity)."},
+   {"type":"official","url":"https://www.gao.gov/products/gao-25-107451","supports":"GAO: 'consumers tend to be less responsive to downsizing than to equivalent price increases.'"}]},
+ {"id":"c3","text":"تقليص الكمية بنفس السعر يرفع السعر لكل وحدة (حساب: ١٠/٢٥٠غ = ٤ لكل ١٠٠غ؛ ١٠/٢٠٠غ = ٥ لكل ١٠٠غ؛ زيادة ٢٥٪)؛ الإحصاءات الرسمية تعامله كزيادة سعر","where":"narration","scene":"math","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://www.bls.gov/opub/btn/volume-12/measuring-shrinkflation-and-its-impact-on-inflation.htm","supports":"BLS adjusts for size: 'the CPI would include this price increase' (per-ounce example)."},
+   {"type":"official","url":"https://www.stlouisfed.org/publications/page-one-economics/2022/12/01/beyond-inflation-numbers-shrinkflation-and-skimpflation","supports":"'A unit price changes when the ounces, pounds, or quantity of a product changes' while price stays the same."}]},
+ {"id":"c4","text":"فرنسا: منذ ١ يوليو ٢٠٢٤ تُلزم المتاجر (أكثر من ٤٠٠م²) بعرض ملصق على المنتجات التي قلّت كميتها مع ارتفاع سعر الوحدة، لمدة شهرين","where":"narration","scene":"rule","label":"confirmed",
+  "sources":[
+   {"type":"regulator","url":"https://www.service-public.gouv.fr/particuliers/actualites/A17378?lang=en","supports":"French government: notice 'for the first two months of marketing' of the reduced product; stores over 400 m²; fines up to €3,000/€15,000."},
+   {"type":"law-firm","url":"https://twobirds.com/en/insights/2024/france/shrinkflation-nouvelle-obligation-d-informer-les-consommateurs","supports":"Bird & Bird: label 'decreased from X to Y and its price per [unit] has increased by ...%'; 'two months from the date the reduced quantity of the product goes on sale.'"},
+   {"type":"news","url":"https://www.euronews.com/business/2024/07/03/shrinkflation-stickers-come-into-force-in-french-supermarkets","supports":"Euronews (3 Jul 2024): 'retailers are required to place visible labels on these products'; shops under 400 m² exempt."}]},
+ {"id":"c5","text":"الممارسة غالباً قانونية ما دامت الكمية مكتوبة بدقة (صيغة 'غالباً'؛ فرنسا والولايات المتحدة)","where":"narration","scene":"payoff","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://www.stlouisfed.org/publications/page-one-economics/2022/12/01/beyond-inflation-numbers-shrinkflation-and-skimpflation","supports":"'So, shrinkflation is legal' if businesses 'clearly mark their products with an accurate weight' (US FPLA)."},
+   {"type":"regulator","url":"https://www.service-public.gouv.fr/particuliers/actualites/A17378?lang=en","supports":"'Although legal, this practice is controversial.'"},
+   {"type":"law-firm","url":"https://twobirds.com/en/insights/2024/france/shrinkflation-nouvelle-obligation-d-informer-les-consommateurs","supports":"'shrinkflation remained legal'; the rule is a disclosure obligation."}]},
+ {"id":"c6","text":"النصيحة: قارن سعر الوحدة (لكل كيلو/١٠٠غ/لتر) لا السعر وحده (نصيحة تحريرية)","where":"label","scene":"payoff","label":"confirmed",
+  "sources":[
+   {"type":"regulator","url":"https://www.accc.gov.au/consumers/pricing/unit-prices-for-groceries","supports":"ACCC: 'Unit prices help consumers compare prices and find the best value for money.'"},
+   {"type":"official","url":"https://ministers.treasury.gov.au/ministers/andrew-leigh-2025/articles/opinion-piece-shrinkflation-less-same-and-harder-spot","supports":"Australian Treasury: unit pricing 'won't end the practice, but they will make it easier to see what's happening.'"},
+   {"type":"official","url":"https://www.stlouisfed.org/publications/page-one-economics/2022/12/01/beyond-inflation-numbers-shrinkflation-and-skimpflation","supports":"'Consumers can compare product prices by considering unit prices.'"}]}
+]

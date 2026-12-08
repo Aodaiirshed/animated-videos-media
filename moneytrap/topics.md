@@ -13,6 +13,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-05 | 06 | لماذا يصعب إلغاء بعض الاشتراكات؟ | hard-cancel | reviews/2026-12-05-mt-hard-cancel |
 | 2026-12-06 | 07 | كيف تؤثر قائمة المطعم على اختياراتك؟ | menu-decoy | reviews/2026-12-06-mt-menu-decoy |
 | 2026-12-07 | 08 | كيف تربح التطبيقات المجانية؟ | free-apps | reviews/2026-12-07-mt-free-apps |
+| 2026-12-08 | 09 | لماذا يصغر المنتج ويبقى سعره؟ | shrinkflation | reviews/2026-12-08-mt-shrinkflation |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

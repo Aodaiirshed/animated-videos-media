@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hook",
+  "t0": 0.129,
+  "t1": 2.829,
+  "narration": "نفسُ السعر… لكنْ داخلَ الكيسِ أقلّ.",
+  "visual": "Frame 0: two identical «مقرمش» chip bags on a shelf, «قبل» (right, 250g) and «الآن» (left, 200g) with the same gold 10 tag; the left bag is already shrinking and its window shows the chip level dropping. «السعر»: a gold = sign pops between the tags. «داخل»: the windows glow. «أقلّ»: a red drop arrow."
+ },
+ {
+  "id": "situation",
+  "t0": 3.131,
+  "t1": 7.987,
+  "narration": "اشترى سامي كيسَ رقائقِه المعتاد، بنفسِ السعرِ ونفسِ الشكل… لكنّه فرغَ أسرع.",
+  "visual": "Store aisle: Sami walks in and takes the bag on «كيس»; on «المعتاد» a stack of weekly calendar cards; on «بنفس السعر» tag 10 + ✓; on «الشكل» the old dashed outline snaps onto the bag + ✓; on «فرغ أسرع» the bag tips, three chips fall, then it is empty, with a «فرغ!» stamp and Sami surprised."
+ },
+ {
+  "id": "weight",
+  "t0": 8.246,
+  "t1": 12.873,
+  "narration": "قلبَ الكيس، فوجدَ الوزنَ صارَ مئتي غرام… بدلَ مئتينِ وخمسين.",
+  "visual": "The bag flips (3D) to its back on «قلب»; a magnifier slides onto the weight box on «الوزن»; big «200 g» readout on «مئتي»; ghost «250 g» struck through on «بدل… وخمسين»; five portion blocks drop to four."
+ },
+ {
+  "id": "reveal",
+  "t0": 13.132,
+  "t1": 19.808,
+  "narration": "هذه حيلةٌ معروفة: تصغيرُ الكمّيةِ بدلَ رفعِ السعر، لأنّنا ننتبهُ للسعرِ أكثرَ من الوزن.",
+  "visual": "Badge «حيلةٌ معروفة»; two cards: left «تصغير الكمية» (bag shrinks 250g→200g on «تصغير»), right «رفع السعر» (tag 10→12 with red arrow on «رفع»). Signature moment: the shopper's eye appears on «لأننا»; a bright gold attention cone hits the price tag on «للسعر» (! alarm on «أكثر»), and only a faint dashed glance reaches the weight change on «الوزن» (؟). Source line BLS/GAO/Çakır & Balagtas."
+ },
+ {
+  "id": "math",
+  "t0": 20.109,
+  "t1": 26.772,
+  "narration": "والحسابُ يكشفُها: كلُّ مئةِ غرامٍ كانت بأربعة، وصارت بخمسة. زيادةٌ بالرُّبع، والرقمُ نفسُه.",
+  "visual": "«الحساب» chip; before/now bags; a 100g cube slides out of each on «كل مئة غرام»; 4 coins stack on «بأربعة», 5 coins on «بخمسة» (5th glows red); +25% badge on «زيادة… بالربع»; tags 10 = 10 on «والرقم نفسه»."
+ },
+ {
+  "id": "rule",
+  "t0": 27.03,
+  "t1": 32.632,
+  "narration": "وفي فرنسا، صارت المتاجرُ الكبيرةُ ملزَمةً بلافتةٍ تُنبّهُ عندَ تصغيرِ المنتج.",
+  "visual": "Exterior: SUPERMARCHÉ storefront with a tricolour awning (store present from frame 1); flag pin «فرنسا»; the store grows on «الكبيرة» with a «> 400 m²» badge; «إلزامي» stamp on «ملزمة». Interior on «بلافتة»: a yellow shelf notice (Quantité 250 g → 200 g / Prix au kg +25 %) next to the bag; a bell rings on «تنبه»; the bag shrinks on «تصغير المنتج». Source line service-public.gouv.fr / Bird & Bird."
+ },
+ {
+  "id": "payoff",
+  "t0": 32.891,
+  "t1": 39.067,
+  "narration": "والحيلةُ غالباً قانونيّة ما دامَ الوزنُ مكتوباً. فلا تقارنِ السعرَ وحدَه… قارنْ سعرَ الوحدة.",
+  "visual": "Scales + «قانونيّة غالباً» badge on «قانونية»; the back-of-pack weight 200g highlighted + ✓ on «مكتوباً». Then a shelf: 200g bag at 10 vs 300g bag at 12; a red line crosses the price-only comparison on «وحده»; unit labels 5.00/100g vs 4.00/100g on «قارن سعر الوحدة», and the bigger bag gets a green glow + ✓ on «الوحدة»."
+ },
+ {
+  "id": "outro",
+  "t0": 39.412,
+  "t1": 41.439,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Callback: Sami holds the 300g bag, shelf unit labels 4.00 (green) vs 5.00; logo «الفخ المالي»; the slogan words light up with the voice; gold flash on «الثمن»."
+ }
+]
