@@ -1,0 +1,133 @@
+[
+ {
+  "id": "j1",
+  "text": "عمرو بن العاص (قبل إسلامه) أراد أن يأتي النجاشيَّ بما يستأصل به المسلمين، فقال له في الغد: إنهم يقولون في عيسى ابن مريم قولًا عظيمًا",
+  "where": "narration",
+  "scene": "s1-s2",
+  "label": "hasan",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/1740/",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "«ثم غدا عليه الغد فقال له: أيها الملك إنهم يقولون في عيسى ابن مريم قولا عظيما»; Dar al-Salam: إسناده حسن"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-6239.html",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "same text; al-Haythami (Majma' al-Zawa'id): رجاله رجال الصحيح غير ابن إسحاق وقد صرح بالسماع; parallels Sira Ibn Hisham 1/357-362, al-Bayhaqi Dala'il 2/301-304"
+   }
+  ]
+ },
+ {
+  "id": "j2",
+  "text": "جواب جعفر: هو عبد الله ورسوله وروحه وكلمته ألقاها إلى مريم العذراء البتول",
+  "where": "narration",
+  "scene": "s3",
+  "label": "hasan",
+  "quote_by": "Ja'far ibn Abi Talib",
+  "quote_when": "Abyssinia, before al-Najashi, c. 615-616 CE",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/1740/",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "«نقول فيه الذي جاء به نبينا: هو عبد الله ورسوله وروحه وكلمته ألقاها إلى مريم العذراء البتول»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-6239.html",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "same wording; Sira Ibn Hisham 1/357-362 via Ibn Ishaq; al-Bayhaqi, Dala'il al-Nubuwwa 2/301-304"
+   }
+  ]
+ },
+ {
+  "id": "j3",
+  "text": "أخذ النجاشي عودًا من الأرض وقال: ما عدا عيسى ابن مريم ما قلتَ هذا العود",
+  "where": "narration",
+  "scene": "s4",
+  "label": "hasan",
+  "quote_by": "al-Najashi (Ashama), king of Abyssinia",
+  "quote_when": "same audience",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/1740/",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "«فضرب النجاشي يده إلى الأرض فأخذ منها عودا ثم قال: ما عدا عيسى ابن مريم ما قلت هذا العود»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-6239.html",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "same wording, with parallels in Ibn Hisham and Abu Nu'aym, Hilya 1/115-116"
+   }
+  ]
+ },
+ {
+  "id": "j4",
+  "text": "تناخرت بطارقته فقال: وإن نخرتم والله، اذهبوا فأنتم سيوم (آمنون) بأرضي",
+  "where": "narration",
+  "scene": "s5-reveal",
+  "label": "hasan",
+  "quote_by": "al-Najashi",
+  "quote_when": "same audience",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/1740/",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "«فتناخرت بطارقته حوله حين قال ما قال، فقال: وإن نخرتم والله، اذهبوا فأنتم سيوم بأرضي»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-6239.html",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "same; gloss: سيوم = الآمنون"
+   }
+  ]
+ },
+ {
+  "id": "j5",
+  "text": "Closing line «كلمة حق هادئة هزمت مكيدة» is our reflection (tagged «عِبرة» on screen); it rests on j1 (the plan to uproot them) and j4 (the king granted them safety).",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "historical",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/1740/",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "Amr's plan and the king's «اذهبوا فأنتم سيوم بأرضي»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-6239.html",
+    "collection": "Musnad Ahmad",
+    "number": "1740",
+    "grading": "hasan",
+    "supports": "same passages"
+   }
+  ]
+ }
+]
