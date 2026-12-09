@@ -1,0 +1,15 @@
+# GPT creative review | Ja’far before al-Najashi
+
+**Scope:** Brief + contact sheet only; no full motion or audio playback. No matched owner data for this upload yet. Notes are for future episodes, not changes to the published or queued Short.
+
+**Creative scores:** Hook 8/10: strong stakes, but text still does more work than the small object. Story 8.5/10: a challenge, an answer, and one concrete object make the sequence easy to follow. Pacing 8/10: the answer spends eight seconds in one setup before the visual turn. Visuals 8/10: the gold twig and green lanterns are distinct; floating text competes with captions. Audio n/a without listening. Share/rewatch 8/10: the twig gives viewers a reason to recognize the opening on replay.
+
+**0–2 seconds:** Keep the stakes-first line «سؤالٌ واحدٌ…» for a fair visual test. Open closer on the lit twig with a brighter outline and the throne still visible behind it. In 2–5 seconds, pull back to reveal the green lanterns as the threat line lands. Don't swap in a new spoken hook at the same time.
+
+**Possible swipe points (hypotheses):** 4.5–9.8 s adds a new envoy and name before the answer; keep the moving name stamp legible without pausing. At 9.8–18.1 s the floating attribute words repeat the highlighted captions; one place to read is enough. Around 25 s the unfamiliar word and new candle group may briefly slow comprehension; show the sputter and the response in the same composition. Spot-check 7–10 s with a fluent listener if audio becomes available; ASR alone does not settle pronunciation.
+
+**Next-video priorities:** (1) Test a more legible story object in the first frame, holding the hook and ending type steady on a comparable story. (2) If the scene feels busy in motion, keep the highlighted captions and use unlabeled gold nodes for the answer. (3) Keep the single ending. The twig already appears in the last still: bring it back into the opening position with a brighter rim on the final spoken line, without adding an end beat.
+
+**Exploratory backlog:** Abu al-Dahdah’s garden: «لماذا أعطى بستانًا كاملًا؟» Open on the gate changing hands. Asma’s belt: «لماذا شقّت أسماء نطاقها نصفين؟» Show the fabric untie, then make the two uses the payoff. Salman’s trench proposal: «كيف توقف حفرةٌ جيشًا؟» Show a sand-table route interrupted by one line. Claude verifies facts before scripting.
+
+**Haytham follow-through and scorecard:** The brief confirms object-first framing, names on moving props, and a single ending, and credits competitor research for the challenge-and-answer premise. Treat that as adoption, not performance. At 48 h from verified public time use YouTube Stayed to watch, engaged views, average percentage viewed and retention around 9.8/18.1 s. Hanzala (35.5 s, story-lesson ending) is a directional same-channel comparator; Haytham is a long adjacent story, not a length control. On Instagram record reach and follower/non-follower split before judging skip or retention. If the unusually low reach persists, check Account Status / recommendation eligibility first; it is not evidence of a restriction. Keep schedule and format while checking.
