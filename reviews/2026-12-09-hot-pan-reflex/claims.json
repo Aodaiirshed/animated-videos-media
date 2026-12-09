@@ -1,0 +1,233 @@
+[
+ {
+  "id": "c1",
+  "text": "Touching something hot makes you pull your hand away before you consciously feel the pain",
+  "where": "narration+visual",
+  "scene": "hook,gap,payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://iu.pressbooks.pub/humanphys/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open physiology textbook (Indiana University, Human Physiology)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "withdraw your arm typically before you have even registered the pain in your hand"
+   },
+   {
+    "url": "https://pressbooks.pub/biologicalpsychology/?p=1588",
+    "type": "textbook",
+    "study_type": "open biological psychology textbook case study",
+    "sample": "n/a",
+    "year": null,
+    "supports": "rapidly withdraws the hand before consciously describing the pain"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/articles/reflexes",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Your brain will eventually get the message, but only after the response happens."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Sensors in the skin detect extreme heat / tissue damage (nociceptors) and send a signal along a sensory nerve to the spinal cord",
+  "where": "narration+label+visual",
+  "scene": "sensors",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://courses.lumenlearning.com/suny-dutchess-anatomy-physiology/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open anatomy & physiology textbook (OpenStax-derived, SUNY Dutchess)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Sensory receptors in the skin sense extreme temperature and the early signs of tissue damage."
+   },
+   {
+    "url": "https://statpearls.com/point-of-care/31376",
+    "type": "review",
+    "study_type": "StatPearls (NCBI-indexed clinical review): Withdrawal Response",
+    "sample": "n/a",
+    "year": null,
+    "supports": "nociceptors ... sensory neuron sends an excitatory postsynaptic potential (EPSP) to a somatic motor neuron"
+   },
+   {
+    "url": "https://iu.pressbooks.pub/humanphys/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open physiology textbook (Indiana University, Human Physiology)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The interneuron receives a synapse from the axon of the sensory neuron"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "In the spinal cord a relay (inter)neuron passes the signal to motor neurons that go back out to the arm muscles (polysynaptic reflex arc)",
+  "where": "narration+label+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://iu.pressbooks.pub/humanphys/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open physiology textbook (Indiana University, Human Physiology)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "is polysynaptic and requires 2 spinal cord synapses"
+   },
+   {
+    "url": "https://statpearls.com/point-of-care/31376",
+    "type": "review",
+    "study_type": "StatPearls (NCBI-indexed clinical review): Withdrawal Response",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The withdrawal reflex is polysynaptic ... allows faster actions by activating spinal motor neurons"
+   },
+   {
+    "url": "https://courses.lumenlearning.com/suny-dutchess-anatomy-physiology/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open anatomy & physiology textbook (OpenStax-derived, SUNY Dutchess)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "directly activates a ventral horn motor neuron ... expansion"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The flexor withdrawal makes the biceps (an arm flexor) contract to pull the hand away",
+  "where": "narration+label+visual",
+  "scene": "muscles",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://iu.pressbooks.pub/humanphys/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open physiology textbook (Indiana University, Human Physiology)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "contraction of the biceps brachii"
+   },
+   {
+    "url": "https://statpearls.com/point-of-care/31376",
+    "type": "review",
+    "study_type": "StatPearls (NCBI-indexed clinical review): Withdrawal Response",
+    "sample": "n/a",
+    "year": null,
+    "supports": "the biceps brachii and coracobrachialis"
+   },
+   {
+    "url": "https://pressbooks.pub/biologicalpsychology/?p=1588",
+    "type": "textbook",
+    "study_type": "open biological psychology textbook case study",
+    "sample": "n/a",
+    "year": null,
+    "supports": "the arm's flexor muscles contract while opposing muscles reduce their activity"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "At the same time the opposing triceps is inhibited (reciprocal inhibition) so it doesn't resist",
+  "where": "narration+label+visual",
+  "scene": "muscles",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://iu.pressbooks.pub/humanphys/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open physiology textbook (Indiana University, Human Physiology)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "This inhibition of the opposing muscle is an example of reciprocal inhibition ... the antagonistic triceps brachii"
+   },
+   {
+    "url": "https://courses.lumenlearning.com/suny-dutchess-anatomy-physiology/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open anatomy & physiology textbook (OpenStax-derived, SUNY Dutchess)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "so that the triceps brachii do not contract"
+   },
+   {
+    "url": "https://statpearls.com/point-of-care/31376",
+    "type": "review",
+    "study_type": "StatPearls (NCBI-indexed clinical review): Withdrawal Response",
+    "sample": "n/a",
+    "year": null,
+    "supports": "resulting in the inhibition of the extensors of the ipsilateral limb"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The withdrawal is triggered by the spinal cord without the brain deciding (no conscious/higher centres needed)",
+  "where": "narration+visual",
+  "scene": "nobrain",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/articles/reflexes",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "without involving your brain ... This process skips the thinking part in your brain, which is why it works so quickly"
+   },
+   {
+    "url": "https://courses.lumenlearning.com/suny-dutchess-anatomy-physiology/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open anatomy & physiology textbook (OpenStax-derived, SUNY Dutchess)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "they do not require the higher centers used for conscious or voluntary responses"
+   },
+   {
+    "url": "https://statpearls.com/point-of-care/31376",
+    "type": "review",
+    "study_type": "StatPearls (NCBI-indexed clinical review): Withdrawal Response",
+    "sample": "n/a",
+    "year": null,
+    "supports": "instead of delaying reaction time by signals first having to go to the brain"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "The signal also travels up the spinal cord to the brain, where conscious awareness of pain comes after the reflex",
+  "where": "narration+visual",
+  "scene": "question,payoff,loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://courses.lumenlearning.com/suny-dutchess-anatomy-physiology/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open anatomy & physiology textbook (OpenStax-derived, SUNY Dutchess)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "will also travel to the brain to develop a conscious awareness ... immediately after the reflex occurs"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/articles/reflexes",
+    "type": "institution",
+    "study_type": "patient education (Cleveland Clinic)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Your brain will eventually get the message, but only after the response happens."
+   },
+   {
+    "url": "https://iu.pressbooks.pub/humanphys/chapter/reflexes/",
+    "type": "textbook",
+    "study_type": "open physiology textbook (Indiana University, Human Physiology)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "before you have even registered the pain in your hand"
+   }
+  ]
+ }
+]

@@ -66,3 +66,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-08 · for channel/topics-covered.md
 | 2026-12-08 | WonderSynapse | Why your foot falls asleep (crossed legs pin the common fibular nerve at the fibular neck against the other knee; pressure on nerve + its blood supply blocks signals = numb; release → nerve restarts, burst of signals = pins and needles; harmless, fades in minutes) | videos/2026-12-08/wonder-foot-asleep.mp4 |
+
+## 2026-12-09 · for channel/autopilot-log.md
+| 2026-12-09 15:55 | WONDER | hot-pan-reflex | You let go before it hurt. | V3; TOPIC: hot-pan withdrawal reflex 74/90; HOOK: extraordinary fact; HOOKTEST: symptom; QC: 87 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~18.6 dB under, sizzle/whoosh/thump SFX, −14.0 LUFS; VOICE: Gemini Kore (cost not recorded, cache rerun $0); LEN 43.5 s (between arms); CTA: none (held per GPT); GPT review: foot-asleep answered | YT byMSR49JEPs (private until 18:00); TikTok + IG scheduled 18:00 | f4dd5685-c7c3-44f0-a26f-0c88114e1977 | loop ending |
+
+## 2026-12-09 · for channel/topics-covered.md
+| 2026-12-09 | WonderSynapse | Why you let go of a hot pan before it hurts (withdrawal reflex: nociceptors → sensory nerve → spinal interneuron → motor neuron; biceps contracts, triceps inhibited; brain not needed; pain felt after the hand has moved) | videos/2026-12-09/wonder-hot-pan-reflex.mp4 |
