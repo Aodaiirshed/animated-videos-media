@@ -1,0 +1,225 @@
+[
+ {
+  "id": "d1",
+  "text": "رجل قال: إن لفلان نخلة وأنا أقيم حائطي بها (يحتاجها لإتمام جدار بستانه)",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/12482",
+    "collection": "Musnad Ahmad",
+    "number": "12482",
+    "grading": "sahih",
+    "supports": "«إن لفلان نخلة، وأنا أقيم حائطي بها، فأمره أن يعطيني»; Dar al-Salam / al-Arna'ut: إسناده صحيح (على شرط مسلم); chain Hammad ibn Salama > Thabit > Anas"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/sahih-ibn-hibban/7159",
+    "collection": "Sahih Ibn Hibban",
+    "number": "7159",
+    "grading": "sahih",
+    "supports": "same, «فمره يعطيني»; al-Albani: صحيح (al-Sahiha); al-Arna'ut: إسناده صحيح على شرط مسلم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/ahmad:12482",
+    "collection": "Musnad Ahmad",
+    "number": "12482",
+    "grading": "sahih",
+    "supports": "same Arabic text; «إسناده صحيح (الأرناؤوط)»; al-Haythami: رجالهما رجال الصحيح"
+   }
+  ]
+ },
+ {
+  "id": "d2",
+  "text": "قال النبي ﷺ لصاحب النخلة: أعطها إياه بنخلة في الجنة، فأبى",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "quote_by": "the Prophet ﷺ",
+  "quote_when": "Madinah, lifetime of the Prophet ﷺ (year not stated)",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/12482",
+    "collection": "Musnad Ahmad",
+    "number": "12482",
+    "grading": "sahih",
+    "supports": "«أعطها إياه بنخلة في الجنة» فأبى; Dar al-Salam / al-Arna'ut: إسناده صحيح (على شرط مسلم); chain Hammad ibn Salama > Thabit > Anas"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/sahih-ibn-hibban/7159",
+    "collection": "Sahih Ibn Hibban",
+    "number": "7159",
+    "grading": "sahih",
+    "supports": "«أعطه إياها بنخلة في الجنة» فأبى (word-order variant); al-Albani: صحيح (al-Sahiha); al-Arna'ut: إسناده صحيح على شرط مسلم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/ahmad:12482",
+    "collection": "Musnad Ahmad",
+    "number": "12482",
+    "grading": "sahih",
+    "supports": "same Arabic text; «إسناده صحيح (الأرناؤوط)»; al-Haythami: رجالهما رجال الصحيح"
+   }
+  ]
+ },
+ {
+  "id": "d3",
+  "text": "أبو الدحداح: بعني نخلتك بحائطي، ففعل",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "quote_by": "Abu al-Dahdah",
+  "quote_when": "Madinah, same incident",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/12482",
+    "collection": "Musnad Ahmad",
+    "number": "12482",
+    "grading": "sahih",
+    "supports": "«فأتاه أبو الدحداح فقال: بعني نخلتك بحائطي، ففعل»; Dar al-Salam / al-Arna'ut: إسناده صحيح (على شرط مسلم); chain Hammad ibn Salama > Thabit > Anas"
+   },
+   {
+    "type": "hadith",
+    "url": "https://islamqa.info/ar/answers/209002",
+    "collection": "al-Mustadrak (al-Hakim)",
+    "number": "2194",
+    "grading": "sahih",
+    "supports": "same story; al-Hakim: صحيح على شرط مسلم; al-Albani, al-Silsila al-Sahiha 2964 (islamqa 209002)"
+   }
+  ]
+ },
+ {
+  "id": "d4",
+  "text": "أخبر النبي ﷺ (إني قد ابتعت النخلة بحائطي) وصارت النخلة للرجل",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/12482",
+    "collection": "Musnad Ahmad",
+    "number": "12482",
+    "grading": "sahih",
+    "supports": "«إني قد ابتعت النخلة بحائطي. قال: فاجعلها له فقد أعطيتكها» (speaker of the second sentence differs between versions; not quoted); Dar al-Salam / al-Arna'ut: إسناده صحيح (على شرط مسلم); chain Hammad ibn Salama > Thabit > Anas"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/sahih-ibn-hibban/7159",
+    "collection": "Sahih Ibn Hibban",
+    "number": "7159",
+    "grading": "sahih",
+    "supports": "«إني قد ابتعت النخلة بحائطي، وقد أعطيتكها، فاجعلها له»; al-Albani: صحيح (al-Sahiha); al-Arna'ut: إسناده صحيح على شرط مسلم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://islamqa.info/ar/answers/209002",
+    "collection": "Musnad Ahmad / Ibn Hibban / al-Hakim",
+    "number": "12482 / 7159 / 2194",
+    "grading": "sahih",
+    "supports": "full text quoted; al-Hakim صحيح على شرط مسلم; al-Albani al-Sahiha 2964"
+   }
+  ]
+ },
+ {
+  "id": "d5",
+  "text": "قال النبي ﷺ مرارًا: كم من عذق رداح لأبي الدحداح في الجنة",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "quote_by": "the Prophet ﷺ",
+  "quote_when": "Madinah, same incident",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/12482",
+    "collection": "Musnad Ahmad",
+    "number": "12482",
+    "grading": "sahih",
+    "supports": "«كم من عذق رداح لأبي الدحداح في الجنة» repeated several times (مرارًا); Dar al-Salam / al-Arna'ut: إسناده صحيح (على شرط مسلم); chain Hammad ibn Salama > Thabit > Anas"
+   },
+   {
+    "type": "hadith",
+    "url": "https://islamqa.info/ar/answers/209002",
+    "collection": "Sahih Muslim",
+    "number": "965",
+    "grading": "sahih",
+    "supports": "Jabir ibn Samura: «كم من عذق معلق - أو مدلى - في الجنة لابن الدحداح» (Shu'ba: لأبي الدحداح), said at his funeral — corroborates the praise"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/sahih-ibn-hibban/7159",
+    "collection": "Sahih Ibn Hibban",
+    "number": "7159",
+    "grading": "sahih",
+    "supports": "«كم من عذق دواح لأبي الدحداح في الجنة»; al-Albani: صحيح (al-Sahiha); al-Arna'ut: إسناده صحيح على شرط مسلم"
+   }
+  ]
+ },
+ {
+  "id": "d6",
+  "text": "أتى امرأته: يا أم الدحداح اخرجي من الحائط فإني قد بعته بنخلة في الجنة؛ فقالت: ربح البيع (أو كلمة تشبهها)",
+  "where": "narration",
+  "scene": "s7-s8",
+  "label": "sahih",
+  "quote_by": "Abu al-Dahdah and Umm al-Dahdah",
+  "quote_when": "Madinah, same incident",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/musnad-ahmad/12482",
+    "collection": "Musnad Ahmad",
+    "number": "12482",
+    "grading": "sahih",
+    "supports": "«يا أم الدحداح اخرجي من الحائط فإني قد بعته بنخلة في الجنة. فقالت: ربح البيع، أو كلمة تشبهها»; Dar al-Salam / al-Arna'ut: إسناده صحيح (على شرط مسلم); chain Hammad ibn Salama > Thabit > Anas"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/sahih-ibn-hibban/7159",
+    "collection": "Sahih Ibn Hibban",
+    "number": "7159",
+    "grading": "sahih",
+    "supports": "same; her reply «ربح السعر»; al-Albani: صحيح (al-Sahiha); al-Arna'ut: إسناده صحيح على شرط مسلم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://islamqa.info/ar/answers/209002",
+    "collection": "al-Mustadrak (al-Hakim)",
+    "number": "2194",
+    "grading": "sahih",
+    "supports": "same story; al-Hakim: صحيح على شرط مسلم; al-Albani, al-Silsila al-Sahiha 2964 (islamqa 209002)"
+   }
+  ]
+ },
+ {
+  "id": "d7",
+  "text": "وما عند الله خير وأبقى",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "quran",
+    "url": "https://quran.com/28/60",
+    "collection": "Qur'an",
+    "number": "28:60",
+    "grading": "sahih",
+    "supports": "al-Qasas 28:60 «وَمَا عِندَ ٱللَّهِ خَيْرٌ وَأَبْقَىٰٓ»"
+   },
+   {
+    "type": "quran",
+    "url": "https://tanzil.net/#42:36",
+    "collection": "Qur'an",
+    "number": "42:36",
+    "grading": "sahih",
+    "supports": "al-Shura 42:36 same words"
+   }
+  ]
+ }
+]
