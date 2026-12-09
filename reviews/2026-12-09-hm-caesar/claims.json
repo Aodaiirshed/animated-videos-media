@@ -1,0 +1,35 @@
+[
+ {"id":"pirates","text":"Pirates kidnapped Julius Caesar as a young man (c. 75 BC, aged about 25); the ransom was paid and he was freed","where":"narration","scene":"hook","label":"confirmed","sources":[
+  {"url":"https://www.history.com/articles/5-things-you-might-not-know-about-julius-caesar","type":"encyclopedia","supports":"He was kidnapped by pirates. In 75 B.C., Caesar, then in his mid-20s... the higher figure was raised and Caesar was freed"},
+  {"url":"https://www.britannica.com/story/the-time-julius-caesar-was-captured-by-pirates","type":"encyclopedia","supports":"75 BCE, 25-year-old Julius Caesar captured by Cilician pirates; after 38 days the ransom was delivered"},
+  {"url":"https://www.livius.org/sources/content/plutarch/plutarchs-caesar/caesar-and-the-pirates/","type":"primary-text","supports":"Plutarch, Caesar 2 (tr. Seager): In 75 BCE captured by Cilician pirates; paid and set free"}]},
+ {"id":"ransom","text":"According to ancient writers (Plutarch), he demanded a bigger ransom (20 talents -> 50)","where":"narration","scene":"hook","label":"legend","sources":[
+  {"url":"https://www.livius.org/sources/content/plutarch/plutarchs-caesar/caesar-and-the-pirates/","type":"primary-text","supports":"when the pirates demanded a ransom of twenty talents, Caesar burst out laughing... volunteered to pay fifty"},
+  {"url":"https://www.history.com/articles/julius-caesar-pirate-kidnap-legend","type":"encyclopedia","supports":"He demanded the pirates raise their asking price to 50 talents; story likely grew in embellishment (Goldsworthy: impossible to say how much is true)"},
+  {"url":"https://www.britannica.com/story/the-time-julius-caesar-was-captured-by-pirates","type":"encyclopedia","supports":"As the story is related in Plutarch's Parallel Lives: 20 talents; 50 would be more appropriate"}]},
+ {"id":"csection","text":"He was probably not born by caesarean section (myth); his mother Aurelia lived until 54 BC, nearly fifty years after his birth (100 BC)","where":"narration","scene":"c1","label":"confirmed","sources":[
+  {"url":"https://www.history.com/articles/5-things-you-might-not-know-about-julius-caesar","type":"encyclopedia","supports":"unlikely he was born by caesarean section... usually fatal to the mother; Aurelia lived until 54 B.C., nearly half a century after her son's birth; born July 13, 100 B.C."},
+  {"url":"https://www.discovermagazine.com/are-cesarean-sections-named-after-julius-caesar-42269","type":"news","supports":"highly unlikely; Aurelia is reputed to have lived through her son's invasion of Britain; C-sections then only when the mother was dead or dying"},
+  {"url":"https://www.livescience.com/julius-caesar","type":"news","supports":"there is no evidence that this birthing method was used to deliver Julius Caesar"},
+  {"url":"https://www.historyhit.com/things-named-after-julius-caesar/","type":"news","supports":"cesarean did not originate from his birth; mother alive and well through her son's adult life"}]},
+ {"id":"rubicon","text":"He led his army across a river (the Rubicon, 49 BC) and started a civil war","where":"narration","scene":"c2","label":"confirmed","sources":[
+  {"url":"https://www.history.com/articles/julius-caesar-ancient-roman-dictator-importance","type":"encyclopedia","supports":"in 49 B.C., Caesar brazenly led a legion across the Rubicon River... sparking a civil war"},
+  {"url":"https://www.historyhit.com/quotes-by-julius-caesar/","type":"news","supports":"in 49 BC ... signalled the start of the civil war with Pompey; the river that marked Italy's northern boundary with Gaul"}]},
+ {"id":"calendar","text":"He gave us the Julian calendar: 365 days with a leap day every four years (in effect 45 BC)","where":"narration","scene":"c3","label":"confirmed","sources":[
+  {"url":"https://www.history.com/articles/julius-caesar-ancient-roman-dictator-importance","type":"encyclopedia","supports":"the Julian calendar, based on the 365¼-day solar year with a 'leap day' added every four years; took effect January 1, 45 B.C."},
+  {"url":"https://www.livescience.com/45650-calendar-history.html","type":"news","supports":"a leap day was added every fourth year; the new 365/366-day calendar was inaugurated in 45 B.C."}]},
+ {"id":"emperor","text":"He was never emperor (dictator, Rome still a republic); Rome's first emperor, Augustus, came after him","where":"narration","scene":"c4","label":"confirmed","sources":[
+  {"url":"https://www.historyhit.com/quotes-by-julius-caesar/","type":"news","supports":"was never actually emperor, he ruled while Rome was still a republic"},
+  {"url":"https://www.history.com/articles/5-things-you-might-not-know-about-julius-caesar","type":"encyclopedia","supports":"Augustus went on to become the first Roman emperor, ruled 27 B.C. to A.D. 14"},
+  {"url":"https://www.livescience.com/julius-caesar","type":"news","supports":"In January 44 B.C. the Roman senate named Caesar dictator for life"}]},
+ {"id":"july","text":"A summer month, July, is named after him (Quintilis renamed Iulius, 44 BC)","where":"narration","scene":"c5","label":"confirmed","sources":[
+  {"url":"https://www.history.com/articles/julius-caesar-ancient-roman-dictator-importance","type":"encyclopedia","supports":"the name of his birth month was changed from Quintilis to Julius (July) in his honor"},
+  {"url":"https://www.livescience.com/45650-calendar-history.html","type":"news","supports":"Quintilis was renamed Iulius (July) in 44 B.C. to honor Julius"}]},
+ {"id":"ides","text":"Senators killed him on the Ides of March (15 March 44 BC)","where":"narration","scene":"c6","label":"confirmed","sources":[
+  {"url":"https://www.history.com/articles/julius-caesar-ancient-roman-dictator-importance","type":"encyclopedia","supports":"Dozens of senators plotted his murder, which occurred on the Ides of March in 44 B.C."},
+  {"url":"https://www.historyhit.com/things-named-after-julius-caesar/","type":"news","supports":"assassination by a group of senators on the Ides of March 15 March 44 BC"}]},
+ {"id":"ettu","text":"There's no evidence he said 'Et tu, Brute?'; Shakespeare's play (1599) made the line famous","where":"narration","scene":"c6","label":"confirmed","sources":[
+  {"url":"https://www.livescience.com/julius-caesar","type":"news","supports":"there is no evidence that he actually said this in real life"},
+  {"url":"https://www.historyhit.com/quotes-by-julius-caesar/","type":"news","supports":"his 1599 play Julius Caesar gives Caesar history's most often quoted final words; Suetonius reports 'And you, son?'; Plutarch only that he pulled his toga over his head"},
+  {"url":"https://www.todayifoundout.com/index.php/2013/04/et-tu-brute-not-caesars-famous-last-words/","type":"news","supports":"a historical fiction per Plutarch and Suetonius; Suetonius: bystanders claimed 'Kai su, teknon?'"}]}
+]

@@ -174,3 +174,17 @@ Dyatlov Pass (checked 8 Dec 2026):
 - Gaume (EPFL) & Puzrin (ETH Zurich), Communications Earth & Environment, 28 Jan 2021: slab avalanche, cut into slope as trigger, katabatic wind load, release ≥9 h later; average slope <30°; Frozen snow code adapted for body-impact sims (NatGeo; TechCrunch "got permission to use and modify the code"); GM cadaver crash data. https://techcrunch.com/2021/01/29/frozen-cg-snow-and-crash-test-cadavers-offer-hints-for-60-year-old-russian-mystery-deaths/ · https://www.livescience.com/dyatlov-pass-incident-slab-avalanche-hypothesis.html
 - Critics: no avalanche debris seen, slope too shallow, no snowfall that night, injuries atypical, 9-h gap (EPFL, NatGeo). 2022 follow-up (same authors, Commun Earth Environ 3, 63): Jan 2022 expedition found two slab avalanches ~3 km away; "the case itself remains open". https://www.nature.com/articles/s43247-022-00393-x
 - Footprints downhill: NOT in the 5 sources read; don't use without a source. Follow-ups: Yudin, the sole survivor; the Mansi hunters.
+
+## 2026-12-09 · for history/topic-backlog.md "Used topics"
+- Julius Caesar: pirate kidnapping + ransom (Plutarch), caesarean myth, Rubicon, Julian calendar, never emperor, July, Ides of March, "Et tu, Brute" myth (hm-caesar, 9 Dec, GUESSWHO)
+
+## 2026-12-09 · for history/performance-log.md
+| 2026-12-09 | hm-caesar | Guess Who: He Was Never Emperor. Most People Think He Was | famous people's hidden truths | guesswho | adjacent | 45 s | QC 87 | voice: Gemini 3.8 Flash TTS Orus, 168.6 wpm (gen 2 of 3, comma silences added locally) | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-09 · for history/research-cache.md
+Julius Caesar (checked 9 Dec 2026):
+- Pirates: c. 75 BC (Suetonius; Plutarch's date given as 80 BC by History.com), aged ~25, Cilician pirates, 38 days, ransom 20 → 50 talents per Plutarch; History.com "legend" article: "likely grew in embellishment" (Goldsworthy). He later captured and executed them (not used: graphic). https://www.livius.org/sources/content/plutarch/plutarchs-caesar/caesar-and-the-pirates/ · https://www.britannica.com/story/the-time-julius-caesar-was-captured-by-pirates · https://www.history.com/articles/julius-caesar-pirate-kidnap-legend
+- Born 13 July 100 BC; C-section "unlikely" (usually fatal to the mother); Aurelia lived to 54 BC. https://www.history.com/articles/5-things-you-might-not-know-about-julius-caesar · https://www.discovermagazine.com/are-cesarean-sections-named-after-julius-caesar-42269
+- Rubicon Jan 49 BC → civil war with Pompey; dictator 10 yrs (46 BC), dictator for life (Jan/Feb 44 BC; dates vary by source); Julian calendar in effect 1 Jan 45 BC (46 BC = 445 days); Quintilis → Iulius 44 BC; Ides of March 44 BC, senators (place: senate vs Theatre of Pompey: conflict, not shown). https://www.history.com/articles/julius-caesar-ancient-roman-dictator-importance · https://www.livescience.com/julius-caesar · https://www.livescience.com/45650-calendar-history.html · https://www.historyhit.com/things-named-after-julius-caesar/
+- "Et tu, Brute?" = Shakespeare 1599; Suetonius: said nothing or "kai su, teknon?"; Plutarch: pulled his toga over his head. https://www.historyhit.com/quotes-by-julius-caesar/ · https://www.todayifoundout.com/index.php/2013/04/et-tu-brute-not-caesars-famous-last-words/
+- "Small river" for the Rubicon: not stated in the sources read; don't use without a source.
