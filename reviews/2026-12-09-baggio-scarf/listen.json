@@ -1,0 +1,42 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 46.18,
+ "words": 119,
+ "wpm": 154.6,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.05,
+  "changed": [
+   {
+    "script": "worldrecord",
+    "heard": "world record"
+   },
+   {
+    "script": "a juventus",
+    "heard": "juventus'"
+   },
+   {
+    "script": "onenil",
+    "heard": "one nil"
+   }
+  ],
+  "names_checked": [
+   "Baggio",
+   "Fiorentina",
+   "World",
+   "Cup",
+   "Juventus",
+   "Florence"
+  ],
+  "names_not_heard": [],
+  "transcript": "They  sold  their  star,  and  the  city  rioted.  Roberto  Baggio,  five  years  at  Fiorentina.  May  1990,  weeks  before  the  World  Cup,  they  sold  him  to  their  bitter  rivals,  Juventus.  For  a  world  record  fee,  fans  laid  siege  to  the  club's  headquarters.  Dozens  were  injured.  April  1991,  Baggio  came  back  to  Florence  in  Juventus'  shirt.  Fiorentina  scored  first.  Then  Juventus  won  a  penalty.  Baggio  refused  to  take  it.  He  said  the  keeper  knew  him  too  well.  A  teammate  stepped  up  instead.  Saved.  Minutes  later,  Baggio  was  taken  off.  As  he  walked  off,  a  purple  Fiorentina  scarf  landed  at  his  feet.  And  Baggio  picked  it  up.  Juventus  lost  one  nil.  Send  this  to  the  mate  who  says  loyalty  in  football  is  dead."
+ },
+ "verdict": "PASS"
+}

@@ -1,0 +1,333 @@
+[
+ {
+  "id": "c1",
+  "text": "Fiorentina sold their star, Roberto Baggio, and Florence rioted",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-1990-juventus-break-world-transfer-record-to-land-roberto-baggio-1589713228000",
+    "type": "article",
+    "supports": "had been a star at Fiorentina... 50 people suffering injuries"
+   },
+   {
+    "url": "https://www.ilpost.it/2020/05/18/firenze-baggio-juventus/",
+    "type": "article",
+    "supports": "riots 17-19 May 1990, ~100 detained, 26 arrested"
+   },
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37625813/why-fiorentina-rivalry-juventus-bitter-roberto-baggio-exit-losing-dusan-vlahovic",
+    "type": "article",
+    "supports": "riots, up to 50 injuries, nine arrests"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Baggio had been at Fiorentina five years (joined 1985)",
+  "where": "narration",
+  "scene": "name",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-1990-juventus-break-world-transfer-record-to-land-roberto-baggio-1589713228000",
+    "type": "article",
+    "supports": "star at Fiorentina for five years, joined as a teenager in 1985"
+   },
+   {
+    "url": "https://www.ilpost.it/2020/05/18/firenze-baggio-juventus/",
+    "type": "article",
+    "supports": "nei suoi precedenti cinque anni"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "May 1990, weeks before the World Cup, sold to bitter rivals Juventus",
+  "where": "narration",
+  "scene": "sale",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-1990-juventus-break-world-transfer-record-to-land-roberto-baggio-1589713228000",
+    "type": "article",
+    "supports": "On May 18 1990... just weeks before Italy hosted the 1990 World Cup"
+   },
+   {
+    "url": "https://www.ilpost.it/2020/05/18/firenze-baggio-juventus/",
+    "type": "article",
+    "supports": "deal after UEFA Cup final; riots from 17 May 1990"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/12/06/roberto-baggio-the-juventus-diaries/",
+    "type": "article",
+    "supports": "record bid from hated rivals Juventus"
+   },
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37625813/why-fiorentina-rivalry-juventus-bitter-roberto-baggio-exit-losing-dusan-vlahovic",
+    "type": "article",
+    "supports": "bitter rivalry; Gazzetta: To Juve by force, not for love"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "World-record fee (reported £8m / 25bn lire)",
+  "where": "narration",
+  "scene": "fee",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-1990-juventus-break-world-transfer-record-to-land-roberto-baggio-1589713228000",
+    "type": "article",
+    "supports": "Juventus broke the world transfer record... £8million"
+   },
+   {
+    "url": "https://www.ilpost.it/2020/05/18/firenze-baggio-juventus/",
+    "type": "article",
+    "supports": "25 miliardi di lire, il calciatore più caro al mondo"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/12/06/roberto-baggio-the-juventus-diaries/",
+    "type": "article",
+    "supports": "a record £8m bid"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Fans besieged the club headquarters; dozens injured",
+  "where": "narration",
+  "scene": "riot",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37625813/why-fiorentina-rivalry-juventus-bitter-roberto-baggio-exit-losing-dusan-vlahovic",
+    "type": "article",
+    "supports": "fans threw bricks and Molotov cocktails at the club HQ; up to 50 injuries"
+   },
+   {
+    "url": "https://www.ilpost.it/2020/05/18/firenze-baggio-juventus/",
+    "type": "article",
+    "supports": "riots in piazza Savonarola in front of Fiorentina HQ; decine di feriti"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/12/06/roberto-baggio-the-juventus-diaries/",
+    "type": "article",
+    "supports": "Fifty people were injured and nine arrested"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "6 April 1991 Baggio returned to Florence with Juventus",
+  "where": "narration",
+  "scene": "return",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37625813/why-fiorentina-rivalry-juventus-bitter-roberto-baggio-exit-losing-dusan-vlahovic",
+    "type": "article",
+    "supports": "return 6 April 1991"
+   },
+   {
+    "url": "https://gentlemanultra.com/2021/04/06/fiorentina-juventus-and-the-penalty-roberto-baggio-refused-to-take/",
+    "type": "article",
+    "supports": "6 April 1991, Fiorentina v Juventus"
+   },
+   {
+    "url": "https://www.lanazione.it/firenze/cronaca/quel-rigore-rifiutato-e-la-sciarpa-viola-al-collo-baggio-e-firenze-dai-fischi-all-amore-eterno-1.6212649",
+    "type": "article",
+    "supports": "6 aprile 1991"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Fiorentina scored first (Fuser free kick)",
+  "where": "narration",
+  "scene": "goal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://gentlemanultra.com/2021/04/06/fiorentina-juventus-and-the-penalty-roberto-baggio-refused-to-take/",
+    "type": "article",
+    "supports": "Diego Fuser free kick"
+   },
+   {
+    "url": "https://www.lanazione.it/firenze/cronaca/quel-rigore-rifiutato-e-la-sciarpa-viola-al-collo-baggio-e-firenze-dai-fischi-all-amore-eterno-1.6212649",
+    "type": "article",
+    "supports": "gol su punizione di Fuser"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/12/06/roberto-baggio-the-juventus-diaries/",
+    "type": "article",
+    "supports": "Fuser had given Fiorentina the lead"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Juventus won a penalty",
+  "where": "narration",
+  "scene": "penalty",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://gentlemanultra.com/2021/04/06/fiorentina-juventus-and-the-penalty-roberto-baggio-refused-to-take/",
+    "type": "article",
+    "supports": "foul by Salvatori, penalty"
+   },
+   {
+    "url": "https://www.lanazione.it/firenze/cronaca/quel-rigore-rifiutato-e-la-sciarpa-viola-al-collo-baggio-e-firenze-dai-fischi-all-amore-eterno-1.6212649",
+    "type": "article",
+    "supports": "fallo di Salvatori, rigore"
+   },
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37625813/why-fiorentina-rivalry-juventus-bitter-roberto-baggio-exit-losing-dusan-vlahovic",
+    "type": "article",
+    "supports": "penalty"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Baggio refused; reason given: the keeper knew him/his penalties too well (paraphrase)",
+  "where": "narration",
+  "scene": "refuse",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37625813/why-fiorentina-rivalry-juventus-bitter-roberto-baggio-exit-losing-dusan-vlahovic",
+    "type": "article",
+    "supports": "feared goalkeeper would have known his penalty methods too well"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/12/06/roberto-baggio-the-juventus-diaries/",
+    "type": "article",
+    "supports": "suggested the goalkeeper knew him too well"
+   },
+   {
+    "url": "https://gentlemanultra.com/2021/04/06/fiorentina-juventus-and-the-penalty-roberto-baggio-refused-to-take/",
+    "type": "article",
+    "supports": "Mareggini might guess his shot"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "De Agostini took it and Mareggini saved",
+  "where": "narration",
+  "scene": "save",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37625813/why-fiorentina-rivalry-juventus-bitter-roberto-baggio-exit-losing-dusan-vlahovic",
+    "type": "article",
+    "supports": "De Agostini took it, Mareggini saved"
+   },
+   {
+    "url": "https://gentlemanultra.com/2021/04/06/fiorentina-juventus-and-the-penalty-roberto-baggio-refused-to-take/",
+    "type": "article",
+    "supports": "taken by De Agostini, saved by Mareggini"
+   },
+   {
+    "url": "https://www.lanazione.it/firenze/cronaca/quel-rigore-rifiutato-e-la-sciarpa-viola-al-collo-baggio-e-firenze-dai-fischi-all-amore-eterno-1.6212649",
+    "type": "article",
+    "supports": "Mareggini vola sulla sinistra e respinge"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Baggio substituted minutes later",
+  "where": "narration",
+  "scene": "sub",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://gentlemanultra.com/2021/04/06/fiorentina-juventus-and-the-penalty-roberto-baggio-refused-to-take/",
+    "type": "article",
+    "supports": "substituted 13 minutes later, Alessio on"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/12/06/roberto-baggio-the-juventus-diaries/",
+    "type": "article",
+    "supports": "Ten minutes later, Baggio was substituted"
+   },
+   {
+    "url": "https://www.lanazione.it/firenze/cronaca/quel-rigore-rifiutato-e-la-sciarpa-viola-al-collo-baggio-e-firenze-dai-fischi-all-amore-eterno-1.6212649",
+    "type": "article",
+    "supports": "al 20 del secondo tempo Maifredi lo toglie"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "A purple Fiorentina scarf thrown landed at/in front of him as he walked off",
+  "where": "narration",
+  "scene": "scarf",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://thesefootballtimes.co/2019/12/06/roberto-baggio-the-juventus-diaries/",
+    "type": "article",
+    "supports": "The scarf landed at Roberto Baggio's feet"
+   },
+   {
+    "url": "https://www.lanazione.it/firenze/cronaca/quel-rigore-rifiutato-e-la-sciarpa-viola-al-collo-baggio-e-firenze-dai-fischi-all-amore-eterno-1.6212649",
+    "type": "article",
+    "supports": "un tifoso getta sul suo percorso una sciarpa viola"
+   },
+   {
+    "url": "https://gentlemanultra.com/2021/04/06/fiorentina-juventus-and-the-penalty-roberto-baggio-refused-to-take/",
+    "type": "article",
+    "supports": "a purple scarf was thrown in front of him"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "text": "Baggio picked the scarf up",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.lanazione.it/firenze/cronaca/quel-rigore-rifiutato-e-la-sciarpa-viola-al-collo-baggio-e-firenze-dai-fischi-all-amore-eterno-1.6212649",
+    "type": "article",
+    "supports": "la raccoglie e la mette al collo"
+   },
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37625813/why-fiorentina-rivalry-juventus-bitter-roberto-baggio-exit-losing-dusan-vlahovic",
+    "type": "article",
+    "supports": "picked up a Fiorentina scarf"
+   },
+   {
+    "url": "https://thesefootballtimes.co/2019/12/06/roberto-baggio-the-juventus-diaries/",
+    "type": "article",
+    "supports": "raised the scarf toward the Curva Fiesole"
+   }
+  ]
+ },
+ {
+  "id": "c14",
+  "text": "Juventus lost 1-0",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://gentlemanultra.com/2021/04/06/fiorentina-juventus-and-the-penalty-roberto-baggio-refused-to-take/",
+    "type": "article",
+    "supports": "Fiorentina won 1-0"
+   },
+   {
+    "url": "https://www.lanazione.it/firenze/cronaca/quel-rigore-rifiutato-e-la-sciarpa-viola-al-collo-baggio-e-firenze-dai-fischi-all-amore-eterno-1.6212649",
+    "type": "article",
+    "supports": "Fuser's goal, the only one"
+   }
+  ]
+ }
+]
