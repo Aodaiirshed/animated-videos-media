@@ -1,0 +1,29 @@
+[
+ {"id":"c1","text":"قصة سامي والأرقام (سماعات بـ400 على أربع دفعات من 100، حذاء وساعة) مثال توضيحي لا منتج ولا شركة بعينها؛ الدفع على أربع دفعات بلا فوائد مع دفعة أولى عند الشراء هو شكل منتج «اشترِ الآن وادفع لاحقاً»","where":"label","scene":"situation","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://www.consumerfinance.gov/about-us/newsroom/cfpb-study-details-the-rapid-growth-of-buy-now-pay-later-lending/","supports":"CFPB (Sep 2022): 'pay back the loan over four installments, with the first installment typically being a down payment'; 'a form of interest-free credit.'"},
+   {"type":"official","url":"https://www.consumerfinance.gov/about-us/newsroom/cfpb-research-reveals-heavy-buy-now-pay-later-use-among-borrowers-with-high-credit-balances-and-multiple-pay-in-four-loans","supports":"CFPB (Jan 2025): 'split a purchase into smaller installments, typically four or fewer, often with a down payment due at checkout'; 'often comes with no interest.'"},
+   {"type":"official","url":"https://www.atlantafed.org/research-and-data/publications/take-on-payments/2022/10/03/cfpb-releases-report-on-buy-now-pay-later","supports":"Atlanta Fed summary of the CFPB report on pay-in-four BNPL."}]},
+ {"id":"c2","text":"يسهل أن يجمع المستخدم عدة قروض تقسيط في الوقت نفسه (مشتريات متعددة تستحق أقساطها معاً)","where":"narration","scene":"stack","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://www.consumerfinance.gov/about-us/newsroom/cfpb-research-reveals-heavy-buy-now-pay-later-use-among-borrowers-with-high-credit-balances-and-multiple-pay-in-four-loans","supports":"CFPB (Jan 2025): 'Approximately 63 percent of borrowers originated multiple simultaneous loans at some point during the year.'"},
+   {"type":"official","url":"https://www.consumerfinance.gov/about-us/newsroom/cfpb-study-details-the-rapid-growth-of-buy-now-pay-later-lending/","supports":"CFPB (2022): 'borrowers can easily end up taking out several loans within a short time frame at multiple lenders.'"},
+   {"type":"official","url":"https://www.gov.uk/government/news/buy-now-pay-later-products-to-be-regulated","supports":"HM Treasury / Woolard Review (Feb 2021): 'shoppers can take out multiple agreements with different providers'."}]},
+ {"id":"c3","text":"التأخر عن دفعة قد يجلب رسوم تأخير (صياغة «قد»: ليست كل الشركات تفرضها)","where":"narration","scene":"stack","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://www.consumerfinance.gov/about-us/newsroom/cfpb-study-details-the-rapid-growth-of-buy-now-pay-later-lending/","supports":"CFPB (2022): loans 'are subject to late fees if a borrower misses a payment'; '10.5% of unique users were charged at least one late fee in 2021.'"},
+   {"type":"official","url":"https://www.atlantafed.org/research-and-data/publications/take-on-payments/2022/10/03/cfpb-releases-report-on-buy-now-pay-later","supports":"Atlanta Fed: 'For the three firms still charging late fees… about 12 percent of borrowers incurred at least one late fee in 2021.'"}]},
+ {"id":"c4","text":"المبلغ المقسّم يبدو صغيراً، وكثيرون لا يعدّون التقسيط بلا فوائد ديناً فلا يدقّقون فيه","where":"narration","scene":"reveal","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://www.gov.uk/government/news/buy-now-pay-later-products-to-be-regulated","supports":"HM Treasury / Woolard Review: 'Many consumers do not view interest-free buy-now-pay-later as a form of credit, so do not apply the same level of scrutiny.'"},
+   {"type":"official","url":"https://www.consumerfinance.gov/about-us/newsroom/cfpb-study-details-the-rapid-growth-of-buy-now-pay-later-lending/","supports":"CFPB (2022): 'The marketing of Buy Now, Pay Later loans can make them appear to be a zero-risk credit option.'"},
+   {"type":"academic","url":"https://www.library.hbs.edu/working-knowledge/buy-now-pay-later-how-retails-hot-feature-hurts-lower-income-shoppers","supports":"HBS Working Knowledge (Nov 2022), Di Maggio: a shopper paying $25 up front for a $100 sweater 'might feel as if they're getting a bargain.'"}]},
+ {"id":"c5","text":"دراسة أمريكية: إتاحة خدمة اشترِ الآن وادفع لاحقاً تزيد إجمالي إنفاق المستهلكين","where":"narration","scene":"evidence","label":"confirmed",
+  "sources":[
+   {"type":"academic","url":"https://www.nber.org/papers/w30508","supports":"Di Maggio, Katz & Williams, NBER WP 30508 (2022): 'BNPL access increases both total spending levels and the retail share in total spending.'"},
+   {"type":"official","url":"https://www.consumerfinance.gov/about-us/newsroom/cfpb-study-details-the-rapid-growth-of-buy-now-pay-later-lending/","supports":"CFPB (2022): 'Buy Now, Pay Later is engineered to encourage consumers to purchase more and borrow more.'"}]},
+ {"id":"c6","text":"التقسيط بلا فوائد ليس احتيالاً في ذاته (منتج ائتمان مشروع)، لكنه دين يستحق الحساب: اجمع الأقساط واسأل هل تشتري بالسعر الكامل","where":"label","scene":"payoff","label":"confirmed",
+  "sources":[
+   {"type":"official","url":"https://www.consumerfinance.gov/about-us/newsroom/cfpb-study-details-the-rapid-growth-of-buy-now-pay-later-lending/","supports":"CFPB describes BNPL as 'a form of interest-free credit' (a lawful product) while warning of overextension across several loans."},
+   {"type":"official","url":"https://www.gov.uk/government/news/buy-now-pay-later-products-to-be-regulated","supports":"HM Treasury: regulation so consumers are 'only offered agreements they can afford'; consumers should apply scrutiny as with credit."}]}
+]
