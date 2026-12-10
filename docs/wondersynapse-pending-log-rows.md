@@ -72,3 +72,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-09 · for channel/topics-covered.md
 | 2026-12-09 | WonderSynapse | Why you let go of a hot pan before it hurts (withdrawal reflex: nociceptors → sensory nerve → spinal interneuron → motor neuron; biceps contracts, triceps inhibited; brain not needed; pain felt after the hand has moved) | videos/2026-12-09/wonder-hot-pan-reflex.mp4 |
+
+## 2026-12-10 · for channel/autopilot-log.md
+| 2026-12-10 17:50 | WONDER | recorded-voice | Everyone else hears your real voice. | V3; TOPIC: recorded voice sounds wrong 74/90; HOOK: contradiction; HOOKTEST: cutaway; QC: 86.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~18.5 dB under, hum/beep/thump SFX, −14.3 LUFS; VOICE: Gemini Kore $0.0083; LEN 38.4 s (short arm #6); CTA: none; GPT review: none pending | YT BotwGfMgnLg (private until 18:00); TikTok + IG scheduled 18:00 | 5373d28a-4ee2-4089-be8f-db8f825566fd | loop ending |
+
+## 2026-12-10 · for channel/topics-covered.md
+| 2026-12-10 | WonderSynapse | Why your recorded voice sounds wrong (voice reaches the inner ear by air + by bone/tissue conduction; the bone route favours low frequencies → you hear yourself deeper; a mic records only the air route ≈ what others hear) | videos/2026-12-10/wonder-recorded-voice.mp4 |
