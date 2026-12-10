@@ -1,0 +1,223 @@
+[
+ {
+  "id": "h1",
+  "text": "ليلة الأحزاب، برد شديد (وريح)",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/urn/347760",
+    "collection": "Sahih Muslim",
+    "number": "1788",
+    "grading": "sahih",
+    "supports": "«لقد رأيتنا مع رسول الله ﷺ ليلة الأحزاب وأخذتنا ريح شديدة وقُرّ»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/152243",
+    "collection": "Sahih Muslim",
+    "number": "1788",
+    "grading": "sahih",
+    "supports": "same matn; Dorar: خلاصة حكم المحدث [صحيح]; takhrij: Ibn Hibban 7125, Bayhaqi 18486 بنحوه, Ahmad 23334 مطولا"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/148936",
+    "collection": "Musnad Ahmad",
+    "number": "23334",
+    "grading": "sahih",
+    "supports": "«والرِّيحُ وجُنودُ اللهِ تَفعَلُ ما تَفعَلُ» and «شِدةِ البَردِ»"
+   }
+  ]
+ },
+ {
+  "id": "h2",
+  "text": "قال النبي ﷺ: ألا رجل يأتيني بخبر القوم؟ فسكتوا",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/urn/347760",
+    "collection": "Sahih Muslim",
+    "number": "1788",
+    "grading": "sahih",
+    "supports": "«ألا رجلٌ يأتيني بخبر القوم جعله الله معي يوم القيامة» فسكتنا فلم يجبه منا أحد (×3)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/148936",
+    "collection": "Musnad Ahmad",
+    "number": "23334",
+    "grading": "sahih",
+    "supports": "Ahmad 23334 (al-Arna'ut: صحيح): «مَن رَجُلٌ يَقومُ فيَنظُرَ لنا ما فَعَلَ القَومُ… فما قام رَجُلٌ» amid fear, hunger and cold"
+   }
+  ]
+ },
+ {
+  "id": "h3",
+  "text": "قم يا حذيفة… اذهب فأتني بخبر القوم ولا تذعرهم عليّ",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/urn/347760",
+    "collection": "Sahih Muslim",
+    "number": "1788",
+    "grading": "sahih",
+    "supports": "«قم يا حذيفة فأتنا بخبر القوم… اذهب فأتني بخبر القوم ولا تذعرهم عليّ» (verbatim)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/148936",
+    "collection": "Musnad Ahmad",
+    "number": "23334",
+    "grading": "sahih",
+    "supports": "Ahmad 23334: called by name; «فاذْهَبْ فادْخُلْ في القَومِ… ولا تُحدِثَنَّ شَيئًا حتى تَأتِيَنا» (same instruction, different wording; the quoted wording is Muslim's)"
+   }
+  ]
+ },
+ {
+  "id": "h4",
+  "text": "مضى كأنما يمشي في حمّام (لا يجد البرد)",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/urn/347760",
+    "collection": "Sahih Muslim",
+    "number": "1788",
+    "grading": "sahih",
+    "supports": "«فلما وليت من عنده جعلت كأنما أمشي في حمّام حتى أتيتهم»"
+   },
+   {
+    "type": "book",
+    "url": "https://hadithanswers.com/?p=103453",
+    "collection": "Abu Nu'aym, Dala'il al-Nubuwwa",
+    "number": "432",
+    "grading": "ungraded on page; corroboration only",
+    "supports": "Abu Nu'aym, Dala'il 432: «كأني أمشي في حمام»"
+   }
+  ]
+ },
+ {
+  "id": "h5",
+  "text": "رأى أبا سفيان يتدفّأ بالنار",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/urn/347760",
+    "collection": "Sahih Muslim",
+    "number": "1788",
+    "grading": "sahih",
+    "supports": "«فرأيت أبا سفيان يَصْلي ظهرَه بالنار» (يصلي = يدفئ)"
+   },
+   {
+    "type": "book",
+    "url": "https://hadithanswers.com/?p=103453",
+    "collection": "Abu Nu'aym, Dala'il al-Nubuwwa",
+    "number": "432",
+    "grading": "ungraded on page; corroboration only",
+    "supports": "Abu Nu'aym, Dala'il 432: «يصطلي عند نار له»"
+   }
+  ]
+ },
+ {
+  "id": "h6",
+  "text": "وضع سهمًا في كبد القوس ثم تذكّر الأمر فلم يرمِ: «ولو رميتُه لأصبتُه»",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/urn/347760",
+    "collection": "Sahih Muslim",
+    "number": "1788",
+    "grading": "sahih",
+    "supports": "«فوضعت سهمًا في كبد القوس فأردت أن أرميه، فذكرت قول رسول الله ﷺ: ولا تذعرهم عليّ، ولو رميته لأصبته» (verbatim)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/148936",
+    "collection": "Musnad Ahmad",
+    "number": "23334",
+    "grading": "sahih",
+    "supports": "Ahmad 23334: «ولولا عهدُ رسولِ اللهِ ﷺ… لَقَتَلتُه بسَهمٍ» — held back by the instruction (the bow/«لو رميته لأصبته» wording is Muslim's)"
+   }
+  ]
+ },
+ {
+  "id": "h7",
+  "text": "أبو سفيان قائد الأحزاب",
+  "where": "narration",
+  "scene": "s1",
+  "label": "historical",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/148936",
+    "supports": "Ahmad 23334: Abu Sufyan addresses «يا معشر قريش» and orders the departure («فارتحلوا فإني مرتحل»)"
+   },
+   {
+    "type": "encyclopedia",
+    "url": "https://www.wikipedia.com/wiki/Battle_of_Ahzab",
+    "supports": "Battle of the Trench: the Confederate (Ahzab) army led by Abu Sufyan"
+   }
+  ]
+ },
+ {
+  "id": "h8",
+  "text": "الراوي والصاحب: حذيفة بن اليمان رضي الله عنه",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/urn/347760",
+    "collection": "Sahih Muslim",
+    "number": "1788",
+    "grading": "sahih",
+    "supports": "narrated by Hudhayfa (ibn al-Yaman)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/152243",
+    "collection": "Sahih Muslim",
+    "number": "1788",
+    "grading": "sahih",
+    "supports": "Dorar: الراوي: حذيفة بن اليمان"
+   }
+  ]
+ },
+ {
+  "id": "v1",
+  "text": "Visual: no people drawn; persons are lanterns; the camp and fire are symbolic; nothing represents the Prophet ﷺ",
+  "where": "visual",
+  "scene": "all",
+  "label": "historical",
+  "sources": [
+   {
+    "type": "rule",
+    "url": "https://sunnah.com/urn/347760",
+    "supports": "scene elements (wind, cold, fire, bow and arrow) all come from the matn"
+   },
+   {
+    "type": "rule",
+    "url": "https://dorar.net/hadith/sharh/152243",
+    "supports": "same"
+   }
+  ]
+ }
+]

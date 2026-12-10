@@ -1,0 +1,38 @@
+Channel: Daftar Noor
+# #27 Hudhayfa ibn al-Yaman: the arrow he did not shoot «سهمٌ في قوسِه… ولم يَرْمِ» (حذيفة بن اليمان) · 37.2 s · LEN: short · TYPE: core (built 10 Dec 2026, for 11 Dec)
+Topic score: Hudhayfa sent into the confederate camp on the night of al-Ahzab, «ولا تذعرهم عليّ»; he had Abu Sufyan in his sights and held back | pillar: Sahaba | slot: core #27 | evidence: GPT exploratory hook (review 2026-12-09-dahdah) + weekly learning 6 Dec "challenge → decisive answer / concrete object" | cur 9 emo 8 rec 8 nov 8 vis 9 prog 8 pay 9 share 8 | evid 6 = 73/90. Runner-up: Uthman and the well of Rumah (Uthman #3 used; grading differences across Tirmidhi/Nasa'i) → backlog.
+Hooks: 1) USED «سهمٌ في قوسِه… وقائدُ الأحزابِ أمامَه. ولم يَرْمِ.» (object + contradiction on frame 0; 8.5) 2) «لو رماهُ لأصابَه… لكنّه أنزلَ القوس.» (gives the turn away; 7.5) 3) «ليلةٌ باردة… رجلٌ وحدَه في معسكرِ العدوّ.» (atmosphere, weaker object; 7).
+Growth V4: skills rev 1ee9abe (MP4 commit cdde357) | experiment LEN arm short (after #26 long) | topic evidence GPT 2026-12-09 + learnings 2026-12-06 | opening 0–2 s: the bow, ~60 % of frame width, rim-lit, arrow nocked and drawing back on frame 0, enemy fires on the horizon; hook text on the open sky above the bow (not over it) | 2–5 s: «وقائد الأحزاب» camp fires brighten, red lantern ringed, dotted aim line; «ولم يرم» bow lowers, string eases (arrow stays on) | payoff: s5 close-up — aim locks on «ولو رميته», bow lowers on «لأصبته»; the golden thread (the instruction) wraps the grip | loop: reveal returns to the frame-0 bow, lowered | editorial hook score 8.5/10.
+Applied from GPT review 2026-12-09-dahdah: hook text on the dark side, never over the prop; no white flash transitions (match/push/wipe only); one visual anchor held across call → silence (the empty spot of light stays on screen); one large prop that opens and closes the reel; tried GPT's exploratory Hudhayfa/firelight hook after fact-check.
+## Script by scene (t = start in the final video)
+- 0.0 s1 «سهمٌ في قوسِه… وقائدُ الأحزابِ أمامَه. ولم يَرْمِ.» Bow on frame 0, confederate camp + red-ring lantern by the fire (Abu Sufyan).
+- 4.9 s2 «ليلةَ الأحزاب، في بردٍ شديد، قال النبيُّ ﷺ: ألا رجلٌ يأتيني بخبرِ القوم؟ فسكتوا.» Wind, cold wash, camp → tilt down to the trench and a row of small lanterns; an empty spot of light on «ألا رجل»; «فسكتوا» lanterns dim, the spot stays empty (3 rings).
+- 13.5 s3 «قُمْ يا حُذَيْفة… اذهبْ فأْتِني بخبرِ القوم، ولا تَذْعَرْهم عليّ.» One lantern (teal ring) flares and steps into the spot, name stamp rides on it; a path of light over the trench; on «تذعرهم» it becomes a golden thread.
+- 18.7 s4 «فمضى كأنّما يمشي في حَمّام… حتى رأى أبا سفيانَ يتدفّأُ بالنار.» Teal lantern walks the cold plain inside a warm halo with steam wisps while wind/snow-dust blows outside; pan to the camp; red lantern ringed + «أبو سفيان» stamp; fire flares (crackle).
+- 25.5 s5 SIGNATURE «فوضعَ سهمًا في كَبِدِ القوس… ثمّ تذكّرَ الأمر. قال: ولو رميتُه لأصبتُه.» Match cut to the bow: arrow slides on, string draws, reticle on the red lantern; «تذكّر» the golden thread winds round the grip (shimmer); «ولو رميته» aim locks; «لأصبته» the bow lowers, then the string eases. Not shot.
+- 31.8 reveal «حُذَيْفةُ بنُ اليَمان… كانت طاعتُه أقوى من سهمِه.» Frame-0 composition, bow lowered, thread glowing, arrowhead glint fades; name card; «عِبرة»; CTA after the last word.
+No people drawn; persons are lanterns; nothing stands for the Prophet ﷺ (his call = an empty spot nobody steps into; his instruction = a thread). Ambience wind; sfx crackle, shimmer, soft boom (+ auto whooshes). No music.
+## Claims (claims.json → claims_check --kind islamic: CLAIMS OK)
+- Night of al-Ahzab, wind and cold; «ألا رجلٌ يأتيني بخبر القوم» + silence; «قم يا حذيفة… اذهب فأتني بخبر القوم ولا تذعرهم عليّ»; «كأنما أمشي في حمّام»; Abu Sufyan «يصلي ظهره بالنار» (narrated «يتدفأ بالنار»); arrow «في كبد القوس… ولو رميته لأصبته»: Sahih Muslim 1788 (sunnah.com/urn/347760; Dorar 152243 صحيح; takhrij Ibn Hibban 7125, Bayhaqi 18486 بنحوه).
+- Corroboration: Musnad Ahmad 23334 (al-Arna'ut: صحيح; Dorar 148936): the call and silence amid fear/hunger/cold, sent by name with «ولا تُحدِثنّ شيئًا», «ولولا عهدُ رسول الله ﷺ… لقتلته بسهم», Abu Sufyan «يا معشر قريش… فارتحلوا». Hammam/fire also in Abu Nu'aym, Dala'il 432 (ungraded, corroboration only).
+- Quoted wording is Muslim's only; Ahmad's different wording is not quoted. «قائد الأحزاب» = Abu Sufyan leading Quraysh/the confederates (Ahmad 23334 + Battle of the Trench). Not used: «قم يا نومان», the cloak, «جعله الله معي يوم القيامة» (cut for the short arm). Accuracy 9.5/10.
+## QC
+QC machine: PASS auto 95 | LUFS -14.7 TP -2.0 | beats 8.11/10 s, max gap 2.75 s | soft: narration_pace_wpm (107 wpm on the final, range 110–165) | vs ref DaftarNoor_FatimaAlFihri_v2: OK | render: 0 tiled frames. First render was auto 85 with a REGRESSION (beats 4.3/10 s, gap 5.75 s in s2/s3): fixed with a camp→row tilt in s2, a push toward the path in s3 and stronger word-synced kicks, then re-rendered.
+QC creative (10-still sheet + first 2.1 s at 5 fps + 25 preview stills): Hook 8.5 · Script 9 · Pacing 8 · Animation 8.5 · Motion 8.5 · Camera & scenes 8.5 · Audio 8.5 · Emotion 8.5 · Readability 9 · Accuracy 9.5 = **86.5/100**
+## Weak spots
+- 37.2 s: 2.2 s over the ≤35 s short-arm target (narrator at 104 wpm raw; pauses already capped 0.17 s, no tempo change).
+- The lower ~35 % of most frames is dark foreground grass; less filled than #26's water channel.
+- Both hook lines show from frame 0, so «ولم يرم» is read before it is heard.
+- The persons-as-lanterns row in s2/s3 is small on a phone; the empty spot carries the meaning.
+- Playback audit: sampled frames, first 2.1 s, levels and Whisper only; no full listen by a fluent speaker.
+## Narration
+- gemini-3.8-flash-tts · Sadaltager (1.05) via GitHub Actions, job 20261210T202158-daftarnoor-4c9ef7fa (take 2 used; take 1 job 20261210T201912-daftarnoor-ca51c7f4, 41.8 s). Take 1 discarded: Whisper heard «يُدفئ» as «يُطفئ» (opposite meaning risk) → line rewritten «يتدفّأُ بالنار», plus 3 small trims for length. Take 2 raw 43.8 s → pauses capped 0.17 s (0.26 s before s5, 0.32 s before reveal) → 36.6 s; video 37.2 s. Audio: daftarnoor/vo/hudhayfa.tgz.
+- listen_check (Whisper medium): take 2 raw WER 3 %, final MP4 audio WER 1.5 %, 107 wpm (soft: below 110). Checked: «الله», النبيّ, حذيفة ×2, أبا سفيان, الأحزاب ×2, تذعرهم, حمّام, يتدفأ, كبد, رميته, لأصبته, اليمان, طاعته. Only diff: «فأْتِني» heard «فأتيني» (Whisper spelling of the hamza/kasra; take 1 same). No pron/ar.json change.
+- Mix -14.7 LUFS, TP -2.0; wind 0.22 under the voice. Subtitle sync: Whisper-medium word stamps, 1:1 in all 6 scenes.
+- narration_cost_usd $0.01971 (take 1 $0.00939 + take 2 $0.01032); shared_month_spend_usd $0.940. fallback_used: false. Retention vs pre-Gemini median: pending.
+## Questions for GPT
+1. Does the drawn bow with both hook lines visible on frame 0 work muted, or should «ولم يرم» appear only when spoken?
+2. Is the empty spot of light a clear enough sign of "nobody answered" without labels?
+3. Short arm at 37.2 s: which beat would you cut first (s2's cold/wind line or s4's walk) to land ≤35 s next time?
+Distribution: IG @daftarnoor 11 Dec 10:00 +02:00 scheduled (publicationId 9c083a77, status scheduled, verified via post_status) | YouTube public ~10:05 via send_later trig_01G7Fp1wDZQQGLQMi23BKemg (publicationId 9d735f85), manual fallback if the daily limit refuses. vidIQ postId c070268d-73a8-4614-89ce-1bdd38966666. No music; original symbolic visuals; AI narration (Gemini) disclosed in the YouTube description.
+MP4: daftarnoor/sahaba-27-hudhayfa.mp4 (commit cdde357)
