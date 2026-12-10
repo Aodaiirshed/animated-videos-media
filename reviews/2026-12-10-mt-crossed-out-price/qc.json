@@ -1,0 +1,248 @@
+{
+ "video": "/tmp/claude-0/-home-claude-animated-videos-media/ec221a57-255f-5ea9-8125-3dc0246df019/scratchpad/ep/final.mp4",
+ "channel": "moneytrap",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 42.212,
+  "video_duration": 42.166667,
+  "audio_duration": 42.212,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 47.35550308227539,
+  "f0_std": 59.044132232666016,
+  "f05_mean": 47.87594223022461,
+  "f0_to_05_diff": 5.890185356140137
+ },
+ "beats": {
+  "beats": [
+   2.25,
+   3.0,
+   3.5,
+   4.5,
+   6.0,
+   6.75,
+   8.0,
+   8.5,
+   9.0,
+   9.75,
+   10.25,
+   11.5,
+   12.0,
+   13.75,
+   14.25,
+   14.75,
+   15.75,
+   18.0,
+   18.5,
+   19.5,
+   20.0,
+   20.5,
+   21.0,
+   21.75,
+   22.5,
+   23.75,
+   24.5,
+   25.0,
+   25.5,
+   26.25,
+   27.5,
+   29.0,
+   30.0,
+   31.0,
+   32.25,
+   32.75,
+   33.5,
+   34.0,
+   34.5,
+   35.5,
+   36.5,
+   38.5,
+   39.0,
+   40.25,
+   40.75
+  ],
+  "max_gap_s": 2.25,
+  "max_gap_at_s": 0.0,
+  "beats_per_10s": 10.65,
+  "gaps_over_limit": 0,
+  "mean_motion": 4.14,
+  "caption_rows_masked": [
+   8
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.1,
+  "true_peak_db": -1.9,
+  "lra": 1.5
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 42.21,
+   "expect": [
+    27,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 42.21,
+   "expect": [
+    30,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 47.4,
+    "std": 59.0
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 47.4,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 47.4,
+    "t0.5": 47.9
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 5.89,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 2.25,
+    "at_s": 0.0,
+    "beats_per_10s": 10.65
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.045,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.1,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.9,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 132.2,
+   "expect": [
+    125,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/tmp/claude-0/-home-claude-animated-videos-media/ec221a57-255f-5ea9-8125-3dc0246df019/scratchpad/ep/sheet.png",
+  "times_s": [
+   0.0,
+   6.33,
+   10.55,
+   14.77,
+   19.0,
+   23.22,
+   27.44,
+   31.66,
+   35.88,
+   40.1
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.127,
+  "t1": 2.855,
+  "narration": "هذا الرقمُ المشطوب… هو الذي أقنعَك بالشراء.",
+  "visual": "Frame 0: red jacket under a store spotlight; swing-tag 400 (red strike already drawing) / 200 gold, red −50% burst. Strike pulses on «المشطوب»; a dashed gold thread runs from the crossed number into Sami's head on «أقنعك»; bag + «اشترى!» on «بالشراء»."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.152,
+  "t1": 9.709,
+  "narration": "رأى سامي سترةً: أربعُمئةٍ مشطوبة، وتحتَها مئتانِ فقط. فقال: وفّرتُ النصف! واشتراها.",
+  "visual": "Sami walks to a rack of three jackets (parallax); focus jacket glows on «سترة»; tag pops with 400, red strike draws on «مشطوبة», 200 pops on «مئتان»; four coins, two fly back to Sami on «النصف» + «وفّرتُ النصف!» badge; receipt 200 + bag on «واشتراها»."
+ },
+ {
+  "scene": "question",
+  "t0": 9.964,
+  "t1": 13.586,
+  "narration": "لكنْ… هل بِيعَتِ السترةُ يوماً بأربعِمئة؟ لم يسألْ سامي.",
+  "visual": "Push-in on the tag; gold «؟» over the crossed 400; a strip of seven past-day cells slides in on «يوماً», a magnifier scans them on «بأربعمئة» and finds nothing; Sami walks off with his bag on «لم يسأل»."
+ },
+ {
+  "scene": "reveal",
+  "t0": 13.882,
+  "t1": 20.306,
+  "narration": "هذه هي اللعبة: الرقمُ المشطوبُ يصبحُ نقطةَ مقارنة، فيبدو السعرُ الجديدُ صفقة، ونرغبُ في الشراءِ أكثر.",
+  "visual": "Signature: the 200 bar stands alone; on «المشطوب» a striped, crossed-out 400 bar drops in like an anchor (camera shake); dashed reference line «نقطة مقارنة» on «نقطة»; the gap fills green with a down-arrow on «فيبدو»; «صفقة!» stamp; «اشترِ الآن» button grows as Sami reaches on «ونرغب». Source: CMA 2024 · Kan et al. JCR 2014."
+ },
+ {
+  "scene": "fake",
+  "t0": 20.603,
+  "t1": 25.992,
+  "narration": "ويكونُ الخصمُ مزيّفاً حينَ يرفعُ البائعُ السعرَ مدّةً قصيرة، ثمّ يُعلنُ خصماً كبيراً.",
+  "visual": "«خصم مزيّف» stamp on «مزيفاً»; price-history chart: flat 200, the seller's arrow lifts it to 400 on «يرفع», red «مدّة قصيرة» bracket on «مدّة», drop back to 200 on «ثم», −50% burst slams on «يُعلن» and grows on «كبيراً». Source: FTC 16 CFR 233.1 · EC guidance Art. 6a."
+ },
+ {
+  "scene": "evidence",
+  "t0": 26.247,
+  "t1": 32.009,
+  "narration": "لذلك يُلزِمُ الاتحادُ الأوروبيُّ البائعَ أن يذكرَ أقلَّ سعرٍ خلالَ الثلاثينَ يوماً قبلَ الخصم.",
+  "visual": "EU flag + «إلزامي» on «الاتحاد/يُلزم»; the tag gains a third row «أقل سعر | 200» on «يذكر»; a 30-cell grid fills on «الثلاثين» with the lowest day highlighted and linked to the row; the −50% burst flips to a grey 0% on «قبل الخصم». Source: Directive 2019/2161, Art. 6a PID."
+ },
+ {
+  "scene": "payoff",
+  "t0": 32.306,
+  "t1": 38.215,
+  "narration": "الخصمُ الحقيقيُّ موجود. لكنِ انسَ الرقمَ المشطوب، واسأل: هل يستحقُّ السعرُ الذي ستدفعُه فعلاً؟",
+  "visual": "Green chart: price stable for a long time, then a real cut (400 → 300) with a check + «خصم حقيقي»; on «لكنِ انسَ» the crossed 400 is brushed off the tag; a balance (jacket vs 200) wobbles under a «؟» on «يستحق» and settles on «فعلاً»."
+ },
+ {
+  "scene": "outro",
+  "t0": 38.554,
+  "t1": 40.803,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Callback: jacket on the rail, the crossed 400 falls away, only a 200 tag remains; Sami nods with his bag; «الفخ المالي» logo; spoken slogan word-by-word, «الثمن» in gold with a glow."
+ }
+]
