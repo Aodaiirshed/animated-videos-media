@@ -1,0 +1,226 @@
+[
+ {
+  "id": "c1",
+  "text": "Stone walls of some ancient hillforts were melted/fused into glass (vitrified) by intense heat",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/history/article/160303-archaeology-history-forts-vitrification",
+    "type": "news",
+    "supports": "stones fused together by fire; walls turned to glass"
+   },
+   {
+    "url": "https://blogs.egu.eu/geolog/2016/05/25/great-walls-of-fire-vitrification-and-thermal-engineering-in-the-british-iron-age/",
+    "type": "university",
+    "supports": "researchers generally agree the glass formed from high in situ heat"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809384",
+    "type": "peer-reviewed",
+    "supports": "Sci Rep 2021: vitrified hillforts, melting of wall rock"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Around 70 vitrified forts are known in Scotland (about 200 in Europe)",
+  "where": "narration",
+  "scene": "spread",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/history/article/160303-archaeology-history-forts-vitrification",
+    "type": "news",
+    "supports": "around 200 in Europe, with 70 in Scotland"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Vitrified_fort",
+    "type": "encyclopaedia",
+    "supports": "over 70 examples have been discovered in Scotland"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Vitrification needs temperatures over ~1,000 \u00b0C (ranges 850-1,250 \u00b0C) sustained for hours",
+  "where": "narration",
+  "scene": "heat",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809384",
+    "type": "peer-reviewed",
+    "supports": "most researchers believe the necessary temperatures range from 1000 to 1250 C; up to 10 h at 1050 C cited"
+   },
+   {
+    "url": "https://blogs.egu.eu/geolog/2016/05/25/great-walls-of-fire-vitrification-and-thermal-engineering-in-the-british-iron-age/",
+    "type": "university",
+    "supports": "1050-1250 C window for burning events of more than 10 hours (Wincobank)"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/160303-archaeology-history-forts-vitrification",
+    "type": "news",
+    "supports": "2,000 F (1,100 C)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "First described in 1777 (John Williams)",
+  "where": "narration",
+  "scene": "date",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vitrified_fort",
+    "type": "encyclopaedia",
+    "supports": "John Williams ... first described these singular ruins in 1777"
+   },
+   {
+    "url": "https://blogs.egu.eu/geolog/2016/05/25/great-walls-of-fire-vitrification-and-thermal-engineering-in-the-british-iron-age/",
+    "type": "university",
+    "supports": "First described in full in 1777"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "In 1937 Childe and Thorneycroft built a timber-laced model wall (Plean Colliery), set it on fire; the core vitrified and the faces collapsed",
+  "where": "narration",
+  "scene": "test",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://journals.socantscot.org/index.php/psas/article/download/8085/8053/8040",
+    "type": "primary",
+    "supports": "PSAS 72: model murus gallicus 12 x 6 x 6 ft; lower layers vitrified; entire outer face collapsed"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/160303-archaeology-history-forts-vitrification",
+    "type": "news",
+    "supports": "heat sufficient to melt the stone; walls became unstable and collapsed"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wallace_Thorneycroft",
+    "type": "encyclopaedia",
+    "supports": "1937 experiments at Plean Colliery"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Theory: attackers burned captured forts (destruction / message)",
+  "where": "narration",
+  "scene": "t1",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809384",
+    "type": "peer-reviewed",
+    "supports": "destruction by attack among most broadly accepted explanations"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/160303-archaeology-history-forts-vitrification",
+    "type": "news",
+    "supports": "Ralston argued invaders burned the forts to send a deliberate message"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Theory: ritual burning / closure of a fort's life",
+  "where": "narration",
+  "scene": "t2",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vitrified_fort",
+    "type": "encyclopaedia",
+    "supports": "by the occupants at the end of its active life as an act of ritual closure"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809384",
+    "type": "peer-reviewed",
+    "supports": "ritual destruction (e.g., decommissioning of a site)"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "2016 study (Wadsworth et al., 'Friendly fire', J. Archaeol. Sci.): heating weakens large blocks but fuses fine rubble between them into dense glass, possibly strengthening the wall",
+  "where": "narration",
+  "scene": "t3_b",
+  "label": "theory",
+  "sources": [
+   {
+    "url": "https://blogs.egu.eu/geolog/2016/05/25/great-walls-of-fire-vitrification-and-thermal-engineering-in-the-british-iron-age/",
+    "type": "university",
+    "supports": "blocks get weaker during high temperature burning; fine-grained rubble interstitial to these blocks gets much stronger"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/history/article/160303-archaeology-history-forts-vitrification",
+    "type": "news",
+    "supports": "cores 47% more porous; powder porosity decreased 84-89%; strengthened overall structure"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Cause still debated; likely different explanations at different sites",
+  "where": "narration",
+  "scene": "doubt",
+  "label": "disputed",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809384",
+    "type": "peer-reviewed",
+    "supports": "debates continue to this day; doubtless multiple correct explanations varying by site"
+   },
+   {
+    "url": "https://blogs.egu.eu/geolog/2016/05/25/great-walls-of-fire-vitrification-and-thermal-engineering-in-the-british-iron-age/",
+    "type": "university",
+    "supports": "The debate continues"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "On-screen: forts built by Iron Age peoples (first millennium BC); some early medieval",
+  "where": "label",
+  "scene": "spread",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/history/article/160303-archaeology-history-forts-vitrification",
+    "type": "news",
+    "supports": "Iron Age builders, first millennium B.C."
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Vitrified_fort",
+    "type": "encyclopaedia",
+    "supports": "found during both Iron Age and early medieval forts in Scotland"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "On-screen label: test-wall core reached roughly 950-1,200 C",
+  "where": "label",
+  "scene": "test_b",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://journals.socantscot.org/index.php/psas/article/download/8085/8053/8040",
+    "type": "primary",
+    "supports": "combustion of a murus gallicus reaches between 950 C and 1200 C"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809384",
+    "type": "peer-reviewed",
+    "supports": "necessary temperatures range from 1000 to 1250 C; 850-900 C effective with long hold"
+   }
+  ]
+ }
+]

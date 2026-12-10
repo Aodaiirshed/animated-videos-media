@@ -188,3 +188,19 @@ Julius Caesar (checked 9 Dec 2026):
 - Rubicon Jan 49 BC → civil war with Pompey; dictator 10 yrs (46 BC), dictator for life (Jan/Feb 44 BC; dates vary by source); Julian calendar in effect 1 Jan 45 BC (46 BC = 445 days); Quintilis → Iulius 44 BC; Ides of March 44 BC, senators (place: senate vs Theatre of Pompey: conflict, not shown). https://www.history.com/articles/julius-caesar-ancient-roman-dictator-importance · https://www.livescience.com/julius-caesar · https://www.livescience.com/45650-calendar-history.html · https://www.historyhit.com/things-named-after-julius-caesar/
 - "Et tu, Brute?" = Shakespeare 1599; Suetonius: said nothing or "kai su, teknon?"; Plutarch: pulled his toga over his head. https://www.historyhit.com/quotes-by-julius-caesar/ · https://www.todayifoundout.com/index.php/2013/04/et-tu-brute-not-caesars-famous-last-words/
 - "Small river" for the Rubicon: not stated in the sources read; don't use without a source.
+
+## 2026-12-10 · for history/topic-backlog.md "Used topics"
+- Vitrified forts (Scotland): ~70 sites, >1,000 °C for hours, Williams 1777, Childe & Thorneycroft 1937 test wall, attack/ritual/engineering theories, 2016 Wadsworth lab study (hm-vitrified, 10 Dec, MYSTERY)
+
+## 2026-12-10 · for history/performance-log.md
+| 2026-12-10 | hm-vitrified | Vitrified Forts: Who Melted Scotland's Stone Walls? | archaeological mysteries | mystery | core | 46 s | QC 87 | voice: Gemini 3.8 Flash TTS Orus, 162.3 wpm (gen 1 of 3) | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-10 · for history/research-cache.md
+Vitrified forts (checked 10 Dec 2026):
+- ~70 in Scotland, ~200 in Europe (NatGeo 2016; Wikipedia "over 70"). PMC "~3%" phrasing is ambiguous: don't use. https://www.nationalgeographic.com/history/article/160303-archaeology-history-forts-vitrification · https://en.wikipedia.org/wiki/Vitrified_fort
+- Temperatures: 1000–1250 °C (PMC/Sci Rep 2021, McCloy et al.); 850–900 °C if held long; EGU: 1050–1250 °C for >10 h (Wincobank), Youngblood 900–1150 °C; NatGeo 1,100 °C. https://pmc.ncbi.nlm.nih.gov/articles/PMC7809384 · https://blogs.egu.eu/geolog/2016/05/25/great-walls-of-fire-vitrification-and-thermal-engineering-in-the-british-iron-age/
+- First described 1777, John Williams (Wikipedia, EGU); Broborg (Sweden) "since at least 1744" (PMC).
+- Childe & Thorneycroft, PSAS 72 (read Dec 1937): Plean Colliery, March 1937, model murus gallicus 12×6×6 ft, ~1 ton pit-props + scrap timber, basalt rubble core; lower layers vitrified; outer face, east end and 2/3 of inner face collapsed; 950–1200 °C. Rahoy, June 1937: partial vitrification, faces sagged. https://journals.socantscot.org/index.php/psas/article/download/8085/8053/8040
+- Wadsworth et al. 2016 "Friendly fire" (J. Archaeol. Sci.): blocks 47% more porous (weaker), fine rubble porosity −84–89% (dense glass, stronger). NatGeo + EGU.
+- Theories: attack/destruction (PMC "most broadly accepted"; Wikipedia "expert consensus" incl. ritual closure), ritual, constructive strengthening, signal fires, lightning (fringe); PMC/EGU: debate continues, likely different by site.
+- Conflicts not used: Ralston TV experiment 1980 (NatGeo, Wikipedia) vs 1986 (PMC); Pictish dates (not in sources read). Scotsman "solved" article: fetch failed.

@@ -1,0 +1,278 @@
+{
+ "video": "/home/claude/hm/final.mp4",
+ "channel": "historicalmysteries",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 45.713,
+  "video_duration": 45.666667,
+  "audio_duration": 45.713,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 72.38044738769531,
+  "f0_std": 35.62123489379883,
+  "f05_mean": 66.47692108154297,
+  "f0_to_05_diff": 10.338765144348145
+ },
+ "beats": {
+  "beats": [
+   1.0,
+   1.5,
+   2.25,
+   2.75,
+   4.0,
+   5.5,
+   6.75,
+   7.5,
+   8.0,
+   8.5,
+   9.5,
+   10.0,
+   10.5,
+   11.0,
+   12.25,
+   14.0,
+   15.0,
+   15.5,
+   17.0,
+   18.0,
+   19.0,
+   19.5,
+   20.25,
+   20.75,
+   21.75,
+   22.5,
+   23.25,
+   24.25,
+   24.75,
+   25.25,
+   26.25,
+   27.0,
+   27.5,
+   28.0,
+   28.75,
+   29.25,
+   29.75,
+   30.5,
+   31.0,
+   31.75,
+   32.75,
+   34.25,
+   35.0,
+   36.0,
+   37.25,
+   38.25,
+   39.0,
+   39.5,
+   40.5,
+   41.25,
+   41.75,
+   42.5,
+   43.25,
+   43.75,
+   44.25,
+   44.75
+  ],
+  "max_gap_s": 1.75,
+  "max_gap_at_s": 12.25,
+  "beats_per_10s": 12.24,
+  "gaps_over_limit": 0,
+  "mean_motion": 6.66,
+  "caption_rows_masked": []
+ },
+ "loudness": {
+  "integrated_lufs": -14.3,
+  "true_peak_db": -1.3,
+  "lra": 2.2
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 45.71,
+   "expect": [
+    32,
+    58
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 45.71,
+   "expect": [
+    38,
+    52
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 72.4,
+    "std": 35.6
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 72.4,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 72.4,
+    "t0.5": 66.5
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 10.34,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 1.75,
+    "at_s": 12.25,
+    "beats_per_10s": 12.24
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.046,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.3,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.3,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "mirrored_text",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "skipped": "wordfreq not installed"
+   },
+   "expect": "skipped"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": true,
+   "value": 162.3,
+   "expect": [
+    155,
+    170
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/hm/sheet.png",
+  "times_s": [
+   0.0,
+   6.86,
+   11.43,
+   16.0,
+   20.57,
+   25.14,
+   29.71,
+   34.28,
+   38.86,
+   43.43
+  ]
+ },
+ "comparison": {
+  "reference": "videos/2026-11-28/hm-franklin.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 12.0,
+   "beats_per_10s": 3.54,
+   "max_beat_gap_s": -2.0,
+   "integrated_lufs": -0.7,
+   "duration_s": -8.25
+  },
+  "verdict": "OK"
+ }
+}
