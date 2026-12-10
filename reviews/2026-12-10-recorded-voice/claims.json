@@ -1,0 +1,143 @@
+[
+ {
+  "id": "c1",
+  "text": "The voice other people hear (and a recording captures) differs from the voice you hear while speaking",
+  "where": "narration+visual",
+  "scene": "hook,gap,payoff",
+  "sources": [
+   {
+    "url": "https://scientificamerican.com/article/why-does-my-voice-sound-different",
+    "type": "institution",
+    "study_type": "science magazine expert Q&A (Scientific American)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "you hear only the air-conducted component in unfamiliar isolation"
+   },
+   {
+    "url": "https://www.popsci.com/science/why-your-voice-sounds-weird-on-recordings/",
+    "type": "institution",
+    "study_type": "expert explainer by a laryngologist (The Conversation, republished by Popular Science)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "we may actually sound more like our recorded voice to others"
+   }
+  ],
+  "label": "established"
+ },
+ {
+  "id": "c2",
+  "text": "Voice is produced when the vocal folds in the larynx vibrate as air from the lungs passes",
+  "where": "narration+label+visual",
+  "scene": "folds",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/news/multimedia/how-does-human-body-produce-voice-and-speech-text-version",
+    "type": "institution",
+    "study_type": "NIH NIDCD patient education",
+    "sample": "n/a",
+    "year": null,
+    "supports": "When the air from the lungs blows through the vocal folds at a high speed, the vocal folds vibrate."
+   },
+   {
+    "url": "https://voice.weill.cornell.edu/node/8",
+    "type": "institution",
+    "study_type": "university voice centre (Weill Cornell)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Voice is produced by vibration of the vocal folds."
+   }
+  ],
+  "label": "established"
+ },
+ {
+  "id": "c3",
+  "text": "Your own voice reaches your inner ear by two paths: through the air into the ear canal, and conducted through the bones and tissues of the head",
+  "where": "narration+label+visual",
+  "scene": "folds,air,bone",
+  "sources": [
+   {
+    "url": "https://scientificamerican.com/article/why-does-my-voice-sound-different",
+    "type": "institution",
+    "study_type": "science magazine expert Q&A (Scientific American)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Sound can reach the inner ear by way of two separate paths. ... Bone-conducted sound reaches the cochlea directly through the tissues of the head."
+   },
+   {
+    "url": "https://www.popsci.com/science/why-your-voice-sounds-weird-on-recordings/",
+    "type": "institution",
+    "study_type": "expert explainer by a laryngologist (The Conversation, republished by Popular Science)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "much of the sound is internally conducted directly through your skull bones"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9929504",
+    "type": "primary-study",
+    "study_type": "experimental psychophysics, 3 studies (Orepic et al., R Soc Open Sci)",
+    "sample": "n=16, 16, 43 analysed",
+    "year": 2023,
+    "supports": "transmitted not only through the air, but also, unfailingly through the skull"
+   }
+  ],
+  "label": "established"
+ },
+ {
+  "id": "c4",
+  "text": "The bone-conducted path favours lower frequencies, so you hear your own voice as deeper and fuller",
+  "where": "narration+label+visual",
+  "scene": "reveal",
+  "sources": [
+   {
+    "url": "https://scientificamerican.com/article/why-does-my-voice-sound-different",
+    "type": "institution",
+    "study_type": "science magazine expert Q&A (Scientific American)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "the mechanical properties of your head enhance its deeper, lower-frequency vibrations"
+   },
+   {
+    "url": "https://www.popsci.com/science/why-your-voice-sounds-weird-on-recordings/",
+    "type": "institution",
+    "study_type": "expert explainer by a laryngologist (The Conversation, republished by Popular Science)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "internal bone conduction appears to boost the lower frequencies ... perceive their voice as deeper and richer"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9929504",
+    "type": "primary-study",
+    "study_type": "experimental psychophysics, 3 studies (Orepic et al., R Soc Open Sci)",
+    "sample": "n=16, 16, 43 analysed",
+    "year": 2023,
+    "supports": "Because of the low-frequency emphasis, we hear our voice as lower."
+   }
+  ],
+  "label": "established"
+ },
+ {
+  "id": "c5",
+  "text": "A microphone records only the air-conducted sound, so the recording sounds thinner/higher to you and is closer to what others hear",
+  "where": "narration+label+visual",
+  "scene": "mic,payoff",
+  "sources": [
+   {
+    "url": "https://scientificamerican.com/article/why-does-my-voice-sound-different",
+    "type": "institution",
+    "study_type": "science magazine expert Q&A (Scientific American)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "you hear only the air-conducted component in unfamiliar isolation"
+   },
+   {
+    "url": "https://www.popsci.com/science/why-your-voice-sounds-weird-on-recordings/",
+    "type": "institution",
+    "study_type": "expert explainer by a laryngologist (The Conversation, republished by Popular Science)",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The recorded voice, in comparison, can sound thinner and higher pitched"
+   }
+  ],
+  "label": "established"
+ }
+]
