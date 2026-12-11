@@ -1,0 +1,295 @@
+[
+ {
+  "id": "n1",
+  "text": "قال في المعركة: إني أجد ريح الجنة (من دون أحد)",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "who": "Anas ibn al-Nadr",
+  "when": "Uhud, 3 AH",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:2805",
+    "collection": "Sahih al-Bukhari",
+    "number": "2805",
+    "grading": "sahih",
+    "supports": "«الجنةَ وربِّ النضر، إني أجد ريحها من دون أحد» to Sa'd ibn Mu'adh"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1903",
+    "collection": "Sahih Muslim",
+    "number": "1903",
+    "grading": "sahih",
+    "supports": "«واهًا لريح الجنة أجده دون أحد»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+    "collection": "Riyad al-Salihin 109 (متفق عليه)",
+    "number": "109",
+    "grading": "sahih",
+    "supports": "«إني أجد ريحها من دون أحد»"
+   }
+  ]
+ },
+ {
+  "id": "n2",
+  "text": "فاتته بدر (قبل أحد بعام) وقال: غبت عن أول قتال",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "who": "Anas ibn al-Nadr",
+  "when": "after Badr, 2 AH",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:2805",
+    "collection": "Sahih al-Bukhari",
+    "number": "2805",
+    "grading": "sahih",
+    "supports": "«غاب عمي أنس بن النضر عن قتال بدر فقال: يا رسول الله غبت عن أول قتال قاتلت المشركين»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1903",
+    "collection": "Sahih Muslim",
+    "number": "1903",
+    "grading": "sahih",
+    "supports": "«لم يشهد مع رسول الله ﷺ بدرًا»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+    "collection": "Riyad al-Salihin 109 (متفق عليه)",
+    "number": "109",
+    "grading": "sahih",
+    "supports": "same as Bukhari; Badr Ramadan 2 AH, Uhud Shawwal 3 AH (~1 year)"
+   }
+  ]
+ },
+ {
+  "id": "n3",
+  "text": "أقسم إن شهد قتالًا بعدها فسيرى الله ما يصنع (narrated as indirect speech; source wording «ليرين الله ما أصنع»)",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "who": "Anas ibn al-Nadr",
+  "when": "after Badr",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:2805",
+    "collection": "Sahih al-Bukhari",
+    "number": "2805",
+    "grading": "sahih",
+    "supports": "verbatim «لئن الله أشهدني قتال المشركين ليرين الله ما أصنع»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+    "collection": "Riyad al-Salihin 109 (متفق عليه)",
+    "number": "109",
+    "grading": "sahih",
+    "supports": "«ليُرِيَنّ الله ما أصنع» (vocalisation variant)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1903",
+    "collection": "Sahih Muslim",
+    "number": "1903",
+    "grading": "sahih",
+    "supports": "«ليراني الله ما أصنع» (same meaning: God will see)"
+   }
+  ]
+ },
+ {
+  "id": "n4",
+  "text": "يوم أحد انكشف المسلمون فقال: اللهم إني أعتذر إليك مما صنع هؤلاء",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "who": "Anas ibn al-Nadr",
+  "when": "Uhud",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:2805",
+    "collection": "Sahih al-Bukhari",
+    "number": "2805",
+    "grading": "sahih",
+    "supports": "«فلما كان يوم أحد وانكشف المسلمون قال: اللهم إني أعتذر إليك مما صنع هؤلاء، يعني أصحابه»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+    "collection": "Riyad al-Salihin 109 (متفق عليه)",
+    "number": "109",
+    "grading": "sahih",
+    "supports": "«اللهم أعتذر إليك مما صنع هؤلاء» (without إني)"
+   }
+  ]
+ },
+ {
+  "id": "n5",
+  "text": "تقدّم فلقيه سعد بن معاذ فقال: يا سعد، الجنةَ ورب النضر إني أجد ريحها من دون أحد",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "who": "Anas ibn al-Nadr to Sa'd ibn Mu'adh",
+  "when": "Uhud",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:2805",
+    "collection": "Sahih al-Bukhari",
+    "number": "2805",
+    "grading": "sahih",
+    "supports": "«ثم تقدم فاستقبله سعد بن معاذ فقال: يا سعد بن معاذ، الجنةَ وربِّ النضر إني أجد ريحها من دون أحد» (quoted wording is Bukhari's; Riyad/hadeethenc have «ورب الكعبة»)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+    "collection": "Riyad al-Salihin 109 (متفق عليه)",
+    "number": "109",
+    "grading": "sahih",
+    "supports": "«يا سعد بن معاذ، الجنة ورب الكعبة إني أجد ريحها من دون أحد»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1903",
+    "collection": "Sahih Muslim",
+    "number": "1903",
+    "grading": "sahih",
+    "supports": "«واهًا لريح الجنة أجده دون أحد» (same event, Muslim wording)"
+   }
+  ]
+ },
+ {
+  "id": "n6",
+  "text": "وجدوا فيه بضعًا وثمانين ضربة وطعنة ورمية",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:2805",
+    "collection": "Sahih al-Bukhari",
+    "number": "2805",
+    "grading": "sahih",
+    "supports": "«فوجدنا به بضعًا وثمانين ضربة بالسيف أو طعنة برمح أو رمية بسهم»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1903",
+    "collection": "Sahih Muslim",
+    "number": "1903",
+    "grading": "sahih",
+    "supports": "«بضعٌ وثمانون» (Muslim wording)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+    "collection": "Riyad al-Salihin 109 (متفق عليه)",
+    "number": "109",
+    "grading": "sahih",
+    "supports": "«بِضْعًا وثمانين ضربة بالسيف أو طعنة برمح أو رمية بسهم»"
+   }
+  ]
+ },
+ {
+  "id": "n7",
+  "text": "فما عرفه أحد إلا أخته ببنانه",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:2805",
+    "collection": "Sahih al-Bukhari",
+    "number": "2805",
+    "grading": "sahih",
+    "supports": "«فما عرفه أحد إلا أخته ببنانه»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1903",
+    "collection": "Sahih Muslim",
+    "number": "1903",
+    "grading": "sahih",
+    "supports": "«فقالت أخته عمتي الربيع بنت النضر: فما عرفت أخي إلا ببنانه»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+    "collection": "Riyad al-Salihin 109 (متفق عليه)",
+    "number": "109",
+    "grading": "sahih",
+    "supports": "«فما عرفه أحد إلا أخته ببنانه»"
+   }
+  ]
+ },
+ {
+  "id": "n8",
+  "text": "كانوا يرون أن الآية نزلت فيه وفي أشباهه (narrated as their understanding, Bukhari): من المؤمنين رجال صدقوا ما عاهدوا الله عليه (الأحزاب 23)",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "who": "Anas ibn Malik",
+  "when": "report",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:2805",
+    "collection": "Sahih al-Bukhari",
+    "number": "2805",
+    "grading": "sahih",
+    "supports": "«كنا نُرى أو نظن أن هذه الآية نزلت فيه وفي أشباهه: من المؤمنين رجال صدقوا ما عاهدوا الله عليه» (hedged: narrated as their understanding)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1903",
+    "collection": "Sahih Muslim",
+    "number": "1903",
+    "grading": "sahih",
+    "supports": "Muslim cites the verse from «رجال صدقوا ما عاهدوا الله عليه» about him"
+   },
+   {
+    "type": "quran",
+    "url": "https://quran.com/33/23",
+    "collection": "Qur'an",
+    "number": "33:23",
+    "grading": "quran",
+    "supports": "آية الأحزاب 23 verbatim on screen"
+   }
+  ]
+ },
+ {
+  "id": "n9",
+  "text": "أنس بن النضر أنصاري، عم أنس بن مالك",
+  "where": "label",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:2805",
+    "collection": "Sahih al-Bukhari",
+    "number": "2805",
+    "grading": "sahih",
+    "supports": "«غاب عمي أنس بن النضر» (narrator Anas ibn Malik)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3855",
+    "collection": "Riyad al-Salihin 109 (متفق عليه)",
+    "number": "109",
+    "grading": "sahih",
+    "supports": "«غاب عمي أنس بن النضر عن قتال بدر» (narrator Anas ibn Malik)"
+   }
+  ]
+ }
+]
