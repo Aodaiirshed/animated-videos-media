@@ -1,0 +1,325 @@
+[
+ {
+  "id": "c1",
+  "text": "Crying hard can make your nose run",
+  "where": "narration",
+  "scene": "hook/gap",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://kidshealth.org/en/parents/eyes-water.html",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Sometimes a person's nose runs when they cry."
+   },
+   {
+    "url": "https://www.ipm.org/amomentofscience/crying-nose-run.php",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "your nose starts to run like a faucet."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Tears are made in a lacrimal gland above the outer corner of each eye",
+  "where": "narration+label+visual",
+  "scene": "gland",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24415-lacrimal-apparatus",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Tears are created in lacrimal glands in the upper outside corners of your eyes."
+   },
+   {
+    "url": "https://kidshealth.org/en/parents/eyes-water.html",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "All tears come out of tear glands, or lacrimal glands, found way up under the upper eyelids."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Blinking spreads tears across the eye",
+  "where": "narration+visual",
+  "scene": "blink",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24415-lacrimal-apparatus",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "This fluid moves across your eyes as you blink"
+   },
+   {
+    "url": "https://www.ipm.org/amomentofscience/crying-nose-run.php",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "tears ... rinse down over your eye"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Two tiny drainage openings (puncta) at the inner corner, one in the upper and one in the lower eyelid",
+  "where": "narration+label+visual",
+  "scene": "puncta",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/17260-blocked-tear-duct-nasolacrimal-duct-obstruction",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Each eye has two puncta ... one on your upper eyelid and another on the lower."
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/001016.htm",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "They drain into a very small opening (punctum) in the corner of your eye, near your nose."
+   },
+   {
+    "url": "https://www.ipm.org/amomentofscience/crying-nose-run.php",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "These little holes, on the upper and lower eyelids of both eyes, serve as drains"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Puncta lead to thin tubes (canaliculi), the lacrimal sac, then the nasolacrimal duct",
+  "where": "narration+label+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/17260-blocked-tear-duct-nasolacrimal-duct-obstruction",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Each punctum drains into a canaliculus ... merge and form a single tube before draining into the nasolacrimal ducts."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24415-lacrimal-apparatus",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Lacrimal sacs in the inside corner of your eye collect tears that drain out of your eyes through your lacrimal puncta."
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/001016.htm",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "This opening is the entrance to the nasolacrimal duct ... part of the nasolacrimal duct called the lacrimal sac."
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The nasolacrimal duct empties into the nose",
+  "where": "narration+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://medlineplus.gov/ency/article/001016.htm",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "...tears from the surface of the eye into the nose."
+   },
+   {
+    "url": "https://www.ipm.org/amomentofscience/crying-nose-run.php",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "...eventually empty into the nose."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/17260-blocked-tear-duct-nasolacrimal-duct-obstruction",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "lets tear fluid drain into your nasal passages."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Tears drain into the nose all day, not only when crying; blinking pumps used tears into the drain",
+  "where": "narration",
+  "scene": "allday",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24415-lacrimal-apparatus",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Every time you blink, your puncta act like valves that drain used tears away from your eye."
+   },
+   {
+    "url": "https://www.ipm.org/amomentofscience/crying-nose-run.php",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Even when you're not crying, some of the normal, everyday tears that moisten and clean your eyes drain out"
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/001016.htm",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Tears are constantly being made to help protect the surface of your eye."
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "When crying, tears come faster than the drains can handle",
+  "where": "narration",
+  "scene": "flood",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://kidshealth.org/en/parents/eyes-water.html",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "If tears are flowing quickly, like when a person is crying pretty hard, the ducts can't drain quickly enough, so tears run down the face."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24415-lacrimal-apparatus",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Your excess tears are flowing faster than they usually would into the back of your nose"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Excess tears spill over the eyelids onto the cheeks and also flow down the duct into the nose (why the nose runs)",
+  "where": "narration+visual",
+  "scene": "payoff/answer",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ipm.org/amomentofscience/crying-nose-run.php",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "...some may overflow and stream down your cheeks ... this unnoticeable trickle turns into a river."
+   },
+   {
+    "url": "https://kidshealth.org/en/parents/eyes-water.html",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "the ducts can't drain quickly enough, so tears run down the face ... Sometimes a person's nose runs when they cry."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24415-lacrimal-apparatus",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Your excess tears are flowing faster than they usually would into the back of your nose and draining into your throat."
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "On-screen: constant watery eyes can mean a blocked tear duct - talk to a doctor",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://medlineplus.gov/ency/article/001016.htm",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "The main symptom is increased tearing (epiphora), which causes tears to overflow onto the face or cheek."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/17260-blocked-tear-duct-nasolacrimal-duct-obstruction",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "These blockages can cause disruptive symptoms like watery eyes"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Visual: front-view face cutaway; gland upper-outer orbit, puncta at medial canthus, sac beside the nose, duct runs down to open into the nasal cavity low on its side wall",
+  "where": "visual",
+  "scene": "gland..payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24415-lacrimal-apparatus",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Lacrimal sacs in the inside corner of your eye ... tear ducts on either side of your nose."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/17260-blocked-tear-duct-nasolacrimal-duct-obstruction",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Each punctum drains into a canaliculus ... draining into the nasolacrimal ducts ... valve ... into your nasal passages."
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/001016.htm",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "They drain into a very small opening (punctum) in the corner of your eye, near your nose. This opening is the entrance to the nasolacrimal duct ... into the nose."
+   }
+  ]
+ }
+]

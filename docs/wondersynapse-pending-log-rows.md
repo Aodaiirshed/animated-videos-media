@@ -78,3 +78,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-10 · for channel/topics-covered.md
 | 2026-12-10 | WonderSynapse | Why your recorded voice sounds wrong (voice reaches the inner ear by air + by bone/tissue conduction; the bone route favours low frequencies → you hear yourself deeper; a mic records only the air route ≈ what others hear) | videos/2026-12-10/wonder-recorded-voice.mp4 |
+
+## 2026-12-11 · for channel/autopilot-log.md
+| 2026-12-11 15:45 | WONDER | crying-runny-nose | Your nose isn't running. It's crying. | V3; TOPIC: why your nose runs when you cry 71/90; HOOK: contradiction; HOOKTEST: symptom; QC: 89 (hook 9, accuracy 9.5, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~19.3 dB under, plink/swell/whoosh/thump SFX, −14.2 LUFS; VOICE: Gemini Kore $0.0108; LEN 48.4 s (long arm #6); CTA: none; GPT review: none pending | YT 1lZgOE-OVyc (private until 18:00); TikTok + IG scheduled 18:00 | 6c448dfb-da94-48c5-9a68-453aa4c63f63 | loop ending |
+
+## 2026-12-11 · for channel/topics-covered.md
+| 2026-12-11 | WonderSynapse | Why your nose runs when you cry (lacrimal gland upper-outer → tear film → 2 puncta at inner corner → canaliculi → lacrimal sac → nasolacrimal duct → nose; drains all day; crying overloads it → spill on cheeks + into nose) | videos/2026-12-11/wonder-crying-runny-nose.mp4 |
