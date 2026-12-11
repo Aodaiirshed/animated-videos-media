@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 3.175,
+  "narration": "تذكرةٌ بثمانين… فلماذا دفعَ سامي مئةً وعشرة؟",
+  "visual": "Frame 0: a big glowing gold concert ticket «80» under stage lights, Sami beside it. «؟» pops on «فلماذا»; a red «+30» chip slams onto the ticket on «دفع» (camera shake), the number rolls 80→110 and the ticket turns red on «مئة وعشرة»."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.467,
+  "t1": 10.288,
+  "narration": "أمامَه تذكرتانِ لنفسِ الحفلة: الأولى بثمانين، والثانيةُ بمئة. اختارَ الأرخص، ثمّ اختارَ مقعدَه وكتبَ بياناتِه.",
+  "visual": "Two tickets slide in under one stage (same concert, «=» sign): «الأولى» gold 80 on «بثمانين», «الثانية» white 100 on «بمئة». Check mark and glow on the 80 on «الأرخص» (the 100 dims). Tickets shrink up; a panel rises: seat map (his seat lights on «مقعده»), form fields typing in, clock spinning on «وكتب بياناته»."
+ },
+ {
+  "scene": "checkout",
+  "t0": 10.538,
+  "t1": 16.253,
+  "narration": "وفي صفحةِ الدفع ظهرتْ رسومٌ إلزاميةٌ بثلاثين. المجموع: مئةٌ وعشرة.",
+  "visual": "Phone checkout «صفحة الدفع»: ticket 80, seat ✓; a red row «رسوم إلزامية +30» drops in on «ظهرت/رسوم»; big «+30» chip thuds on «بثلاثين» (shake); total row on «المجموع», the number rolls 80→110 in red on «مئة وعشرة»; red vignette, Sami shocked."
+ },
+ {
+  "scene": "reveal",
+  "t0": 16.544,
+  "t1": 24.209,
+  "narration": "هذه هي اللعبة: سعرٌ أوّلُ منخفضٌ يجذبُك، والرسومُ تأتي في آخرِ خطوة. وبعدَ كلِّ هذا الوقت، يصعبُ أن ترجعَ وتقارن.",
+  "visual": "Signature: a 4-step path (السعر → المقعد → البيانات → الدفع, right to left). A gold «80» ticket hangs from a fishing hook, pulling Sami along the path on «يجذبك» as the steps light up; a red «+30» drops onto the last step (الدفع) on «آخر خطوة». A clock spins on «الوقت»; a dashed arrow back to the «100» ticket is blocked by a red ✕ on «ترجع وتقارن»."
+ },
+ {
+  "scene": "evidence",
+  "t0": 24.501,
+  "t1": 31.258,
+  "narration": "وفي تجربةٍ كبيرةٍ على موقعِ تذاكر، أنفقَ الذينَ رأَوا الرسومَ متأخّرةً أكثرَ من الذينَ رأَوا السعرَ الكاملَ من البداية.",
+  "visual": "A ticket website splits its visitors into two groups. Over «الرسوم متأخرة»: an 80 ticket with a late +30 chip; over «السعر كاملاً»: a 110 all-in ticket. Coin stacks grow under each group on «أنفق»; the late-fee stack ends taller, with ▲ on «أكثر» (no numbers). On-screen source: Blake et al., Marketing Science 2021."
+ },
+ {
+  "scene": "legit",
+  "t0": 31.508,
+  "t1": 36.487,
+  "narration": "الإضافاتُ التي تختارُها أنتَ أمرٌ طبيعي. أمّا الرسومُ الإلزامية، فهي جزءٌ من السعر.",
+  "visual": "Green panel «إضافات اختيارية»: the cursor switches on a popcorn toggle on «تختارها» (parking stays off), ✓ on «طبيعي». Then «رسوم إلزامية»: the +30 chip slides into the 80 ticket, which becomes 110 on «جزء»; «جزءٌ من السعر» label."
+ },
+ {
+  "scene": "payoff",
+  "t0": 36.779,
+  "t1": 44.558,
+  "narration": "فقبلَ أن تقارن، اسألْ: كمْ المجموعُ النهائي؟ تذكرةُ سامي بمئةٍ وعشرة… والثانيةُ بمئة.",
+  "visual": "The same two tickets return: «المجموع النهائي؟». Both flip to their all-in totals on «المجموع»; a magnifier checks Sami's ticket, now red 110 («تذكرة سامي») on «بمئة وعشرة», then the white 100, which gets a green ✓ and glow on «والثانية بمئة»."
+ },
+ {
+  "scene": "outro",
+  "t0": 44.891,
+  "t1": 46.918,
+  "narration": "اعرف اللعبةَ قبل أن تَدْفَعَ الثمن.",
+  "visual": "Logo «الفخ المالي», the white 100 ticket glowing green in front, the red 110 behind it, Sami nodding; slogan words pop in sync; gold flash on «الثمن»."
+ }
+]

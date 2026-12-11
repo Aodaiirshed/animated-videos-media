@@ -16,6 +16,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-08 | 09 | لماذا يصغر المنتج ويبقى سعره؟ | shrinkflation | reviews/2026-12-08-mt-shrinkflation |
 | 2026-12-09 | 10 | كيف يجعلك التقسيط تتجاهل السعر الحقيقي؟ | installments | reviews/2026-12-09-mt-installments |
 | 2026-12-10 | 11 | لماذا يُشطب السعر القديم؟ (GPT pitch #2, EP06 review) | crossed-out-price | reviews/2026-12-10-mt-crossed-out-price |
+| 2026-12-11 | 12 | تذكرة بثمانين… فلماذا دفع مئة وعشرة؟ (GPT pitch: mandatory fees shown late, EP11 review) | mandatory-fees | reviews/2026-12-11-mt-mandatory-fees |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

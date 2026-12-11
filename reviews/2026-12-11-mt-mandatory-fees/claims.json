@@ -1,0 +1,97 @@
+[
+ {
+  "id": "c1",
+  "text": "قصة سامي والتذكرتين والأرقام (ثمانون + ثلاثون رسوم = مئة وعشرة، مقابل مئة شاملة) مثال توضيحي لا موقع ولا شركة بعينها؛ إضافة رسوم إلزامية في آخر مراحل الشراء تسمى drip pricing",
+  "where": "label",
+  "scene": "situation",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "official",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-10/html/2024-30293.htm",
+    "supports": "FTC Rule on Unfair or Deceptive Fees, 90 FR 2066 (2025), Background: 'adding in mandatory fees and other charges throughout the buying process'."
+   },
+   {
+    "type": "official",
+    "url": "https://www.gov.uk/government/publications/price-transparency-cma209/providing-clear-and-accurate-information-about-prices-summary",
+    "supports": "CMA209 summary: 'It's illegal to hide additional fees, taxes or other charges that the customer will have to pay until later in the purchase process (sometimes called drip pricing)'."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "الأسلوب: سعر أول منخفض يجذب المشتري، والرسوم الإلزامية تظهر في آخر خطوة بعد أن استثمر وقته، فيصعب عليه الرجوع والمقارنة",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "official",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-10/html/2024-30293.htm",
+    "supports": "FTC 90 FR 2067: 'lure in consumers with a low price, then hit them with a higher price after they have invested in the transaction'; p.2073 quoting 2019 FTC staff report: 'The late disclosure of fees increases search costs for consumers and makes it harder to comparison shop.'"
+   },
+   {
+    "type": "academic",
+    "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:25186",
+    "supports": "Blake, Moshary, Sweeney & Tadelis, Marketing Science 40(4) 2021: 'price-obfuscation makes price comparisons difficult and results in consumers spending more than they otherwise would.'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "في تجربة ميدانية كبيرة على موقع تذاكر، أنفق من رأوا الرسوم متأخرة (عند الدفع) أكثر ممن رأوا السعر الكامل من البداية",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "academic",
+    "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:25186",
+    "supports": "Blake et al. abstract: 'making the full purchase price salient to consumers reduces both the quality and quantity of goods purchased'; obfuscation 'results in consumers spending more'."
+   },
+   {
+    "type": "academic",
+    "url": "https://tobin.yale.edu/sites/default/files/2022-11/PriceSalience.pdf",
+    "supports": "Yale Tobin Center summary of the same field experiment (2015, users randomised to upfront vs back-end fees): back-end fee users 'spend almost 21% more' (number not used in narration)."
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "الإضافات الاختيارية التي يختارها المشتري يجوز عرضها منفصلة؛ أما الرسوم الإلزامية فجزء من السعر الكلي",
+  "where": "narration",
+  "scene": "legit",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "official",
+    "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
+    "supports": "FTC FAQ: 'Businesses don't need to include fees or charges for optional ancillary goods or services in the total price'; total price 'includes all charges or fees the business knows about and can calculate upfront'."
+   },
+   {
+    "type": "official",
+    "url": "https://www.gov.uk/government/publications/price-transparency-cma209/providing-clear-and-accurate-information-about-prices-summary",
+    "supports": "CMA209: 'The total price should normally include any unavoidable or mandatory charges'; optional items 'do not have to be part of the total cost'."
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "نصيحة: قارن المجموع النهائي (السعر الكلي) لا السعر الأول",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "official",
+    "url": "https://www.gov.uk/government/publications/price-transparency-cma209/providing-clear-and-accurate-information-about-prices-summary",
+    "supports": "CMA209: consumers need information to 'shop around and compare the prices of competing products'; total price must include mandatory charges."
+   },
+   {
+    "type": "official",
+    "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
+    "supports": "FTC FAQ: 'Disclose total price upfront'; total price displayed more prominently than other pricing information."
+   }
+  ]
+ }
+]
