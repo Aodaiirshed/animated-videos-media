@@ -160,5 +160,11 @@
   "channel": "daftarnoor",
   "gpt_sha256": "66e72ab15adaac51c9e8ef00f35f8453de75525975948a26349c388521abbef8",
   "recorded_at": "2026-12-10T20:15:49+00:00"
+ },
+ {
+  "folder": "2026-12-10-mt-crossed-out-price",
+  "channel": "moneytrap",
+  "gpt_sha256": "972760f762b96f0ff1222705b4ce77ffc463202599f647436145bcab2915c82d",
+  "recorded_at": "2026-12-11T11:53:15+00:00"
  }
 ]
