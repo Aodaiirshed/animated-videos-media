@@ -166,5 +166,11 @@
   "channel": "moneytrap",
   "gpt_sha256": "972760f762b96f0ff1222705b4ce77ffc463202599f647436145bcab2915c82d",
   "recorded_at": "2026-12-11T11:53:15+00:00"
+ },
+ {
+  "folder": "2026-12-10-hudhayfa",
+  "channel": "daftarnoor",
+  "gpt_sha256": "f0340e806c54449d2425db89256e5d369869f23c52b3138b33019105037bfe02",
+  "recorded_at": "2026-12-11T20:15:34+00:00"
  }
 ]
