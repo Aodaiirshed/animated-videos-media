@@ -1,0 +1,256 @@
+[
+ {
+  "id": "ditches",
+  "text": "After leaving Edison he dug ditches to make ends meet (later said: for $2 a day)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/9-things-you-may-not-know-about-nikola-tesla",
+    "type": "magazine",
+    "supports": "Tesla was briefly reduced to digging ditches for a living ... a job digging ditches for $2 a day"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/innovation/extraordinary-life-nikola-tesla-180967758/",
+    "type": "magazine",
+    "supports": "Tesla reported that he then worked as a ditch digger for $2 a day"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/innovation/the-rise-and-fall-of-nikola-tesla-and-his-tower-11074324/",
+    "type": "magazine",
+    "supports": "Tesla promptly quit and took a job digging ditches"
+   }
+  ]
+ },
+ {
+  "id": "born",
+  "text": "Born in 1856 in Smiljan, Austrian Empire, now in Croatia",
+  "where": "narration",
+  "scene": "c1",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.britannica.com/biography/Nikola-Tesla",
+    "type": "encyclopedia",
+    "supports": "July 9/10, 1856, Smiljan, Austrian Empire [now in Croatia]"
+   },
+   {
+    "url": "https://www.biography.com/inventors/nikola-tesla",
+    "type": "encyclopedia",
+    "supports": "born on July 10, 1856, in the Austrian Empire town of Smiljan that is now part of Croatia"
+   },
+   {
+    "url": "https://www.aps.org/apsnews/2003/05/this-month-in-physics-history",
+    "type": "society",
+    "supports": "born in July 1856 in Smiljan, Lika, a region of Croatia"
+   }
+  ]
+ },
+ {
+  "id": "fourcents",
+  "text": "Arrived in New York (1884) with four cents",
+  "where": "narration",
+  "scene": "c2",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.britannica.com/biography/Nikola-Tesla",
+    "type": "encyclopedia",
+    "supports": "arriving in New York with four cents in his pocket"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/innovation/the-rise-and-fall-of-nikola-tesla-and-his-tower-11074324/",
+    "type": "magazine",
+    "supports": "sailed for New York City ... four cents in his pocket"
+   },
+   {
+    "url": "https://www.discoverniagara.org/tesla-and-niagara-falls",
+    "type": "tourism-board",
+    "supports": "When Tesla emigrated to the U.S. in 1884, he had only four cents to his name"
+   }
+  ]
+ },
+ {
+  "id": "edison",
+  "text": "First employer in the US was Thomas Edison",
+  "where": "narration",
+  "scene": "c2",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.britannica.com/biography/Nikola-Tesla",
+    "type": "encyclopedia",
+    "supports": "first found employment with Thomas Edison"
+   },
+   {
+    "url": "https://www.history.com/articles/9-things-you-may-not-know-about-nikola-tesla",
+    "type": "magazine",
+    "supports": "quickly gained a job as an engineer at Edison's headquarters"
+   },
+   {
+    "url": "https://www.biography.com/inventors/nikola-tesla",
+    "type": "encyclopedia",
+    "supports": "Edison hired Tesla"
+   }
+  ]
+ },
+ {
+  "id": "fifty",
+  "text": "According to Tesla, Edison offered $50,000 to improve his DC generators and then called it a joke (Tesla's own account)",
+  "where": "narration",
+  "scene": "c3",
+  "label": "disputed",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/innovation/extraordinary-life-nikola-tesla-180967758/",
+    "type": "magazine",
+    "supports": "he later claimed he was offered the sum of US$50,000 ... Tesla said he was then told that the offer had just been a joke"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/innovation/the-rise-and-fall-of-nikola-tesla-and-his-tower-11074324/",
+    "type": "magazine",
+    "supports": "According to Tesla, Edison offered him $50,000 if he could improve upon the DC generation plants"
+   },
+   {
+    "url": "https://www.history.com/articles/9-things-you-may-not-know-about-nikola-tesla",
+    "type": "magazine",
+    "supports": "Edison refused to pay up, claiming he had been joking"
+   }
+  ]
+ },
+ {
+  "id": "westinghouse",
+  "text": "Westinghouse bought his alternating-current patents (1888)",
+  "where": "narration",
+  "scene": "c4",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.britannica.com/biography/Nikola-Tesla",
+    "type": "encyclopedia",
+    "supports": "In May 1888 George Westinghouse ... bought the patent rights to Tesla's polyphase system of alternating-current dynamos, transformers, and motors"
+   },
+   {
+    "url": "https://www.biography.com/inventors/nikola-tesla",
+    "type": "encyclopedia",
+    "supports": "in 1888, he purchased his patents"
+   },
+   {
+    "url": "https://www.aps.org/apsnews/2003/05/this-month-in-physics-history",
+    "type": "society",
+    "supports": "were bought by George Westinghouse"
+   }
+  ]
+ },
+ {
+  "id": "niagara",
+  "text": "In 1896 power from Niagara Falls reached Buffalo using Tesla's AC system",
+  "where": "narration",
+  "scene": "c5",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.britannica.com/biography/Nikola-Tesla",
+    "type": "encyclopedia",
+    "supports": "first power machinery at Niagara Falls, which bore Tesla's name and patent numbers. The project carried power to Buffalo by 1896"
+   },
+   {
+    "url": "https://www.pbs.org/tesla/ll/ll_niagara.html",
+    "type": "broadcaster",
+    "supports": "the first power reached Buffalo at midnight, November 16, 1896"
+   },
+   {
+    "url": "https://www.discoverniagara.org/tesla-and-niagara-falls",
+    "type": "tourism-board",
+    "supports": "In 1896, the flip of a switch caused the first power to surge from Niagara Falls to Buffalo ... Tesla's brilliant system had worked"
+   }
+  ]
+ },
+ {
+  "id": "death",
+  "text": "Died 7 Jan 1943 in a New York hotel (Hotel New Yorker), nearly penniless",
+  "where": "narration",
+  "scene": "c6",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.aps.org/apsnews/2003/05/this-month-in-physics-history",
+    "type": "society",
+    "supports": "died virtually penniless on January 7, 1943, in the Hotel New Yorker"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/innovation/the-rise-and-fall-of-nikola-tesla-and-his-tower-11074324/",
+    "type": "magazine",
+    "supports": "He died at age 86, in debt"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/innovation/extraordinary-life-nikola-tesla-180967758/",
+    "type": "magazine",
+    "supports": "found dead in his room by a hotel maid ... died nearly penniless"
+   }
+  ]
+ },
+ {
+  "id": "pigeons",
+  "text": "In his last years he preferred the company of pigeons to people",
+  "where": "narration",
+  "scene": "c6",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/9-things-you-may-not-know-about-nikola-tesla",
+    "type": "magazine",
+    "supports": "often preferred the company of pigeons to people"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/innovation/the-rise-and-fall-of-nikola-tesla-and-his-tower-11074324/",
+    "type": "magazine",
+    "supports": "the creatures that mattered most to him—pigeons"
+   },
+   {
+    "url": "https://www.biography.com/inventors/nikola-tesla",
+    "type": "encyclopedia",
+    "supports": "care of wild pigeons in the parks of New York City"
+   }
+  ]
+ },
+ {
+  "id": "car",
+  "text": "An electric car company is named after him",
+  "where": "narration",
+  "scene": "c7",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.britannica.com/biography/Nikola-Tesla",
+    "type": "encyclopedia",
+    "supports": "Tesla Inc. (founded 2003) named in his honor"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/innovation/extraordinary-life-nikola-tesla-180967758/",
+    "type": "magazine",
+    "supports": "an electric car named after him"
+   }
+  ]
+ },
+ {
+  "id": "dates_on_screen",
+  "text": "On-screen tags 1856, 1884, $50,000, $2 A DAY, 1888, 1896, 1943 and 1856–1943 on the name card",
+  "where": "label",
+  "scene": "all",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.britannica.com/biography/Nikola-Tesla",
+    "type": "encyclopedia",
+    "supports": "1856; 1884; May 1888; 1896; died January 7, 1943"
+   },
+   {
+    "url": "https://www.aps.org/apsnews/2003/05/this-month-in-physics-history",
+    "type": "society",
+    "supports": "July 1856; May 1888; January 7, 1943"
+   }
+  ]
+ }
+]

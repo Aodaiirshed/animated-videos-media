@@ -204,3 +204,21 @@ Vitrified forts (checked 10 Dec 2026):
 - Wadsworth et al. 2016 "Friendly fire" (J. Archaeol. Sci.): blocks 47% more porous (weaker), fine rubble porosity −84–89% (dense glass, stronger). NatGeo + EGU.
 - Theories: attack/destruction (PMC "most broadly accepted"; Wikipedia "expert consensus" incl. ritual closure), ritual, constructive strengthening, signal fires, lightning (fringe); PMC/EGU: debate continues, likely different by site.
 - Conflicts not used: Ralston TV experiment 1980 (NatGeo, Wikipedia) vs 1986 (PMC); Pictish dates (not in sources read). Scotsman "solved" article: fetch failed.
+
+## 2026-12-11 · for history/topic-backlog.md "Used topics"
+- Nikola Tesla: four cents, Edison $50,000 "joke" (his account), ditch digging, Westinghouse AC patents 1888, Niagara → Buffalo 1896, died nearly penniless 1943, pigeons, car named after him (hm-tesla, 11 Dec, GUESSWHO)
+
+## 2026-12-11 · for history/performance-log.md
+| 2026-12-11 | hm-tesla | Guess Who: This Genius Dug Ditches to Survive | famous people's hidden truths | guesswho | adjacent | 50 s | QC 86.5 | voice: Gemini 3.8 Flash TTS Orus, 160.9 wpm (gen 1 of 3) | views — | % viewed — | viewed-vs-swiped — | AVD — | likes — | comments — | shares — | subs — |
+
+## 2026-12-11 · for history/research-cache.md
+Nikola Tesla (checked 11 Dec 2026):
+- Born July 9/10 1856, Smiljan, Austrian Empire, now Croatia (Britannica; Biography July 10; APS July 1856). Lightning-storm birth = his own claim (Smithsonian only): not used.
+- NY 1884 with four cents (Britannica, Smithsonian rise-and-fall, Discover Niagara); first worked for Edison (Britannica, History, Biography).
+- $50,000: History states it as fact; Smithsonian ×2 frame it as Tesla's account → label disputed. Ditches: History "$2 a day"; Smithsonian "reported ... $2 a day"; no year in sources.
+- Westinghouse bought the polyphase AC patents May 1888 (Britannica); $60,000 cash + stock (Biography, Smithsonian); torn-up royalty contract = Tesla's telling (PBS "Tesla said"), Smithsonian extraordinary-life says lump-sum sale: not used.
+- Niagara: contract 1893; power to Buffalo 16 Nov 1896 (PBS); machinery "bore Tesla's name and patent numbers" (Britannica). Wardenclyffe: 1900/1901 start (sources differ), razed 1917.
+- Died 7 Jan 1943, Hotel New Yorker (APS, Smithsonian), "virtually penniless"/"in debt". Room 3327 not in sources read. Papers: Britannica = custodian of alien property impounded trunks → nephew Sava Kosanović → Belgrade museum; Debrief (FBI-files reading) conflicts: not used.
+- Pigeons: History "often preferred the company of pigeons to people"; Smithsonian, Biography. White pigeon (Smithsonian rise-and-fall only): not used.
+- Radio: APS "Supreme Patent Court" vs Smithsonian "U.S. Supreme Court" 1943: wording conflict, not used.
+- URLs: https://www.britannica.com/biography/Nikola-Tesla · https://www.history.com/articles/9-things-you-may-not-know-about-nikola-tesla · https://www.smithsonianmag.com/innovation/extraordinary-life-nikola-tesla-180967758/ · https://www.smithsonianmag.com/innovation/the-rise-and-fall-of-nikola-tesla-and-his-tower-11074324/ · https://www.biography.com/inventors/nikola-tesla · https://www.aps.org/apsnews/2003/05/this-month-in-physics-history · https://www.pbs.org/tesla/ll/ll_niagara.html · https://www.discoverniagara.org/tesla-and-niagara-falls
