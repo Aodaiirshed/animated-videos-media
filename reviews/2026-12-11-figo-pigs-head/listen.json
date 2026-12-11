@@ -1,0 +1,81 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 47.66,
+ "words": 124,
+ "wpm": 156.1,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Nou (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.121,
+  "changed": [
+   {
+    "script": "luís",
+    "heard": "luis"
+   },
+   {
+    "script": "pérez",
+    "heard": "perez"
+   },
+   {
+    "script": "sign",
+    "heard": "signed"
+   },
+   {
+    "script": "pérez",
+    "heard": "perez"
+   },
+   {
+    "script": "worldrecord",
+    "heard": "world record"
+   },
+   {
+    "script": "thirtyseven",
+    "heard": "37"
+   },
+   {
+    "script": "nou",
+    "heard": "now"
+   },
+   {
+    "script": "rained",
+    "heard": "reigned"
+   },
+   {
+    "script": "nilnil",
+    "heard": "nil nil"
+   },
+   {
+    "script": "d'or",
+    "heard": "d 'or"
+   },
+   {
+    "script": "d'or",
+    "heard": "d 'or"
+   }
+  ],
+  "names_checked": [
+   "Figo",
+   "Barcelona",
+   "Madrid",
+   "Florentino",
+   "Pérez",
+   "Real",
+   "Camp",
+   "Nou",
+   "Ballon"
+  ],
+  "names_not_heard": [
+   "Nou"
+  ],
+  "transcript": "They  threw  a  pig's  head  at  their  hero,  Luis  Figo,  five  years  at  Barcelona,  their  star.  Summer  2000,  he  told  them  he  was  staying.  But  in  Madrid,  Florentino  Perez  was  running  for  president.  His  campaign  promise?  Signed  Figo.  Perez  won  the  vote.  Eight  days  later,  Real  Madrid  paid  his  buyout  clause.  A  world  record  fee  reported  at  37  million  pounds.  His  first  game  back  at  the  camp  now,  it  reigned  coins.  Two  years  later,  it  got  worse.  November  2002,  Figo  walks  over  to  take  a  corner  and  a  pig's  head  lands  on  the  pitch.  The  match  was  stopped.  It  finished  nil -nil.  The  strangest  part?  The  year  Barcelona  called  him  a  traitor,  he  won  the  Ballon  d 'Or.  Hero,  traitor,  Ballon  d 'Or  winner.  All  in  one  year."
+ },
+ "verdict": "FAIL"
+}

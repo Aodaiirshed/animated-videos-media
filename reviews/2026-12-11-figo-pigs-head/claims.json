@@ -1,0 +1,261 @@
+[
+ {
+  "id": "c1",
+  "text": "Barcelona fans threw a pig's head at Figo, their former star",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "a fan threw a pig's head onto the pitch as he went to take another corner"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/bitter-spanish-rivals-can-t-be-divided-1.1127656",
+    "type": "article",
+    "supports": "a pig's head thrown at Figo while he was trying to take corners"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/features/el-clasico-barcelona-real-madrid-went-loco-bigger-rivalry-luis-figo-pigs-head-2000s-la-liga",
+    "type": "article",
+    "supports": "a roasted suckling pig's head"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Figo spent five years at Barcelona (1995-2000)",
+  "where": "narration",
+  "scene": "name",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.shropshirestar.com/sport/uk-sports/2020/07/24/on-this-day-in-2000-luis-figo-swaps-barcelona-for-real-madrid-in-record-move/",
+    "type": "article",
+    "supports": "his five years at the Nou Camp"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/real-madrid/on-this-day/feature/on-this-day-luis-figo-joins-real-madrid-from-barcelona-in-world-record-transfer_407713.html",
+    "type": "article",
+    "supports": "his five years at the Nou Camp"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "brought from Sporting Lisbon in 1995"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "In summer 2000 Figo said publicly he was staying at Barcelona",
+  "where": "narration",
+  "scene": "pledge",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.shropshirestar.com/sport/uk-sports/2020/07/24/on-this-day-in-2000-luis-figo-swaps-barcelona-for-real-madrid-in-record-move/",
+    "type": "article",
+    "supports": "had previously pledged his future to the Catalan club"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/features/el-clasico-barcelona-real-madrid-went-loco-bigger-rivalry-luis-figo-pigs-head-2000s-la-liga",
+    "type": "article",
+    "supports": "denied it both in public and privately, to team-mates Pep Guardiola and Luis Enrique"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "denied a pre-contract to Diario Sport in early July (quote not used)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Florentino Perez ran for Real Madrid president promising to sign Figo",
+  "where": "narration",
+  "scene": "election",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "pledged to pay members' fees if he failed to sign Figo"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/features/el-clasico-barcelona-real-madrid-went-loco-bigger-rivalry-luis-figo-pigs-head-2000s-la-liga",
+    "type": "article",
+    "supports": "questionnaire; Figo the overwhelming winner; Perez's promise"
+   },
+   {
+    "url": "https://www.shropshirestar.com/sport/uk-sports/2020/07/24/on-this-day-in-2000-luis-figo-swaps-barcelona-for-real-madrid-in-record-move/",
+    "type": "article",
+    "supports": "Figo chosen after a poll of fans"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Perez won the election (announced 16 July 2000)",
+  "where": "narration",
+  "scene": "won",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "announced as president on July 16, 2000"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/11828/10070994/el-clasico-moments-figos-pig-head",
+    "type": "article",
+    "supports": "16 July 2000 (summary)"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/features/el-clasico-barcelona-real-madrid-went-loco-bigger-rivalry-luis-figo-pigs-head-2000s-la-liga",
+    "type": "article",
+    "supports": "Perez triumphed"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Eight days later (24 July 2000) Real Madrid paid Figo's buyout clause; reported world-record fee GBP 37m",
+  "where": "narration",
+  "scene": "fee",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.shropshirestar.com/sport/uk-sports/2020/07/24/on-this-day-in-2000-luis-figo-swaps-barcelona-for-real-madrid-in-record-move/",
+    "type": "article",
+    "supports": "joined Real Madrid for £37million on July 24 2000, world's most expensive player"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/real-madrid/on-this-day/feature/on-this-day-luis-figo-joins-real-madrid-from-barcelona-in-world-record-transfer_407713.html",
+    "type": "article",
+    "supports": "£37m, 24 July 2000, world record"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "Perez deposited 10bn pesetas, the value of Figo's buyout clause and a world-record transfer fee"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/features/el-clasico-barcelona-real-madrid-went-loco-bigger-rivalry-luis-figo-pigs-head-2000s-la-liga",
+    "type": "article",
+    "supports": "release clause; July 24, 2000"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "On his first return to the Camp Nou (Oct 2000) coins were thrown at him",
+  "where": "narration",
+  "scene": "return",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "missiles including coins, mobile phones (citing Phil Ball, Morbo)"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/features/el-clasico-barcelona-real-madrid-went-loco-bigger-rivalry-luis-figo-pigs-head-2000s-la-liga",
+    "type": "article",
+    "supports": "coins, lighters, whisky bottles and golf balls thrown"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "November 2002 Clasico at the Camp Nou: pig's head thrown as Figo went to take a corner",
+  "where": "narration",
+  "scene": "corner",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/bitter-spanish-rivals-can-t-be-divided-1.1127656",
+    "type": "article",
+    "supports": "article 25 Nov 2002: pig's head thrown while he was trying to take corners, Saturday's game"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "as he went to take another corner"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/11828/10070994/el-clasico-moments-figos-pig-head",
+    "type": "article",
+    "supports": "72nd minute corner, November 2002 (summary)"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "The match was suspended and finished 0-0",
+  "where": "narration",
+  "scene": "stop",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/bitter-spanish-rivals-can-t-be-divided-1.1127656",
+    "type": "article",
+    "supports": "match had to be suspended midway through the second half; 0-0 draw"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "abandoned midway through the second half for 16 minutes; goalless"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/features/el-clasico-barcelona-real-madrid-went-loco-bigger-rivalry-luis-figo-pigs-head-2000s-la-liga",
+    "type": "article",
+    "supports": "suspended for 16 minutes; a 0-0 draw"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Figo won the 2000 Ballon d'Or, the year of his move",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.shropshirestar.com/sport/uk-sports/2020/07/24/on-this-day-in-2000-luis-figo-swaps-barcelona-for-real-madrid-in-record-move/",
+    "type": "article",
+    "supports": "won the Ballon d'Or in 2000"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/real-madrid/on-this-day/feature/on-this-day-luis-figo-joins-real-madrid-from-barcelona-in-world-record-transfer_407713.html",
+    "type": "article",
+    "supports": "won the Ballon d'Or in 2000"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/features/el-clasico-barcelona-real-madrid-went-loco-bigger-rivalry-luis-figo-pigs-head-2000s-la-liga",
+    "type": "article",
+    "supports": "would later lift that year's Ballon d'Or"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Fans called him a traitor/Judas",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/us/features/el-clasico-barcelona-real-madrid-went-loco-bigger-rivalry-luis-figo-pigs-head-2000s-la-liga",
+    "type": "article",
+    "supports": "banners reading Mercenary, Judas"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/2496426-luis-figo-to-real-madrid-the-transfer-that-launched-the-galacticos-era",
+    "type": "article",
+    "supports": "fans chanted; treated as betrayal"
+   }
+  ]
+ }
+]
