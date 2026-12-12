@@ -1,0 +1,51 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 4.075,
+  "narration": "بطاقةُ هديةٍ بمئة… فلماذا دفعَ سامي أربعينَ من جيبِه؟",
+  "visual": "Frame 0: big gold store gift card «100» with red bow, glowing, tilting. Sami's wallet pops (فلماذا), opens (دفع); red «−40» chip slams out and bills fly toward the card (أربعين); gold «؟» (جيبه)."
+ },
+ {
+  "scene": "situation",
+  "t0": 4.367,
+  "t1": 10.639,
+  "narration": "كان سامي يحتاجُ شاحنًا بثلاثينَ فقط. لكنْ في محلِّ الإلكترونيات، خرجَ بسمّاعاتٍ بمئةٍ وأربعين.",
+  "visual": "Electronics shop (sign «إلكترونيات», shelves of headphones, gamepads, chargers) already on screen; thought bubble: charger + tag 30 + check (يحتاج/بثلاثين/فقط); camera settles on the shop (محل); headphones fly off the shelf into Sami's hand (بسماعات); red tag 140 (بمئة وأربعين)."
+ },
+ {
+  "scene": "checkout",
+  "t0": 10.889,
+  "t1": 13.647,
+  "narration": "البطاقةُ دفعتِ المئة… والباقي من جيبِه.",
+  "visual": "Receipt: السماعات 140 / البطاقة −100 (green) / الباقي 40 (red) with label and LTR number in separate elements; the gift card slides into a terminal that turns green (دفعت المئة); wallet opens and coins leave it (جيبه); red vignette."
+ },
+ {
+  "scene": "reveal",
+  "t0": 13.939,
+  "t1": 21.366,
+  "narration": "هذه هي اللعبة: البطاقةُ هديةٌ حقيقية، لكنّنا نضعُ مالَها في حسابٍ منفصلٍ في عقولِنا… حسابٍ للمتعة.",
+  "visual": "«هذه هي اللعبة»; the card gets a green check and «هديةٌ حقيقية» (حقيقية), then shrinks up; two jars «مالي» and «للمتعة» appear; coins flow from the card into the fun jar (مالها); a red wall slams between them (منفصل); a head outline draws around both jars (عقولنا); the fun jar glows, headphones and sparkles (للمتعة)."
+ },
+ {
+  "scene": "evidence",
+  "t0": 21.658,
+  "t1": 31.258,
+  "narration": "وفي دراساتٍ منشورة، صرفَ الناسُ بطاقاتِ الهدايا على الكمالياتِ أكثرَ من النقد. ومَن أخذَ بطاقةَ محلٍّ واحد، مَالَ إلى أكثرِ ما يُشبهُ ذلك المحلّ.",
+  "visual": "Same objects: gift card vs cash bills above two carts; treats (headphones, gamepad, cake) drop into the gift-card cart, «كماليات» + ▲ (الكماليات/أكثر); bread, soap and charger into the cash cart, «ضروريات» (النقد). Source line Helion & Gilovich 2014. Then the shop front: a one-store card magnetically pulls the shop's typical items (headphones) down from the shelf while bread/soap shrink (مال/يشبه). Source line Reinholtz et al. 2015."
+ },
+ {
+  "scene": "payoff",
+  "t0": 31.549,
+  "t1": 36.992,
+  "narration": "فقبلَ أن تَصْرِفَها، اسألْ نفسَك: لو كانت المئةُ من جيبي… هل كنتُ سأشتري هذا؟",
+  "visual": "«اسأل نفسك»; the gift card flips and becomes a stack of banknotes «100» over Sami's open wallet (لو كانت المئة من جيبي); the lens moves onto the headphones + tag 140 (هل… سأشتري) and a gold «؟» (هذا)."
+ },
+ {
+  "scene": "outro",
+  "t0": 37.326,
+  "t1": 39.325,
+  "narration": "اعرف اللعبةَ قبل أن تَدْفَعَ الثمن.",
+  "visual": "Logo «الفخ المالي»; callback: the card and the wallet side by side, Sami holding a charger (what he needed); slogan word by word, «الثمن» in gold with a flash."
+ }
+]
