@@ -84,3 +84,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-11 · for channel/topics-covered.md
 | 2026-12-11 | WonderSynapse | Why your nose runs when you cry (lacrimal gland upper-outer → tear film → 2 puncta at inner corner → canaliculi → lacrimal sac → nasolacrimal duct → nose; drains all day; crying overloads it → spill on cheeks + into nose) | videos/2026-12-11/wonder-crying-runny-nose.mp4 |
+
+## 2026-12-12 · for channel/autopilot-log.md
+| 2026-12-12 15:55 | WONDER | spicy-burn | Chili burns like fire. But nothing in your mouth is hot. | V3; TOPIC: why spicy food burns 74/90; HOOK: contradiction; HOOKTEST: cutaway; QC: 87 (hook 8.5, accuracy 9, no hard fails; machine PASS 95.7, soft beat gap 3.5 s @18 checked); MUSIC: px_ambient-electronic-background-explainer, ducked ~18.4 dB under, sizzle/click/alarm-beep/chime SFX, −14.3 LUFS; VOICE: Gemini Kore $0.0094; LEN 43.3 s (between arms); CTA: none; GPT review: none pending | YT BIbkzzUbX94 (private until 18:00); TikTok + IG scheduled 18:00 | ca8e1886-143d-47ad-9521-85217914a0dc | loop ending |
+
+## 2026-12-12 · for channel/topics-covered.md
+| 2026-12-12 | WonderSynapse | Why spicy food burns (spicy isn't a taste; pain-nerve endings carry TRPV1, a gate that opens at ≈43 °C; capsaicin forces it open at body temperature → fire alarm with no fire; runny nose reflex; same gate in eyes; Julius/TRPV1 → Nobel 2021) | videos/2026-12-12/wonder-spicy-burn.mp4 |
