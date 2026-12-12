@@ -1,0 +1,258 @@
+[
+ {
+  "id": "c1",
+  "text": "Capsaicin in chili causes a burning sensation without anything in the mouth actually being hot (a chemical, not thermal, stimulus)",
+  "where": "narration+visual",
+  "scene": "hook/reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+    "type": "institution",
+    "study_type": "Nobel Assembly press release",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "capsaicin, a pungent compound from chili peppers that induces a burning sensation"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843897",
+    "type": "review",
+    "study_type": "narrative review (Temperature)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "Capsaicin, the hot principle of chili peppers ... hot or even burning sensation is evoked"
+   },
+   {
+    "url": "https://www.ucsf.edu/news/2021/09/421481/david-julius-wins-nobel-prize-work-pain-sensation",
+    "type": "institution",
+    "study_type": "university news (UCSF)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "capsaicin, the molecule that produces the 'heat' in chili peppers"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Spiciness isn't really a taste: no taste-bud receptor cells detect it; it is sensed by pain (trigeminal nociceptive) nerve endings",
+  "where": "narration+label",
+  "scene": "gap/nerve",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10296967",
+    "type": "review",
+    "study_type": "narrative review (Foods)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Pungency is not strictly a sense of taste ... No taste receptor cells (TRCs) for pungent sensation in the taste buds ... are known"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741918",
+    "type": "primary-study",
+    "study_type": "animal electrophysiology (J Neurosci)",
+    "sample": "n/a",
+    "year": 2003,
+    "supports": "Capsaicin ... excites nociceptive trigeminal nerve endings in oral epithelia"
+   },
+   {
+    "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+    "type": "institution",
+    "study_type": "Nobel Assembly press release",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "Capsaicin was already known to activate nerve cells causing pain sensations"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "TRPV1 is an ion channel ('gate') at the tips of pain-sensing nerve endings",
+  "where": "narration+label+visual",
+  "scene": "nerve",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ucsf.edu/news/2021/09/421481/david-julius-wins-nobel-prize-work-pain-sensation",
+    "type": "institution",
+    "study_type": "university news (UCSF)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "TRPV1, a specialized ion channel located at the outer tips of sensory nerves"
+   },
+   {
+    "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+    "type": "institution",
+    "study_type": "Nobel Assembly press release",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "TRPV1, an ion channel activated by painful heat"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4092862",
+    "type": "review",
+    "study_type": "narrative review (Cells)",
+    "sample": "n/a",
+    "year": 2014,
+    "supports": "TRPV1 is an ion channel present on sensory neurons"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "TRPV1 opens at about 43 °C, painful/scalding heat, signalling burn",
+  "where": "narration+label",
+  "scene": "heat",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843897",
+    "type": "review",
+    "study_type": "narrative review (Temperature)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "TRPV1 has a temperature threshold in the noxious heat range of 43°C"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4092862",
+    "type": "review",
+    "study_type": "narrative review (Cells)",
+    "sample": "n/a",
+    "year": 2014,
+    "supports": "activated by temperatures >43 °C"
+   },
+   {
+    "url": "https://www.ucsf.edu/news/2021/09/421481/david-julius-wins-nobel-prize-work-pain-sensation",
+    "type": "institution",
+    "study_type": "university news (UCSF)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "temperatures greater than 110 degrees Fahrenheit"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Capsaicin binds and opens TRPV1 at normal body temperature",
+  "where": "narration+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+    "type": "institution",
+    "study_type": "Nobel Assembly press release",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "this newly discovered capsaicin receptor was later named TRPV1"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4092862",
+    "type": "review",
+    "study_type": "narrative review (Cells)",
+    "sample": "n/a",
+    "year": 2014,
+    "supports": "TRPV1 ... activated by heat, protons, capsaicin"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843897",
+    "type": "review",
+    "study_type": "narrative review (Temperature)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "Capsaicin activates cutaneous warm receptors and polymodal nociceptors"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The body reacts as if to heat; spicy food can make the nose run (gustatory rhinitis, a nerve reflex, not allergy)",
+  "where": "narration+visual",
+  "scene": "react",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/gustatory-rhinitis",
+    "type": "institution",
+    "study_type": "patient education page",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "It also makes your body react the same way it would to heat ... Gustatory rhinitis is when your nose runs after eating spicy or hot foods."
+   },
+   {
+    "url": "https://www.uclahealth.org/news/article/hot-or-spicy-foods-can-cause-nonallergic-gustatory-rhinitis",
+    "type": "institution",
+    "study_type": "university health column",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "it is a nerve reflex triggered by an irritation of the mucous membranes of the nose"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22143339/",
+    "type": "review",
+    "study_type": "review (Curr Opin Otolaryngol)",
+    "sample": "n/a",
+    "year": 2012,
+    "supports": "capsaicin and its receptors (TRPV1...) ... on sensory c-fibers in human nasal mucosa"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "TRPV1 is also present in the eye (cornea) and skin, so capsaicin on fingers can make the eyes burn",
+  "where": "narration+visual",
+  "scene": "eyes",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4092862",
+    "type": "review",
+    "study_type": "narrative review (Cells)",
+    "sample": "n/a",
+    "year": 2014,
+    "supports": "Human corneal epithelial cells also express functional TRPV1 receptors"
+   },
+   {
+    "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+    "type": "institution",
+    "study_type": "Nobel Assembly press release",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "a sensor in the nerve endings of the skin that responds to heat"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843897",
+    "type": "review",
+    "study_type": "narrative review (Temperature)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "Capsaicin activates cutaneous warm receptors and polymodal nociceptors"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "David Julius used capsaicin to identify TRPV1, the heat sensor; 2021 Nobel Prize in Physiology or Medicine (shared with Ardem Patapoutian)",
+  "where": "narration+label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+    "type": "institution",
+    "study_type": "Nobel Assembly press release",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "David Julius used capsaicin from chili peppers to identify TRPV1"
+   },
+   {
+    "url": "https://www.ucsf.edu/news/2021/09/421481/david-julius-wins-nobel-prize-work-pain-sensation",
+    "type": "institution",
+    "study_type": "university news (UCSF)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "Julius received the prize jointly with Ardem Patapoutian ... named TRPV1, in 1997"
+   }
+  ]
+ }
+]
