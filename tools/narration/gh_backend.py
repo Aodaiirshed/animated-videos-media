@@ -18,7 +18,7 @@ runs are serialised by a concurrency group, so concurrent channels cannot oversp
 import base64, datetime, hashlib, hmac, io, json, os, re, secrets, shutil, subprocess, sys, time
 
 QUEUE_BRANCH = os.environ.get("NARRATION_QUEUE_BRANCH", "narration-queue")
-CHANNELS = {"wondersynapse", "secretfootfiles", "historicalmysteries", "daftarnoor", "moneytrap", "selftest"}
+CHANNELS = {"wondersynapse", "secretfootfiles", "historicalmysteries", "daftarnoor", "moneytrap", "fibaldatina", "selftest"}
 MODELS = {"gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"}
 MAX_TEXT_CHARS = 2500
 MAX_STYLE_CHARS = 900
