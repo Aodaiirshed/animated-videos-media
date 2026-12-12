@@ -292,7 +292,7 @@
   },
   "fibaldatina": {
     "lang": "ar",
-    "_note": "FiBaldatina auditions. Orus is the original pilot setting. No automatic publishing.",
+    "_note": "FiBaldatina: Charon for suspense and Sadaltager for emotional or reflective stories. Preserve the narrator across sequels. Cast supporting dialogue separately. No automatic publishing.",
     "legacy": {
       "engine": "edge",
       "voice": "ar-SA-HamedNeural",
@@ -301,7 +301,7 @@
     "primary": {
       "engine": "gemini",
       "model": "gemini-3.8-flash-tts",
-      "voice": "Orus",
+      "voice": "Charon",
       "backend": "github"
     },
     "candidates": [
@@ -309,12 +309,6 @@
         "engine": "gemini",
         "model": "gemini-3.8-flash-tts",
         "voice": "Sadaltager",
-        "backend": "github"
-      },
-      {
-        "engine": "gemini",
-        "model": "gemini-3.8-flash-tts",
-        "voice": "Orus",
         "backend": "github"
       },
       {
