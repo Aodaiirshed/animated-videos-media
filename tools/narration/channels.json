@@ -289,5 +289,41 @@
       }
     ],
     "style": "راوٍ عربي واثق وطبيعي بالفصحى المبسطة، نبرة ذكية فيها لمسة كشف وفضول. إيقاع حيوي."
+  },
+  "fibaldatina": {
+    "lang": "ar",
+    "_note": "FiBaldatina auditions. Orus is the original pilot setting. No automatic publishing.",
+    "legacy": {
+      "engine": "edge",
+      "voice": "ar-SA-HamedNeural",
+      "rate": "+8%"
+    },
+    "primary": {
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Orus",
+      "backend": "github"
+    },
+    "candidates": [
+      {
+        "engine": "gemini",
+        "model": "gemini-3.8-flash-tts",
+        "voice": "Sadaltager",
+        "backend": "github"
+      },
+      {
+        "engine": "gemini",
+        "model": "gemini-3.8-flash-tts",
+        "voice": "Orus",
+        "backend": "github"
+      },
+      {
+        "engine": "gemini",
+        "model": "gemini-3.8-flash-tts",
+        "voice": "Charon",
+        "backend": "github"
+      }
+    ],
+    "style": "سرد غموض بالفصحى السهلة بصوت شاب يبوح بسرّ مخيف لصديق. ابدأ فورًا بإيقاع حي، ثم صعّد التوتر تدريجيًا. توقّف قليلًا قبل المفاجأة الأخيرة واهمس بها بوضوح. بلا موسيقى ولا نبرة مذيع. اقرأ النص فقط."
   }
 }
