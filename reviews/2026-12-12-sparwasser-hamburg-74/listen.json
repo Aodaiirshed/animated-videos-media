@@ -1,0 +1,90 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 46.38,
+ "words": 120,
+ "wpm": 155.2,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: East's, Maier (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.1,
+  "changed": [
+   {
+    "script": "twentysecond",
+    "heard": "22nd"
+   },
+   {
+    "script": "seventyseventh",
+    "heard": "77th"
+   },
+   {
+    "script": "east's",
+    "heard": "east"
+   },
+   {
+    "script": "sparwasser",
+    "heard": "sparbasser"
+   },
+   {
+    "script": "maier",
+    "heard": "meyer"
+   },
+   {
+    "script": "one",
+    "heard": "won"
+   },
+   {
+    "script": "nil",
+    "heard": "nail"
+   },
+   {
+    "script": "secondround",
+    "heard": "second round"
+   },
+   {
+    "script": "fifteen",
+    "heard": "15"
+   },
+   {
+    "script": "sparwasser's",
+    "heard": "sparbasser's"
+   },
+   {
+    "script": "sparwasser",
+    "heard": "sparbasser"
+   }
+  ],
+  "names_checked": [
+   "Germany",
+   "World",
+   "Cup",
+   "West",
+   "Müller",
+   "June",
+   "East's",
+   "Jürgen",
+   "Sparwasser",
+   "Sepp",
+   "Maier",
+   "East",
+   "Brazil",
+   "Netherlands",
+   "Argentina",
+   "Munich",
+   "Sparwasser's"
+  ],
+  "names_not_heard": [
+   "East's",
+   "Maier"
+  ],
+  "transcript": "Germany  played  Germany  and  the  loser  won  the  World  Cup.  Summer  1974,  the  country  was  split  in  two,  east  and  west,  and  the  World  Cup  draw  put  them  in  the  same  group.  The  west  were  the  hosts,  Beckenbauer,  Gerd  Müller,  Hamburg,  the  22nd  of  June.  Both  sides  were  already  through.  77th  minute,  a  long  ball  finds  the  east  Jürgen  Sparbasser.  He  beats  Sepp  Meyer.  East  Germany  won,  west  Germany  nail.  But  losing  sent  the  west  into  the  easier  second  round  group.  The  east  got  Brazil,  the  Netherlands,  and  Argentina.  15  days  later,  west  Germany  beat  the  Netherlands  in  the  final,  in  Munich.  Beckenbauer  later  said  Sparbasser's  goal  woke  them  up,  and  Sparbasser  said  his  gravestone  only  needs  two  words,  Hamburg  1974."
+ },
+ "verdict": "FAIL"
+}

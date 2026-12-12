@@ -1,0 +1,299 @@
+[
+ {
+  "id": "c1",
+  "text": "West Germany lost 1-0 to East Germany at the 1974 World Cup and went on to win the tournament",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "East edged West 1-0; West Germany crowned world champions for the second time"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/East_Germany_v_West_Germany_(1974_FIFA_World_Cup)",
+    "type": "article",
+    "supports": "West Germany went on to win the entire tournament"
+   },
+   {
+    "url": "https://www.dfb.de/news/sparwasser-wird-75-der-mann-der-beckenbauer-und-co-schockte",
+    "type": "article",
+    "supports": "West Germany became Weltmeister after the defeat"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "In 1974 Germany was divided into East and West",
+  "where": "narration",
+  "scene": "split",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "battle of brothers; the two German states"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/2026/06/06/a-tale-of-two-germanies-when-east-stunned-west-in-a-febrile-1974-world-cup-clash/",
+    "type": "article",
+    "supports": "a tale of two Germanies"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The 1974 World Cup draw put East and West Germany in the same first-round group",
+  "where": "narration",
+  "scene": "draw",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "drawn together in the group stage"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/East_Germany_v_West_Germany_(1974_FIFA_World_Cup)",
+    "type": "article",
+    "supports": "group 1 match between the two German states"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "West Germany were the hosts; Beckenbauer and Gerd Müller played",
+  "where": "narration",
+  "scene": "hosts",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "host West Germany; Müller hit the upright in the 39th minute"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/2026/06/06/a-tale-of-two-germanies-when-east-stunned-west-in-a-febrile-1974-world-cup-clash/",
+    "type": "article",
+    "supports": "Beckenbauer quoted on the night and after the tournament"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The match was played in Hamburg on 22 June 1974",
+  "where": "label",
+  "scene": "hamburg",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "22 June 1974, Hamburg"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/East_Germany_v_West_Germany_(1974_FIFA_World_Cup)",
+    "type": "article",
+    "supports": "22 June 1974, Volksparkstadion, Hamburg"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/73829-world-cup74-w-germany-0-1-e-germany-where-were-you-when-sparwasser-scored",
+    "type": "article",
+    "supports": "Volkspark Stadion, Hamburg"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Both teams were already through to the second round before kickoff",
+  "where": "narration",
+  "scene": "hamburg",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "both sides already qualified"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/2026/06/06/a-tale-of-two-germanies-when-east-stunned-west-in-a-febrile-1974-world-cup-clash/",
+    "type": "article",
+    "supports": "both already through"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/East_Germany_v_West_Germany_(1974_FIFA_World_Cup)",
+    "type": "article",
+    "supports": "both already assured of progressing to the second round"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "In the 77th minute a long ball found Jurgen Sparwasser, who beat keeper Sepp Maier",
+  "where": "narration",
+  "scene": "goal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "77th minute; Hamann cross; Sparwasser beat Vogts and Hottges and scored past Maier"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/East_Germany_v_West_Germany_(1974_FIFA_World_Cup)",
+    "type": "article",
+    "supports": "77th minute; long diagonal pass; shot over Maier"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/73829-world-cup74-w-germany-0-1-e-germany-where-were-you-when-sparwasser-scored",
+    "type": "article",
+    "supports": "long pass, chest, nose, slotted past Maier"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/2026/06/06/a-tale-of-two-germanies-when-east-stunned-west-in-a-febrile-1974-world-cup-clash/",
+    "type": "article",
+    "supports": "diagonal ball, shot high past Maier"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Final score East Germany 1 West Germany 0",
+  "where": "label",
+  "scene": "score",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "1-0"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/East_Germany_v_West_Germany_(1974_FIFA_World_Cup)",
+    "type": "article",
+    "supports": "1-0"
+   },
+   {
+    "url": "https://www.dfb.de/news/sparwasser-wird-75-der-mann-der-beckenbauer-und-co-schockte",
+    "type": "article",
+    "supports": "1:0"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Losing put West Germany into the easier second-round group",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dfb.de/news/sparwasser-wird-75-der-mann-der-beckenbauer-und-co-schockte",
+    "type": "article",
+    "supports": "eine leichtere Zwischenrundengruppe; Dosenoeffner zum WM-Sieg 1974"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/East_Germany_v_West_Germany_(1974_FIFA_World_Cup)",
+    "type": "article",
+    "supports": "East Germany paradoxically got the more difficult group"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "East Germany's second-round group: Brazil, the Netherlands and Argentina",
+  "where": "narration",
+  "scene": "east",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "East Germany faced Brazil, Argentina and the Netherlands"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/East_Germany_v_West_Germany_(1974_FIFA_World_Cup)",
+    "type": "article",
+    "supports": "group with Brazil, Netherlands and Argentina"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "15 days later (7 July 1974) West Germany beat the Netherlands 2-1 in the final in Munich",
+  "where": "narration",
+  "scene": "final",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2014/07/07/ap-soc-wcup-day-july-7",
+    "type": "article",
+    "supports": "AP on this day 7 July 1974: West Germany beat the Netherlands 2-1 in Munich"
+   },
+   {
+    "url": "https://www.11v11.com/matches/germany-v-netherlands-07-july-1974-232910/",
+    "type": "article",
+    "supports": "Germany v Netherlands, 07 July 1974, 2-1"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_final",
+    "type": "article",
+    "supports": "final, Olympiastadion Munich, 7 July 1974, 2-1"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Beckenbauer later said Sparwasser's goal woke them up (paraphrase)",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "Beckenbauer: The goal from Sparwasser woke us up. Otherwise we would never have become world champions."
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/2026/06/06/a-tale-of-two-germanies-when-east-stunned-west-in-a-febrile-1974-world-cup-clash/",
+    "type": "article",
+    "supports": "after the tournament Beckenbauer said Sparwasser's goal woke us up"
+   }
+  ],
+  "quote": {
+   "who": "Franz Beckenbauer",
+   "when": "after the 1974 World Cup",
+   "verbatim": false
+  }
+ },
+ {
+  "id": "c13",
+  "text": "Sparwasser said his gravestone would only need 'Hamburg 1974' (paraphrase)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/en/news/east-edge-battle-brothers-1206103",
+    "type": "article",
+    "supports": "If one day my gravestone simply says Hamburg 74, everybody will still know who is lying below."
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/2026/06/06/a-tale-of-two-germanies-when-east-stunned-west-in-a-febrile-1974-world-cup-clash/",
+    "type": "article",
+    "supports": "If my gravestone only said Hamburg 1974, everyone would know who was buried underneath."
+   },
+   {
+    "url": "https://www.dfb.de/news/sparwasser-wird-75-der-mann-der-beckenbauer-und-co-schockte",
+    "type": "article",
+    "supports": "Wenn ich mal sterbe, muss auf meinem Grabstein nur Hamburg 1974 stehen."
+   }
+  ],
+  "quote": {
+   "who": "Jurgen Sparwasser",
+   "when": "decades later",
+   "verbatim": false
+  }
+ }
+]
