@@ -1,0 +1,201 @@
+[
+ {
+  "id": "a1",
+  "text": "وعدهم النبي ﷺ برجل أمين حق أمين",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "who": "the Prophet ﷺ",
+  "when": "Najran delegation, ~9–10 AH",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4380",
+    "collection": "Sahih al-Bukhari",
+    "number": "4380",
+    "grading": "sahih",
+    "supports": "«لأبعثن معكم رجلا أمينا حق أمين»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14234.html",
+    "collection": "Sahih Muslim",
+    "number": "2420",
+    "grading": "sahih",
+    "supports": "«لأبعثن إليكم رجلا أمينا حق أمين حق أمين»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14237.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4381",
+    "grading": "sahih",
+    "supports": "«لأبعثن إليكم رجلا أمينا حق أمين»"
+   }
+  ]
+ },
+ {
+  "id": "a2",
+  "text": "فتطلع إليها الصحابة (استشرف)",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4380",
+    "collection": "Sahih al-Bukhari",
+    "number": "4380",
+    "grading": "sahih",
+    "supports": "«فاستشرف له أصحاب رسول الله ﷺ»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14234.html",
+    "collection": "Sahih Muslim",
+    "number": "2420",
+    "grading": "sahih",
+    "supports": "«فاستشرف لها الناس»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14237.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4381",
+    "grading": "sahih",
+    "supports": "«فاستشرف له الناس»"
+   }
+  ]
+ },
+ {
+  "id": "a3",
+  "text": "أهل نجران قالوا: ابعث معنا رجلا أمينا، ولا تبعث معنا إلا أمينا",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "who": "people of Najran (al-'Aqib and al-Sayyid)",
+  "when": "Najran delegation, ~9–10 AH",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4380",
+    "collection": "Sahih al-Bukhari",
+    "number": "4380",
+    "grading": "sahih",
+    "supports": "«وابعث معنا رجلا أمينا ولا تبعث معنا إلا أمينا»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14234.html",
+    "collection": "Sahih Muslim",
+    "number": "2420",
+    "grading": "sahih",
+    "supports": "«ابعث إلينا رجلا أمينا»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14237.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4381",
+    "grading": "sahih",
+    "supports": "«ابعث لنا رجلا أمينا»"
+   }
+  ]
+ },
+ {
+  "id": "a4",
+  "text": "فقال: قم يا أبا عبيدة بن الجراح (فبعثه)",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "who": "the Prophet ﷺ",
+  "when": "Najran delegation",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4380",
+    "collection": "Sahih al-Bukhari",
+    "number": "4380",
+    "grading": "sahih",
+    "supports": "«قم يا أبا عبيدة بن الجراح»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65803",
+    "collection": "HadeethEnc 65803 (Bukhari 4380, Muslim; متفق عليه)",
+    "number": "65803",
+    "grading": "sahih",
+    "supports": "«قم يا أبا عبيدة بن الجراح» [صحيح] متفق عليه"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14234.html",
+    "collection": "Sahih Muslim",
+    "number": "2420",
+    "grading": "sahih",
+    "supports": "«فبعث أبا عبيدة بن الجراح»"
+   }
+  ]
+ },
+ {
+  "id": "a5",
+  "text": "فلما قام قال: هذا أمين هذه الأمة",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "who": "the Prophet ﷺ",
+  "when": "Najran delegation",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4380",
+    "collection": "Sahih al-Bukhari",
+    "number": "4380",
+    "grading": "sahih",
+    "supports": "«فلما قام قال رسول الله ﷺ: هذا أمين هذه الأمة»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/xpLIf2r7",
+    "collection": "Sahih al-Bukhari 4380 (dorar takhrij: Bukhari 4380, Muslim 2420)",
+    "number": "4380",
+    "grading": "sahih",
+    "supports": "same matn, خلاصة حكم المحدث: صحيح"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14233.html",
+    "collection": "Sahih Muslim",
+    "number": "2419",
+    "grading": "sahih",
+    "supports": "«إن لكل أمة أمينا، وإن أميننا أيتها الأمة أبو عبيدة بن الجراح»"
+   }
+  ]
+ },
+ {
+  "id": "a6",
+  "text": "والأمانة تعرف قبل أن تطلب (closing reflection, not a quote)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "note": "Editorial lesson drawn from the story: he was named before anyone was sent; not attributed to anyone.",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4380",
+    "collection": "Sahih al-Bukhari",
+    "number": "4380",
+    "grading": "sahih",
+    "supports": "the Prophet ﷺ named him as أمين from what he already knew of him"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14233.html",
+    "collection": "Sahih Muslim",
+    "number": "2419",
+    "grading": "sahih",
+    "supports": "the title stands on its own, independent of the delegation"
+   }
+  ]
+ }
+]
