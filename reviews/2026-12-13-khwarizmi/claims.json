@@ -1,0 +1,177 @@
+[
+ {
+  "id": "c1",
+  "text": "The word algorithm derives from al-Khwarizmi's name (Latin Algoritmi / algorismus).",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+    "supports": "'The word algorithm derives from his name.' Latin translation 'Algoritmi de numero Indorum'",
+    "collection": "MacTutor History of Mathematics (St Andrews), biography",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/al-khwarizm",
+    "supports": "Latin form of his name, algorismus … 'algorism' (corrupted … to 'algorithm')",
+    "collection": "Dictionary of Scientific Biography (Toomer), via encyclopedia.com",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "He was a scholar at the House of Wisdom in Baghdad under caliph al-Ma'mun (r. 813-833), i.e. about twelve centuries ago.",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+    "supports": "scholars at the House of Wisdom in Baghdad; worked under the patronage of Al-Mamun",
+    "collection": "MacTutor History of Mathematics (St Andrews), biography",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/al-khwarizm",
+    "supports": "Under the Caliph al-Ma'mun (reigned 813-833) al-Khwarizmi became a member of the House of Wisdom; Algebra composed under al-Ma'mun",
+    "collection": "Dictionary of Scientific Biography (Toomer), via encyclopedia.com",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "His short book (al-Kitab al-mukhtasar fi hisab al-jabr wa'l-muqabala) was written for what people need: inheritance, trade, land measurement.",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+    "supports": "Rosen: 'such as men constantly require in cases of inheritance, legacies, partition, lawsuits, and trade … measuring of lands'",
+    "collection": "MacTutor History of Mathematics (St Andrews), biography",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/al-khwarizm",
+    "supports": "title al-Kitab al-mukhtasar ('The Compendious Book')",
+    "collection": "Dictionary of Scientific Biography (Toomer), via encyclopedia.com",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.historyhit.com/al-khwarizmi-the-father-of-algebra/",
+    "supports": "sections on the use of algebra to settle inheritance, trade and surveying problems",
+    "collection": "History Hit (2022)",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.aljazeera.com/amp/program/science-in-a-golden-age/2015/10/20/al-khwarizmi-the-father-of-algebra",
+    "supports": "practical answers for land distribution, rules on inheritance",
+    "collection": "Al Jazeera, Science in a Golden Age (2015)",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The final part of the book is entirely about inheritance (legacies).",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+    "supports": "The final part of the book deals with the complicated Islamic rules for inheritance",
+    "collection": "MacTutor History of Mathematics (St Andrews), biography",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/al-khwarizm",
+    "supports": "The third part, on legacies, consists entirely of solved problems",
+    "collection": "Dictionary of Scientific Biography (Toomer), via encyclopedia.com",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "al-jabr = completion/restoration, al-muqabala = balancing.",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+    "supports": "'al-jabr' means 'completion' … 'al-muqabala' means 'balancing'",
+    "collection": "MacTutor History of Mathematics (St Andrews), biography",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/al-khwarizm",
+    "supports": "Calculation by Completion and Balancing",
+    "collection": "Dictionary of Scientific Biography (Toomer), via encyclopedia.com",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.historyhit.com/al-khwarizmi-the-father-of-algebra/",
+    "supports": "al-jabr, meaning restoration",
+    "collection": "History Hit (2022)",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "His work was translated into Latin and the word algebra comes from al-jabr in its title.",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+    "supports": "the title of this text gives us the word algebra; Latin translation",
+    "collection": "MacTutor History of Mathematics (St Andrews), biography",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/al-khwarizm",
+    "supports": "via medieval Latin translations from the Arabic is derived the English 'algebra'",
+    "collection": "Dictionary of Scientific Biography (Toomer), via encyclopedia.com",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.historyhit.com/al-khwarizmi-the-father-of-algebra/",
+    "supports": "later translated into Latin; title gives us the word 'algebra'",
+    "collection": "History Hit (2022)",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Closing line 'كتب لحاجة الناس، فبقي اسمه في كل هاتف' is an unattributed reflection built on c1 and c3 (phones run algorithms).",
+  "label": "historical",
+  "sources": [
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+    "supports": "c1 + c3",
+    "collection": "MacTutor History of Mathematics (St Andrews), biography",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   },
+   {
+    "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/al-khwarizm",
+    "supports": "c1",
+    "collection": "Dictionary of Scientific Biography (Toomer), via encyclopedia.com",
+    "number": "-",
+    "grading": "historical (reliable secondary)"
+   }
+  ]
+ }
+]
