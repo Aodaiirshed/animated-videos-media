@@ -190,5 +190,11 @@
   "channel": "secretfootfiles",
   "gpt_sha256": "e67d8c9fe75d2ef640114829099df10f73384629ce56a1314725a1e7b7db8ec9",
   "recorded_at": "2026-12-13T08:45:19+00:00"
+ },
+ {
+  "folder": "2026-12-12-mt-gift-cards",
+  "channel": "moneytrap",
+  "gpt_sha256": "3e616b3c3288aafd6475446224e709b80ce8686fb563773a5d09f82d315edfd6",
+  "recorded_at": "2026-12-13T11:52:52+00:00"
  }
 ]
