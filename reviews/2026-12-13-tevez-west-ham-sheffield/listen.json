@@ -1,0 +1,65 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 48.91,
+ "words": 122,
+ "wpm": 149.7,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Mascherano (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.074,
+  "changed": [
+   {
+    "script": "sign",
+    "heard": "signed"
+   },
+   {
+    "script": "mascherano",
+    "heard": "mascarano"
+   },
+   {
+    "script": "runin",
+    "heard": "run in"
+   },
+   {
+    "script": "halftime",
+    "heard": "half time"
+   },
+   {
+    "script": "nil",
+    "heard": "nibble"
+   },
+   {
+    "script": "one",
+    "heard": "won"
+   },
+   {
+    "script": "twenty",
+    "heard": "20"
+   }
+  ],
+  "names_checked": [
+   "West",
+   "Ham",
+   "Argentina",
+   "Mascherano",
+   "Trafford",
+   "Tevez",
+   "United",
+   "Wigan",
+   "Manchester"
+  ],
+  "names_not_heard": [
+   "Mascherano"
+  ],
+  "transcript": "His  goal  kept  West  Ham  up,  then  it  cost  them  millions.  August  2006,  West  Ham  signed  two  Argentina  stars,  Tevez  and  Mascarano.  But  a  third  party  owned  part  of  their  rights,  that  broke  the  rules.  April  2007,  a  record  five  and  a  half  million  pound  fine,  no  points  deduction.  Tevez  kept  playing,  seven  goals  in  the  run -in,  final  day,  old  Trafford.  On  the  stroke  of  half -time,  Tevez  scores.  Manchester  United  nibble,  West  Ham  won.  They're  safe.  Sheffield  United  lose  to  Wigan.  They  go  down  on  goal  difference.  Sheffield  United  were  furious.  They  demanded  compensation.  In  2008,  a  panel  backed  them.  West  Ham  settled,  reportedly  around  20  million  pounds.  And  Tevez?  Three  months  later,  he  joined  Manchester  United,  the  club  he  scored  against."
+ },
+ "verdict": "FAIL"
+}

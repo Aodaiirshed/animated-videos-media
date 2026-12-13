@@ -1,0 +1,281 @@
+[
+ {
+  "id": "c1",
+  "text": "Tevez's goals kept West Ham up; the affair later cost West Ham millions (fine + settlement)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://whufc.com/news/articles/2020/june/16-june/50greatestmatches-14-manchester-united-0-1-west-ham-united",
+    "type": "official",
+    "supports": "7th goal in 9 matches, winner kept them up"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+    "type": "article",
+    "supports": "Tevez goal; Sheffield seething"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2009-blades-and-west-ham-agree-settlement-over-carlos-tevez-saga-1615809612000",
+    "type": "article",
+    "supports": "settlement reported ~£20m"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+    "type": "article",
+    "supports": "£5.5m fine"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "August 2006 West Ham signed Argentines Carlos Tevez and Javier Mascherano",
+  "where": "narration",
+  "scene": "signing",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-opt-not-to-appeal-against-record-fine-1588940294000",
+    "type": "article",
+    "supports": "signings announced in August 2006"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2006%E2%80%9307_West_Ham_United_F.C._season",
+    "type": "article",
+    "supports": "31 Aug 2006, ARG Tevez and Mascherano from Corinthians"
+   },
+   {
+    "url": "https://www.outlookindia.com/sports/football/on-this-day-in-2009-march-16-carlos-tevez-signing-west-ham-sheffield-united-settle-dispute",
+    "type": "article",
+    "supports": "pair came from Corinthians"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Part of their rights were owned by a third party (MSI), breaking Premier League rules",
+  "where": "narration",
+  "scene": "owned",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+    "type": "article",
+    "supports": "rule forbids ownership of players by a third party"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2009-blades-and-west-ham-agree-settlement-over-carlos-tevez-saga-1615809612000",
+    "type": "article",
+    "supports": "partially owned by MSI"
+   },
+   {
+    "url": "https://www.outlookindia.com/sports/football/on-this-day-in-2009-march-16-carlos-tevez-signing-west-ham-sheffield-united-settle-dispute",
+    "type": "article",
+    "supports": "rights partially owned by Joorabchian's MSI"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "27 April 2007: record £5.5m fine, no points deduction",
+  "where": "narration",
+  "scene": "fine",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+    "type": "article",
+    "supports": "record £5.5m, no points deduction"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-opt-not-to-appeal-against-record-fine-1588940294000",
+    "type": "article",
+    "supports": "evaded a points deduction"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2006%E2%80%9307_West_Ham_United_F.C._season",
+    "type": "article",
+    "supports": "27 April 2007 record £5.5 million fine, avoided points deduction"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Tevez kept playing and scored seven goals in the run-in",
+  "where": "narration",
+  "scene": "run",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://whufc.com/news/articles/2020/june/16-june/50greatestmatches-14-manchester-united-0-1-west-ham-united",
+    "type": "official",
+    "supports": "his seventh goal in nine matches"
+   },
+   {
+    "url": "https://www.outlookindia.com/sports/football/on-this-day-in-2009-march-16-carlos-tevez-signing-west-ham-sheffield-united-settle-dispute",
+    "type": "article",
+    "supports": "seven goals in final 10 games"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+    "type": "article",
+    "supports": "the seven goals"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Final day 13 May 2007 at Old Trafford, Tevez scored on the stroke of half-time",
+  "where": "narration",
+  "scene": "finalday",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://whufc.com/news/articles/2020/june/16-june/50greatestmatches-14-manchester-united-0-1-west-ham-united",
+    "type": "official",
+    "supports": "on the stroke of half-time"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+    "type": "article",
+    "supports": "added time at the end of the first half"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Manchester United 0-1 West Ham; West Ham stayed up",
+  "where": "narration",
+  "scene": "score",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://whufc.com/news/articles/2020/june/16-june/50greatestmatches-14-manchester-united-0-1-west-ham-united",
+    "type": "official",
+    "supports": "Manchester United 0-1 West Ham"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2006%E2%80%9307_West_Ham_United_F.C._season",
+    "type": "article",
+    "supports": "defeating champions Man United 1-0 on the last day"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+    "type": "article",
+    "supports": "West Ham survived"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Sheffield United lost to Wigan and were relegated on goal difference",
+  "where": "narration",
+  "scene": "down",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+    "type": "article",
+    "supports": "relegated due to an inferior goal difference of one; Wigan win at Bramall Lane"
+   },
+   {
+    "url": "https://whufc.com/news/articles/2020/june/16-june/50greatestmatches-14-manchester-united-0-1-west-ham-united",
+    "type": "official",
+    "supports": "Unsworth penalty for Wigan; Sheffield down if they lost"
+   },
+   {
+    "url": "https://www.outlookindia.com/sports/football/on-this-day-in-2009-march-16-carlos-tevez-signing-west-ham-sheffield-united-settle-dispute",
+    "type": "article",
+    "supports": "relegated after losing to Wigan"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Sheffield United were furious and demanded compensation",
+  "where": "narration",
+  "scene": "fight",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+    "type": "article",
+    "supports": "Sheffield left seething"
+   },
+   {
+    "url": "https://fourfourtwo.com/news/on-this-day-in-2008-sheff-utd-win-west-ham-compensation-claim-over-carlos-tevez-1663844442000",
+    "type": "article",
+    "supports": "sought financial settlement"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/2006%E2%80%9307_West_Ham_United_F.C._season",
+    "type": "article",
+    "supports": "later sued West Ham"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "2008 independent arbitration panel (chair Lord Griffiths) found for Sheffield United; March 2009 out-of-court settlement, reported around £20m (other reports: £25m / undisclosed)",
+  "where": "narration",
+  "scene": "settle",
+  "label": "disputed",
+  "sources": [
+   {
+    "url": "https://fourfourtwo.com/news/on-this-day-in-2008-sheff-utd-win-west-ham-compensation-claim-over-carlos-tevez-1663844442000",
+    "type": "article",
+    "supports": "FA arbitration ruled in favour of Sheffield United, 2008"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/blades-and-hammers-agree-compensation-1.1226344",
+    "type": "article",
+    "supports": "panel chaired by Lord Griffiths; settlement 16 Mar 2009, details not made available"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2009-blades-and-west-ham-agree-settlement-over-carlos-tevez-saga-1615809612000",
+    "type": "article",
+    "supports": "reported to be around £20million over five years"
+   },
+   {
+    "url": "https://www.outlookindia.com/sports/football/on-this-day-in-2009-march-16-carlos-tevez-signing-west-ham-sheffield-united-settle-dispute",
+    "type": "article",
+    "supports": "reportedly around £20million"
+   },
+   {
+    "url": "https://www.football.co.uk/amp_77069.shtm",
+    "type": "article",
+    "supports": "£25million"
+   },
+   {
+    "url": "https://www.irishexaminer.com/sport/soccer/arid-30403025.html",
+    "type": "article",
+    "supports": "undisclosed"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Tevez joined Manchester United (two-year loan) on 10 August 2007, about three months after the goal",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/tevez-completes-united-move-1.1301987",
+    "type": "article",
+    "supports": "completed 10 Aug 2007, two-year loan"
+   },
+   {
+    "url": "https://www.uefa.com/uefachampionsleague/news/01c4-0e6e6d465fb6-3ca37765be35-1000--tevez-completes-united-switch",
+    "type": "official",
+    "supports": "registered by Man United, 10 Aug 2007"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2009-blades-and-west-ham-agree-settlement-over-carlos-tevez-saga-1615809612000",
+    "type": "article",
+    "supports": "joined Manchester United on loan in 2007"
+   }
+  ]
+ }
+]
