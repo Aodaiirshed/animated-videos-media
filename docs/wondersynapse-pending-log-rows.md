@@ -90,3 +90,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-12 · for channel/topics-covered.md
 | 2026-12-12 | WonderSynapse | Why spicy food burns (spicy isn't a taste; pain-nerve endings carry TRPV1, a gate that opens at ≈43 °C; capsaicin forces it open at body temperature → fire alarm with no fire; runny nose reflex; same gate in eyes; Julius/TRPV1 → Nobel 2021) | videos/2026-12-12/wonder-spicy-burn.mp4 |
+
+## 2026-12-13 · for channel/autopilot-log.md
+| 2026-12-13 15:50 | WONDER | fever-chills | You're burning up. So why are you shivering? | V3; TOPIC: why you shiver with a fever 72/90; HOOK: contradiction; HOOKTEST: symptom; QC: 86.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~18.4 dB under, wind/chatter/heartbeat-thump/plink/chime SFX, −14.2 LUFS; VOICE: Gemini Kore $0.0106; LEN 48.4 s (long arm); CTA: none; GPT review: spicy-burn answered | YT 2NjjQXEKMk4 (private until 18:00); TikTok + IG scheduled 18:00 | 8ea47099-1791-4314-bbf4-8e352287a12e | loop ending |
+
+## 2026-12-13 · for channel/topics-covered.md
+| 2026-12-13 | WonderSynapse | Why you get chills with a fever (hypothalamus = thermostat ≈37 °C; infection → cytokines via blood → PGE2 raises the set point; normal temp now "too cold" → skin vasoconstriction (pale, cold) + shivering until the new set point; fever breaks → set point drops → sweating + vasodilation) | videos/2026-12-13/wonder-fever-chills.mp4 |

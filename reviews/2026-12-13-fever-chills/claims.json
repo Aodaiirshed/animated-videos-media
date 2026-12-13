@@ -1,0 +1,308 @@
+[
+ {
+  "id": "c1",
+  "text": "People with a fever often feel cold and shiver (chills) even though their temperature is high",
+  "where": "narration+visual",
+  "scene": "hook/gap",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/21476-chills",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "Many people feel chilled when they have a fever."
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/003091.htm",
+    "type": "institution",
+    "study_type": "MedlinePlus (NLM) encyclopedia",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Chills (shivering) may occur at the start of an infection. They are most often associated with a fever."
+   },
+   {
+    "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/17%3A_Immune_System/17.01%3A_Innate_Immunity/17.1F%3A_Fever",
+    "type": "textbook",
+    "study_type": "open A&P textbook (JMU, LibreTexts)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "Although the person's temperature increases, there is often a feeling of cold."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "During chills the core temperature is rising",
+  "where": "narration",
+  "scene": "gap",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://medlineplus.gov/ency/article/003091.htm",
+    "type": "institution",
+    "study_type": "MedlinePlus (NLM) encyclopedia",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Chills often predict the coming of a fever or an increase in the body's core temperature."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122269",
+    "type": "textbook",
+    "study_type": "book chapter, Clinical Manual of Fever in Children (Springer)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "The body reacts by increasing the heat production and decreasing the heat loss until the body temperature reaches this elevated set point."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The hypothalamus acts as the body's thermostat, normally holding temperature near 37 °C",
+  "where": "narration+label",
+  "scene": "thermo",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+    "type": "textbook",
+    "study_type": "Merck Manual Professional (rev. Jul 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "the body's thermostat (located in the hypothalamus) ... maintains the internal temperature between 37° and 38° C"
+   },
+   {
+    "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/17%3A_Immune_System/17.01%3A_Innate_Immunity/17.1F%3A_Fever",
+    "type": "textbook",
+    "study_type": "open A&P textbook (JMU, LibreTexts)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "The hypothalamus is the thermostat of the body ... normal range of 36.5–37.5 °C"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122269",
+    "type": "textbook",
+    "study_type": "book chapter, Clinical Manual of Fever in Children (Springer)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "maintain a relatively constant body temperature at 37 °C"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "During infection, immune signals (cytokines such as IL-1 and IL-6, endogenous pyrogens) carried in the blood reach the hypothalamus",
+  "where": "narration+visual",
+  "scene": "immune",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047205",
+    "type": "review",
+    "study_type": "narrative review, The Neuroscientist (Blomqvist & Engblom)",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "IL-1β and IL-6 bind to receptors on brain endothelial cells in the preoptic hypothalamus"
+   },
+   {
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+    "type": "textbook",
+    "study_type": "Merck Manual Professional (rev. Jul 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "exogenous pyrogens ... induce release of endogenous pyrogens (IL-1, TNF-alpha, IL-6)"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122269",
+    "type": "textbook",
+    "study_type": "book chapter, Clinical Manual of Fever in Children (Springer)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "Endogenous pyrogens are transmitted to the hypothalamic thermoregulatory centre"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Prostaglandin E2 (made in response) acts in the hypothalamus to raise the temperature set point",
+  "where": "narration+label+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047205",
+    "type": "review",
+    "study_type": "narrative review, The Neuroscientist (Blomqvist & Engblom)",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "prostaglandin E2 is the final mediator of fever, by binding to its EP3 receptor subtype in the preoptic hypothalamus"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122269",
+    "type": "textbook",
+    "study_type": "book chapter, Clinical Manual of Fever in Children (Springer)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "they induce synthesis of prostaglandins, of which PGE2 is the most important ... raise the thermostatic set point"
+   },
+   {
+    "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/17%3A_Immune_System/17.01%3A_Innate_Immunity/17.1F%3A_Fever",
+    "type": "textbook",
+    "study_type": "open A&P textbook (JMU, LibreTexts)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "PGE2 then acts on the hypothalamus, which raises the temperature set point"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "With the raised set point, normal temperature is treated as too cold, so the brain triggers heat conservation and production",
+  "where": "narration",
+  "scene": "cold",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+    "type": "textbook",
+    "study_type": "Merck Manual Professional (rev. Jul 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Fever results when something raises the hypothalamic set point, triggering vasoconstriction ... shivering"
+   },
+   {
+    "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/17%3A_Immune_System/17.01%3A_Innate_Immunity/17.1F%3A_Fever",
+    "type": "textbook",
+    "study_type": "open A&P textbook (JMU, LibreTexts)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "make the blood temperature in the brain match the new setting in the hypothalamus"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047205",
+    "type": "review",
+    "study_type": "narrative review, The Neuroscientist (Blomqvist & Engblom)",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "an initial upward shift of the threshold for both cold-defense and thermolytic responses"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Skin blood vessels constrict, reducing heat loss; skin looks pale and feels cold",
+  "where": "narration+visual",
+  "scene": "vessels",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+    "type": "textbook",
+    "study_type": "Merck Manual Professional (rev. Jul 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "vasoconstriction and shunting of blood from the periphery to decrease heat loss"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122269",
+    "type": "textbook",
+    "study_type": "book chapter, Clinical Manual of Fever in Children (Springer)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "heat conservation through vasoconstriction"
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/003091.htm",
+    "type": "institution",
+    "study_type": "MedlinePlus (NLM) encyclopedia",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "an episode of shivering along with paleness and feeling cold"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Shivering is involuntary muscle contraction that produces heat",
+  "where": "narration+visual",
+  "scene": "shiver",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/21476-chills",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "Shivering causes your muscles to contract and relax, which warms up your body."
+   },
+   {
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+    "type": "textbook",
+    "study_type": "Merck Manual Professional (rev. Jul 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "shivering, which increases heat production"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047205",
+    "type": "review",
+    "study_type": "narrative review, The Neuroscientist (Blomqvist & Engblom)",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "motorneurons in the ventral horn of the spinal cord responsible for shivering thermogenesis"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Heat conservation and production continue until body temperature reaches the new set point (the chill phase)",
+  "where": "narration+visual",
+  "scene": "climb",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+    "type": "textbook",
+    "study_type": "Merck Manual Professional (rev. Jul 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "These processes continue until the temperature of the blood bathing the hypothalamus reaches the new set point."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122269",
+    "type": "textbook",
+    "study_type": "book chapter, Clinical Manual of Fever in Children (Springer)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "until the body temperature reaches this elevated set point"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "When the fever breaks the set point falls back; the body is now warmer than the setting and loses heat by sweating and vasodilation",
+  "where": "narration+visual",
+  "scene": "break",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+    "type": "textbook",
+    "study_type": "Merck Manual Professional (rev. Jul 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Resetting the hypothalamic set point downward ... initiates heat loss through sweating and vasodilation."
+   },
+   {
+    "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/17%3A_Immune_System/17.01%3A_Innate_Immunity/17.1F%3A_Fever",
+    "type": "textbook",
+    "study_type": "open A&P textbook (JMU, LibreTexts)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "When the fever stops (when PGE2 release ends), the temperature set point is lowered to normal ... sweating are used to cool the body to the new, lower setting"
+   }
+  ]
+ }
+]
