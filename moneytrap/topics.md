@@ -18,6 +18,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-10 | 11 | لماذا يُشطب السعر القديم؟ (GPT pitch #2, EP06 review) | crossed-out-price | reviews/2026-12-10-mt-crossed-out-price |
 | 2026-12-11 | 12 | تذكرة بثمانين… فلماذا دفع مئة وعشرة؟ (GPT pitch: mandatory fees shown late, EP11 review) | mandatory-fees | reviews/2026-12-11-mt-mandatory-fees |
 | 2026-12-12 | 13 | بطاقة هدية بمئة… فلماذا دفع أربعين من جيبه؟ (GPT pitch: store-only gift cards, EP12 review) | gift-cards | reviews/2026-12-12-mt-gift-cards |
+| 2026-12-13 | 14 | وفّر ثلاثين… فلماذا دفع خمسين زيادة؟ (GPT pitch: bundles, EP13 review) | bundle-deal | reviews/2026-12-13-mt-bundle-deal |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

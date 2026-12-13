@@ -1,0 +1,102 @@
+[
+{
+"id": "c1",
+"text": "قصة سامي (شاحن بخمسين، عرض الشاحن مع سماعة وغطاء بمئة بدل مئة وثلاثين، توفير ثلاثين مقابل خمسين فوق خطته) مثال توضيحي بلا متجر أو علامة؛ الأرقام حساب بسيط وليست نتيجة دراسة",
+"where": "label",
+"scene": "situation",
+"label": "confirmed",
+"sources": [
+{
+"type": "academic",
+"url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_235214052",
+"supports": "Soman & Gourville, JMR 38(1) 2001 abstract: bundling studied as a pricing practice that changes how consumers treat the costs of bundled items; story numbers are illustrative."
+},
+{
+"type": "reference",
+"url": "https://www.thedecisionlab.com/biases/bundling-bias",
+"supports": "The Decision Lab, bundling bias: 'bundled packages only increase the likelihood of purchase, not of consumption' — bundles are a purchase lever, used here as illustration."
+}
+]
+},
+{
+"id": "c2",
+"text": "التوفير في العرض يُحسب من سعر الأشياء الثلاثة منفصلة، فمن أراد شيئاً واحداً يدفع أكثر من خطته (حساب تحريري)",
+"where": "label",
+"scene": "reveal",
+"label": "confirmed",
+"sources": [
+{
+"type": "reference",
+"url": "https://www.thedecisionlab.com/biases/bundling-bias",
+"supports": "Bundles are framed against the sum of separate prices; people 'less likely to use all the items' — the saving only matters if you want them."
+},
+{
+"type": "academic",
+"url": "https://econbiz.de/Record/how-buyers-perceive-savings-in-a-bundle-price-an-examination-of-a-bundle-s-transaction-value-yadav-manjit/10006690586",
+"supports": "Yadav & Monroe, JMR 1993 (bibliographic record): a study of how buyers perceive savings in a bundle price — record only; cited for the framing, not a number."
+}
+]
+},
+{
+"id": "c3",
+"text": "في دراسة منشورة: من اشترى تذكرة تزلج لأربعة أيام معاً كان أقل ميلاً للتزلج في اليوم الأخير ممن اشترى أربع تذاكر يومية منفصلة",
+"where": "narration",
+"scene": "evidence",
+"label": "confirmed",
+"sources": [
+{
+"type": "academic",
+"url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_235214052",
+"supports": "Soman & Gourville 2001 abstract: 'having a bundled four-day ski pass as opposed to four one-day ski tickets decreases a person's likelihood of skiing on the final day of a four-day ski vacation'."
+},
+{
+"type": "reference",
+"url": "https://www.thedecisionlab.com/biases/bundling-bias",
+"supports": "'participants were significantly less likely to ski on the fourth day if they had been told they bought their ski tickets in a bundled pass'."
+},
+{
+"type": "academic",
+"url": "https://cgr.sbm.qmul.ac.uk/CGRWP22.pdf",
+"supports": "Kamleitner 2008 CGR WP22 discusses Soman & Gourville's theater and ski ticket bundles and decoupling."
+}
+]
+},
+{
+"id": "c4",
+"text": "العرض صفقة حقيقية إذا كنت ستستخدم كل ما فيه (تمييز بين التسويق المشروع والخداع؛ لا اتهام لأي شركة)",
+"where": "label",
+"scene": "fair",
+"label": "confirmed",
+"sources": [
+{
+"type": "academic",
+"url": "https://www.library.hbs.edu/working-knowledge/use-the-psychology-of-pricing-to-keep-customers-returning",
+"supports": "Gourville interview (HBS Working Knowledge 2002): bundling presented as a legitimate pricing strategy — 'bundle it with other items, ask for payment early, or ask for payment late'; the issue is consumption, not deception."
+},
+{
+"type": "reference",
+"url": "https://www.coglode.com/gem/the-risk-of-bundling",
+"supports": "Coglode summary of Soman & Gourville: bundling 'reduces the likelihood that consumers will use them all up' — value depends on use."
+}
+]
+},
+{
+"id": "c5",
+"text": "النصيحة: قبل الدفع اسأل هل كنت ستشتري كل شيء لو بيع وحده (سؤال تحريري)",
+"where": "label",
+"scene": "payoff",
+"label": "confirmed",
+"sources": [
+{
+"type": "academic",
+"url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_235214052",
+"supports": "Bundling decouples the cost of each item from its benefit."
+},
+{
+"type": "reference",
+"url": "https://www.thedecisionlab.com/biases/bundling-bias",
+"supports": "Items bought in a bundle are valued/used less than items bought individually."
+}
+]
+}
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 3.458,
+  "narration": "وفّرَ سامي ثلاثين… فلماذا دفعَ خمسينَ زيادة؟",
+  "visual": "Frame 0: big glowing gold bundle box «عرض» with phone case, headphones, charger in its window, tilting. Green −30 chip pops (ثلاثين); wallet pops (فلماذا), opens (دفع); red +50 chip shoots OUT of the wallet (خمسين); gold «؟» (زيادة)."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.75,
+  "t1": 10.854,
+  "narration": "كان يحتاجُ شاحنًا بخمسينَ فقط. ثم رأى عرضًا: الشاحنُ مع سمّاعةٍ وغطاءٍ بمئة، بدلَ مئةٍ وثلاثين.",
+  "visual": "Thought bubble: charger + gold tag 50 + green check (يحتاج/بخمسين/فقط). Bubble collapses as the bundle box lands (رأى عرضًا). Charger, headphones, case rise out of the box one per word; gold tag 100 (بمئة); white tags 50/50/30 over each item (بدل); grey 130 tag drops and gets a red strike (وثلاثين)."
+ },
+ {
+  "scene": "checkout",
+  "t0": 11.104,
+  "t1": 13.617,
+  "narration": "فأخذَ العرض… ووفّرَ ثلاثينَ فعلًا.",
+  "visual": "Receipt: الثلاثة منفصلة 130 (struck) / العرض 100 / التوفير 30 (green, big); Sami takes the box (فأخذ); green glow + check (فعلًا)."
+ },
+ {
+  "scene": "reveal",
+  "t0": 13.908,
+  "t1": 21.275,
+  "narration": "لكنْ هذه هي اللعبة: التوفيرُ محسوبٌ من سعرِ الثلاثة، وهو أرادَ واحدًا فقط. فدفعَ خمسينَ فوقَ خطّتِه.",
+  "visual": "«هذه هي اللعبة»; bracket over the three items with a 130 chip (التوفير… الثلاثة); headphones and case slide off-screen, charger glows with a check (أراد واحدًا); two bars rise: خطّته 50 vs دفع 100, the top half turns red; wallet opens and a red +50 chip moves out of it beside the red segment (فدفع خمسين); label خطّته brightens."
+ },
+ {
+  "scene": "evidence",
+  "t0": 21.567,
+  "t1": 30.917,
+  "narration": "وفي دراسةٍ منشورة، مَن دفعَ ثمنَ أربعةِ أيامِ تَزَلُّجٍ بتذكرةٍ واحدة، كان أقلَّ ميلًا للتَّزَلُّجِ في اليومِ الأخير، مِمَّن اشترى تذكرةً لكلِّ يوم.",
+  "visual": "Snowy mountains; a «دراسةٌ منشورة» card (دراسة) shrinks to the corner; row A: four ski-day tiles (أربعة أيام) and ONE long gold pass under them (بتذكرة واحدة); red frame on the last day, which zooms (أقل), the pass dims (ميلًا), the skier vanishes with a red ✕ (الأخير); row B: four tiles, four small tickets (تذكرة لكل يوم), last day keeps its skier with a green check (يوم). Source line: Soman & Gourville · JMR · 2001."
+ },
+ {
+  "scene": "fair",
+  "t0": 31.208,
+  "t1": 35.729,
+  "narration": "فالعرضُ صفقةٌ حقيقية… إذا كنتَ ستستخدمُ كلَّ ما فيه.",
+  "visual": "«صفقةٌ حقيقية» in green; the box glows green (حقيقية); the three items come out (إذا… ستستخدم) and get a check each on كلَّ / ما / فيه."
+ },
+ {
+  "scene": "payoff",
+  "t0": 36.021,
+  "t1": 40.532,
+  "narration": "قبلَ أن تدفع، اسألْ نفسَك: هل أحتاجُ كلَّ ما في العرض… أم شيئًا واحدًا؟",
+  "visual": "«اسأل نفسك»; bundle box (right) vs a single charger (left), Sami between them holding his closed wallet; «؟» (أحتاج); box glows (العرض) then the single charger glows, Sami turns to it (أم شيئًا واحدًا)."
+ },
+ {
+  "scene": "outro",
+  "t0": 40.865,
+  "t1": 43.089,
+  "narration": "اعرف اللعبةَ قبل أن تَدْفَعَ الثمن.",
+  "visual": "Logo الفخ المالي; Sami with just the charger, closed wallet with a green check, the bundle dimmed behind; slogan words light in sync, gold flash on الثمن."
+ }
+]
