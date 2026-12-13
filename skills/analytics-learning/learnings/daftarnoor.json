@@ -1,8 +1,8 @@
-{"channel": "daftarnoor", "updated": "2026-12-06", "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.","learnings":[
- {"date":"2026-12-06","finding":"v3 beats old reels on IG: 17%->31% viewed, watch 9.0->13.0 s, skip 54%->45%.","metric":"instagram pct_viewed, skip_rate, avg_watch_s","n":11,"status":"decided","source":"weekly review 2026-12-06"},
- {"date":"2026-12-06","finding":"2 of 7 reels got <10 IG views (Biruni 3, Ukkasha 4; Ubayy 9 with 20 s watch): distribution; exclude <50-view posts from verdicts.","metric":"instagram views","n":5,"status":"confounder","source":"weekly review 2026-12-06"},
- {"date":"2026-12-06","finding":"LEN short 4 vs long 2: 33% vs 31% viewed, no verdict. Alternate; short must be <=35 s (Abu Talha 38 s).","metric":"instagram pct_viewed","n":6,"status":"hint","source":"weekly review 2026-12-06"},
- {"date":"2026-12-06","finding":"Adjacent 1 usable (Fatima 23% viewed) vs core 5 (36%): run adjacent #3 this week.","metric":"instagram pct_viewed, views","n":6,"status":"hint","source":"weekly review 2026-12-06"},
- {"date":"2026-12-06","finding":"Competitor outliers: a challenge -> decisive answer (al-Baqillani 9-25x, wisdom anecdotes 27-45x). Favour such sahaba moments.","metric":"competitor youtube views","n":null,"status":"hint","source":"weekly review 2026-12-06"},
- {"date":"2026-12-06","finding":"Daftar Noor YouTube is not in Windsor: YouTube metrics are n/a until connected.","metric":"data gap","n":null,"status":"confounder","source":"weekly review 2026-12-06"}
+{"channel": "daftarnoor", "updated": "2026-12-13", "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.","learnings":[
+ {"date":"2026-12-13","finding":"v3 beats old reels on IG: % viewed 17%->38%, watch 10->17.6 s, skip 51%->32%.","metric":"instagram pct_viewed, skip_rate, avg_watch_s","n":17,"status":"decided","source":"weekly review 2026-12-13"},
+ {"date":"2026-12-13","finding":"IG reach collapsed 2-8 Dec (5 of 6 reels 3-10 views), recovered 9 Dec (1,445-1,746): account-level, not content. Exclude <50-view posts from verdicts.","metric":"instagram views","n":12,"status":"confounder","source":"weekly review 2026-12-13"},
+ {"date":"2026-12-13","finding":"LEN short 6 vs long 2 usable: 36% vs 38% viewed, no verdict. Keep alternating; short arm <=35 s.","metric":"instagram pct_viewed","n":8,"status":"hint","source":"weekly review 2026-12-13"},
+ {"date":"2026-12-13","finding":"Adjacent: Biruni, Haytham fell in the collapse; only Fatima (n=1) readable. Run adjacent #4 this week.","metric":"instagram pct_viewed","n":9,"status":"hint","source":"weekly review 2026-12-13"},
+ {"date":"2026-12-13","finding":"Favour challenge -> decisive answer: Ja'far 1,746 IG (top this week); competitor outliers agree.","metric":"instagram views; competitor views","n":3,"status":"hint","source":"weekly review 2026-12-13"},
+ {"date":"2026-12-06","finding":"YouTube is not in Windsor: YT metrics n/a.","metric":"data gap","n":null,"status":"confounder","source":"weekly review 2026-12-06"}
 ]}
