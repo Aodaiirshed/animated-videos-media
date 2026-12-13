@@ -196,5 +196,11 @@
   "channel": "moneytrap",
   "gpt_sha256": "3e616b3c3288aafd6475446224e709b80ce8686fb563773a5d09f82d315edfd6",
   "recorded_at": "2026-12-13T11:52:52+00:00"
+ },
+ {
+  "folder": "2026-12-12-spicy-burn",
+  "channel": "wondersynapse",
+  "gpt_sha256": "4f5564a16d8828264790d9ef98bc4939ed68b3d73cfd24a478422db5e75833c4",
+  "recorded_at": "2026-12-13T13:15:05+00:00"
  }
 ]
