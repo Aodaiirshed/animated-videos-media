@@ -1,0 +1,308 @@
+[
+ {
+  "id": "c1",
+  "text": "Nasal airflow is normally uneven: one side carries more air than the other at a given time (most adults have a nasal cycle)",
+  "where": "narration+visual",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7675291",
+    "type": "review",
+    "study_type": "Eccles 2020 review, Clin Otolaryngol",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "Nasal airflow is normally asymmetrical due to the spontaneous congestion and decongestion of venous sinusoids"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7207008",
+    "type": "primary-study",
+    "study_type": "Pendolino 2019 observational study, Am J Rhinol Allergy",
+    "sample": "n=30",
+    "year": 2019,
+    "supports": "almost 70% to 80% of adults experience a regular NC"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/609283/",
+    "type": "primary-study",
+    "study_type": "Hasegawa & Kern 1977 rhinomanometry study, Mayo Clin Proc",
+    "sample": "n=50",
+    "year": 1977,
+    "supports": "72% of the subjects demonstrated a clearly defined nasal cycle"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The sides switch every few hours",
+  "where": "narration",
+  "scene": "gap",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril",
+    "type": "institution",
+    "study_type": "Cleveland Clinic health article (Benninger MD)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "every four to six hours, one side of the nose becomes more congested, and the other side decongests"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199822",
+    "type": "review",
+    "study_type": "Beule 2011 review, GMS Curr Top Otorhinolaryngol",
+    "sample": "n/a",
+    "year": 2011,
+    "supports": "duration of phase ... 1-2.5 h; 1.5-10 h; ... 3-5 h; 4.3 h; 7 h"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4416271",
+    "type": "primary-study",
+    "study_type": "White 2015 computational model, BioMed Eng OnLine",
+    "sample": "model (MRI geometry)",
+    "year": 2015,
+    "supports": "for periods ranging from 1 to 7 hours"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Each nasal passage has turbinates (curled bony ridges covered in mucosa) that swell and shrink alternately",
+  "where": "narration+label+visual",
+  "scene": "inside",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril",
+    "type": "institution",
+    "study_type": "Cleveland Clinic health article (Benninger MD)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "These turbinates can also swell and shrink alternately in each nostril"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199822",
+    "type": "review",
+    "study_type": "Beule 2011 review, GMS Curr Top Otorhinolaryngol",
+    "sample": "n/a",
+    "year": 2011,
+    "supports": "Changes of volume in the erectile tissue of the septum, the inferior and middle turbinates"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK544232/",
+    "type": "textbook",
+    "study_type": "StatPearls: Anatomy, Head and Neck, Nasal Cavity",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "three medially projecting inferiorly curved bones called conchae ... The spiral shape of the turbinates"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The turbinate tissue contains venous sinusoids (erectile/swell tissue) that fill with blood (congestion) and empty (decongestion)",
+  "where": "narration+label+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7675291",
+    "type": "review",
+    "study_type": "Eccles 2020 review, Clin Otolaryngol",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "spontaneous congestion and decongestion of venous sinusoids in the nasal turbinates and nasal septum"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199822",
+    "type": "review",
+    "study_type": "Beule 2011 review, GMS Curr Top Otorhinolaryngol",
+    "sample": "n/a",
+    "year": 2011,
+    "supports": "venous plexus are seen in the area of the inferior turbinate and the nasal septum, acting as swell bodies during the nasal cycle"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK544232/",
+    "type": "textbook",
+    "study_type": "StatPearls: Anatomy, Head and Neck, Nasal Cavity",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "controlling the blood volume in the erectile tissue on the inferior turbinate and anterior septum"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Congestion of one side is accompanied by decongestion of the other (swollen side narrows, other side opens)",
+  "where": "narration+visual",
+  "scene": "swap",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7207008",
+    "type": "primary-study",
+    "study_type": "Pendolino 2019 observational study, Am J Rhinol Allergy",
+    "sample": "n=30",
+    "year": 2019,
+    "supports": "congestion of one side is generally accompanied by reciprocal decongestion of the contralateral side"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199822",
+    "type": "review",
+    "study_type": "Beule 2011 review, GMS Curr Top Otorhinolaryngol",
+    "sample": "n/a",
+    "year": 2011,
+    "supports": "spontaneous and reciprocal change of nasal congestion"
+   },
+   {
+    "url": "https://health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril",
+    "type": "institution",
+    "study_type": "Cleveland Clinic health article (Benninger MD)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "one side of the nose becomes more congested, and the other side decongests"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The switch is controlled by the autonomic nervous system (sympathetic vasoconstrictor nerves)",
+  "where": "narration+label",
+  "scene": "control",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7207008",
+    "type": "primary-study",
+    "study_type": "Pendolino 2019 observational study, Am J Rhinol Allergy",
+    "sample": "n=30",
+    "year": 2019,
+    "supports": "Congestion and decongestion of the nasal venous cavernous tissue is under the control of the autonomous nervous system"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7675291",
+    "type": "review",
+    "study_type": "Eccles 2020 review, Clin Otolaryngol",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "regulated by the sympathetic vasoconstrictor innervation of the nose"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK544232/",
+    "type": "textbook",
+    "study_type": "StatPearls: Anatomy, Head and Neck, Nasal Cavity",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "It allows the mucosa to enlarge and shrink, under the influence of sympathetic innervation"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Total nasal airflow/resistance stays roughly constant, so people usually don't notice the cycle",
+  "where": "narration+label",
+  "scene": "total",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/609283/",
+    "type": "primary-study",
+    "study_type": "Hasegawa & Kern 1977 rhinomanometry study, Mayo Clin Proc",
+    "sample": "n=50",
+    "year": 1977,
+    "supports": "the total nasal resistance usually remains fairly constant ... Normal individuals are not usually aware of this phenomenon"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7207008",
+    "type": "primary-study",
+    "study_type": "Pendolino 2019 observational study, Am J Rhinol Allergy",
+    "sample": "n=30",
+    "year": 2019,
+    "supports": "the majority of them are not conscious to experience an NC"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199822",
+    "type": "review",
+    "study_type": "Beule 2011 review, GMS Curr Top Otorhinolaryngol",
+    "sample": "n/a",
+    "year": 2011,
+    "supports": "without change of the total nasal airflow"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Scientists think the cycle lets each side rest and recover its moisture (function not settled)",
+  "where": "narration",
+  "scene": "why",
+  "label": "debated",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199822",
+    "type": "review",
+    "study_type": "Beule 2011 review, GMS Curr Top Otorhinolaryngol",
+    "sample": "n/a",
+    "year": 2011,
+    "supports": "Resting phase allows gathering of mucosal moisture ... Mucosal cleaning and regeneration ... are discussed"
+   },
+   {
+    "url": "https://biomedical-engineering-online.biomedcentral.com/articles/10.1186/s12938-015-0034-4",
+    "type": "primary-study",
+    "study_type": "White 2015 computational model, BioMed Eng OnLine",
+    "sample": "model (MRI geometry)",
+    "year": 2015,
+    "supports": "Other sources believe it enables cells and glands to rest and recharge ... the functional purpose of the nasal cycle is not fully understood"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Lying on your side, the lower (dependent) nasal passage tends to congest",
+  "where": "narration+visual",
+  "scene": "side",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7675291",
+    "type": "review",
+    "study_type": "Eccles 2020 review, Clin Otolaryngol",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "when assuming the lateral recumbent position the dependent nasal passage is congested and the upper nasal passage is decongested"
+   },
+   {
+    "url": "https://health.clevelandclinic.org/why-do-i-sometimes-get-stuffy-in-one-nostril",
+    "type": "institution",
+    "study_type": "Cleveland Clinic health article (Benninger MD)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "It's common to have stuffiness in the nostril that's facing down on the pillow when you sleep on your side"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "A cold increases the amplitude of the cycle, which is when people tend to notice it",
+  "where": "narration",
+  "scene": "cold",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://orca.cardiff.ac.uk/135675/1/congestion%20defence%20ORCA.pdf",
+    "type": "review",
+    "study_type": "Eccles 2020 review, Clin Otolaryngol (Cardiff ORCA copy; independent of Pendolino)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "The amplitude of the congestion and decongestion phases of the nasal cycle is increased in patients with common cold"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7207008",
+    "type": "primary-study",
+    "study_type": "Pendolino 2019 observational study, Am J Rhinol Allergy",
+    "sample": "n=30",
+    "year": 2019,
+    "supports": "amplitude ... increases during acute upper respiratory tract infection ... tend to notice it occasionally, especially during nasal inflammatory diseases"
+   }
+  ]
+ }
+]

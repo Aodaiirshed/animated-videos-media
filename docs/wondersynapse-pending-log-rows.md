@@ -96,3 +96,8 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-13 · for channel/topics-covered.md
 | 2026-12-13 | WonderSynapse | Why you get chills with a fever (hypothalamus = thermostat ≈37 °C; infection → cytokines via blood → PGE2 raises the set point; normal temp now "too cold" → skin vasoconstriction (pale, cold) + shivering until the new set point; fever breaks → set point drops → sweating + vasodilation) | videos/2026-12-13/wonder-fever-chills.mp4 |
+## 2026-12-14 · for channel/autopilot-log.md
+| 2026-12-14 16:20 | WONDER | nasal-cycle | Right now, one nostril is working harder. | V3; TOPIC: nasal cycle 71/90; HOOK: extraordinary fact; HOOKTEST: cutaway; QC: 85.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~18.2 dB under, breath/whoosh/plink/bubble/thump/chime SFX, −14.4 LUFS; VOICE: Gemini Kore $0.0092; LEN 42.4 s (arms closed); CTA: none; GPT review: fever-chills answered | YT JnSNDtwVhcc (private until 18:00); TikTok + IG scheduled 18:00 | dbfc337e-60f2-474d-89a3-3a1eaad71b4f | loop ending |
+
+## 2026-12-14 · for channel/topics-covered.md
+| 2026-12-14 | WonderSynapse | The nasal cycle: why one nostril is blocked (turbinate venous sinusoids fill/empty alternately every few hours under autonomic control; total airflow ~constant so rarely noticed; scientists think resting side recovers moisture; lower side congests when lying down; colds enlarge the swings) | videos/2026-12-14/wonder-nasal-cycle.mp4 |

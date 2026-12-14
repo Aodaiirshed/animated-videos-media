@@ -1,0 +1,22 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 42.37,
+ "words": 116,
+ "wpm": 164.3,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.0,
+  "changed": [],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Right  now,  one  nostril  is  working  harder,  and  in  a  few  hours,  your  nose  will  switch  sides.  Inside  each  side  sit  the  turbinates,  curled  ridges  of  spongy  tissue.  That  tissue  is  packed  with  veins  that  fill  with  blood,  like  a  sponge  soaking  up  water.  One  side  swells  and  narrows.  The  other  empties  and  opens.  Your  autonomic  nerves  run  the  switch.  Total  airflow  stays  about  the  same,  so  you  rarely  notice.  Why  take  turns?  Scientists  think  it  lets  each  side  rest  and  recover  its  moisture.  Lie  on  your  side  and  the  lower  nostril  tends  to  fill  up.  A  cold  makes  the  swings  bigger.  That's  when  you  feel  it.  That  blocked  nostril  isn't  broken.  It's  taking  its  turn."
+ },
+ "verdict": "PASS"
+}
