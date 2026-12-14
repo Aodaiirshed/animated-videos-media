@@ -220,5 +220,11 @@
   "channel": "moneytrap",
   "gpt_sha256": "7e29fbcdefdb1afc993654ba5624241e3af2c1300e254fb8c9efed7ee5fe2e47",
   "recorded_at": "2026-12-14T11:53:17+00:00"
+ },
+ {
+  "folder": "2026-12-13-fever-chills",
+  "channel": "wondersynapse",
+  "gpt_sha256": "874e2c87bbd6d146b38e953aa21faef59a2f9c5dd868ba7d73d2e2a97d1e32a5",
+  "recorded_at": "2026-12-14T13:15:24+00:00"
  }
 ]
