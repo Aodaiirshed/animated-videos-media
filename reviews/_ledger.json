@@ -214,5 +214,11 @@
   "channel": "secretfootfiles",
   "gpt_sha256": "098b90d90737de52a46b74382244c5335e355475fdd7c04c8bf5b14f5c477d9a",
   "recorded_at": "2026-12-14T08:45:21+00:00"
+ },
+ {
+  "folder": "2026-12-13-mt-bundle-deal",
+  "channel": "moneytrap",
+  "gpt_sha256": "7e29fbcdefdb1afc993654ba5624241e3af2c1300e254fb8c9efed7ee5fe2e47",
+  "recorded_at": "2026-12-14T11:53:17+00:00"
  }
 ]
