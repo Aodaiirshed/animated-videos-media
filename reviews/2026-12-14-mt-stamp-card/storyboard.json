@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 2.942,
+  "narration": "ختمانِ هديّة… وما زالت أمامَه عشرُ قهوات.",
+  "visual": "Frame 0: café; 12-slot card (top) as a stamper slams gift stamp 1; stamp 2 on «هديّة». Plain 10-slot card rises below (زالت). Empty slots glow on each card on its own beat with a «10» chip each (أمامه / عشر); dashed cups fill the empty slots (قهوات)."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.233,
+  "t1": 11.387,
+  "narration": "في المقهى، عرضوا على سامي بطاقتين. الأولى: عشرُ خانات، كلُّها فارغة. الثانية: اثنتا عشرةَ خانة، وفيها ختمانِ هديّة.",
+  "visual": "Café counter, espresso machine, Sami. Two cards pop (بطاقتين). Card A focused, its slots count 1–10 + «10» chip, then flash empty (فارغة). Card B focused, slots count 1–12 + «12» chip; stamper lands the two gift stamps (ختمان / هديّة)."
+ },
+ {
+  "scene": "choice",
+  "t0": 11.638,
+  "t1": 14.888,
+  "narration": "اختارَ الثانيةَ فورًا… وشَعَرَ أنه قطعَ جزءًا من الطريق.",
+  "visual": "Sami grabs card B (اختار): it moves up and enlarges, card A shrinks and dims. A 12-step road appears with Sami's head marker; it moves 2 steps on «قطع», free-cup goal glows on «الطريق»."
+ },
+ {
+  "scene": "reveal",
+  "t0": 15.18,
+  "t1": 22.663,
+  "narration": "لكنْ هذه هي اللعبة: الخاناتُ الفارغةُ عشرٌ في البطاقتين. الهديّةُ لم تُوفّرْ عليه قهوةً واحدة.",
+  "visual": "Red flash on «لكن»; «هذه هي اللعبة». Both cards side by side; empty slots glow (الخانات) then fly down as cups into two 5×2 grids (الفارغة); «10» chips on both (عشر), big «=» (البطاقتين). Gift card glows red and punches in (الهديّة); one cup lifts out of B's grid and drops back (توفّر … قهوة); red ✕ over the gift stamps (واحدة)."
+ },
+ {
+  "scene": "evidence",
+  "t0": 22.955,
+  "t1": 32.409,
+  "narration": "وفي تجربةٍ حقيقيةٍ في مقهى جامعي، أنهى أصحابُ بطاقةِ الختمين قهواتِهم العشرَ أسرعَ من غيرِهم. وكلّما اقتربَ الزبائنُ من القهوةِ المجانية، اشتَرَوْا أسرع.",
+  "visual": "Study card «تجربة في مقهى جامعي» + campus icon; source line Kivetz, Urminsky & Zheng, JMR 2006. Two race lanes (gift card vs plain card, 10 checkpoints each); gift lane reaches the free cup first, green «أسرع» + ✓ (no number shown). Then lanes fade; a purchase timeline appears with dots whose gaps shrink toward the free cup (اقترب … المجانية), green arrow «faster» (أسرع)."
+ },
+ {
+  "scene": "fair",
+  "t0": 32.701,
+  "t1": 36.683,
+  "narration": "المكافأةُ ليست خدعة… هي مفيدةٌ إذا كنتَ ستشتري أصلًا.",
+  "visual": "Glowing free coffee, «ليست خدعة» label + ✓ (خدعة). Sami's planned week: six day tiles with his usual coffees, each stamped in turn (إذا كنت ستشتري أصلًا)."
+ },
+ {
+  "scene": "payoff",
+  "t0": 36.975,
+  "t1": 41.185,
+  "narration": "فلا تَعُدَّ الأختامَ الممتلئة… بل عُدَّ ما بقيَ عليك أن تدفعَه.",
+  "visual": "Card B large: gift stamps struck through and dimmed (لا تعدّ … الممتلئة); empty slots light up and count 1→10 (بل عُدّ ما بقي); big «10» chip + «ما بقي»; wallet opens and coins fly toward the slots (تدفعه)."
+ },
+ {
+  "scene": "outro",
+  "t0": 41.518,
+  "t1": 43.899,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», Sami, card B with remaining count, wallet + ✓; slogan words light up on time."
+ }
+]

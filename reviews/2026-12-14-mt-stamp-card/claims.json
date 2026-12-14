@@ -1,0 +1,102 @@
+[
+ {
+  "id": "c1",
+  "text": "قصة سامي (بطاقة عشر خانات فارغة مقابل بطاقة اثنتي عشرة خانة فيها ختمان هدية؛ كلتاهما تحتاج عشر قهوات) مثال توضيحي مأخوذ من تصميم التجربة، بلا مقهى أو علامة تجارية",
+  "where": "label",
+  "scene": "situation",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "academic",
+    "url": "https://business.columbia.edu/faculty/research/goal-gradient-hypothesis-resurrected-purchase-acceleration-illusionary-goal",
+    "supports": "Kivetz, Urminsky & Zheng, JMR 43(1) 2006 abstract: customers with a 12-stamp card with 2 preexisting 'bonus' stamps vs a 10-stamp card, both needing 10 purchases."
+   },
+   {
+    "type": "reference",
+    "url": "https://www.scientificamerican.com/article/why-feeling-close-to-the-finish-line-makes-you-push-harder/",
+    "supports": "Scientific American (Milkman/Urminsky): 'the remaining 10 out of 12 as opposed to the full 10 required'."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "الخانات الفارغة عشر في البطاقتين، فالختمان الهدية لا يوفّران أي قهوة (حساب تحريري)",
+  "where": "label",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "academic",
+    "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1200/goalgradient.pdf",
+    "supports": "Paper: both cards require 10 purchases for the reward; the 2 bonus stamps create illusionary goal progress."
+   },
+   {
+    "type": "reference",
+    "url": "https://www.chicagobooth.edu/review/going-goal",
+    "supports": "Chicago Booth Review 2008: 12-stamp card with 2 bonus stamps vs 10-stamp card, same 10 purchases required."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "في تجربة ميدانية في مقهى داخل حرم جامعي، أنهى أصحاب بطاقة الختمين الهدية مشترياتهم العشر أسرع من أصحاب البطاقة العادية",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "reference",
+    "url": "https://www.chicagobooth.edu/review/going-goal",
+    "supports": "'it took customers 15.6 days to complete the 10-stamp card compared with only 12.7 days for the 12-stamp card with the bonus stamps'; café on a university campus. Number left out of narration (medians/means differ across sources)."
+   },
+   {
+    "type": "academic",
+    "url": "https://business.columbia.edu/faculty/research/goal-gradient-hypothesis-resurrected-purchase-acceleration-illusionary-goal",
+    "supports": "Abstract: illusionary goal progress — customers 'complete the 10 required purchases faster'."
+   },
+   {
+    "type": "reference",
+    "url": "https://business.columbia.edu/insights/chazen-global-insights/goal-gradient-hypothesis-resurrected-purchase-acceleration",
+    "supports": "Columbia Chazen summary: median completion 10 vs 15 days, 12-stamp (bonus) vs 10-stamp card."
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "كلما اقترب زبائن المقهى من القهوة المجانية، قصرت المدة بين مشترياتهم (تسارع الشراء)",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "academic",
+    "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1200/goalgradient.pdf",
+    "supports": "'as members accumulated more stamps on their cards, the average length of time before their next coffee purchase decreased' (~20% acceleration, 949 completed cards)."
+   },
+   {
+    "type": "reference",
+    "url": "https://www.chicagobooth.edu/review/going-goal",
+    "supports": "'the average time between purchases accelerated by about 20 percent from the first to the last stamp.'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "بطاقات الأختام مكافأة مشروعة وليست خداعًا؛ مفيدة لمشتريات كنت ستقوم بها أصلًا، والسؤال المفيد هو كم شراءً بقي (نصيحة تحريرية)",
+  "where": "label",
+  "scene": "fair",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "academic",
+    "url": "https://business.columbia.edu/faculty/research/goal-gradient-hypothesis-resurrected-purchase-acceleration-illusionary-goal",
+    "supports": "Paper frames reward programs as a standard loyalty/retention tool, not deception; the effect is on purchase speed toward the goal."
+   },
+   {
+    "type": "reference",
+    "url": "https://www.chicagobooth.edu/review/going-goal",
+    "supports": "Booth Review presents stamp-card reward programs as a loyalty design (customers who accelerate more are 'more likely to come back'), not a deceptive practice; the reward has real value for planned purchases."
+   }
+  ]
+ }
+]
