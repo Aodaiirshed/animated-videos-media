@@ -1,0 +1,196 @@
+[
+ {
+  "id": "c1",
+  "text": "Thabit ibn Qays sat in his house with his head bowed and said he was of the people of the Fire",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3613",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3613",
+    "grading": "sahih",
+    "supports": "جالسا في بيته منكسا رأسه … فقد حبط عمله وهو من أهل النار"
+   },
+   {
+    "url": "https://sunnah.com/muslim:119a",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "119a",
+    "grading": "sahih",
+    "supports": "جلس ثابت بن قيس في بيته وقال أنا من أهل النار"
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/150744",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (via Dorar, takhrij: Muslim 119)",
+    "number": "3613",
+    "grading": "sahih",
+    "supports": "same matn: افتقد ثابت … جالسا في بيته منكسا رأسه … وهو من أهل النار … ولكن من أهل الجنة"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "It followed the revelation of «لا ترفعوا أصواتكم فوق صوت النبي» (al-Hujurat 49:2)",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:119a",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "119a",
+    "grading": "sahih",
+    "supports": "لما نزلت هذه الآية يا أيها الذين آمنوا لا ترفعوا أصواتكم فوق صوت النبي"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:4846",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "4846",
+    "grading": "sahih",
+    "supports": "Bukhari places the Thabit hadith under tafsir of Surat al-Hujurat"
+   },
+   {
+    "url": "https://quran.com/49/2",
+    "type": "quran",
+    "supports": "exact verse wording"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Thabit was among the loudest of them in voice (naturally loud voice)",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:119a",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "119a",
+    "grading": "sahih",
+    "supports": "قد علمتم أني من أرفعكم صوتا على رسول الله"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:3613",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3613",
+    "grading": "sahih",
+    "supports": "كان يرفع صوته فوق صوت النبي"
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/150744",
+    "type": "sharh",
+    "supports": "صوته كان مرتفعا خلقة"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The Prophet ﷺ missed him and sent someone to ask about him",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3613",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3613",
+    "grading": "sahih",
+    "supports": "افتقد ثابت بن قيس فقال رجل أنا أعلم لك علمه"
+   },
+   {
+    "url": "https://sunnah.com/muslim:119a",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "119a",
+    "grading": "sahih",
+    "supports": "فسأل النبي سعد بن معاذ … فأتاه سعد"
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/150744",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (via Dorar, takhrij: Muslim 119)",
+    "number": "3613",
+    "grading": "sahih",
+    "supports": "same matn: افتقد ثابت … جالسا في بيته منكسا رأسه … وهو من أهل النار … ولكن من أهل الجنة"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "When it reached him, the Prophet ﷺ said: «بل هو من أهل الجنة»",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "speaker": "the Prophet ﷺ",
+  "when": "after al-Hujurat 49:2 was revealed (Madinah)",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:119a",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "119a",
+    "grading": "sahih",
+    "supports": "فقال رسول الله بل هو من أهل الجنة (exact wording used)"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:3613",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3613",
+    "grading": "sahih",
+    "supports": "إنك لست من أهل النار ولكن من أهل الجنة"
+   },
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/65073",
+    "type": "hadith",
+    "collection": "متفق عليه",
+    "number": "Bukhari 3613 / Muslim 119",
+    "grading": "sahih",
+    "supports": "grading صحيح, متفق عليه"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "He feared for his deeds and was given glad tidings of Paradise (closing reflection)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3613",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari",
+    "number": "3613",
+    "grading": "sahih",
+    "supports": "فقد حبط عمله … فرجع المرة الآخرة ببشارة عظيمة"
+   },
+   {
+    "url": "https://sunnah.com/muslim:119a",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "119a",
+    "grading": "sahih",
+    "supports": "chapter: باب مخافة المؤمن أن يحبط عمله; بل هو من أهل الجنة"
+   },
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/65073",
+    "type": "hadith",
+    "collection": "متفق عليه (Bukhari 3613, Muslim 119)",
+    "number": "3613/119",
+    "grading": "sahih",
+    "supports": "full matn incl. the man sent to ask, the glad tidings; sharh: من خاف أن يحبط عمله"
+   }
+  ]
+ }
+]
