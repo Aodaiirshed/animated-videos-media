@@ -226,5 +226,11 @@
   "channel": "wondersynapse",
   "gpt_sha256": "874e2c87bbd6d146b38e953aa21faef59a2f9c5dd868ba7d73d2e2a97d1e32a5",
   "recorded_at": "2026-12-14T13:15:24+00:00"
+ },
+ {
+  "folder": "2026-12-13-khwarizmi",
+  "channel": "daftarnoor",
+  "gpt_sha256": "264c684663913c8d0aa375591904c6075dc799e534d4cf37f7ca8b184b1d65b2",
+  "recorded_at": "2026-12-14T20:17:12+00:00"
  }
 ]
