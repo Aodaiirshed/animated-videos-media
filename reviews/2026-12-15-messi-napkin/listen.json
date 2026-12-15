@@ -1,0 +1,60 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 43.57,
+ "words": 114,
+ "wpm": 157.0,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Carles, Rexach (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.158,
+  "changed": [
+   {
+    "script": "goalscorer",
+    "heard": "goal scorer"
+   },
+   {
+    "script": "thirteenyearold",
+    "heard": "13 year old"
+   },
+   {
+    "script": "fourteenth",
+    "heard": "14th"
+   },
+   {
+    "script": "carles rexach",
+    "heard": "carlos reschak"
+   },
+   {
+    "script": "six hundred and seventytwo",
+    "heard": "672"
+   },
+   {
+    "script": "seven hundred and sixtytwo thousand pounds",
+    "heard": "762 000"
+   }
+  ],
+  "names_checked": [
+   "Rosario",
+   "Barcelona",
+   "December",
+   "Carles",
+   "Rexach",
+   "Lionel",
+   "Messi"
+  ],
+  "names_not_heard": [
+   "Carles",
+   "Rexach"
+  ],
+  "transcript": "Barcelona's  record  goal  scorer  was  signed  on  a  napkin.  September  2000,  a  tiny  13 -year -old  from  Rosario  has  a  trial  at  Barcelona.  He  has  a  growth  hormone  deficiency.  He  needs  injections  every  night.  Barcelona  hesitate.  Weeks  turn  into  months.  His  family  run  out  of  patience.  They  threaten  to  walk  away.  14th  of  December,  a  tennis  club  in  Barcelona.  Barcelona's  Carlos  Reschak  grabs  the  nearest  piece  of  paper.  A  napkin.  In  blue  ink,  he  commits  to  signing  Lionel  Messi.  Regardless  of  any  dissenting  opinions.  That  boy  scored  672  goals  for  Barcelona.  More  than  anyone,  ever.  In  2024,  the  napkin  sold  at  auction  for  £762 ,000.  Not  bad  for  a  napkin."
+ },
+ "verdict": "FAIL"
+}

@@ -1,0 +1,240 @@
+[
+ {
+  "id": "c1",
+  "text": "Messi is Barcelona's record (all-time top) goalscorer and the club's commitment to sign him was first made on a napkin",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fcbarcelona.com/en/news/2070529/leo-messi-fc-barcelonas-historic-record-breaker",
+    "type": "official",
+    "supports": "672 goals, holds all main club records"
+   },
+   {
+    "url": "https://iffhs.com/posts/1242",
+    "type": "article",
+    "supports": "leads all-time FC Barcelona goalscorers with 672"
+   },
+   {
+    "url": "https://inside.fifa.com/news/the-kid-who-was-signed-on-a-napkin-2756749",
+    "type": "article",
+    "supports": "'the kid who was signed on a napkin'"
+   },
+   {
+    "url": "https://www.npr.org/2024/05/18/1252319131/lionel-messi-first-contract-barcelona-auction-soccer-napkin",
+    "type": "article",
+    "supports": "napkin 'contract' signed by Rexach"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "September 2000: 13-year-old Messi from Rosario had a trial at Barcelona",
+  "where": "narration",
+  "scene": "trial",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://global.espn.com/football/story/_/id/37609629/oral-history-transfer-arranged-20-years-ago",
+    "type": "article",
+    "supports": "Gaggioli: trial Sept 16-30 [2000]; then 13"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/messi-s-tall-tale-1.9936",
+    "type": "article",
+    "supports": "trial to Barcelona in September 2000"
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/barca-inked-messi-agreement-on-napkin",
+    "type": "article",
+    "supports": "In September 2000, Messi had his first tryout; the 13-year-old"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Messi had a growth hormone deficiency and needed nightly injections",
+  "where": "narration",
+  "scene": "hormone",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/messi-s-tall-tale-1.9936",
+    "type": "article",
+    "supports": "diagnosed with a rare growth hormone deficiency; daily injections"
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/37609629/oral-history-transfer-arranged-20-years-ago",
+    "type": "article",
+    "supports": "growth hormone disorder; injecting his legs each night"
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/barca-inked-messi-agreement-on-napkin",
+    "type": "article",
+    "supports": "cost of Messi's growth hormone treatment"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Barcelona hesitated for weeks/months after the trial",
+  "where": "narration",
+  "scene": "wait",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2012/02/06/barca-extract",
+    "type": "article",
+    "supports": "Minguella: Barca were not too interested; weeks of discussions"
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/37609629/oral-history-transfer-arranged-20-years-ago",
+    "type": "article",
+    "supports": "the club took its time after that September trial"
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/barca-inked-messi-agreement-on-napkin",
+    "type": "article",
+    "supports": "the documentation was not forthcoming"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Messi's family/representatives ran out of patience and threatened to go elsewhere",
+  "where": "narration",
+  "scene": "patience",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://global.espn.com/football/story/_/id/40164590/lionel-messi-famous-barcelona-napkin-sold-auction",
+    "type": "article",
+    "supports": "Jorge Messi had threatened to take his son back to Argentina"
+   },
+   {
+    "url": "https://inside.fifa.com/news/the-kid-who-was-signed-on-a-napkin-2756749",
+    "type": "article",
+    "supports": "their ultimatum had the desired effect"
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/barca-inked-messi-agreement-on-napkin",
+    "type": "article",
+    "supports": "Gaggioli made it clear the club better commit or risk losing"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "14 December 2000, at a tennis club (Pompeia) in Barcelona",
+  "where": "narration",
+  "scene": "club",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.npr.org/2024/05/18/1252319131/lionel-messi-first-contract-barcelona-auction-soccer-napkin",
+    "type": "article",
+    "supports": "dated Dec. 14, 2000; Pompeia Tennis Club restaurant"
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/barca-inked-messi-agreement-on-napkin",
+    "type": "article",
+    "supports": "14th of December of 2000; Pompeia Tennis Club"
+   },
+   {
+    "url": "https://www.si.com/soccer/2012/02/06/barca-extract",
+    "type": "article",
+    "supports": "Pompeii tennis club in Montjuic"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Carles Rexach used the nearest piece of paper, a paper napkin",
+  "where": "narration",
+  "scene": "napkin",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.foxsports.com/stories/soccer/barca-inked-messi-agreement-on-napkin",
+    "type": "article",
+    "supports": "the closest piece of paper he could find"
+   },
+   {
+    "url": "https://www.npr.org/2024/05/18/1252319131/lionel-messi-first-contract-barcelona-auction-soccer-napkin",
+    "type": "article",
+    "supports": "a plain white restaurant napkin"
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/40164590/lionel-messi-famous-barcelona-napkin-sold-auction",
+    "type": "article",
+    "supports": "asked a waiter for paper and was given a blank napkin"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Napkin in blue ink commits to signing Lionel Messi 'regardless of any dissenting opinions' (napkin text, Carles Rexach, 14 Dec 2000)",
+  "where": "narration",
+  "scene": "ink",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.npr.org/2024/05/18/1252319131/lionel-messi-first-contract-barcelona-auction-soccer-napkin",
+    "type": "article",
+    "supports": "blue ballpoint; 'under his responsibility and regardless of any dissenting opinions'; quote of the napkin written by Rexach, 14 Dec 2000"
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/37609629/oral-history-transfer-arranged-20-years-ago",
+    "type": "article",
+    "supports": "napkin text with the same phrase, 14 Dec 2000"
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/40164590/lionel-messi-famous-barcelona-napkin-sold-auction",
+    "type": "article",
+    "supports": "written in blue ink"
+   }
+  ],
+  "quote": true,
+  "who": "Carles Rexach (napkin text)",
+  "when": "14 December 2000"
+ },
+ {
+  "id": "c9",
+  "text": "Messi scored 672 goals for Barcelona, more than anyone in the club's history",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fcbarcelona.com/en/news/2070529/leo-messi-fc-barcelonas-historic-record-breaker",
+    "type": "official",
+    "supports": "672 goals, top scorer in official competitions"
+   },
+   {
+    "url": "https://iffhs.com/posts/1242",
+    "type": "article",
+    "supports": "672; ahead of Cesar Rodriguez (232)"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "In 2024 the napkin sold at auction (Bonhams) for \u00a3762,400",
+  "where": "narration",
+  "scene": "auction",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.npr.org/2024/05/18/1252319131/lionel-messi-first-contract-barcelona-auction-soccer-napkin",
+    "type": "article",
+    "supports": "\u00a3762,400 (about $968,600), Bonhams, May 2024"
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/40164590/lionel-messi-famous-barcelona-napkin-sold-auction",
+    "type": "article",
+    "supports": "\u00a3762,400 ($965,000), Bonhams online auction, 17 May 2024"
+   }
+  ]
+ }
+]
