@@ -1,0 +1,283 @@
+[
+ {
+  "id": "c1",
+  "text": "He looked up at night and saw something like a canopy with lamps in it",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:796",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "فإذا مثل الظلة فوق رأسي فيها أمثال السرج"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:5018",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (mu'allaq bi-sighat al-jazm; connected in Muslim 796, al-Nasa'i, al-Hakim)",
+    "number": "5018",
+    "grading": "sahih",
+    "supports": "فإذا مثل الظلة فيها أمثال المصابيح"
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/6631",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Dorar sharh)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "فرأيت مثل الظلة فيها أمثال السرج"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "It was Usayd ibn Hudayr, reciting the Qur'an at night in his mirbad (date-yard enclosure)",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:796",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "أسيد بن حضير بينما هو ليلة يقرأ في مربده"
+   },
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+    "type": "hadith",
+    "collection": "Sahih Muslim (HadeethEnc, takhrij: muttafaq 'alayh)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "بينما هو ليلةً يقرأ في مربده؛ المربد: المكان الذي فيه التمر"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:5018",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (mu'allaq bi-sighat al-jazm; connected in Muslim 796, al-Nasa'i, al-Hakim)",
+    "number": "5018",
+    "grading": "sahih",
+    "supports": "بينما هو يقرأ من الليل"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "His horse was near him and his son Yahya was near the horse",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:796",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "وكان يحيى قريبا منها"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:5018",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (mu'allaq bi-sighat al-jazm; connected in Muslim 796, al-Nasa'i, al-Hakim)",
+    "number": "5018",
+    "grading": "sahih",
+    "supports": "وكان ابنه يحيى قريبا منها"
+   },
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+    "type": "hadith",
+    "collection": "Sahih Muslim (HadeethEnc)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "فخشيتُ أن تطأ يحيى (Yahya close to the horse)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Each time he recited the horse moved/bolted, three times",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:796",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "إذ جالت فرسه فقرأ ثم جالت أخرى فقرأ ثم جالت أيضا"
+   },
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+    "type": "hadith",
+    "collection": "Sahih Muslim (HadeethEnc, takhrij: muttafaq 'alayh)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "إذ جالت فرسه، فقرأ، ثم جالت أخرى، فقرأ، ثم جالت أيضا"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "He feared the horse would tread on Yahya, got up, saw the canopy over his head rising into the sky until he could no longer see it",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:796",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "فخشيت أن تطأ يحيى فقمت إليها فإذا مثل الظلة فوق رأسي … عرجت في الجو حتى ما أراها"
+   },
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+    "type": "hadith",
+    "collection": "Sahih Muslim (HadeethEnc, takhrij: muttafaq 'alayh)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "فخشيتُ أن تطأ يحيى … عرجت في الجو حتى ما أراها"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "In the morning he told the Prophet ﷺ, who said: «تلك الملائكة كانت تستمع لك» (who: the Prophet ﷺ; when: the next morning)",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:796",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "فغدوت على رسول الله … تلك الملائكة كانت تستمع لك"
+   },
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+    "type": "hadith",
+    "collection": "Sahih Muslim (HadeethEnc, takhrij: muttafaq 'alayh)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "تلك الملائكةُ كانت تستمِعُ لك"
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/6631",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Dorar sharh)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "تلك الملائكة كانت تستمع لك"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "«ولو قرأت لأصبحت يراها الناس ما تستتر منهم» (who: the Prophet ﷺ, same reply)",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:796",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "ولو قرأت لأصبحت يراها الناس ما تستتر منهم"
+   },
+   {
+    "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+    "type": "hadith",
+    "collection": "Sahih Muslim (HadeethEnc, takhrij: muttafaq 'alayh)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "يراها الناسُ ما تستتر منهم"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:5018",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (mu'allaq bi-sighat al-jazm; connected in Muslim 796, al-Nasa'i, al-Hakim)",
+    "number": "5018",
+    "grading": "sahih",
+    "supports": "لأصبحت ينظر الناس إليها لا تتوارى منهم"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The angels drew near to his voice (closing line)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:5018",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (mu'allaq bi-sighat al-jazm; connected in Muslim 796, al-Nasa'i, al-Hakim)",
+    "number": "5018",
+    "grading": "sahih",
+    "supports": "تلك الملائكة دنت لصوتك"
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/6631",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Dorar sharh)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "تلك الملائكة دنت لصوتك (Bukhari text on Dorar)"
+   },
+   {
+    "url": "https://sunnah.com/muslim:796",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "تلك الملائكة كانت تستمع لك"
+   }
+  ]
+ },
+ {
+  "id": "v1",
+  "text": "Visual: a canopy of lamp-like lights over a date yard at night, rising out of sight; horse shown only as a tether post/hoofprints/dust, no people; angels not depicted beyond the lamps the narrator says he saw",
+  "where": "visual",
+  "scene": "s1-s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim:796",
+    "type": "hadith",
+    "collection": "Sahih Muslim",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "ظلة فيها أمثال السرج عرجت في الجو"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:5018",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (mu'allaq bi-sighat al-jazm; connected in Muslim 796, al-Nasa'i, al-Hakim)",
+    "number": "5018",
+    "grading": "sahih",
+    "supports": "ظلة فيها أمثال المصابيح"
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/6631",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Dorar sharh)",
+    "number": "796",
+    "grading": "sahih",
+    "supports": "فرأيت مثل الظلة فيها أمثال السرج"
+   }
+  ]
+ }
+]
