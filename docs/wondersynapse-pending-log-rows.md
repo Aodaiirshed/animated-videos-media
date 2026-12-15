@@ -101,3 +101,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-14 · for channel/topics-covered.md
 | 2026-12-14 | WonderSynapse | The nasal cycle: why one nostril is blocked (turbinate venous sinusoids fill/empty alternately every few hours under autonomic control; total airflow ~constant so rarely noticed; scientists think resting side recovers moisture; lower side congests when lying down; colds enlarge the swings) | videos/2026-12-14/wonder-nasal-cycle.mp4 |
+
+## 2026-12-15 · for channel/autopilot-log.md
+| 2026-12-15 16:05 | WONDER | teeth-cold | Ice water hits. Your tooth zings. | V3; TOPIC: cold-sensitive teeth (hydrodynamic) 72/90; HOOK: symptom moment + contradiction; HOOKTEST: symptom; QC: 86 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked ~18.2 dB under, clink/zing/whoosh/plink/beep/chime SFX, −14.2 LUFS; VOICE: Gemini Kore $0.0104; LEN 45.8 s; CTA: none; GPT review: nasal-cycle answered | YT qdQYd3pIhKs (publishAt 18:00); TikTok + IG scheduled 18:00 | 94670e83-6c0d-4ae7-a2b4-73935516929d | loop ending |
+
+## 2026-12-15 · for channel/topics-covered.md
+| 2026-12-15 | WonderSynapse | Why cold makes teeth hurt (enamel has no nerves; dentin tubules hold fluid leading to nerve-rich pulp; cold shifts the fluid outward and fires nerve endings near the pulp = hydrodynamic theory, leading explanation; enamel + gums normally cover tubules, wear/recession exposes them) | videos/2026-12-15/wonder-teeth-cold.mp4 |

@@ -1,0 +1,31 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 45.78,
+ "words": 118,
+ "wpm": 154.7,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.025,
+  "changed": [
+   {
+    "script": "nerverich",
+    "heard": "nerve rich"
+   },
+   {
+    "script": "zing",
+    "heard": "bzing"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Ice  water  hits,  your  tooth  zings,  but  enamel  has  no  nerves,  so  what  felt  the  cold?  Under  the  enamel  sits  dentin,  packed  with  microscopic  tubes.  Each  tube  is  filled  with  fluid  and  leads  to  the  nerve -rich  pulp.  Cold  makes  that  fluid  shift  outward,  and  the  flow  sets  off  nerve  endings  near  the  pulp.  Bzing.  A  short,  sharp  jolt.  Scientists  call  this  the  hydrodynamic  theory.  It's  the  leading  explanation.  So  why  don't  all  teeth  do  it?  Normally  enamel  on  top  and  gums  around  the  root  keep  those  tubes  covered.  Wear  the  enamel  down,  or  let  the  gums  pull  back,  and  the  tubes  open  to  the  cold.  That  zing  isn't  your  enamel  feeling  cold.  It's  fluid  moving  inside  your  tooth."
+ },
+ "verdict": "PASS"
+}
