@@ -1,0 +1,150 @@
+[
+ {
+  "id": "c1",
+  "text": "قصة سامي (علبة جبن ربع كيلو بخمسة مقابل نصف كيلو باثني عشر) مثال توضيحي بأسعار وهمية، بلا متجر أو علامة تجارية؛ مأخوذ من الأمثلة التنظيمية لعبوة كبيرة أغلى للوحدة",
+  "where": "label",
+  "scene": "situation",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/unit-pricing-information-for-consumers/unit-pricing-information-for-consumers",
+    "supports": "Worked orange-juice example: 600ml 15.8p/100ml, 1L 20p/100ml, 1.5L 'Family Pack' 23.3p/100ml — 'the biggest pack is not necessarily the best value'."
+   },
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/unit-pricing-analysis-and-consumer-research/summary-of-consumer-research-and-unit-pricing-analysis",
+    "supports": "'We saw examples in our basket of groceries of larger packs having higher unit prices.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://www.accc.gov.au/consumers/pricing/unit-prices-for-groceries",
+    "supports": "'Size isn't always the best way to tell if a product is the best value.' — compare unit prices (per 100 g etc.)."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "حساب: علبتان صغيرتان = نصف كيلو بعشرة؛ الكبيرة باثني عشر؛ أي اثنان زيادة على الكمية نفسها (٢ مقابل ٢٫٤ لكل مئة غرام) — حساب تحريري على الأسعار الوهمية",
+  "where": "label",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://www.accc.gov.au/consumers/pricing/unit-prices-for-groceries",
+    "supports": "Unit price = cost per standard unit (e.g. per 100 g / per litre) to compare products of different sizes."
+   },
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/unit-pricing-information-for-consumers/unit-pricing-information-for-consumers",
+    "supports": "Unit price lets you compare by weight or volume; bigger packs 'might look better value, but actually be more expensive by weight or volume'."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "يفترض كثير من المتسوقين أن العبوة الأكبر أوفر دائمًا",
+  "where": "narration",
+  "scene": "choice",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/unit-pricing-analysis-and-consumer-research/summary-of-consumer-research-and-unit-pricing-analysis",
+    "supports": "Shoppers' rules of thumb included 'assuming that bigger pack sizes are always better value for money than smaller pack sizes' (qualitative research)."
+   },
+   {
+    "type": "academic",
+    "url": "https://www.kansai-u.ac.jp/riss/output/paper/pdf/RISS_DP_No78.pdf",
+    "supports": "Shirai & Satomura (2019): consumers 'believe that larger packages are usually assigned lower unit prices' (quantity discount belief); cites Nason & Della Bitta 1983, Zotos & Lysonski 1993 surveys. No % used."
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "في مراجعة هيئة المنافسة والأسواق البريطانية (CMA)، كانت العبوات الكبيرة عادةً أرخص للوحدة، لكن ليس دائمًا؛ ومن أمثلة العبوات الأكبر الأغلى للوحدة: الجبن",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/unit-pricing-analysis-and-consumer-research/summary-of-consumer-research-and-unit-pricing-analysis",
+    "supports": "'it was usual for bigger packs to have a lower unit price than smaller packs, this wasn't always true' … 'examples included toilet roll, cheese and laundry detergent pods.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://assets.publishing.service.gov.uk/media/65b8c153b5cb6e000d8bb747/___Groceries_unit_pricing_pricing_analysis_2__.pdf",
+    "supports": "CMA groceries unit pricing pricing analysis (Jan 2024), basket analysis with larger packs at higher unit prices."
+   },
+   {
+    "type": "reference",
+    "url": "https://www.inkl.com/news/buying-bigger-packs-may-not-get-best-deal-in-uk-supermarkets-says-watchdog",
+    "supports": "Guardian (syndicated): bigger packs of 'toilet roll, cheese, laundry detergent pods' may not mean a better deal."
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "ظاهرة 'الزيادة على الكمية' (quantity surcharge) موثقة أكاديميًا: سعر الوحدة يرتفع أحيانًا مع حجم العبوة",
+  "where": "label",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "academic",
+    "url": "https://ageconsearch.umn.edu/record/21419/files/sp06ab01.pdf",
+    "supports": "Schmitz & Abdulai (2006): 'quantity surcharges occur when the unit price increases with rising package size'."
+   },
+   {
+    "type": "academic",
+    "url": "https://www.kansai-u.ac.jp/riss/output/paper/pdf/RISS_DP_No78.pdf",
+    "supports": "Shirai & Satomura (2019): 'unit prices for larger packages are higher than those for smaller packages' — reviews Sprott, Manning & Miyazaki, J. Marketing 67(3) 2003. Prevalence % differs across studies, so no number used."
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "العبوة الكبيرة غالبًا صفقة جيدة، لكن الحجم وحده ليس دليلًا (موقف تحريري يميّز التسويق المشروع)",
+  "where": "label",
+  "scene": "fair",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/unit-pricing-analysis-and-consumer-research/summary-of-consumer-research-and-unit-pricing-analysis",
+    "supports": "usual for bigger packs to be cheaper per unit (e.g. milk, beans), but 'this wasn't always true'."
+   },
+   {
+    "type": "regulator",
+    "url": "https://www.accc.gov.au/consumers/pricing/unit-prices-for-groceries",
+    "supports": "'Size isn't always the best way to tell if a product is the best value.'"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "سعر الوحدة يظهر عادة بخط أصغر على ملصق الرف؛ قارن بالوحدة نفسها (نصيحة تحريرية)",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://www.wa.gov.au/government/announcements/the-commissioner-dont-let-the-price-tags-fool-you-check-the-unit-price",
+    "supports": "'Usually displayed in smaller print on the shelf label, the unit price shows the cost per kilogram, litre, 100 grams or item.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/unit-pricing-information-for-consumers/unit-pricing-information-for-consumers",
+    "supports": "'The unit price of a product can usually be found beneath the total packet price listed on a shelf-label'; 'Remember to check the unit price'."
+   },
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/unit-pricing-analysis-and-consumer-research/summary-of-consumer-research-and-unit-pricing-analysis",
+    "supports": "Different unit measurements for the same product type 'made it hard for shoppers to compare on a like-for-like basis'."
+   }
+  ]
+ }
+]

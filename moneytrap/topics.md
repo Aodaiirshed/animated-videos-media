@@ -20,6 +20,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-12 | 13 | بطاقة هدية بمئة… فلماذا دفع أربعين من جيبه؟ (GPT pitch: store-only gift cards, EP12 review) | gift-cards | reviews/2026-12-12-mt-gift-cards |
 | 2026-12-13 | 14 | وفّر ثلاثين… فلماذا دفع خمسين زيادة؟ (GPT pitch: bundles, EP13 review) | bundle-deal | reviews/2026-12-13-mt-bundle-deal |
 | 2026-12-14 | 15 | ختمان هدية… وما زالت أمامه عشر قهوات (GPT pitch: head-start stamp cards, EP14 review) | stamp-card | reviews/2026-12-14-mt-stamp-card |
+| 2026-12-15 | 16 | حجم عائلي… ومع ذلك دفع سامي أكثر (GPT pitch: family size vs unit price, EP15 review) | family-size | reviews/2026-12-15-mt-family-size |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

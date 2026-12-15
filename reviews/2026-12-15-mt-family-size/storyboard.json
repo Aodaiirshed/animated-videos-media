@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 3.192,
+  "narration": "حجمٌ عائليّ… ومع ذلك دفعَ سامي أكثر.",
+  "visual": "Frame 0: store shelf; wide family cheese pack swings in glowing next to a separate small pack (both visible). Gold «عائليّ» badge slams on the big pack (عائليّ); Sami appears and coins fly from him into the big pack (دفعَ); red up-arrow over it (أكثر)."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.483,
+  "t1": 9.713,
+  "narration": "أمامَه علبتانِ من الجُبنة. الصغيرةُ ربعُ كيلو بخمسة، والعائليّةُ نصفُ كيلو باثنَي عشر.",
+  "visual": "Two packs on the upper shelf (علبتان), wedges wobble (الجبنة). Small pack drops onto a kitchen scale, LCD rolls to 250 g (الصغيرة/ربع), tag 5 (بخمسة). Family pack (twice as wide) drops onto its scale, 500 g (والعائلية/نصف), tag 12 (باثني عشر). Sami between them."
+ },
+ {
+  "scene": "choice",
+  "t0": 9.963,
+  "t1": 13.799,
+  "narration": "أخذَ العائليّةَ فورًا… فالأكبرُ أوفرُ دائمًا، أليس كذلك؟",
+  "visual": "Family pack flies into Sami's cart (أخذ/فورًا), small pack + 5 tag left behind and dimmed. Thought bubble: big > small «الأكبر أوفر» (فالأكبر), green ✓ (دائمًا); bubble wobbles and ✓ turns to a red «؟» (أليس كذلك)."
+ },
+ {
+  "scene": "reveal",
+  "t0": 14.091,
+  "t1": 22.202,
+  "narration": "لكنْ هذه هي اللعبة: علبتانِ صغيرتان تُعطيانِه نصفَ الكيلو نفسَه بعشرة. فدفعَ اثنينِ زيادةً على الكمّيةِ نفسِها.",
+  "visual": "Red flash (لكن); «هذه هي اللعبة» arrives with two scales and the family pack (500 g, tag 12, chip 12 as baseline). Two small packs drop on the right scale one by one, 250→500 g (علبتان/صغيرتان). Signature: the family pack splits into two halves identical to the small packs, big «=» (نفسه). Tags 5 + 5, green chip 10 (بعشرة). Red «+2» chip on the 12 tag, two coins fall away (اثنين زيادة); both scales pulse (الكمية نفسها)."
+ },
+ {
+  "scene": "evidence",
+  "t0": 22.493,
+  "t1": 30.667,
+  "narration": "وفي مراجعةٍ لهيئةِ المنافسةِ البريطانية، كانت العبواتُ الكبيرةُ أرخصَ للغرامِ عادةً… لكنْ ليس دائمًا، ومن الأمثلة: الجُبن.",
+  "visual": "Heading card «مراجعة هيئة المنافسة البريطانية» + subtitle «سعر الغرام حسب حجم العبوة · رسم توضيحي» arrive with the first chart (bottle): three bars, small→large. Second chart (can) on كانت; the large-pack bars turn green and get ✓ (أرخص/عادة). Third chart (cheese) on لكن: its large bar shoots up red with ✕ (ليس دائمًا); cheese wedge + gold frame «مثال: الجبن» (الجبن). Source line CMA 2024."
+ },
+ {
+  "scene": "fair",
+  "t0": 30.958,
+  "t1": 35.141,
+  "narration": "فالحجمُ الكبيرُ غالبًا صفقةٌ جيّدة… لكنّ الحجمَ وحدَه ليس دليلًا.",
+  "visual": "Family pack glows green, «صفقة جيّدة» + «غالبًا» and ✓; on لكن the label flips to «الحجم وحده», a measuring tape runs across the pack (size, not price), red «؟» and «ليس دليلًا» (ليس دليلًا). Sami reacts."
+ },
+ {
+  "scene": "payoff",
+  "t0": 35.432,
+  "t1": 40.673,
+  "narration": "انظرْ إلى السعرِ الصغيرِ على ملصقِ الرّف: سعرُ كلِّ مئةِ غرام. وقارِنْ بالوحدةِ نفسِها.",
+  "visual": "Shelf edge with two shelf labels (12 / 5) under the packs; «سعر الوحدة» heading with the content. Magnifier slides onto the small unit-price line of the 12 label: 2.40/100g (الصغير/ملصق الرف); both unit lines light up (سعر كل مئة غرام). Labels slide side by side: green ✓ on 2.00/100 g, red ✕ on 2.40/100 g; «الوحدة نفسها»."
+ },
+ {
+  "scene": "outro",
+  "t0": 41.006,
+  "t1": 43.303,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», both packs with their shelf labels and unit prices, Sami nods, ✓; slogan words light up in sync, «الثمن» in gold."
+ }
+]
