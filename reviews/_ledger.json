@@ -232,5 +232,11 @@
   "channel": "daftarnoor",
   "gpt_sha256": "264c684663913c8d0aa375591904c6075dc799e534d4cf37f7ca8b184b1d65b2",
   "recorded_at": "2026-12-14T20:17:12+00:00"
+ },
+ {
+  "folder": "2026-12-14-mt-stamp-card",
+  "channel": "moneytrap",
+  "gpt_sha256": "b7ea20961089a1069c9d2ef00cca85f99d74c49bcb18958ac4db82ca390f8c79",
+  "recorded_at": "2026-12-15T11:52:53+00:00"
  }
 ]
