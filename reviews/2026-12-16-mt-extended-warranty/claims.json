@@ -1,0 +1,131 @@
+[
+ {
+  "id": "c1",
+  "text": "قصة سامي (غسالة بضمان مصنع سنة، وحماية إضافية لسنتين بمئة وخمسين تبدأ يوم الشراء) مثال توضيحي بأسعار وشروط وهمية، بلا متجر أو علامة تجارية",
+  "where": "label",
+  "scene": "situation",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://consumer.ftc.gov/articles/warranties",
+    "supports": "'When you buy a car, home, or major appliance, a seller may offer an extended warranty or service contract.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://consumerprotection.wa.gov.au/announcements/the-commissioner-extended-warranties-worth-it-or-worthless",
+    "supports": "'with the purchase often comes the question, \"would you like to add an extended warranty?\"'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "في المثال: الخطة تبدأ يوم الشراء فتتداخل سنتها الأولى مع ضمان المصنع؛ الإضافة الحقيقية سنة واحدة (حساب من المثال)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://consumer.ftc.gov/articles/warranties",
+    "supports": "'Extended warranties and service contracts cover repairs and/or maintenance for a set amount of time, but your warranty may cover the same repairs for the same time.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://consumerprotection.wa.gov.au/announcements/the-commissioner-extended-warranties-worth-it-or-worthless",
+    "supports": "'Effectively, an extended warranty could mean you're paying for cover you're already getting.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/extended-warranties-what-you-need-to-know-before-you-buy/extended-warranties",
+    "supports": "'Products typically come with a standard manufacturer's warranty which might be enough for your needs.'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "هيئة التجارة الفيدرالية الأمريكية: قد يغطي ضمانك الإصلاحات نفسها في المدة نفسها",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://consumer.ftc.gov/articles/warranties",
+    "supports": "'your warranty may cover the same repairs for the same time.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://consumerprotection.wa.gov.au/announcements/the-commissioner-extended-warranties-worth-it-or-worthless",
+    "supports": "'you're paying for cover you're already getting.'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "دراسة ميدانية: المستهلكون بالغوا كثيرًا في تقدير احتمال العطل وكلفته (Huysentruyt & Read, J Risk Uncertain 2010)",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "peer-reviewed",
+    "url": "https://doi.org/10.1007/s11166-010-9094-9",
+    "supports": "Journal of Risk and Uncertainty 40(3):197-218 (2010)."
+   },
+   {
+    "type": "paper",
+    "url": "https://ideas.repec.org/p/dur/durham/2008_02.html",
+    "supports": "'consumers greatly overestimate both the likelihood and the cost of product breakdown.'"
+   },
+   {
+    "type": "university",
+    "url": "https://www.hhs.se/news/site-publications/2010/2010-how-do-people-value-extended-warranties/",
+    "supports": "Stockholm School of Economics publication listing of the same paper."
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "الحماية الإضافية قد تستحق ثمنها إن أضافت تغطية لا تملكها (بعد انتهاء الضمان القياسي)",
+  "where": "label",
+  "scene": "fair",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/extended-warranties-what-you-need-to-know-before-you-buy/extended-warranties",
+    "supports": "'They can cover the cost of repair or replacement after the standard warranty has expired.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://consumerprotection.wa.gov.au/announcements/the-commissioner-extended-warranties-worth-it-or-worthless",
+    "supports": "'An extended warranty might offer you extra peace of mind but it might not always deliver the coverage and protection you're expecting.'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "نصيحة: اسأل متى تبدأ الحماية وماذا تضيف بعد ضمان المصنع (المدة، المغطى، الكلفة)",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://consumer.ftc.gov/articles/warranties",
+    "supports": "'Length of coverage. Will the warranty last for a certain amount of time?' / 'If they aren't listed, assume they aren't covered.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://www.gov.uk/government/publications/extended-warranties-what-you-need-to-know-before-you-buy/extended-warranties",
+    "supports": "'How long is the standard manufacturer's warranty?' and 'check its total cost against the cost of buying a replacement product.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://consumerprotection.wa.gov.au/announcements/the-commissioner-extended-warranties-worth-it-or-worthless",
+    "supports": "'Always check the rules, as some claims during the manufacturer's warranty could cancel the extended warranty that you paid extra for.'"
+   }
+  ]
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.129,
+  "t1": 2.871,
+  "narration": "دفعَ ثَمَنَ سنتين… واشترى سنةً واحدة.",
+  "visual": "Frame 0: glowing washing machine, gold «150» tag swinging, a 24-cell gold strip «حماية لسنتين» already filling; coins fly from the tag into the strip (دفعَ). At «واشترى» the steel-blue maker's shield slides onto the first 12 cells, which turn red («مغطّاة أصلًا»); «الجديد فعلًا» bracket lands on the remaining 12 gold cells (سنةً واحدة); red flash."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.129,
+  "t1": 11.722,
+  "narration": "اشترى سامي غسّالة، ومعها ضمانُ المَصْنَعِ لسنةٍ كاملة. وعندَ الدفع، عرضَ عليه البائعُ حمايةً لسنتينِ بمئةٍ وخمسين… فوافقَ فورًا.",
+  "visual": "Appliance store. Sami walks in; washer pops (غسّالة); maker's shield «ضمان المصنع» drops on it (ومعها) and a 12-cell blue strip «سنة كاملة» fills (لسنةٍ كاملة). Camera slides to the till (الدفع): POS terminal, offer card «حماية إضافية؟» with gold plan shield (حمايةً) and «لسنتين»; «150» tag lands (بمئةٍ وخمسين); terminal turns ✓ and coins fly (فوافقَ فورًا)."
+ },
+ {
+  "scene": "reveal",
+  "t0": 11.981,
+  "t1": 19.547,
+  "narration": "لكنْ هذه هي اللعبة: الخطّةُ تبدأُ يومَ الشراء. فسنتُها الأولى يغطّيها ضمانُ المَصْنَعِ أصلًا. والجديدُ فعلًا سنةٌ واحدة.",
+  "visual": "Timeline. Red flash (لكنْ), «هذه هي اللعبة». White purchase-day pin + «يوم الشراء» on the right; the plan strip grows 24 months leftward from that pin (تبدأُ يومَ الشراء). The maker's 12-month strip appears above (يغطّيها) and drops exactly onto the plan's first year (المصنع): overlap turns red, «مغطّاة أصلًا». The second year glows gold «الجديد فعلًا» + badge «سنةٌ واحدة» (سنةٌ واحدة). Signature moment: the drop-and-lock of the two first-year strips."
+ },
+ {
+  "scene": "evidence",
+  "t0": 19.849,
+  "t1": 29.232,
+  "narration": "وتنبّهُ هيئةُ التجارةِ الأمريكيّة: قد يغطّي ضمانُك الإصلاحاتِ نفسَها في المدّةِ نفسِها. وفي دراسةٍ ميدانيّة، بالغَ المشترونَ في تقديرِ احتمالِ العُطلِ وكُلفتِه.",
+  "visual": "Doc card «هيئة التجارة الفيدرالية الأمريكية»; shields «ضمانك» and «الخطة الإضافية» pop; a wrench under each + «=» (الإصلاحات نفسَها); two equal strips + «=» (المدّة نفسِها) — equals joins repairs/periods only. Source line FTC. Clean slide to «دراسة ميدانية»: «ما يتوقّعه المشترون / أكبر من الواقع», two red balloons inflate (lightning = breakdown odds, banknotes = repair cost) on العُطل / كُلفتِه. Source Huysentruyt & Read 2010."
+ },
+ {
+  "scene": "fair",
+  "t0": 29.491,
+  "t1": 33.307,
+  "narration": "والحمايةُ الإضافيّةُ قد تستحقُّ ثمنَها… إن أضافت ما لا تملكُه.",
+  "visual": "«قد تستحق ثمنها» (green) + «إن أضافت ما لا تملكه». Blue year-one strip with a dashed empty slot for year two; the gold plan strip + shield drop into the gap and click (أضافت … تملكُه), green ✓. Sami nods."
+ },
+ {
+  "scene": "payoff",
+  "t0": 33.566,
+  "t1": 37.841,
+  "narration": "فاسألْ قبل أن تدفع: متى تبدأُ الحماية؟ وماذا تضيفُ بعدَ ضمانِ المَصْنَع؟",
+  "visual": "«قبل أن تدفع»; checklist card: ١ «متى تبدأ الحماية؟» (pin slides to purchase day), ٢ «وماذا تضيف بعد ضمان المصنع؟» — the maker's year dims and the year after it lights up «الإضافة الحقيقية»."
+ },
+ {
+  "scene": "outro",
+  "t0": 38.1,
+  "t1": 40.15,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», red+gold strip, both shields, washer, Sami nods; slogan words light up in sync, gold flash on «الثمن»."
+ }
+]
