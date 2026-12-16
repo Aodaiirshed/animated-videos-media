@@ -107,3 +107,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-15 · for channel/topics-covered.md
 | 2026-12-15 | WonderSynapse | Why cold makes teeth hurt (enamel has no nerves; dentin tubules hold fluid leading to nerve-rich pulp; cold shifts the fluid outward and fires nerve endings near the pulp = hydrodynamic theory, leading explanation; enamel + gums normally cover tubules, wear/recession exposes them) | videos/2026-12-15/wonder-teeth-cold.mp4 |
+
+## 2026-12-16 · for channel/autopilot-log.md
+| 2026-12-16 16:00 | WONDER | phosphenes | No light got in. Your eye saw it anyway. | V3; TOPIC: pressure phosphenes 71/90; HOOK: contradiction; HOOKTEST: cutaway; QC: 87 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked 18.9 dB under, −14.5 LUFS; VOICE: Gemini Kore $0.0087; LEN 42 s; GPT review: teeth-cold answered | YT jr878bTeniI (publishAt 18:00); TikTok + IG scheduled 18:00 | 448bfb00-839b-43f2-a7bd-3d810b8fa42c | loop ending |
+
+## 2026-12-16 · for channel/topics-covered.md
+| 2026-12-16 | WonderSynapse | Why you see colours when you rub your eyes (pressure phosphenes: pressure deforms the retina → cells fire → brain reads it as light; tugged retina = flashes, see a doctor) | videos/2026-12-16/wonder-phosphenes.mp4 |

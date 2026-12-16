@@ -1,0 +1,35 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 42.12,
+ "words": 127,
+ "wpm": 180.9,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.031,
+  "changed": [
+   {
+    "script": "lightsensing",
+    "heard": "light sensing"
+   },
+   {
+    "script": "its",
+    "heard": "it"
+   },
+   {
+    "script": "phosphenes",
+    "heard": "phosphines"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "No  light  got  in,  your  eye  saw  it  anyway.  Rub  your  closed  eyes  and  colors  bloom  in  the  dark.  So  where  are  they  from?  At  the  back  of  your  eye  sits  the  retina,  a  thin  layer  of  light -sensing  cells.  Light  hits  those  cells,  they  fire,  and  the  optic  nerve  carries  that  to  your  brain.  But  pressing  on  the  eye  deforms  the  retina,  and  that  makes  it  cells  fire  too.  Your  brain  can't  tell  what  set  them  off.  Retina  signals  read  as  light.  These  are  pressure  phosphines.  Most  vision  scientists  think  they  start  here.  So  why  do  eye  doctors  care  about  a  flash?  Because  a  retina  being  tugged  can  fire  the  same  way,  with  no  rubbing  at  all.  No  light  got  in,  your  retina  just  said  there  was."
+ },
+ "verdict": "PASS"
+}
