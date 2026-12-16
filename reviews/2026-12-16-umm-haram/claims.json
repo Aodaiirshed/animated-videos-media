@@ -1,0 +1,192 @@
+[
+ {
+  "id": "c1",
+  "text": "People of this Ummah riding the sea like kings on thrones",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:2788",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Jihad)",
+    "number": "2788-2789",
+    "grading": "sahih",
+    "supports": "ناس من أمتي عرضوا علي غزاة في سبيل الله يركبون ثبج هذا البحر ملوكا على الأسرة"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:2799",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Jihad)",
+    "number": "2799-2800",
+    "grading": "sahih",
+    "supports": "أناس من أمتي عرضوا علي يركبون هذا البحر الأخضر كالملوك على الأسرة"
+   },
+   {
+    "url": "https://dorar.net/h/yoKBehX8?osoul=1",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Dorar asl, [صحيح])",
+    "number": "1912",
+    "grading": "sahih",
+    "supports": "أريت قوما من أمتي يركبون ظهر البحر كالملوك على الأسرة"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The Prophet ﷺ saw them in his sleep and woke laughing; Umm Haram asked him to pray that she be among them",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://dorar.net/hadith/sharh/2884",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Ta'bir; Dorar: [صحيح], takhrij Bukhari 7001-7002 + Muslim 1912)",
+    "number": "7001-7002",
+    "grading": "sahih",
+    "supports": "نام رسول الله ﷺ ثم استيقظ وهو يضحك… ادع الله أن يجعلني منهم"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:2788",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Jihad)",
+    "number": "2788-2789",
+    "grading": "sahih",
+    "supports": "ثم استيقظ وهو يضحك… ادع الله أن يجعلني منهم"
+   },
+   {
+    "url": "https://dorar.net/h/yoKBehX8?osoul=1",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Dorar asl, [صحيح])",
+    "number": "1912",
+    "grading": "sahih",
+    "supports": "استيقظ وهو يضحك… ادع الله أن يجعلني منهم"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "He prayed for her; slept again, saw others; she asked again; he said: you are among the first",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:2788",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Jihad)",
+    "number": "2788-2789",
+    "grading": "sahih",
+    "supports": "فدعا لها… ثم وضع رأسه ثم استيقظ وهو يضحك… ادع الله أن يجعلني منهم، قال: أنت من الأولين"
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/2884",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Ta'bir; Dorar: [صحيح], takhrij Bukhari 7001-7002 + Muslim 1912)",
+    "number": "7001-7002",
+    "grading": "sahih",
+    "supports": "فدعا لها… قال: أنت من الأولين"
+   },
+   {
+    "url": "https://dorar.net/h/yoKBehX8?osoul=1",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Dorar asl, [صحيح])",
+    "number": "1912",
+    "grading": "sahih",
+    "supports": "قال: أنت من الأولين"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Years later, in the time of Mu'awiya, the Muslims went on their first sea campaign and she was with them",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:2799",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Jihad)",
+    "number": "2799-2800",
+    "grading": "sahih",
+    "supports": "فخرجت مع زوجها عبادة بن الصامت غازيا أول ما ركب المسلمون البحر مع معاوية"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:2788",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Jihad)",
+    "number": "2788-2789",
+    "grading": "sahih",
+    "supports": "فركبت البحر في زمان معاوية بن أبي سفيان"
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/2884",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Ta'bir; Dorar: [صحيح], takhrij Bukhari 7001-7002 + Muslim 1912)",
+    "number": "7001-7002",
+    "grading": "sahih",
+    "supports": "فركبت البحر في زمان معاوية بن أبي سفيان"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "When she came out of the sea she fell from her mount and died",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:2788",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Jihad)",
+    "number": "2788-2789",
+    "grading": "sahih",
+    "supports": "فصرعت عن دابتها حين خرجت من البحر فهلكت"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:2799",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Jihad)",
+    "number": "2799-2800",
+    "grading": "sahih",
+    "supports": "فقربت إليها دابة لتركبها فصرعتها فماتت"
+   },
+   {
+    "url": "https://dorar.net/h/yoKBehX8?osoul=1",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Dorar asl, [صحيح])",
+    "number": "1912",
+    "grading": "sahih",
+    "supports": "فصرعتها فاندقت عنقها"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Visual: ships with empty glowing thrones/canopies; no people drawn; the dream shown as light, not as a figure",
+  "where": "visual",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:2788",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Jihad)",
+    "number": "2788-2789",
+    "grading": "sahih",
+    "supports": "ملوكا على الأسرة"
+   },
+   {
+    "url": "https://dorar.net/h/yoKBehX8?osoul=1",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Dorar asl, [صحيح])",
+    "number": "1912",
+    "grading": "sahih",
+    "supports": "كالملوك على الأسرة"
+   }
+  ]
+ }
+]
