@@ -262,5 +262,11 @@
   "channel": "moneytrap",
   "gpt_sha256": "aaf8c1724dca324df6ad0c50a8a42114e2ccf0990a48a86c10bb8cee9a2ac41f",
   "recorded_at": "2026-12-16T11:52:58+00:00"
+ },
+ {
+  "folder": "2026-12-15-teeth-cold",
+  "channel": "wondersynapse",
+  "gpt_sha256": "d56d0021ae2e2d20fd8df49b40cf379fe3db1d71591a1c2afdfc48d6ba77fc3e",
+  "recorded_at": "2026-12-16T13:15:07+00:00"
  }
 ]
