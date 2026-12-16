@@ -256,5 +256,11 @@
   "channel": "secretfootfiles",
   "gpt_sha256": "397eecebf82e7deefc21928bbd275c1f49409665f5b13134a4a35c51d862c585",
   "recorded_at": "2026-12-16T08:45:25+00:00"
+ },
+ {
+  "folder": "2026-12-15-mt-family-size",
+  "channel": "moneytrap",
+  "gpt_sha256": "aaf8c1724dca324df6ad0c50a8a42114e2ccf0990a48a86c10bb8cee9a2ac41f",
+  "recorded_at": "2026-12-16T11:52:58+00:00"
  }
 ]
