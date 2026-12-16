@@ -1,0 +1,214 @@
+[
+ {
+  "id": "c1",
+  "text": "Liverpool fans burned Gerrard's shirt in July 2005, about six weeks after he lifted the Champions League as captain (Istanbul, 25 May 2005)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishexaminer.com/sport/soccer/arid-10124676.html",
+    "type": "article",
+    "supports": "9 Jul 2005: 'The sight of Liverpool fans burning the player's shirt'"
+   },
+   {
+    "url": "https://www.goal.com/de/meldungen/steven-gerrard-fans-liverpool-ftr-wechsel-chelsea-england/vex56111wx1y1mlpcilq0h9c1",
+    "type": "article",
+    "supports": "TV crews filmed Liverpool fans burning his shirts outside the stadium, week of 4 Jul 2005"
+   },
+   {
+    "url": "https://www.empireofthekop.com/2017/07/05/5-july-2005-the-day-steven-gerrard-threatened-to-break-lfc-hearts/",
+    "type": "article",
+    "supports": "'A number of those shirts were burned out of anger' (5 Jul 2005)"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/822",
+    "type": "article",
+    "supports": "BBC timeline: 25.05.05 Champions League win, Istanbul; 'How can I think of leaving Liverpool after a night like this?'"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/821",
+    "type": "article",
+    "supports": "Liverpool Echo 06.07.2005: 'the skipper, who lifted the European Cup in Istanbul only six weeks ago'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "25 May 2005, Istanbul: Liverpool trailed AC Milan 3-0 at half-time, got back to 3-3 and won on penalties; Gerrard (captain) lifted the cup",
+  "where": "narration",
+  "scene": "istanbul",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://liverpoolfc.com/news/inside-half-time-liverpools-istanbul-2005-miracle-steven-gerrard",
+    "type": "official",
+    "supports": "'trailed 3-0 to AC Milan at half-time'; 'get back to 3-3 and then defeat Milan in a penalty shootout'; 'The captain netted'"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/822",
+    "type": "article",
+    "supports": "'they trailed 3-0 at the break'; 'victory on penalties over AC Milan'; 'as he lifted the European Cup'"
+   },
+   {
+    "url": "https://www.uefa.com/uefachampionsleague/news/0280-17ceaf2aac02-1283b26b920c-1000--steven-gerrard-on-liverpool-s-road-to-the-2005-uefa-champion",
+    "type": "official",
+    "supports": "Gerrard on Liverpool's road to the 2005 UEFA Champions League title"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "In July 2005 Liverpool offered a club-record £100,000 a week; Gerrard turned it down",
+  "where": "narration",
+  "scene": "offer",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.lfchistory.net/articles/822",
+    "type": "article",
+    "supports": "04.07.05 'an offer of £100,000-a-week - a club record'; 05.07.05 club statement 'he will not accept our offer'"
+   },
+   {
+    "url": "https://www.irishtimes.com/news/liverpool-reject-chelsea-s-record-bid-1.1179615",
+    "type": "article",
+    "supports": "5 Jul 2005: Liverpool reported to have offered £100,000 a week"
+   },
+   {
+    "url": "https://archive.thedailystar.net/2005/07/06/d50706041340.htm",
+    "type": "article",
+    "supports": "6 Jul 2005: Gerrard 'turning down a new £100,000-a-week contract'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Chelsea bid a reported £32m, a British record (previous record Ferdinand £29.1m)",
+  "where": "narration",
+  "scene": "bid",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/news/liverpool-reject-chelsea-s-record-bid-1.1179615",
+    "type": "article",
+    "supports": "'tabled a British-record bid of £32 million'; Parry confirms bid will be rejected"
+   },
+   {
+    "url": "https://www.arabnews.com/node/269763",
+    "type": "article",
+    "supports": "Reuters 9 Jul 2005: offer 'reported in the media at 32 million pounds'"
+   },
+   {
+    "url": "https://archive.thedailystar.net/2005/07/06/d50706041340.htm",
+    "type": "article",
+    "supports": "record bid; previous record Rio Ferdinand £29.1m"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "That same night (5 July 2005) Gerrard changed his mind; announced 6 July; signed a four-year deal (to 2009)",
+  "where": "narration",
+  "scene": "night",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.empireofthekop.com/2017/07/05/5-july-2005-the-day-steven-gerrard-threatened-to-break-lfc-hearts/",
+    "type": "article",
+    "supports": "'At 11pm on 5 July, Gerrard decided he would stay'"
+   },
+   {
+    "url": "https://www.goal.com/de/meldungen/steven-gerrard-fans-liverpool-ftr-wechsel-chelsea-england/vex56111wx1y1mlpcilq0h9c1",
+    "type": "article",
+    "supports": "changed his mind the same night; new contract to 2009 signed on the Friday"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/821",
+    "type": "article",
+    "supports": "Liverpool Echo 06.07.2005: 'a complete u-turn', announced Wednesday morning"
+   },
+   {
+    "url": "https://www.arabnews.com/node/269763",
+    "type": "article",
+    "supports": "Reuters: new deal until 2009; Gerrard: 'It's nice to sign a four-year deal with no clauses...'"
+   },
+   {
+    "url": "https://www.irishexaminer.com/sport/soccer/arid-10124676.html",
+    "type": "article",
+    "supports": "'committed himself for four years to the club'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "April 2014 (nine years later): Liverpool top of the league with three games left before facing Chelsea at Anfield",
+  "where": "narration",
+  "scene": "top",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2019/04/27/day-steven-gerrards-infamous-slip-hands-manchester-city-premier-league-title-2014",
+    "type": "article",
+    "supports": "'five points clear at the top of the table with just three games left to play'"
+   },
+   {
+    "url": "https://m.washingtontimes.com/news/2014/apr/27/man-city-puts-pl-trophy-pursuit-back-in-own-hands/",
+    "type": "article",
+    "supports": "AP 27 Apr 2014: Liverpool 'still tops the standings'; two games remaining after the match"
+   },
+   {
+    "url": "https://www.uefa.com/news-media/news/0214-0e8a639ca805-f47ca3a5f428-1000--chelsea-stun-liverpool-city-close-on-leaders",
+    "type": "official",
+    "supports": "'leaders Liverpool FC', 27 Apr 2014, Anfield"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Gerrard slipped just before half-time; Demba Ba ran through and scored; Chelsea won 2-0 (Willian second)",
+  "where": "narration",
+  "scene": "slip",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.the42.ie/chelsea-beat-liverpool-gerrard-1436053-Apr2014/",
+    "type": "article",
+    "supports": "AFP: first-half injury time; 'Ba stole in, racing through'; 0-2"
+   },
+   {
+    "url": "https://www.uefa.com/news-media/news/0214-0e8a639ca805-f47ca3a5f428-1000--chelsea-stun-liverpool-city-close-on-leaders",
+    "type": "official",
+    "supports": "Ba in added time; 2-0; Willian"
+   },
+   {
+    "url": "https://www.si.com/soccer/2019/04/27/day-steven-gerrards-infamous-slip-hands-manchester-city-premier-league-title-2014",
+    "type": "article",
+    "supports": "Ba scored 'just seconds before half-time'"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Manchester City won the 2013-14 title by two points; Gerrard never won the league with Liverpool (left 2015)",
+  "where": "narration",
+  "scene": "title",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://m.washingtontimes.com/news/2014/may/11/liverpool-beats-newcastle-comes-up-short-in-epl/",
+    "type": "article",
+    "supports": "AP 11 May 2014: Liverpool 'two points behind champion Manchester City'"
+   },
+   {
+    "url": "https://www.planetsport.com/soccer/news/how-close-steven-gerrard-winning-premier-league-with-liverpool",
+    "type": "article",
+    "supports": "Liverpool 2nd on 84; Gerrard 'never managed to lift that Premier League title'"
+   },
+   {
+    "url": "https://www.espn.com/soccer/story/_/id/37425773/steven-gerrard-make-break-2014-resulted-liverpool-exit",
+    "type": "article",
+    "supports": "left Liverpool 2015 for LA Galaxy"
+   }
+  ]
+ }
+]

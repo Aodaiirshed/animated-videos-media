@@ -1,0 +1,60 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 49.15,
+ "words": 130,
+ "wpm": 158.7,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.108,
+  "changed": [
+   {
+    "script": "threenil",
+    "heard": "three nailed"
+   },
+   {
+    "script": "clubrecord hundred thousand",
+    "heard": "club record 100 000"
+   },
+   {
+    "script": "bid a",
+    "heard": "bitter"
+   },
+   {
+    "script": "thirtytwo",
+    "heard": "32"
+   },
+   {
+    "script": "fouryear",
+    "heard": "four year"
+   },
+   {
+    "script": "ba",
+    "heard": "bar"
+   },
+   {
+    "script": "twonil",
+    "heard": "2 0"
+   }
+  ],
+  "names_checked": [
+   "Steven",
+   "Gerrard's",
+   "Champions",
+   "League",
+   "Liverpool",
+   "July",
+   "British",
+   "Gerrard"
+  ],
+  "names_not_heard": [],
+  "transcript": "Fans  burned  Steven  Gerrard's  shirt  six  weeks  after  he  lifted  the  Champions  League  May  2005  Istanbul  three  nailed  down  at  halftime  his  Liverpool  come  back  and  win  it  in  July  Liverpool  offer  him  a  club  record  100 ,000  pounds  a  week.  He  says  no  Chelsea  bitter  reported  32  million  pounds  a  British  record  and  Liverpool  fans  set  his  shirt  on  fire  Then  that  same  night  he  changes  his  mind  a  four -year  deal  He  stays  nine  years  later  Liverpool  are  top  of  the  league  with  three  games  left  the  visitors  Chelsea  just  before  halftime  Gerrard  slips  Demba  bar  runs  through  and  scores  Liverpool  lose  2 -0  city  win  the  title  by  two  points  He  never  won  the  league  and  the  team  that  beat  him  that  day  was  the  one  he  said  no  to"
+ },
+ "verdict": "PASS"
+}
