@@ -1,0 +1,69 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 41.84,
+ "words": 118,
+ "wpm": 169.2,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Lech, Poznań (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.093,
+  "changed": [
+   {
+    "script": "twentyten",
+    "heard": "2010"
+   },
+   {
+    "script": "twentyoneyearold",
+    "heard": "21 year old"
+   },
+   {
+    "script": "lech poznań",
+    "heard": "lechpoznan"
+   },
+   {
+    "script": "sign",
+    "heard": "signed"
+   },
+   {
+    "script": "hattrick",
+    "heard": "hat trick"
+   },
+   {
+    "script": "fivetwo",
+    "heard": "5 2"
+   }
+  ],
+  "names_checked": [
+   "Robert",
+   "Lewandowski",
+   "Lech",
+   "Poznań",
+   "Poland",
+   "Allardyce's",
+   "Blackburn",
+   "Iceland",
+   "Europe",
+   "Borussia",
+   "Dortmund",
+   "May",
+   "Wigan",
+   "German",
+   "Cup",
+   "Bayern"
+  ],
+  "names_not_heard": [
+   "Lech",
+   "Poznań"
+  ],
+  "transcript": "Blackburn  wanted  Robert  Lewandowski,  then  a  volcano  erupted.  2010,  he's  a  21 -year -old  striker  at  Lechpoznan  in  Poland.  Sam  Allardyce's  Blackburn  make  him  an  offer.  He  books  a  flight  to  go  and  see  the  club.  Then  a  volcano  in  Iceland  erupts.  Its  ash  cloud  grounds  flights  across  northern  Europe.  His  flight  never  takes  off.  The  trip  never  happens.  That  summer,  Borussia  Dortmund  signed  him  instead.  Two  years  later,  May  2012,  Blackburn  lose  at  home  to  Wigan.  They're  relegated.  Five  days  later,  Lewandowski  scores  a  hat -trick  in  the  German  Cup  final.  Dortmund  beat  Bayern  5 -2  and  complete  the  league  and  Cup  double.  One  club  went  down,  one  striker  took  off.  And  it  started  with  a  flight  that  never  did."
+ },
+ "verdict": "FAIL"
+}

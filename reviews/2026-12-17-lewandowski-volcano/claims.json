@@ -1,0 +1,189 @@
+[
+ {
+  "id": "c1",
+  "text": "In 2010 Sam Allardyce's Blackburn wanted to sign Lewandowski and he had an offer",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishexaminer.com/sport/soccer/arid-30592577.html",
+    "type": "article",
+    "supports": "Allardyce: tried to sign Lewandowski from Lech Poznan in 2010; 'put forward to sign very strongly by our recruitment staff'"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/i-was-planning-to-fly-to-blackburn-to-see-how-the-club-looked-but-couldnt-because-of-the-volcano-dortmund-were-in-pole-position-to-sign-me-though-robert-lewandowski-reveals-why-premier-league-move-fell-through-in-2010",
+    "type": "article",
+    "supports": "Lewandowski: 'I had the offer and they were interested in taking me there'"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/27462/8695722/robert-lewandowski-almost-joined-sam-allardyces-blackburn",
+    "type": "article",
+    "supports": "Allardyce 'on the brink of signing Robert Lewandowski for Blackburn Rovers'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "In 2010 he was a 21-year-old striker at Lech Poznan, Poland",
+  "where": "narration",
+  "scene": "poznan",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/i-was-planning-to-fly-to-blackburn-to-see-how-the-club-looked-but-couldnt-because-of-the-volcano-dortmund-were-in-pole-position-to-sign-me-though-robert-lewandowski-reveals-why-premier-league-move-fell-through-in-2010",
+    "type": "article",
+    "supports": "'Just 21 at the time', Lech Poznan"
+   },
+   {
+    "url": "https://www.bvb.de/eng/News/Overview/Borussia-Dortmund-agree-terms-with-Lech-Poznan-for-Robert-Lewandowski/",
+    "type": "article",
+    "supports": "'The 21-year-old attacking player' from Lech Poznan"
+   },
+   {
+    "url": "https://www.uefa.com/uefaeuropaleague/news/0254-0d7c9c09e863-91fd50a18b09-1000--dortmund-dive-in-for-lewandowski",
+    "type": "article",
+    "supports": "'The 21-year-old has signed a four-year contract' (14 Jun 2010)"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "He planned/booked a flight to visit Blackburn",
+  "where": "narration",
+  "scene": "offer",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/i-was-planning-to-fly-to-blackburn-to-see-how-the-club-looked-but-couldnt-because-of-the-volcano-dortmund-were-in-pole-position-to-sign-me-though-robert-lewandowski-reveals-why-premier-league-move-fell-through-in-2010",
+    "type": "article",
+    "supports": "'I was planning to fly to Blackburn but couldn't because of the volcano'"
+   },
+   {
+    "url": "https://www.sport1.de/news/transfermarkt/2023/11/transfermarkt-das-hat-mein-leben-verandert-vulkanausbruch-verhinderte-lewandowski-wechsel",
+    "type": "article",
+    "supports": "Lewandowski to Times Sport (Nov 2023): 'Der Flug war gebucht, aber wir konnten nicht abreisen'"
+   },
+   {
+    "url": "https://bundesliga.com/en/bundesliga/news/robert-lewandowski-the-borussia-dortmund-years-klopp-bayern-munich-18081",
+    "type": "article",
+    "supports": "eruption grounded flights, 'one of which was due to take the Lech Poznan striker to English outfit Blackburn Rovers'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "A volcano in Iceland (Eyjafjallajokull) erupted and its ash cloud grounded flights across northern Europe; his trip did not happen",
+  "where": "narration",
+  "scene": "ash",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://bundesliga.com/en/bundesliga/news/robert-lewandowski-the-borussia-dortmund-years-klopp-bayern-munich-18081",
+    "type": "article",
+    "supports": "'An eruption of the Eyjafjallajokull volcano in Iceland grounded most of northern Europe's flights'"
+   },
+   {
+    "url": "https://www.sport1.de/news/transfermarkt/2023/11/transfermarkt-das-hat-mein-leben-verandert-vulkanausbruch-verhinderte-lewandowski-wechsel",
+    "type": "article",
+    "supports": "Icelandic volcano Eyjafjallajokull ash cloud paralysed parts of European air traffic"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/i-was-planning-to-fly-to-blackburn-to-see-how-the-club-looked-but-couldnt-because-of-the-volcano-dortmund-were-in-pole-position-to-sign-me-though-robert-lewandowski-reveals-why-premier-league-move-fell-through-in-2010",
+    "type": "article",
+    "supports": "ash clouds from the Eyjafjallajokull eruption suspended flights in and out of the UK; he couldn't visit"
+   },
+   {
+    "url": "https://www.irishexaminer.com/sport/soccer/arid-30592577.html",
+    "type": "article",
+    "supports": "Allardyce: 'his agent said he couldn't come over because of the ash cloud'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "That summer (June 2010) Borussia Dortmund signed him",
+  "where": "narration",
+  "scene": "dortmund",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/uefaeuropaleague/news/0254-0d7c9c09e863-91fd50a18b09-1000--dortmund-dive-in-for-lewandowski",
+    "type": "article",
+    "supports": "14 Jun 2010: Dortmund sign Lewandowski from Lech Poznan, four-year contract"
+   },
+   {
+    "url": "https://www.bvb.de/eng/News/Overview/Borussia-Dortmund-agree-terms-with-Lech-Poznan-for-Robert-Lewandowski/",
+    "type": "article",
+    "supports": "Dortmund agree terms with Lech Poznan; contract until 30 June 2014"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/i-was-planning-to-fly-to-blackburn-to-see-how-the-club-looked-but-couldnt-because-of-the-volcano-dortmund-were-in-pole-position-to-sign-me-though-robert-lewandowski-reveals-why-premier-league-move-fell-through-in-2010",
+    "type": "article",
+    "supports": "joined Dortmund in June 2010"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "7 May 2012 Blackburn lost 1-0 at home to Wigan and were relegated",
+  "where": "narration",
+  "scene": "relegated",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.aljazeera.com/sports/2012/5/7/blackburn-relegated-as-wigan-snatch-win",
+    "type": "article",
+    "supports": "AFP 7 May 2012: relegated after a 1-0 defeat at home to Wigan"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/blackburn-lose-and-are-relegated-1.1075394",
+    "type": "article",
+    "supports": "Irish Times: Blackburn lose and are relegated"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "12 May 2012 (five days later) Lewandowski scored a hat-trick as Dortmund beat Bayern 5-2 in the DFB-Pokal final, completing the league and cup double",
+  "where": "narration",
+  "scene": "final",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/news-media/news/0254-0d7dd478d434-8c1a68210a76-1000--dortmund-down-bayern-to-complete-double",
+    "type": "article",
+    "supports": "12 May 2012: Dortmund 5-2 Bayern, Lewandowski hat-trick, first league and cup double"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/7752618/dortmund-complete-double",
+    "type": "article",
+    "supports": "Sky Sports: Dortmund complete double"
+   },
+   {
+    "url": "https://bundesliga.com/en/bundesliga/news/robert-lewandowski-the-borussia-dortmund-years-klopp-bayern-munich-18081",
+    "type": "article",
+    "supports": "defended league crown 2011/12; DFB Cup with a hat-trick against Bayern in the final"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Causation not overstated: Lewandowski said Dortmund were already in pole position; Allardyce unsure if ash cloud or finances decided it. Narration says only that the trip never happened.",
+  "where": "narration",
+  "scene": "loop",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/i-was-planning-to-fly-to-blackburn-to-see-how-the-club-looked-but-couldnt-because-of-the-volcano-dortmund-were-in-pole-position-to-sign-me-though-robert-lewandowski-reveals-why-premier-league-move-fell-through-in-2010",
+    "type": "article",
+    "supports": "'They were already in pole position.'"
+   },
+   {
+    "url": "https://www.irishexaminer.com/sport/soccer/arid-30592577.html",
+    "type": "article",
+    "supports": "Allardyce cannot remember whether the ash cloud or the board's finances"
+   }
+  ]
+ }
+]
