@@ -1,0 +1,51 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.128,
+  "t1": 3.769,
+  "narration": "أَلْفانِ بخمسةٍ بالمئة… فلماذا أخذَ… ستّين؟",
+  "visual": "Frame 0: glowing navy cashback card (no brand) with a gold «5%» pill, gold «2000» price tag swinging; coins already pouring out of the card into a short stack on the left, next to a dashed 10-coin «100» ghost stack labelled «انتظر». At «ستّين» the real stack stops at 6 coins, red «60» chip + «أخذ», red flash and shake."
+ },
+ {
+  "scene": "situation",
+  "t0": 4.026,
+  "t1": 10.769,
+  "narration": "اختارَ سامي بطاقةً تُرجِعُ خمسةً بالمئة على البقالة. وفي ثلاثةِ أشهر، دفعَ بها ألفين كعادتِه… وانتظرَ مئة.",
+  "visual": "Sami walks in; the card flips into view (بطاقةً), «ترجع لك» + coins arc back to him (تُرجِعُ), «5%» pops (خمسةً); a grocery cart rolls in and fills (البقالة). Cut-pan to phase B: three calendar leaves pop one per word (وفي/ثلاثة/أشهر), a «دفع بالبطاقة» receipt rolls 0→2000 (ألفين), cart fills more (كعادتِه), thought bubble with a 10-coin stack filling and a gold «100» chip (وانتظرَ مئة)."
+ },
+ {
+  "scene": "reveal",
+  "t0": 11.026,
+  "t1": 20.692,
+  "narration": "لكنْ هذه هي اللعبة: للخمسةِ بالمئة سقف. أوّلُ ألفٍ أعطاه خمسين. وبعدَ السقف، صارَ المعدّلُ واحدًا بالمئة… والألفُ الثاني أعطاه عشرةً فقط.",
+  "visual": "Red flash (لكنْ), «هذه هي اللعبة». Two EQUAL green banknote blocks, each chipped «1000» (first on the right, RTL). Gold «5%» rides on the first block (للخمسة), a striped red cap wall drops between the blocks + «السقف» (سقف). «أول ألف» highlights, 5 gold coins drop + «+50» (خمسين). Badge slides left and smashes into the wall (وبعد السقف), turns into a grey «1%» on the second block (واحدًا), «الألف الثاني» highlights, 1 grey coin + «+10» (عشرةً). At «فقط» the headline swaps to a red «60» beside a struck-through «100». Signature moment: the 5% badge hitting the cap wall and dropping to 1%."
+ },
+ {
+  "scene": "evidence",
+  "t0": 20.991,
+  "t1": 33.321,
+  "narration": "وهذا ما تقولُه شروطُ بطاقاتٍ حقيقيّة: خمسةٌ بالمئة حتى حدٍّ معيّن، ثم واحد. وتحذّرُ هيئةُ حمايةِ المستهلكِ الماليّة الأمريكيّة من شروطٍ غامضةٍ أو مخفيّة… تحرمُ الناسَ مكافآتِهم.",
+  "visual": "Three unbranded card silhouettes fan out (بطاقاتٍ) over a «شروط البطاقة» sheet; a magnifier sweeps the highlighted row: «5%» ← cap bar «حتى حدّ معيّن» ← grey «1%» (each on its word). Source line: card terms, e.g. Chase Freedom Flex · U.S. Bank Cash+. Slide to «هيئة حماية المستهلك المالي الأمريكية» card; a «الشروط» sheet blurs (غامضة) and is covered (مخفية); coins flying to Sami bounce off a glass pane (تحرمُ الناسَ مكافآتِهم). Source line CFPB issue spotlight, May 2024."
+ },
+ {
+  "scene": "fair",
+  "t0": 33.577,
+  "t1": 36.703,
+  "narration": "والسقفُ ليس خِداعًا… لكنّه يغيّرُ الحساب.",
+  "visual": "«مكتوب في الشروط» + green «ليس خداعًا» with a check on a terms sheet showing the cap bar; a calculator flips 100 → red 60 (يغيّرُ الحساب) with «لكنه يغيّر الحساب»."
+ },
+ {
+  "scene": "payoff",
+  "t0": 36.96,
+  "t1": 42.937,
+  "narration": "فاسألْ قبل أن تختار: عندَ أيِّ حدٍّ يتوقّفُ هذا المعدّل؟ ولا تُنفقْ أكثرَ لتطاردَ المكافأة.",
+  "visual": "«قبل أن تختار»; question card «عند أي حدّ يتوقف المعدّل؟»; the 5% pill slides along a spending bar under a magnifier and stops at a red cap bar with «؟». Then a cart: extra items fly in (تُنفقْ), red stamp «لا تُنفق أكثر» and the items bounce out (أكثرَ); a coin dangling on a stick in front of the cart gets a red ✕ (المكافأة)."
+ },
+ {
+  "scene": "outro",
+  "t0": 43.193,
+  "t1": 45.0,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "«الفخ المالي» logo, card with «5%», cap wall between a 5-coin gold stack and a 1-coin grey stack; slogan words light up on their word times, «الثمن» gold + gold flare."
+ }
+]

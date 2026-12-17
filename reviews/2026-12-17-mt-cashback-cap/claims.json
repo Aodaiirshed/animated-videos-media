@@ -1,0 +1,126 @@
+[
+ {
+  "id": "c1",
+  "text": "قصة سامي (بطاقة تعد بخمسة بالمئة على البقالة، إنفاق ألفين في ثلاثة أشهر، سقف عند ألف) مثال توضيحي بشروط وهمية، بلا مصدر بطاقة أو بنك مسمّى",
+  "where": "label",
+  "scene": "situation",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "official company terms",
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+    "supports": "'Activate each quarter to earn 5% cash back on up to $1,500 in combined purchases.' (real capped-rate structure the example is modelled on)"
+   },
+   {
+    "type": "official company terms",
+    "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card",
+    "supports": "'on your first $2,000 in combined eligible purchases each quarter on two categories you choose.'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "في المثال: أول ألف بخمسة بالمئة = خمسون، والألف الثاني بواحد بالمئة = عشرة، المجموع ستون بدل مئة (حساب من المثال)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "official company terms",
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+    "supports": "'you go back to earning 1% Cash Back rewards for each $1 spent, with no maximum.'"
+   },
+   {
+    "type": "official company terms",
+    "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card",
+    "supports": "'Purchases over $2,000 in the 5% categories will earn 1% cash back.'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "في شروط بطاقات حقيقية: خمسة بالمئة حتى حد معين ثم واحد بالمئة",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "official company terms",
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+    "supports": "'Earn 5% cash back on up to $1,500 in rotating categories each quarter you activate.' / 'you go back to earning 1%'"
+   },
+   {
+    "type": "official company terms",
+    "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card",
+    "supports": "'Purchases over $2,000 in the 5% categories will earn 1% cash back.'"
+   },
+   {
+    "type": "consumer review",
+    "url": "https://www.nerdwallet.com/reviews/credit-cards/citi-custom-cash",
+    "supports": "'up to the first $500 spent, 1% cash back thereafter.'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "مكتب الحماية المالية للمستهلك الأمريكي (CFPB): شروط غامضة أو مخفية تحرم المستهلكين من المكافآت",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-report-highlights-consumer-frustrations-with-credit-card-rewards-programs",
+    "supports": "'Credit card issuers impose vague or hidden conditions that keep consumers from receiving rewards'"
+   },
+   {
+    "type": "law-firm summary of the CFPB Issue Spotlight (May 2024)",
+    "url": "https://www.goodwinlaw.com/en/insights/blogs/2024/05/cfpb-reports-troubling-trends-in-credit-card-rewards-programs",
+    "supports": "'Others complained that they were denied promotional rewards when credit card issuers imposed vague or hidden conditions.'"
+   },
+   {
+    "type": "regulator",
+    "url": "https://consumerfinance.gov/data-research/research-reports/issue-spotlight-credit-card-rewards",
+    "supports": "'resulted in consumers not receiving the rewards they were promised'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "السقف ليس خداعًا (شرط مكتوب ومعلن في الشروط) لكنه يغيّر الحساب",
+  "where": "label",
+  "scene": "fair",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "official company terms",
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+    "supports": "cap stated openly: 'on up to $1,500 in combined purchases'"
+   },
+   {
+    "type": "official company terms",
+    "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card",
+    "supports": "cap stated in footnote: 'Purchases over $2,000 in the 5% categories will earn 1% cash back.'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "نصيحة: اسأل عن حد المعدّل قبل الاختيار، ولا تنفق أكثر لمطاردة المكافأة",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulator",
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-report-highlights-consumer-frustrations-with-credit-card-rewards-programs",
+    "supports": "rewards terms and conditions can keep consumers from receiving rewards; read the conditions"
+   },
+   {
+    "type": "official company terms",
+    "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card",
+    "supports": "the 5% rate applies only to the 'first $2,000 in combined eligible purchases each quarter'"
+   }
+  ]
+ }
+]

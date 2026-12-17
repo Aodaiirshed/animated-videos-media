@@ -1,0 +1,267 @@
+{
+ "video": "/home/claude/mt18/work/final.mp4",
+ "channel": "moneytrap",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 46.43,
+  "video_duration": 46.4,
+  "audio_duration": 46.43,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 39.03976821899414,
+  "f0_std": 42.92292404174805,
+  "f05_mean": 36.76347351074219,
+  "f0_to_05_diff": 8.824691772460938
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   0.75,
+   1.75,
+   2.5,
+   3.75,
+   4.25,
+   4.75,
+   5.25,
+   5.75,
+   6.25,
+   6.75,
+   7.25,
+   7.75,
+   8.25,
+   9.0,
+   9.5,
+   10.0,
+   10.5,
+   11.0,
+   12.25,
+   12.75,
+   13.5,
+   14.25,
+   15.0,
+   16.0,
+   16.5,
+   17.0,
+   17.5,
+   18.25,
+   18.75,
+   19.5,
+   20.0,
+   20.5,
+   21.0,
+   22.25,
+   22.75,
+   24.0,
+   24.5,
+   25.25,
+   27.0,
+   27.5,
+   28.0,
+   28.5,
+   30.0,
+   30.75,
+   31.25,
+   32.5,
+   33.5,
+   34.0,
+   34.75,
+   35.25,
+   35.75,
+   36.75,
+   37.25,
+   38.0,
+   38.5,
+   39.0,
+   39.5,
+   40.5,
+   41.0,
+   41.5,
+   42.25,
+   43.0,
+   43.5,
+   44.5,
+   45.0
+  ],
+  "max_gap_s": 1.75,
+  "max_gap_at_s": 25.25,
+  "beats_per_10s": 14.19,
+  "gaps_over_limit": 0,
+  "mean_motion": 3.95,
+  "caption_rows_masked": []
+ },
+ "loudness": {
+  "integrated_lufs": -14.1,
+  "true_peak_db": -1.9,
+  "lra": 1.7
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 46.43,
+   "expect": [
+    27,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 46.43,
+   "expect": [
+    30,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 39.0,
+    "std": 42.9
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 39.0,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 39.0,
+    "t0.5": 36.8
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 8.82,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 1.75,
+    "at_s": 25.25,
+    "beats_per_10s": 14.19
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.03,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.1,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.9,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 130.5,
+   "expect": [
+    125,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/mt18/work/sheet.png",
+  "times_s": [
+   0.0,
+   6.96,
+   11.61,
+   16.25,
+   20.89,
+   25.54,
+   30.18,
+   34.82,
+   39.47,
+   44.11
+  ]
+ }
+}

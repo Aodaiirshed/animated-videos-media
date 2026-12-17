@@ -22,6 +22,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-14 | 15 | ختمان هدية… وما زالت أمامه عشر قهوات (GPT pitch: head-start stamp cards, EP14 review) | stamp-card | reviews/2026-12-14-mt-stamp-card |
 | 2026-12-15 | 16 | حجم عائلي… ومع ذلك دفع سامي أكثر (GPT pitch: family size vs unit price, EP15 review) | family-size | reviews/2026-12-15-mt-family-size |
 | 2026-12-16 | 17 | دفعَ ثمنَ سنتين… واشترى سنةً واحدة (GPT pitch: extended warranty overlap, EP16 review) | extended-warranty | reviews/2026-12-16-mt-extended-warranty |
+| 2026-12-17 | 18 | ألفانِ بخمسةٍ بالمئة… فلماذا أخذَ ستّين؟ (GPT pitch: cashback cap, EP17 review) | cashback-cap | reviews/2026-12-17-mt-cashback-cap |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟
