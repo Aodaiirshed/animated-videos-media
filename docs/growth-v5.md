@@ -24,6 +24,7 @@ Status: the owner approved merging the v5 rules into the daily runs on 17 Dec 20
 - skills/viral-topic-research/SKILL.md + references: tenth score column "stakes"; v5 pillars per channel.
 - skills/analytics-learning/learnings/{wondersynapse,secretfootfiles,daftarnoor}.json: v5 entries (lean/hint).
 - skills/registry.json budgets (topic 2,700, script 3,700) and tools/tests/test_skills.py total-run threshold 14k → 16k tokens (+~1.4k tokens per daily run; Daftar Noor was already over 14k on main).
+- tools/components/v5 (17 Dec, 6396e58): `Face` (10 expressions, blink, talk, gaze, rim light), `Figure` + `poses` (body rig with clothes, same pose angles as the old stick figure, `nearArmBack` keeps faces visible), `HookTitle` (hook words readable on frame 0), `ChoiceBeat`, `Hit`/`Flash`/`SpeedLines`/`KeyLight`/`whip`/`freeze`; README with per-channel notes; skills/cinematic-animation points to it. QA previews in CastDemo.tsx (not for publishing).
 - tools/tests: new fixture + check for `context_beat`. `test_skills.py --fast`: 54/55 pass; the one failure (qc_gate mirrored-text fixture) fails on main in the same environment too. `test_review_loop.sh`: all pass.
 
 ## Unchanged
@@ -31,6 +32,7 @@ Narrators and tools/narration/channels.json, the review loop and ledger, QC hard
 
 ## Waiting for the owner
 1. (done 17 Dec) Merge the v5 rules into the daily runs.
+1b. Add the v5 block to the WonderSynapse, SecretFootFiles and Money Trap daily-task prompts (frame-0 gate, v5 components, WS frame 0 off the dark navy base, SFF faces instead of faceless silhouettes, Money Trap reads its own v5 notes). Text ready in docs/growth-v5-prompt-changes.md; not applied, because scheduled-task edits need the owner's explicit OK. Until then the runs get v5 only through the skills, and each prompt still wins where it disagrees.
 2. Shorter length arm (WS and Money Trap 20–30 s, SFF and DN 30–40 s): needs channels.json `duration_s`/`duration_hard_s` and the daily prompts changed — see docs/growth-v5-prompt-changes.md.
 3. Replace the SFF emoji comment prompt with an A-or-B question (it was the owner's request).
 4. One two-part story a week per channel, judged on follows per 1,000.
