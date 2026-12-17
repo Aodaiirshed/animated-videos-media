@@ -1,0 +1,27 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 43.19,
+ "words": 116,
+ "wpm": 161.2,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.009,
+  "changed": [
+   {
+    "script": "lags",
+    "heard": "legs"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "You  stopped  spinning,  the  room  didn't.  Your  feet  are  planted,  so  what's  still  telling  your  brain  you're  turning?  Deep  in  each  inner  ear  sit  three  tiny  loops  filled  with  fluid.  In  each  loop,  a  gel  flap  rests  on  hair  cells.  Bend  it  and  they  fire,  you're  turning.  Spin  and  the  fluid  legs  behind,  bending  that  flap.  Then  you  stop,  but  the  fluid  keeps  swirling  and  bends  the  flap  the  other  way.  So  your  ear  reports  a  spin  in  the  opposite  direction  while  your  body  stands  still.  Even  your  eyes  flick  sideways  chasing  a  spin  that  isn't  happening.  As  the  fluid  slows,  the  flap  settles  and  the  room  finally  stops.  You  stopped  spinning,  your  inner  ear  didn't."
+ },
+ "verdict": "PASS"
+}

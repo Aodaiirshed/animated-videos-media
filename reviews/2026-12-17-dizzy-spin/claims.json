@@ -1,0 +1,275 @@
+[
+ {
+  "id": "c1",
+  "text": "After you stop spinning you still feel the room/yourself turning (dizziness after rotation)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.newcastle.edu.au/hippocampus/story/2021/dizzy",
+    "type": "institution",
+    "study_type": "university explainer (Univ. of Newcastle, A/Prof Rebecca Lim)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "now your brain thinks you are spinning in the opposite direction"
+   },
+   {
+    "url": "https://eyewiki.aao.org/Nystagmus",
+    "type": "institution",
+    "study_type": "American Academy of Ophthalmology EyeWiki",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "accompanied by a somatogyral illusion (sensation of rotating in the opposite direction of the original rotation)"
+   },
+   {
+    "url": "https://openbooks.lib.msu.edu/introneuroscience1/chapter/vestibular-system/",
+    "type": "textbook",
+    "study_type": "open textbook (MSU Libraries, Introduction to Neuroscience ch.33)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "contributes to our feeling of dizziness when we stop rotating"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Each inner ear has three semicircular canals (loops) filled with fluid (endolymph)",
+  "where": "narration+label",
+  "scene": "canals",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://openbooks.lib.msu.edu/introneuroscience1/chapter/vestibular-system/",
+    "type": "textbook",
+    "study_type": "open textbook (MSU Libraries, Introduction to Neuroscience ch.33)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "These semicircular canals are filled with endolymph"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK558926/",
+    "type": "review",
+    "study_type": "StatPearls review (NCBI Bookshelf)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "The semicircular canals are filled with endolymph"
+   },
+   {
+    "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter10.html",
+    "type": "textbook",
+    "study_type": "neuroscience textbook (UTHealth Neuroscience Online, ch.10)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "three semicircular ducts (horizontal, anterior and posterior)"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Each canal has an ampulla containing a gelatinous cupula resting on hair cells; bending it changes hair-cell firing to signal rotation",
+  "where": "narration+label+visual",
+  "scene": "sensor",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK558926/",
+    "type": "review",
+    "study_type": "StatPearls review (NCBI Bookshelf)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "at one end of each canal is an ampulla that contains the cupula. This gelatinous bulb rests upon hair cells and shifts with rotation"
+   },
+   {
+    "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter10.html",
+    "type": "textbook",
+    "study_type": "neuroscience textbook (UTHealth Neuroscience Online, ch.10)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "The stereocilia of the hair cells are embedded in the gelatinous cupula"
+   },
+   {
+    "url": "https://openbooks.lib.msu.edu/introneuroscience1/chapter/vestibular-system/",
+    "type": "textbook",
+    "study_type": "open textbook (MSU Libraries, Introduction to Neuroscience ch.33)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "At the end of each of the three canals is a small swelling called the ampulla. Contained in the ampulla is a gelatinous membrane called the cupula."
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "When rotation starts, the fluid lags behind (inertia) and bends the cupula",
+  "where": "narration+visual",
+  "scene": "spin",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter10.html",
+    "type": "textbook",
+    "study_type": "neuroscience textbook (UTHealth Neuroscience Online, ch.10)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "As the head rotates in one direction, inertia of the fluid causes it to lag"
+   },
+   {
+    "url": "https://openbooks.lib.msu.edu/introneuroscience1/chapter/vestibular-system/",
+    "type": "textbook",
+    "study_type": "open textbook (MSU Libraries, Introduction to Neuroscience ch.33)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "the endolymph within the semicircular canals has a delay in movement due to inertia, and as a result the endolymph will move the cupula in the opposite direction of head movement"
+   },
+   {
+    "url": "https://www.livescience.com/33828-spinning-dizzy.html",
+    "type": "institution",
+    "study_type": "science journalism (Live Science)",
+    "sample": "n/a",
+    "year": 2012,
+    "supports": "inertia initially causes the endolymph to slosh in the direction opposite to your head's motion"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "When you stop, the fluid keeps moving and bends the cupula the other way",
+  "where": "narration+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://openbooks.lib.msu.edu/introneuroscience1/chapter/vestibular-system/",
+    "type": "textbook",
+    "study_type": "open textbook (MSU Libraries, Introduction to Neuroscience ch.33)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "When we stop rotating, the endolymph within the semicircular canals continues to move for a brief period of time due to inertia"
+   },
+   {
+    "url": "https://www.livescience.com/33828-spinning-dizzy.html",
+    "type": "institution",
+    "study_type": "science journalism (Live Science)",
+    "sample": "n/a",
+    "year": 2012,
+    "supports": "it once again deflects the cupula — this time in the direction in which you were spinning moments before"
+   },
+   {
+    "url": "https://eyewiki.aao.org/Nystagmus",
+    "type": "institution",
+    "study_type": "American Academy of Ophthalmology EyeWiki",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "This nystagmus is due to the movement of the cupulas in response to rotation and deceleration from rotation."
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The ear then signals rotation in the opposite direction although the body is still",
+  "where": "narration+label",
+  "scene": "brain",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.newcastle.edu.au/hippocampus/story/2021/dizzy",
+    "type": "institution",
+    "study_type": "university explainer (Univ. of Newcastle, A/Prof Rebecca Lim)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "So now your brain thinks you are spinning in the opposite direction."
+   },
+   {
+    "url": "https://eyewiki.aao.org/Nystagmus",
+    "type": "institution",
+    "study_type": "American Academy of Ophthalmology EyeWiki",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "sensation of rotating in the opposite direction of the original rotation"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "After stopping, the eyes flick involuntarily (post-rotatory nystagmus), driven by the canals",
+  "where": "narration+label",
+  "scene": "eyes",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://eyewiki.aao.org/Nystagmus",
+    "type": "institution",
+    "study_type": "American Academy of Ophthalmology EyeWiki",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Post-rotatory nystagmus is a reflexive, transient, conjugate, jerk nystagmus"
+   },
+   {
+    "url": "https://www.newcastle.edu.au/hippocampus/story/2021/dizzy",
+    "type": "institution",
+    "study_type": "university explainer (Univ. of Newcastle, A/Prof Rebecca Lim)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "Your eyes then flick very quickly back and forth to the right and left too, even though your head is not moving anymore."
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The effect is brief: as the fluid slows the cupula settles and the dizziness passes (no time figure given)",
+  "where": "narration",
+  "scene": "settle",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://openbooks.lib.msu.edu/introneuroscience1/chapter/vestibular-system/",
+    "type": "textbook",
+    "study_type": "open textbook (MSU Libraries, Introduction to Neuroscience ch.33)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "continues to move for a brief period of time"
+   },
+   {
+    "url": "https://eyewiki.aao.org/Nystagmus",
+    "type": "institution",
+    "study_type": "American Academy of Ophthalmology EyeWiki",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "reflexive, transient, conjugate, jerk nystagmus"
+   },
+   {
+    "url": "https://www.livescience.com/33828-spinning-dizzy.html",
+    "type": "institution",
+    "study_type": "science journalism (Live Science)",
+    "sample": "n/a",
+    "year": 2012,
+    "supports": "within moments, the endolymph (and thus the more gelatinous cupula) adjust"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "On screen: dizzy without spinning / keeps coming back → talk to a doctor",
+  "where": "label",
+  "scene": "settle",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/symptoms/dizziness",
+    "type": "guideline",
+    "study_type": "NHS symptom page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "See a GP if: it will not go away or it keeps coming back"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK558926/",
+    "type": "review",
+    "study_type": "StatPearls review (NCBI Bookshelf)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "paraphrase (not a quote): StatPearls Vestibular Dysfunction is a clinical review of evaluating persistent dizziness/vertigo by clinicians"
+   }
+  ]
+ }
+]
