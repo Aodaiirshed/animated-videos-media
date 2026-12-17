@@ -286,5 +286,11 @@
   "channel": "moneytrap",
   "gpt_sha256": "151e2be86c7edaab9f26f4dcb6563fd1b1dae72597045692ce0815ed067fbb7a",
   "recorded_at": "2026-12-17T11:53:06+00:00"
+ },
+ {
+  "folder": "2026-12-16-phosphenes",
+  "channel": "wondersynapse",
+  "gpt_sha256": "efd54b53f8f312beafcbc05f2d50d423207dc222d3db27ec50ca24c352724317",
+  "recorded_at": "2026-12-17T13:15:03+00:00"
  }
 ]
