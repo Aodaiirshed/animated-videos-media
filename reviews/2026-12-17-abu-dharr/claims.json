@@ -1,0 +1,177 @@
+[
+ {
+  "id": "c1",
+  "text": "Abu Dharr, a stranger in Makkah, stood before Quraysh in the mosque and cried out the shahada",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://dorar.net/hadith/sharh/150717",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Manaqib, Qissat islam Abi Dharr; Dorar [صحيح])",
+    "number": "3522",
+    "grading": "sahih",
+    "supports": "فجاء إلى المسجد وقريش فيه فقال: يا معشر قريش، إني أشهد أن لا إله إلا الله وأشهد أن محمدا عبده ورسوله"
+   },
+   {
+    "url": "https://sunnah.com/muslim:2474",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Fada'il al-Sahaba; takhrij on Dorar sharh 150717)",
+    "number": "2474",
+    "grading": "sahih",
+    "supports": "same narration of Ibn Abbas, Abu Dharr's declaration in the mosque"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "He came looking for the Prophet ﷺ, became Muslim, and was told: conceal this matter and return to your land",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://dorar.net/hadith/sharh/150717",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Manaqib, Qissat islam Abi Dharr; Dorar [صحيح])",
+    "number": "3522",
+    "grading": "sahih",
+    "supports": "فأسلمت مكاني، فقال لي: يا أبا ذر، اكتم هذا الأمر، وارجع إلى بلدك، فإذا بلغك ظهورنا فأقبل"
+   },
+   {
+    "url": "https://sunnah.com/muslim:2474",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Fada'il al-Sahaba; takhrij on Dorar sharh 150717)",
+    "number": "2474",
+    "grading": "sahih",
+    "supports": "Ibn Abbas's account of Abu Dharr coming to Makkah to learn about the Prophet ﷺ and accepting Islam"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "He swore: by the One who sent you with the truth, I will shout it among them",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://dorar.net/hadith/sharh/150717",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Manaqib, Qissat islam Abi Dharr; Dorar [صحيح])",
+    "number": "3522",
+    "grading": "sahih",
+    "supports": "فقلت: والذي بعثك بالحق، لأصرخن بها بين أظهرهم"
+   },
+   {
+    "url": "https://sunnah.com/muslim:2474",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Fada'il al-Sahaba; takhrij on Dorar sharh 150717)",
+    "number": "2474",
+    "grading": "sahih",
+    "supports": "لأصرخن بها بين ظهرانيهم (Muslim wording)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Quraysh rose and beat him; he said: I was beaten to the point of death",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://dorar.net/hadith/sharh/150717",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Manaqib, Qissat islam Abi Dharr; Dorar [صحيح])",
+    "number": "3522",
+    "grading": "sahih",
+    "supports": "فقالوا: قوموا إلى هذا الصابئ، فقاموا فضربت لأموت"
+   },
+   {
+    "url": "https://sunnah.com/muslim:2474",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Fada'il al-Sahaba; takhrij on Dorar sharh 150717)",
+    "number": "2474",
+    "grading": "sahih",
+    "supports": "beating in the mosque until al-Abbas intervened"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Al-Abbas reached him, covered him and said: you would kill a man of Ghifar when your trade and route pass through Ghifar? They let him go",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://dorar.net/hadith/sharh/150717",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Manaqib, Qissat islam Abi Dharr; Dorar [صحيح])",
+    "number": "3522",
+    "grading": "sahih",
+    "supports": "فأدركني العباس فأكب علي ... ويلكم، تقتلون رجلا من غفار، ومتجركم وممركم على غفار! فأقلعوا عني"
+   },
+   {
+    "url": "https://sunnah.com/muslim:2474",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Fada'il al-Sahaba; takhrij on Dorar sharh 150717)",
+    "number": "2474",
+    "grading": "sahih",
+    "supports": "ويلكم ألستم تعلمون أنه من غفار وأن طريق تجاركم إلى الشام عليهم"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The next morning he returned and said the same, and was beaten as before (al-Abbas again saved him)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://dorar.net/hadith/sharh/150717",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Manaqib, Qissat islam Abi Dharr; Dorar [صحيح])",
+    "number": "3522",
+    "grading": "sahih",
+    "supports": "فلما أن أصبحت الغد رجعت، فقلت مثل ما قلت بالأمس، فصنع بي مثل ما صنع بالأمس، وأدركني العباس فأكب علي"
+   },
+   {
+    "url": "https://sunnah.com/muslim:2474",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Fada'il al-Sahaba; takhrij on Dorar sharh 150717)",
+    "number": "2474",
+    "grading": "sahih",
+    "supports": "ثم عاد من الغد لمثلها فضربوه وثاروا إليه فأكب العباس عليه"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Closing line «أنقذته تجارتهم… وما ردّه عن كلمته شيء» is the narrator's reflection drawn from c5-c6 (al-Abbas's argument was trade; he returned the next day)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://dorar.net/hadith/sharh/150717",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Manaqib, Qissat islam Abi Dharr; Dorar [صحيح])",
+    "number": "3522",
+    "grading": "sahih",
+    "supports": "ومتجركم وممركم على غفار ... فلما أن أصبحت الغد رجعت فقلت مثل ما قلت بالأمس"
+   },
+   {
+    "url": "https://sunnah.com/muslim:2474",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Fada'il al-Sahaba; takhrij on Dorar sharh 150717)",
+    "number": "2474",
+    "grading": "sahih",
+    "supports": "ثم عاد من الغد لمثلها"
+   }
+  ]
+ }
+]
