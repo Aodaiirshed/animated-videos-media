@@ -13,6 +13,9 @@ BANNED_EN = [r"^did you know", r"^today\b", r"^welcome", r"^in this video", r"^h
              r"^let'?s talk about", r"^today we'?re going"]
 BANNED_AR = ["السلام عليكم", "مرحبا", "مرحبًا", "في هذا الفيديو", "اليوم سنتحدث", "هل تعلم", "أهلا", "أهلًا"]
 TASHKEEL = re.compile(r"[ً-ٰٟۖ-ۭ]")
+CONTEXT_EN = re.compile(r"^(in\s+)?((19|20)\d\d|(nineteen|twenty)[- ]?(oh[- ])?\w+)\b", re.I)  # "Twenty-ten.", "In 1998,"
+AGE_EN = re.compile(r"\b\w+-year-old\b", re.I)
+CONTEXT_AR = re.compile(r"^(في\s+)?(عام|سنة)\s")
 
 
 def words(text):
@@ -51,6 +54,14 @@ def lint(lines, channel):
         issues.append(("HARD", "slow_hook", f"first sentence has {fw} words (~{fw / wpm_mid * 60:.1f} s); keep the hook line ≤2 s (≈{max_first} words)"))
     elif fw > max_first:
         issues.append(("SOFT", "slow_hook", f"first sentence {fw} words; aim for ≤{max_first}"))
+    # v5 (Dec 2026): the line after the hook must not be a date/age setup, and beats join with but/so
+    if len(texts) > 1 and channel != "historicalmysteries":
+        second = TASHKEEL.sub("", texts[1].strip())
+        if CONTEXT_EN.match(second) or AGE_EN.search(" ".join(second.split()[:10])) or CONTEXT_AR.match(second):
+            issues.append(("SOFT", "context_beat", f"scene {ids[1]} opens with a date/age setup; put context inside action (v5)"))
+    and_then = sum(len(re.findall(r"\band then\b", t, re.I)) for t in texts)
+    if and_then:
+        issues.append(("SOFT", "and_then", f"{and_then}x 'and then': join beats with 'but' or 'so' (v5)"))
     low = TASHKEEL.sub("", texts[0].strip().lower())
     for pat in BANNED_EN:
         if re.search(pat, low):

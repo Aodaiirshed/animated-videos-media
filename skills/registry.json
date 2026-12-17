@@ -1,5 +1,5 @@
 {
-  "_note": "Which skill files each production stage loads, per channel. Read through tools/skills_router.py, never all at once. {ch} = channel id, {fc} = fact-check section. Paths are relative to skills/.",
+  "_note": "Budgets raised 17 Dec 2026 for the v5 opening/visual rules (topic +200, script +700; owner priority: quality before token efficiency). Which skill files each production stage loads, per channel. Read through tools/skills_router.py, never all at once. {ch} = channel id, {fc} = fact-check section. Paths are relative to skills/.",
   "channels": [
     "wondersynapse",
     "secretfootfiles",
@@ -112,8 +112,8 @@
   "budget_tokens": {
     "start": 1800,
     "review": 1500,
-    "topic": 2500,
-    "script": 3000,
+    "topic": 2700,
+    "script": 3700,
     "factcheck": 2500,
     "narration": 2000,
     "animation": 2500,

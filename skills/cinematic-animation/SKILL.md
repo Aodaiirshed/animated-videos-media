@@ -21,6 +21,16 @@ Rules that make it cinematic:
 ## Growth V4: creative differentiation
 Each beat must add a visible fact, causal step, decision, emotion or clue; decorative motion does not count. Before coding, plan a clear 0–5 s visual sequence and one story-specific signature reveal. Choose the technique that clarifies this story (cutaway, match cut, scale comparison, tactical reconstruction, evidence board or character decision), not a random effect. Reuse helpers, never interchangeable story scenes. Preserve channel visual restrictions; do not force cuts during a meaningful reveal. Check mobile safe areas and readable text against actual rendered frames.
 
+## v5 visual rules (Dec 2026; evidence in docs/growth-v5.md)
+Frame 0 must pass the shorts-retention v5 gate; these rules make the rest of the video earn the stay.
+- **Faces that feel.** Human characters get a rig with eyes, brows and mouth, ≥6 expressions (calm, pain, shock, fear, relief, joy), blinks and head turns. No round-head stick figures or blank mannequins in story beats. Daftar Noor keeps its no-people rule.
+- **Framing.** Wide → medium → extreme close-up, never the same framing twice in a row; ≥40 % close-ups; the subject fills 50–70 % of the frame.
+- **Light and colour.** Frame 0 lit and high-contrast, never a navy/black frame 0; choose a key colour per video so consecutive videos don't look alike; the channel's type and signature devices carry its identity.
+- **Text diet.** ≤1 label per beat, ≥60 px, no leader lines; only the hook words in the first 2 s.
+- **A wow beat about every 10 s:** x-ray or peel-away reveal, scale comparison, match cut, freeze-frame + zoom punch, split screen.
+- **Motion that hits:** spring easing with slight overshoot, a 2–4-frame shake on impacts, whip transitions on the SFX, slow motion on the key moment; a hit on frame 0, a riser into each reveal, 0.3 s of silence before the payoff line.
+- **Check:** compare the 0.0/1.0/2.0 s stills with the channel's last 7 frame 0s (reviews/*/sheet.png) and log `FRAME0: subject %, words, key colour` in brief.md.
+
 ## 2. Build with kit v3 (`kit-v3.tgz` → `kitv3/`)
 - `src/lib.tsx` helpers: `Scenes` (word-timed scene sequencing with crossfade), `Cam` (camera move: from/to, x, y, rot), `Particles`, `Grain`, `Vignette`, `Captions` (word-synced, `rtl` for Arabic), `lerp`, `ease`/`inOut`, `wordTime`/`sceneFrom`/`localF` to sync motion to a spoken word.
 - Channel scene files are style references: `Wonder.tsx`, `Foot.tsx`, `Hist.tsx`, `Noor.tsx`. Reuse helpers, palettes and type; **write new scene components for each story** — never reuse an earlier episode's scenes as the visual story.

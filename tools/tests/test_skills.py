@@ -65,7 +65,7 @@ def t_structure():
     for ch in ["wondersynapse", "secretfootfiles", "daftarnoor", "historicalmysteries"]:
         r = run([PY, "tools/skills_router.py", ch, "--plan"])
         tot = int(re.search(r"TOTAL\s+~\s*(\d+)", r.stdout).group(1)) if r.returncode == 0 else 10 ** 9
-        check(f"router plan {ch}: full run loads < 14k tokens of skills", tot < 14000, str(tot))
+        check(f"router plan {ch}: full run loads < 16k tokens of skills", tot < 16000, str(tot))  # 14k -> 16k for v5 rules (17 Dec 2026)
     env = dict(os.environ, SKILLS_RUN_STATE=tempfile.mktemp())
     r1 = run([PY, "tools/skills_router.py", "daftarnoor", "script"], env=env)
     r2 = run([PY, "tools/skills_router.py", "daftarnoor", "script"], env=env)
@@ -84,6 +84,8 @@ def t_linters():
     check("script_lint: 97-word HM script fails word count", r.returncode == 1 and "word_count" in r.stdout)
     r = run([PY, L, f"{FX}/ws_lines_bad.json", "--channel", "wondersynapse"])
     check("script_lint: 'Did you know' opener + slow hook fail", r.returncode == 1 and "banned_opener" in r.stdout and "slow_hook" in r.stdout)
+    r = run([PY, L, f"{FX}/sff_lines_context.json", "--channel", "secretfootfiles"])
+    check("script_lint: date/age line after the hook = SOFT context_beat, still passes (v5)", r.returncode == 0 and "context_beat" in r.stdout)
     C = "skills/medical-fact-checker/scripts/claims_check.py"
     check("claims_check: sourced medical claim passes", run([PY, C, f"{FX}/claims_med_ok.json", "--kind", "medical"]).returncode == 0)
     r = run([PY, C, f"{FX}/claims_med_bad.json", "--kind", "medical"])

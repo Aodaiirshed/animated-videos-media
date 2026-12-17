@@ -17,14 +17,14 @@ Goal: pick the one topic most likely to hold and spread *on this channel*, with 
 ## Method
 1. **Generate 5–8 candidates** from evidence, not imagination: competitor outliers (≥3× their channel median) re-angled for *our* channel; backlog entries; questions viewers asked in comments; recurring search phrasing (WebSearch suggestions are free). Write one line of evidence per candidate (where the demand signal came from). A candidate with no evidence line can still enter, but mark it `evidence: none` and it loses ties.
 2. **Gate** each candidate before scoring: on-pillar for the channel; not used before; facts checkable with ≥2 reliable sources (quick search — if you can't find two in a minute or two, drop it); visually filmable with our original animation (no footage needed); within the channel's red lines.
-3. **Score 0–10** on the 8 criteria the prompts use: curiosity, emotional power, recognition, novelty, visual potential, story progression, payoff, shareability. Add **evidence strength** (0–10) as a ninth column — it breaks ties and is the one that compounds learning.
+3. **Score 0–10** on the 8 criteria the prompts use: curiosity, emotional power, recognition, novelty, visual potential, story progression, payoff, shareability. Add **evidence strength** (0–10) as a ninth column — it breaks ties and is the one that compounds learning — and, from v5 (Dec 2026), **stakes** (0–10: danger, money, pride, loss or a record) as a tenth. A topic under 5 on stakes needs an exceptional frame-0 picture to be picked.
 4. **Pick** the highest total; if two are within 3 points, prefer the one with stronger evidence, then the one whose pillar the learnings file says is under-tested.
 5. **Hook seed:** for the winner, note the single most surprising *verifiable* fact — shorts-retention builds the hooks from it.
 
 ## Output (paste into brief.md as "Topic score")
 ```
 Topic: <title>  | pillar: <pillar> | slot: core|adjacent (Daftar Noor) | evidence: <source, e.g. outlier 4.1x on @chan, 2.3M views>
-Scores: cur 9 emo 7 rec 8 nov 8 vis 9 prog 8 pay 9 share 8 | evid 7 | total 73/90
+Scores: cur 9 emo 7 rec 8 nov 8 vis 9 prog 8 pay 9 share 8 | evid 7 | stakes 7 | total 80/100
 Runner-up: <title> (total, why it lost)
 Hook seed: <one verifiable fact>
 ```
