@@ -4,4 +4,4 @@
 - Anatomy must be medically accurate even when stylised (side of body, nerve path, organ position). Accuracy is scored on what the visuals imply.
 - Never: stock footage, random AI images, gauges/charts for unmeasured quantities, a doctor character.
 - Hook frame 0: odd dates = the symptom happening on a person/body part; even dates = the cutaway.
-- v5: a lighter base is allowed (clinical white or pale teal with coral) so frame 0 pops; the person shows the symptom on a readable face before any cutaway; all 21 frame 0s from 27 Nov to 17 Dec sit on the same dark navy-teal base (mean luma 27–63 of 255): break that pattern.
+- v5: a lighter base is allowed (clinical white or pale teal with coral) so frame 0 pops; the person shows the symptom on a readable face (`Face` in tools/components/v5) before any cutaway; all 21 frame 0s from 27 Nov to 17 Dec sit on the same dark navy-teal base (mean luma 27–63 of 255): break that pattern.
