@@ -1,0 +1,376 @@
+[
+ {
+  "id": "c1",
+  "text": "A man held in a sneeze (pinched nose, closed mouth) and tore the back of his throat (2018, BMJ Case Reports, 34-year-old, England)",
+  "where": "narration+label",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/702031",
+    "type": "institution",
+    "study_type": "BMJ press release on BMJ Case Reports case report (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "managed to rupture the back of his throat during this manoeuvre"
+   },
+   {
+    "url": "https://livescience.com/61424-sneeze-throat-rupture.html",
+    "type": "institution",
+    "study_type": "Live Science report on BMJ Case Reports case (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "the man's stifled sneeze had torn a hole in the bottom part of his pharynx"
+   },
+   {
+    "url": "https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/man-ruptures-his-throat-by-stifling-a-big-sneeze-prompting-doctors-warning",
+    "type": "institution",
+    "study_type": "NPR report (Leicester Royal Infirmary case, n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "by trying to suppress the full force of his sneeze the man literally ruptured his throat"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "A sneeze starts when something irritates the lining of the nose",
+  "where": "narration+visual",
+  "scene": "trigger",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1598027/full",
+    "type": "review",
+    "study_type": "mini review, Front. Neurosci. 2025 (Rui et al.)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "primarily triggered by the stimulation of receptors located in the mucous membranes of the nasal cavity"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/sneezing",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page (updated 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "usually happens when things like dust, pollen or viruses irritate the mucus membranes that line your nose and throat"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "A nerve (trigeminal) carries the signal to the brainstem (medulla), which coordinates the sneeze",
+  "where": "narration+label+visual",
+  "scene": "trigger",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1598027/full",
+    "type": "review",
+    "study_type": "mini review, Front. Neurosci. 2025 (Rui et al.)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "primary afferent fibers of the trigeminal nerve ... The medulla oblongata, serving as the central integration point for the sneeze reflex"
+   },
+   {
+    "url": "https://www.sciencefocus.com/the-human-body/what-happens-in-my-body-when-i-sneeze/",
+    "type": "institution",
+    "study_type": "BBC Science Focus explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "stimulate the nerve endings of the trigeminal nerve ... The signals travel to the 'sneezing centre' in the lateral medulla of your brain"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The reflex forces a deep breath in",
+  "where": "narration+visual",
+  "scene": "load",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1598027/full",
+    "type": "review",
+    "study_type": "mini review, Front. Neurosci. 2025 (Rui et al.)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "the inhalation phase, during which the diaphragm and intercostal muscles contract to draw in a large volume of air"
+   },
+   {
+    "url": "https://www.sciencefocus.com/the-human-body/what-happens-in-my-body-when-i-sneeze/",
+    "type": "institution",
+    "study_type": "BBC Science Focus explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The reflex forces a sudden, deep intake of breath"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The diaphragm and chest muscles contract",
+  "where": "narration+label",
+  "scene": "load",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1598027/full",
+    "type": "review",
+    "study_type": "mini review, Front. Neurosci. 2025 (Rui et al.)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "the diaphragm and intercostal muscles contract"
+   },
+   {
+    "url": "https://www.sciencefocus.com/the-human-body/what-happens-in-my-body-when-i-sneeze/",
+    "type": "institution",
+    "study_type": "BBC Science Focus explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "your diaphragm contracts to build up pressure"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Air bursts out through the nose and mouth",
+  "where": "narration+visual",
+  "scene": "blast",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/sneezing",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page (updated 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "an involuntary burst of air forced from your lungs through your nose and mouth"
+   },
+   {
+    "url": "https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/man-ruptures-his-throat-by-stifling-a-big-sneeze-prompting-doctors-warning",
+    "type": "institution",
+    "study_type": "NPR report (Leicester Royal Infirmary case, n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "40,000 droplets can come out when you spritz with the mouth and the nose when you sneeze"
+   },
+   {
+    "url": "https://www.sciencefocus.com/the-human-body/what-happens-in-my-body-when-i-sneeze/",
+    "type": "institution",
+    "study_type": "BBC Science Focus explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "exit through the mouth and nose"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "A sneeze expels the irritant from the nose",
+  "where": "narration+visual",
+  "scene": "blast",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/sneezing",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page (updated 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "it removes irritants like dirt, dust and pollen from your nose or throat"
+   },
+   {
+    "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1598027/full",
+    "type": "review",
+    "study_type": "mini review, Front. Neurosci. 2025 (Rui et al.)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "designed to rapidly expel irritants or pathogens from the respiratory tract"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The man pinched his nose and clamped his mouth shut",
+  "where": "narration+visual",
+  "scene": "blocked",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/702031",
+    "type": "institution",
+    "study_type": "BMJ press release on BMJ Case Reports case report (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "by pinching his nose and keeping his mouth clamped shut at the same time"
+   },
+   {
+    "url": "https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/man-ruptures-his-throat-by-stifling-a-big-sneeze-prompting-doctors-warning",
+    "type": "institution",
+    "study_type": "NPR report (Leicester Royal Infirmary case, n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "pinching the nose and holding his mouth closed"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "With the exits blocked the blast's air went elsewhere and tore the back of the throat (air escaped into neck/chest tissue)",
+  "where": "narration+visual",
+  "scene": "rupture",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/man-ruptures-his-throat-by-stifling-a-big-sneeze-prompting-doctors-warning",
+    "type": "institution",
+    "study_type": "NPR report (Leicester Royal Infirmary case, n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "The air that sneeze would have blasted forth instead made its way into his soft tissue"
+   },
+   {
+    "url": "https://www.eurekalert.org/news-releases/702031",
+    "type": "institution",
+    "study_type": "BMJ press release on BMJ Case Reports case report (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "air bubbles had found their way into the deep tissue and muscles of the chest"
+   },
+   {
+    "url": "https://livescience.com/61424-sneeze-throat-rupture.html",
+    "type": "institution",
+    "study_type": "Live Science report on BMJ Case Reports case (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "torn a hole in the bottom part of his pharynx"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Doctors called it rare",
+  "where": "narration+label",
+  "scene": "rare",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/702031",
+    "type": "institution",
+    "study_type": "BMJ press release on BMJ Case Reports case report (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "Spontaneous rupture of the back of the throat is rare, and usually caused by trauma"
+   },
+   {
+    "url": "https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/man-ruptures-his-throat-by-stifling-a-big-sneeze-prompting-doctors-warning",
+    "type": "institution",
+    "study_type": "NPR report (Leicester Royal Infirmary case, n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "exceedingly rare (Dr. Zi Yang Jiang, via AP)"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "He recovered in about a week (tube-fed, IV antibiotics, discharged after 7 days)",
+  "where": "narration",
+  "scene": "rare",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/702031",
+    "type": "institution",
+    "study_type": "BMJ press release on BMJ Case Reports case report (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "After seven days he was well enough to be discharged"
+   },
+   {
+    "url": "https://livescience.com/61424-sneeze-throat-rupture.html",
+    "type": "institution",
+    "study_type": "Live Science report on BMJ Case Reports case (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "Over the next seven days, the man's symptoms gradually improved"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Symptoms in the case: popping sensation, neck swelling, hard to speak/swallow",
+  "where": "label",
+  "scene": "rupture",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/702031",
+    "type": "institution",
+    "study_type": "BMJ press release on BMJ Case Reports case report (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "popping sensation in his neck which immediately swelled up ... barely able to speak or swallow"
+   },
+   {
+    "url": "https://livescience.com/61424-sneeze-throat-rupture.html",
+    "type": "institution",
+    "study_type": "Live Science report on BMJ Case Reports case (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "barely able to speak or swallow"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "text": "On screen: 'Pain, swelling or trouble swallowing after a sneeze? Talk to a doctor.'",
+  "where": "label",
+  "scene": "rare/loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/702031",
+    "type": "institution",
+    "study_type": "BMJ press release on BMJ Case Reports case report (n=1)",
+    "sample": "n=1 case",
+    "year": 2018,
+    "supports": "popping sensation in his neck which immediately swelled up ... barely able to speak or swallow (he went to hospital)"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/sneezing",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page (updated 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "holding in a sneeze can actually be bad for your health"
+   }
+  ]
+ },
+ {
+  "id": "c14",
+  "text": "Eyes squeeze shut during the sneeze (visual only, blast scene)",
+  "where": "visual",
+  "scene": "blast",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/sneezing",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page (updated 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Closing your eyes when you sneeze is an automatic reflex reaction"
+   },
+   {
+    "url": "https://www.sciencefocus.com/the-human-body/what-happens-in-my-body-when-i-sneeze/",
+    "type": "institution",
+    "study_type": "BBC Science Focus explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Your eyes also squeeze shut"
+   }
+  ]
+ }
+]

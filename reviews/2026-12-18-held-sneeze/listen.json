@@ -1,0 +1,22 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 36.48,
+ "words": 111,
+ "wpm": 182.6,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.0,
+  "changed": [],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "One  man  held  in  a  sneeze.  It  tore  his  throat.  So  how  does  a  sneeze  hit  that  hard?  It  starts  with  a  tickle.  A  nerve  in  your  nose  fires  a  signal  to  your  brainstem.  Your  brainstem  takes  over.  A  deep  breath  in,  then  your  diaphragm  and  chest  muscles  squeeze  hard.  Then  it  bursts  out  through  your  nose  and  mouth,  blasting  the  irritant  away.  But  that  man  pinched  his  nose  and  clamped  his  mouth  shut.  The  blast  had  nowhere  to  go,  and  it  tore  the  back  of  his  throat.  Doctors  called  it  rare.  He  recovered  in  about  a  week.  A  sneeze  isn't  a  tickle.  It's  a  blast  that  needs  a  way  out."
+ },
+ "verdict": "PASS"
+}

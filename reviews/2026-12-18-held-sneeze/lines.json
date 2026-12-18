@@ -1,0 +1,11 @@
+[
+["hook", "One man held in a sneeze. It tore his throat.", 0.75],
+["gap", "So how does a sneeze hit that hard?", 0.6],
+["trigger", "It starts with a tickle. A nerve in your nose fires a signal to your brainstem.", 0.55],
+["load", "Your brainstem takes over: a deep breath in, then your diaphragm and chest muscles squeeze hard.", 0.55],
+["blast", "Then it bursts out through your nose and mouth, blasting the irritant away.", 0.8],
+["blocked", "But that man pinched his nose and clamped his mouth shut.", 0.55],
+["rupture", "The blast had nowhere to go, and it tore the back of his throat.", 0.65],
+["rare", "Doctors called it rare. He recovered in about a week.", 0.65],
+["loop", "A sneeze isn't a tickle. It's a blast that needs a way out.", 0.2]
+]
