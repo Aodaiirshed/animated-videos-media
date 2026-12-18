@@ -119,3 +119,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-17 · for channel/topics-covered.md
 | 2026-12-17 | WonderSynapse | Why you get dizzy after spinning (3 fluid-filled semicircular canals; cupula on hair cells; spin → fluid lags, bends cupula; stop → fluid keeps moving, bends it the other way → ear reports opposite spin; post-rotatory nystagmus; settles as fluid slows) | videos/2026-12-17/wonder-dizzy-spin.mp4 |
+
+## 2026-12-18 · for channel/autopilot-log.md
+| 2026-12-18 15:50 | WONDER | held-sneeze | One man held in a sneeze. It tore his throat. | V3; TOPIC: sneeze reflex + 2018 stifled-sneeze case 82/100; HOOK: real case/danger; HOOKTEST: cutaway; QC: 87 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked 19.2 dB under, crack/blast/breath/strain SFX, −14.2 LUFS; VOICE: Gemini Kore (final $0 cache; 1 pause-only regen); LEN 37.4 s; FRAME0 pale teal key; GPT review: dizzy-spin answered | TikTok + IG scheduled 18:00 (vidIQ); YT via Metricool 474501137 scheduled 18:00 | 5b0e4ab3-476e-4f86-8a99-7b1ea9e24f8a | loop ending |
+
+## 2026-12-18 · for channel/topics-covered.md
+| 2026-12-18 | WonderSynapse | What happens if you hold in a sneeze (irritant → trigeminal → brainstem; deep breath, diaphragm + chest squeeze, blast out nose + mouth; 2018 BMJ Case Reports man pinched nose + closed mouth → torn back of throat, rare, recovered in ~1 week) | videos/2026-12-18/wonder-held-sneeze.mp4 |
