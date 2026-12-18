@@ -310,5 +310,11 @@
   "channel": "moneytrap",
   "gpt_sha256": "3d4f508732c48bb1b7fe7c0ef6a1f1ac0ac137aae2638faac002ee66f8340ce5",
   "recorded_at": "2026-12-18T11:52:52+00:00"
+ },
+ {
+  "folder": "2026-12-17-dizzy-spin",
+  "channel": "wondersynapse",
+  "gpt_sha256": "33c55d5bf93e2c40837287f4a5e3a8c2e84d9ac840428544377d22c282a50d1a",
+  "recorded_at": "2026-12-18T13:15:21+00:00"
  }
 ]
