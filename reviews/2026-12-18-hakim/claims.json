@@ -1,0 +1,225 @@
+[
+ {
+  "id": "c1",
+  "text": "Umar ibn al-Khattab called the Muslims to witness that he offered Hakim his right (from the fay') and Hakim refused it",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:1472",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Zakat, al-isti'faf 'an al-mas'ala)",
+    "number": "1472",
+    "grading": "sahih",
+    "supports": "فقال عمر: إني أشهدكم يا معشر المسلمين على حكيم، أني أعرض عليه حقه من هذا الفيء فيأبى أن يأخذه"
+   },
+   {
+    "url": "https://hadithunlocked.com/tirmidhi:2463",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi (Sifat al-Qiyama; Tirmidhi: حديث صحيح; al-Albani: صحيح)",
+    "number": "2463",
+    "grading": "sahih",
+    "supports": "فقال عمر: إني أشهدكم يا معشر المسلمين على حكيم أني أعرض عليه حقه من هذا الفيء فيأبى أن يأخذه"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:3143",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Fard al-Khumus)",
+    "number": "3143",
+    "grading": "sahih",
+    "supports": "يا معشر المسلمين، إني أعرض عليه حقه الذي قسم الله له من هذا الفيء فيأبى أن يأخذه"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Hakim ibn Hizam asked the Prophet ﷺ and was given, asked again and was given, asked a third time and was given",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:1472",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Zakat, al-isti'faf 'an al-mas'ala)",
+    "number": "1472",
+    "grading": "sahih",
+    "supports": "سألت رسول الله ﷺ فأعطاني، ثم سألته فأعطاني، ثم سألته فأعطاني"
+   },
+   {
+    "url": "https://sunnah.com/muslim:1035",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Zakat)",
+    "number": "1035",
+    "grading": "sahih",
+    "supports": "سألت رسول الله ﷺ فأعطاني ثم سألته فأعطاني ثم سألته فأعطاني"
+   },
+   {
+    "url": "https://hadithunlocked.com/muslim:1035",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Zakat; second copy, hadithunlocked: صحيح)",
+    "number": "1035",
+    "grading": "sahih",
+    "supports": "سألت النبي ﷺ فأعطاني ثم سألته فأعطاني ثم سألته فأعطاني … واليد العليا خير من اليد السفلى"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The Prophet ﷺ said to him: يا حكيم … اليد العليا خير من اليد السفلى (middle of the hadith omitted with an ellipsis, not paraphrased)",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:1472",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Zakat, al-isti'faf 'an al-mas'ala)",
+    "number": "1472",
+    "grading": "sahih",
+    "supports": "ثم قال: يا حكيم، إن هذا المال خضرة حلوة … اليد العليا خير من اليد السفلى"
+   },
+   {
+    "url": "https://sunnah.com/muslim:1035",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Zakat)",
+    "number": "1035",
+    "grading": "sahih",
+    "supports": "يا حكيم إن هذا المال خضرة حلوة … واليد العليا خير من اليد السفلى"
+   },
+   {
+    "url": "https://hadithunlocked.com/muslim:1035",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Zakat; second copy, hadithunlocked: صحيح)",
+    "number": "1035",
+    "grading": "sahih",
+    "supports": "سألت النبي ﷺ فأعطاني ثم سألته فأعطاني ثم سألته فأعطاني … واليد العليا خير من اليد السفلى"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Hakim swore: والذي بعثك بالحق لا أرزأ أحدا بعدك شيئا حتى أفارق الدنيا",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:1472",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Zakat, al-isti'faf 'an al-mas'ala)",
+    "number": "1472",
+    "grading": "sahih",
+    "supports": "قال حكيم: فقلت يا رسول الله، والذي بعثك بالحق لا أرزأ أحدا بعدك شيئا حتى أفارق الدنيا"
+   },
+   {
+    "url": "https://hadithunlocked.com/tirmidhi:2463",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi (Sifat al-Qiyama; Tirmidhi: حديث صحيح; al-Albani: صحيح)",
+    "number": "2463",
+    "grading": "sahih",
+    "supports": "والذي بعثك بالحق لا أرزأ أحدا بعدك شيئا حتى أفارق الدنيا"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:3143",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Fard al-Khumus)",
+    "number": "3143",
+    "grading": "sahih",
+    "supports": "لا أرزأ أحدا بعدك شيئا حتى أفارق الدنيا"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Abu Bakr offered him his stipend and he refused; then Umar offered it and he refused",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:1472",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Zakat, al-isti'faf 'an al-mas'ala)",
+    "number": "1472",
+    "grading": "sahih",
+    "supports": "فكان أبو بكر يدعو حكيما إلى العطاء فيأبى أن يقبله منه، ثم إن عمر دعاه ليعطيه فأبى أن يقبل منه شيئا"
+   },
+   {
+    "url": "https://hadithunlocked.com/tirmidhi:2463",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi (Sifat al-Qiyama; Tirmidhi: حديث صحيح; al-Albani: صحيح)",
+    "number": "2463",
+    "grading": "sahih",
+    "supports": "فكان أبو بكر يدعو حكيما إلى العطاء فيأبى أن يقبله … ثم إن عمر دعاه ليعطيه فأبى"
+   },
+   {
+    "url": "https://sunnah.com/bukhari:3143",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Fard al-Khumus)",
+    "number": "3143",
+    "grading": "sahih",
+    "supports": "فكان أبو بكر يدعو حكيما ليعطيه العطاء فيأبى أن يقبل منه شيئا، ثم إن عمر دعاه ليعطيه فأبى"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "He took nothing from anyone after the Prophet ﷺ until he died (narrated as «وبقيت يده هي العليا حتى مات», the narrator's reflection tying c3 to c6)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:1472",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Zakat, al-isti'faf 'an al-mas'ala)",
+    "number": "1472",
+    "grading": "sahih",
+    "supports": "فلم يرزأ حكيم أحدا من الناس بعد رسول الله ﷺ حتى توفي"
+   },
+   {
+    "url": "https://hadithunlocked.com/tirmidhi:2463",
+    "type": "hadith",
+    "collection": "Jami' al-Tirmidhi (Sifat al-Qiyama; Tirmidhi: حديث صحيح; al-Albani: صحيح)",
+    "number": "2463",
+    "grading": "sahih",
+    "supports": "فلم يرزأ حكيم أحدا من الناس بعد رسول الله ﷺ حتى توفي"
+   }
+  ]
+ },
+ {
+  "id": "v1",
+  "text": "Visuals: lanterns, coins, a tray, hands of light only as abstract glow; no people, no revered figures; no map or date claims",
+  "where": "visual",
+  "scene": "all",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:1472",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (Zakat, al-isti'faf 'an al-mas'ala)",
+    "number": "1472",
+    "grading": "sahih",
+    "supports": "story setting only"
+   },
+   {
+    "url": "https://sunnah.com/muslim:1035",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Zakat)",
+    "number": "1035",
+    "grading": "sahih",
+    "supports": "story setting only"
+   },
+   {
+    "url": "https://hadithunlocked.com/muslim:1035",
+    "type": "hadith",
+    "collection": "Sahih Muslim (Zakat; second copy, hadithunlocked: صحيح)",
+    "number": "1035",
+    "grading": "sahih",
+    "supports": "story setting only"
+   }
+  ]
+ }
+]
