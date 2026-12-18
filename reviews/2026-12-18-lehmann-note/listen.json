@@ -1,0 +1,56 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 43.27,
+ "words": 112,
+ "wpm": 155.3,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Köpke (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.045,
+  "changed": [
+   {
+    "script": "it",
+    "heard": "it's"
+   },
+   {
+    "script": "köpke",
+    "heard": "kierpke"
+   },
+   {
+    "script": "pencilled",
+    "heard": "penciled"
+   },
+   {
+    "script": "fourtwo",
+    "heard": "4 2"
+   }
+  ],
+  "names_checked": [
+   "World",
+   "Cup",
+   "Germany",
+   "Andreas",
+   "Köpke",
+   "Lionel",
+   "Messi's",
+   "Lehmann",
+   "Ayala",
+   "Esteban",
+   "Cambiasso",
+   "December"
+  ],
+  "names_not_heard": [
+   "Köpke"
+  ],
+  "transcript": "Lehmann  kept  a  secret  in  his  sock.  Months  later,  it's  sold  for  a  million  euros.  Argentina  drag  World  Cup  hosts  Germany  to  penalties.  His  goalkeeping  coach,  Andreas  Kierpke,  has  penciled  where  their  takers  like  to  shoot.  Seven  names,  even  Lionel  Messi's,  he  never  got  on  the  pitch.  Before  each  kick,  Lehmann  pulls  the  note  from  his  sock.  The  pencil  is  smudged  with  sweat.  Roberto  Ayala  steps  up,  saved.  Then  Esteban  Cambiasso,  his  name  isn't  on  the  note.  Lehmann  studies  it  anyway.  Saved.  Germany  win  4 -2.  That  December,  a  power  company  paid  a  million  euros  for  it,  for  children's  charity.  A  million  euros,  for  a  note  that  never  named  the  man  he  beat."
+ },
+ "verdict": "FAIL"
+}

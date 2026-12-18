@@ -1,0 +1,309 @@
+[
+ {
+  "id": "c1",
+  "text": "Jens Lehmann kept a note in his sock during the shoot-out",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "zog ... aus seinem Stutzen (pulled from his sock) before every kick"
+   },
+   {
+    "url": "https://inside.fifa.com/de/news/lehmann-und-der-zettel-1209809",
+    "type": "article",
+    "supports": "Zettel aus dem Stutzen"
+   },
+   {
+    "url": "https://namibian.com.na/?p=754467",
+    "type": "article",
+    "supports": "slipping it into his sock"
+   },
+   {
+    "url": "https://www.footballshirtculture.com/collecting/lehmann-world-cup-penalty-note-fetches-one-million-euros.html",
+    "type": "article",
+    "supports": "which he stuffed in his sock"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The note later sold for one million euros",
+  "where": "narration",
+  "scene": "million",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.footballshirtculture.com/collecting/lehmann-world-cup-penalty-note-fetches-one-million-euros.html",
+    "type": "article",
+    "supports": "raised one million euros ($1.3 million) for charity"
+   },
+   {
+    "url": "https://namibian.com.na/?p=754467",
+    "type": "article",
+    "supports": "fetched one million euros (1.3 million dollars)"
+   },
+   {
+    "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+    "type": "article",
+    "supports": "bought for EUR 1 million by Utz Claassen, CEO of EnBW"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "World Cup 2006 quarter-final, Berlin, 30 June 2006: Argentina v hosts Germany, 1-1 after extra time, penalties",
+  "where": "narration",
+  "scene": "berlin",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+    "type": "article",
+    "supports": "quarter-final, Olympiastadion Berlin, 1-1, penalties"
+   },
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "30.06.2006 Berlin, 1:1 n.V., Ayala 49, Klose 80"
+   },
+   {
+    "url": "https://www.sportbible.com/football/news-reactions-take-a-bow-on-this-day-in-2006-jens-lehmann-pulled-out-the-cheat-sheet-20200630",
+    "type": "article",
+    "supports": "on this day in 2006, 1-1, shoot-out"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Goalkeeping coach Andreas Köpke wrote the note in pencil with the takers' habits",
+  "where": "narration",
+  "scene": "note",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "Torwarttrainer Andy Köpke; Bleistift"
+   },
+   {
+    "url": "https://inside.fifa.com/de/news/lehmann-und-der-zettel-1209809",
+    "type": "article",
+    "supports": "Lehmann biography: 'Andy, warum schreibst du mit Bleistift?'; Schussgewohnheiten"
+   },
+   {
+    "url": "https://www.footballshirtculture.com/collecting/lehmann-world-cup-penalty-note-fetches-one-million-euros.html",
+    "type": "article",
+    "supports": "written by goalkeeping coach Andreas Koepke ... written in pencil"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Seven names on the note, including Lionel Messi",
+  "where": "narration",
+  "scene": "messi",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "Riquelme, Crespo, Messi, Aimar, Heinze, Ayala, Maxi Rodriguez"
+   },
+   {
+    "url": "https://www.sportbible.com/football/news-reactions-take-a-bow-on-this-day-in-2006-jens-lehmann-pulled-out-the-cheat-sheet-20200630",
+    "type": "article",
+    "supports": "transcription incl. 'Messi left' (7 entries)"
+   },
+   {
+    "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+    "type": "article",
+    "supports": "'seven players'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Messi did not play in the quarter-final (stayed on the bench)",
+  "where": "narration",
+  "scene": "messi",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.thestar.com.my/sport/football/2026/07/07/soccer-pekerman-on-the-moment-messis-world-cup-legend-began",
+    "type": "article",
+    "supports": "Reuters 7 Jul 2026: 'He remained on the bench as hosts Germany knocked Argentina out'"
+   },
+   {
+    "url": "https://www.espn.com.sg/soccer/story/_/id/37424015/lionel-messi-score-settle-berlin",
+    "type": "article",
+    "supports": "'knocked out without their key player even setting foot on the pitch'"
+   },
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "Messi ... nicht im Spiel"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Before each kick he took the note out of his sock; pencil smudged with sweat",
+  "where": "narration",
+  "scene": "sock",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "before every kick; vom Schweiß verwischt, kaum noch lesbar"
+   },
+   {
+    "url": "https://www.sportbible.com/football/news-reactions-take-a-bow-on-this-day-in-2006-jens-lehmann-pulled-out-the-cheat-sheet-20200630",
+    "type": "article",
+    "supports": "written in pencil and damp with sweat"
+   },
+   {
+    "url": "https://www.footballshirtculture.com/collecting/lehmann-world-cup-penalty-note-fetches-one-million-euros.html",
+    "type": "article",
+    "supports": "Lehmann: 'written in pencil and damp with sweat'"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Lehmann saved Roberto Ayala's penalty",
+  "where": "narration",
+  "scene": "ayala",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "Lehmann hält gegen Ayala"
+   },
+   {
+    "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+    "type": "article",
+    "supports": "saved Ayala's effort"
+   },
+   {
+    "url": "https://namibian.com.na/?p=754467",
+    "type": "article",
+    "supports": "stopped penalties from Roberto Ayala and Esteban Cambiasso"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Esteban Cambiasso was not on the note",
+  "where": "narration",
+  "scene": "cambiasso",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+    "type": "article",
+    "supports": "Cambiasso not on the list; came on for Riquelme"
+   },
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "auf dem kein Cambiasso steht"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Lehmann still looked at the note before Cambiasso's kick",
+  "where": "narration",
+  "scene": "reads",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "studiert ... konzentriert den Zettel"
+   },
+   {
+    "url": "https://dailycannon.com/2017/11/this-is-jens-lehmanns-hilarious-story-about-how-he-prepared-for-the-2006-world-cup-quarter-finals/",
+    "type": "article",
+    "supports": "took it out of his sock right in front of Cambiasso"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Lehmann saved Cambiasso's penalty; Germany won the shoot-out 4-2",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "4:2 i.E., Lehmann hält gegen Cambiasso"
+   },
+   {
+    "url": "https://namibian.com.na/?p=754467",
+    "type": "article",
+    "supports": "help Germany win the shootout 4-2"
+   },
+   {
+    "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+    "type": "article",
+    "supports": "Germany won 4-2 on penalties"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "In December 2006 energy company EnBW paid one million euros for it in a televised appeal for children's charity",
+  "where": "narration",
+  "scene": "auction",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.footballshirtculture.com/collecting/lehmann-world-cup-penalty-note-fetches-one-million-euros.html",
+    "type": "article",
+    "supports": "Dec 2006: Energie Baden-Wuerttemberg donated one million euros to a children's charity"
+   },
+   {
+    "url": "https://namibian.com.na/?p=754467",
+    "type": "article",
+    "supports": "bought during a televised appeal for children's charities by the German energy producer EnBW"
+   },
+   {
+    "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+    "type": "article",
+    "supports": "auctioned on 'Ein Herz fur Kinder'; bought by EnBW CEO Utz Claassen"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "text": "The note is in the history museum in Bonn (Haus der Geschichte)",
+  "where": "visual",
+  "scene": "auction",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+    "type": "article",
+    "supports": "Claassen donated it to the Haus der Geschichte in Bonn in 2007"
+   },
+   {
+    "url": "https://www.dfb.de/news/detail/lehmann-und-der-beruehmte-zettel-187472/",
+    "type": "article",
+    "supports": "heute im Haus der Geschichte ausgestellt"
+   },
+   {
+    "url": "https://www.footballshirtculture.com/collecting/lehmann-world-cup-penalty-note-fetches-one-million-euros.html",
+    "type": "article",
+    "supports": "donate the cheat sheet to the German history museum in Bonn"
+   }
+  ]
+ }
+]
