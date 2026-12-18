@@ -1,0 +1,155 @@
+[
+ {
+  "id": "c1",
+  "text": "قصة سامي (حقيبة بمئة يورو، شاشة تسأل: باليورو أم بعملة بلدك؟) مثال توضيحي بلا متجر أو بنك مسمّى؛ وجود هذا الخيار عند الدفع بالبطاقة في الخارج",
+  "where": "label",
+  "scene": "situation",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "bank guidance",
+    "url": "https://www.hsbc.co.uk/international/should-you-pay-in-local-currency/",
+    "supports": "'You might be given the option of using dynamic currency conversion (DCC).' / amount 'converted from the local currency to pounds at the point of sale'"
+   },
+   {
+    "type": "consumer body",
+    "url": "https://www.which.co.uk/news/article/spending-abroad-the-4-dos-and-5-donts-aZP0K2H2Bj87",
+    "supports": "'you might be given the chance to pay or make a cash withdrawal in sterling rather than the local currency'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "عند اختيار عملتك يحوّل المبلغ مزوّد الجهاز/المتجر بسعره هو، غالبًا مع هامش",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "think tank",
+    "url": "https://www.ceps.eu/publications/dynamic-currency-conversion-and-consumer-protection-finding-right-rules",
+    "supports": "'This service is generally offered by third-party operators rather than by card issuers.' / 'a mark-up is added to the payment by the DCC provider.'"
+   },
+   {
+    "type": "company guidance",
+    "url": "https://www.postoffice.co.uk/travel-money/card/avoid-dynamic-currency-conversion",
+    "supports": "'By using DCC, the provider is able to use its own exchange rate to convert the amount'"
+   },
+   {
+    "type": "bank guidance",
+    "url": "https://www.firstdirect.com/banking/local-currency-or-gbp/",
+    "supports": "'fees set by the merchant or ATM operator.'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "في مثالنا: أربعمئة وعشرون مقابل أربعمئة وخمسة يأخذها البنك مع رسومه — أرقام افتراضية للتوضيح، لا نسبة عامة",
+  "where": "label",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "bank guidance",
+    "url": "https://www.hsbc.co.uk/international/should-you-pay-in-local-currency/",
+    "supports": "'DCC usually costs you more' — direction of the example; numbers are hypothetical and shown as «مثال»"
+   },
+   {
+    "type": "bank guidance",
+    "url": "https://www.firstdirect.com/banking/local-currency-or-gbp/",
+    "supports": "'Higher chance of paying more due to poor exchange rates and added dynamic currency conversion (DCC) fees'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "منظمات المستهلكين ومصارف بريطانية: الدفع بعملتك غالبًا أغلى",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "consumer body",
+    "url": "https://beuc.eu/press-releases/end-sight-currency-conversion-scams",
+    "supports": "'Consumers who choose to pay in their own currency almost always end up losing out because it's a more expensive option.'"
+   },
+   {
+    "type": "consumer body",
+    "url": "https://www.which.co.uk/news/article/spending-abroad-the-4-dos-and-5-donts-aZP0K2H2Bj87",
+    "supports": "'Paying in pounds will mean a local bank does the conversion – not necessarily at the best rate, and often for a fee.'"
+   },
+   {
+    "type": "bank guidance",
+    "url": "https://www.hsbc.co.uk/international/should-you-pay-in-local-currency/",
+    "supports": "'DCC usually costs you more'"
+   },
+   {
+    "type": "bank guidance",
+    "url": "https://www.firstdirect.com/banking/local-currency-or-gbp/",
+    "supports": "'It's usually more cost effective to pay in local currency'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "القانون الأوروبي (اللائحة 2021/1230، المادة 4) يلزم بإظهار الهامش قبل الدفع وبإخبار الدافع أنه يستطيع الدفع بعملة البلد",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulation",
+    "url": "https://eur-lex.europa.eu/eli/reg/2021/1230/oj/eng",
+    "supports": "Art. 4(1): charges as 'a percentage mark-up over the latest available euro foreign exchange reference rates issued by the ECB ... disclosed to the payer prior to the initiation of the payment transaction'; Art. 4(4): 'inform the payer of the possibility of paying in the currency used by the payee'"
+   },
+   {
+    "type": "think tank",
+    "url": "https://www.ceps.eu/publications/dynamic-currency-conversion-and-consumer-protection-finding-right-rules",
+    "supports": "commentary on the EU rule-making for DCC disclosure (2018)"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "الخدمة ليست ممنوعة لكن القرار للدافع (يحق له الرفض)",
+  "where": "label",
+  "scene": "fair",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "regulation",
+    "url": "https://eur-lex.europa.eu/eli/reg/2021/1230/oj/eng",
+    "supports": "Recital 12: 'it should be possible for the payer to refuse that service and to pay in the currency used by the payee instead' — regulates, does not ban"
+   },
+   {
+    "type": "bank guidance",
+    "url": "https://www.hsbc.co.uk/international/should-you-pay-in-local-currency/",
+    "supports": "'you have the right to choose whether to spend in local currency or not.'"
+   },
+   {
+    "type": "think tank",
+    "url": "https://www.ceps.eu/publications/dynamic-currency-conversion-and-consumer-protection-finding-right-rules",
+    "supports": "'In principle, it is the consumers' decision to either use the DCC service ... or decline the option'"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "نصيحة: اختر عملة البلد وقارن سعر التحويل والرسوم",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "company guidance",
+    "url": "https://www.postoffice.co.uk/travel-money/card/avoid-dynamic-currency-conversion",
+    "supports": "'always opt to withdraw or spend in the local currency.'"
+   },
+   {
+    "type": "bank guidance",
+    "url": "https://www.firstdirect.com/banking/local-currency-or-gbp/",
+    "supports": "'It's usually more cost effective to pay in local currency using your debit card.'"
+   }
+  ]
+ }
+]

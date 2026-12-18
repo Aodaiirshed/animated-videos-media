@@ -1,0 +1,51 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 3.125,
+  "narration": "سؤالٌ واحدٌ على الشاشة… جعلَ سامي يدفعُ أكثر.",
+  "visual": "Frame 0: teal-lit 2.5D card terminal fills the frame, screen «بأيّ عملة؟» with two buttons «يورو €100» / «عملة بلدك 420»; finger already moving. At «جعل» it presses the home-currency button (turns red); at «أكثر» a receipt «420» slides out with a red ▲ chip, red flash + shake."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.375,
+  "t1": 12.158,
+  "narration": "في رحلتِه، اشترى سامي حقيبةً بمئةِ يورو. فسألَته الآلة: تدفعُ باليورو… أم بعملةِ بلدِك؟ فاختارَ عملتَه، ليرى السعرَ واضحًا.",
+  "visual": "Plane crosses the frame, «في رحلته»; Sami walks in with a teal suitcase; red handbag pops, gold «€100» tag. Whip to the terminal asking «بأيّ عملة؟»; each button pulses on its word; finger presses «عملة بلدك»; thought bubble with an eye «واضح!»."
+ },
+ {
+  "scene": "reveal",
+  "t0": 12.408,
+  "t1": 25.692,
+  "narration": "لكنْ هذه هي اللعبة: حين تختارُ عملتَك، يحوّلُ المبلغَ مزوّدُ الجهاز بسعرِه هو، وغالبًا مع هامشٍ إضافي. في مثالِنا: أربعُمئةٍ وعشرون… بينما كان بنكُه سيأخذُ أربعَمئةٍ وخمسةً مع رسومِه.",
+  "visual": "Red flash «هذه هي اللعبة». X-ray: the terminal slides aside and its converter box appears (gears, «مزوّد الجهاز», «سعره» dial needle, a gold «هامش» slice lifting on top), labels «بسعره هو» / «غالبًا». Clean move to «مثال»: receipt «الجهاز 420» prints, then «بنكه 405» with «مع رسومه»; the «+15 أكثر» chip lands and holds alone to the cut (GPT point: no panel over the result)."
+ },
+ {
+  "scene": "evidence",
+  "t0": 25.983,
+  "t1": 36.854,
+  "narration": "وتقولُ منظّماتُ المستهلكين ومصارفُ بريطانيّة إنّ الدفعَ بعملتِك غالبًا أغلى. ويُلزِمُ القانونُ الأوروبيُّ بإظهارِ الهامشِ قبلَ الدفع، وبإخبارِك أنّك تستطيعُ الدفعَ بعملةِ البلد.",
+  "visual": "Green shield «منظمات المستهلكين» + bank icon «مصارف بريطانية»; a balance tips: red «عملتك 420» sinks, gold «يورو €100» rises, «غالبًا أغلى» + source line. Whip to EU star ring «القانون الأوروبي»; terminal screen shows row «الهامش + %», then «ادفع بعملة البلد» lights gold; stamp «قبل الدفع»; source «Regulation (EU) 2021/1230, Art. 4»."
+ },
+ {
+  "scene": "fair",
+  "t0": 37.104,
+  "t1": 39.796,
+  "narration": "والخدمةُ ليست ممنوعة… لكنّ القرارَ لك.",
+  "visual": "«ليست ممنوعة» + green check; the two buttons side by side, finger hovering between them; «القرار لك» in gold; Sami nods."
+ },
+ {
+  "scene": "payoff",
+  "t0": 40.046,
+  "t1": 43.776,
+  "narration": "فعندَ الشاشة، اخترْ عملةَ البلد، وقارنْ سعرَ التحويلِ والرسوم.",
+  "visual": "Terminal close-up; finger presses «يورو €100» (gold glow + check); camera lifts to two checklist rows «سعر التحويل» ✓ «الرسوم» ✓."
+ },
+ {
+  "scene": "outro",
+  "t0": 44.026,
+  "t1": 46.609,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "«الفخ المالي» logo, terminal with the euro choice lit, suitcase; slogan words light up one by one, gold flash on «الثمن»."
+ }
+]
