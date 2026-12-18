@@ -304,5 +304,11 @@
   "channel": "secretfootfiles",
   "gpt_sha256": "285b932a47e3055d666a5ff41e9fb1d292e2aab83a276ecda4e800e52da24912",
   "recorded_at": "2026-12-18T08:47:27+00:00"
+ },
+ {
+  "folder": "2026-12-17-mt-cashback-cap",
+  "channel": "moneytrap",
+  "gpt_sha256": "3d4f508732c48bb1b7fe7c0ef6a1f1ac0ac137aae2638faac002ee66f8340ce5",
+  "recorded_at": "2026-12-18T11:52:52+00:00"
  }
 ]
