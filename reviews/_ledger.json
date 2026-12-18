@@ -316,5 +316,11 @@
   "channel": "wondersynapse",
   "gpt_sha256": "33c55d5bf93e2c40837287f4a5e3a8c2e84d9ac840428544377d22c282a50d1a",
   "recorded_at": "2026-12-18T13:15:21+00:00"
+ },
+ {
+  "folder": "2026-12-17-abu-dharr",
+  "channel": "daftarnoor",
+  "gpt_sha256": "4f478dc1e744d18428dfdbd886a3386ebc6db8fd6e20134faad05fb3084f317c",
+  "recorded_at": "2026-12-18T20:11:46+00:00"
  }
 ]
