@@ -125,3 +125,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-18 · for channel/topics-covered.md
 | 2026-12-18 | WonderSynapse | What happens if you hold in a sneeze (irritant → trigeminal → brainstem; deep breath, diaphragm + chest squeeze, blast out nose + mouth; 2018 BMJ Case Reports man pinched nose + closed mouth → torn back of throat, rare, recovered in ~1 week) | videos/2026-12-18/wonder-held-sneeze.mp4 |
+
+## 2026-12-19 · for channel/autopilot-log.md
+| 2026-12-19 15:55 | WONDER | onion-tears | A whole onion can't make you cry. A cut one can. | V3; TOPIC: onion tears (cut cells → sulfur compound + enzyme → irritant gas → eye nerves → reflex tears) 74/100; HOOK: contradiction; HOOKTEST: symptom; QC: 86.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked 18.6 dB under, chop/pop/fizz/drip SFX, −14.4 LUFS; VOICE: Gemini Kore ($0.0073, 0 regens); LEN 36.9 s; FRAME0 warm cream/amber key; RETENTION test: cause in motion before terms; GPT review: held-sneeze answered | TikTok + IG scheduled 18:00 (vidIQ); YT 9WwBvaZtohw via vidIQ (slot 3/3) | ab12333f-fecf-4bca-8865-98b25b526a89 | practical consequence ending |
+
+## 2026-12-19 · for channel/topics-covered.md
+| 2026-12-19 | WonderSynapse | Why onions make you cry (cutting bursts cells → sulfur compound meets enzyme → syn-propanethial-S-oxide gas → corneal nerves → tear glands flood the eye; defense hedged; sharp knife = fewer burst cells) | videos/2026-12-19/wonder-onion-tears.mp4 |

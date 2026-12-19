@@ -1,0 +1,22 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 36.01,
+ "words": 100,
+ "wpm": 166.6,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.0,
+  "changed": [],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "A  whole  onion  can't  make  you  cry.  A  cut  one  can.  Watch  the  knife.  Every  cell  it  bursts  spills  two  things  the  onion  kept  apart.  A  sulfur  compound  meets  an  enzyme  and  they  react.  That  makes  a  gas.  It  drifts  up,  straight  into  your  eyes.  Nerves  on  the  surface  of  your  eye  sense  an  irritant.  So  your  tear  glands  flood  your  eyes  to  wash  it  out.  But  why  would  an  onion  make  a  gas  at  all?  Scientists  think  it's  a  defense.  Anything  that  bites  into  an  onion  gets  stung.  So  a  sharp  knife  bursts  fewer  cells  and  makes  less  gas."
+ },
+ "verdict": "PASS"
+}

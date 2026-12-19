@@ -1,0 +1,47 @@
+[
+[
+"hook",
+"A whole onion can't make you cry. A cut one can.",
+0.6
+],
+[
+"burst",
+"Watch the knife. Every cell it bursts spills two things the onion kept apart.",
+0.5
+],
+[
+"mix",
+"A sulfur compound meets an enzyme, and they react.",
+0.45
+],
+[
+"gas",
+"That makes a gas. It drifts up, straight into your eyes.",
+0.5
+],
+[
+"nerve",
+"Nerves on the surface of your eye sense an irritant.",
+0.4
+],
+[
+"reveal",
+"So your tear glands flood your eyes to wash it out.",
+0.7
+],
+[
+"question",
+"But why would an onion make a gas at all?",
+0.55
+],
+[
+"defense",
+"Scientists think it's a defense: anything that bites into an onion gets stung.",
+0.6
+],
+[
+"loop",
+"So a sharp knife bursts fewer cells, and makes less gas.",
+0.2
+]
+]

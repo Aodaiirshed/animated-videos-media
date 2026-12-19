@@ -1,0 +1,251 @@
+[
+ {
+  "id": "c1",
+  "text": "An uncut onion holds no tear gas; cutting (damaging cells) is what makes it",
+  "where": "narration+visual",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+    "type": "institution",
+    "study_type": "Royal Society of Chemistry education article",
+    "sample": "n/a",
+    "year": null,
+    "supports": "onions only produce propanethial-S-oxide when their cells are damaged"
+   },
+   {
+    "url": "https://www.livescience.com/why-slicing-onions-makes-you-cry",
+    "type": "institution",
+    "study_type": "Live Science explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "When the onion is intact ... the barrier separating the compounds and enzyme is broken"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The knife bursts onion cells, releasing a sulfur compound and an enzyme that the intact cell keeps apart",
+  "where": "narration+visual",
+  "scene": "burst",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.livescience.com/why-slicing-onions-makes-you-cry",
+    "type": "institution",
+    "study_type": "Live Science explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "cysteine sulfoxides ... are kept separate from an enzyme called alliinase"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-finally-figure-out-onion-enzyme-makes-you-cry-180964325/",
+    "type": "institution",
+    "study_type": "Smithsonian report on 2017 ACS Chem Biol study",
+    "sample": "n/a",
+    "year": 2017,
+    "supports": "When an onion is sliced, these sacs rupture, releasing the allinase"
+   },
+   {
+    "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+    "type": "institution",
+    "study_type": "RSC education article",
+    "sample": "n/a",
+    "year": null,
+    "supports": "little biological bags filled with alliinase open"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The sulfur compound and enzyme react; via sulfenic acid and lachrymatory-factor synthase this makes a volatile irritant (syn-propanethial-S-oxide)",
+  "where": "narration+label",
+  "scene": "mix",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+    "type": "institution",
+    "study_type": "RSC education article",
+    "sample": "n/a",
+    "year": null,
+    "supports": "converted into ... propanethial-S-oxide by another enzyme, lachrymatory-factor synthase"
+   },
+   {
+    "url": "https://www.livescience.com/why-slicing-onions-makes-you-cry",
+    "type": "institution",
+    "study_type": "Live Science explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "LFS rearranges sulfenic acid into the lachrymatory factor"
+   },
+   {
+    "url": "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+    "type": "institution",
+    "study_type": "Library of Congress Everyday Mysteries (cites Imai et al. 2002 Nature)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "The unstable sulfenic acid rearranges itself into syn-Propanethial-S-oxide"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The gas gets into the air and reaches the eyes",
+  "where": "narration+visual",
+  "scene": "gas",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+    "type": "institution",
+    "study_type": "Library of Congress Everyday Mysteries",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Syn-Propanethial-S-oxide gets into the air and comes in contact with our eyes"
+   },
+   {
+    "url": "https://www.livescience.com/why-slicing-onions-makes-you-cry",
+    "type": "institution",
+    "study_type": "Live Science explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "turns to vapor very quickly ... That's how it reaches your eyes and irritates sensory nerves"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Sensory nerves on the eye surface (cornea) detect it as an irritant",
+  "where": "narration+visual",
+  "scene": "nerve",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-finally-figure-out-onion-enzyme-makes-you-cry-180964325/",
+    "type": "institution",
+    "study_type": "Smithsonian report on 2017 ACS Chem Biol study",
+    "sample": "n/a",
+    "year": 2017,
+    "supports": "reacts with the nerves of your cornea, causing uncontrollable tears"
+   },
+   {
+    "url": "https://www.livescience.com/why-slicing-onions-makes-you-cry",
+    "type": "institution",
+    "study_type": "Live Science explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "irritates sensory nerves"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Tear (lacrimal) glands release reflex tears to wash the irritant out",
+  "where": "narration+visual+label",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+    "type": "institution",
+    "study_type": "Library of Congress Everyday Mysteries",
+    "sample": "n/a",
+    "year": null,
+    "supports": "It stimulates the eyes' lachrymal glands so they release tears"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/tears",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page (updated 2025-01-10)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "reflex tears help wash away harmful irritants like dust, smoke or onion fumes"
+   },
+   {
+    "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+    "type": "institution",
+    "study_type": "RSC education article",
+    "sample": "n/a",
+    "year": null,
+    "supports": "triggering tears to wash the irritant away"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Scientists think the gas-making system is a defense against being eaten (hedged)",
+  "where": "narration+label",
+  "scene": "defense",
+  "label": "debated",
+  "sources": [
+   {
+    "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+    "type": "institution",
+    "study_type": "RSC education article",
+    "sample": "n/a",
+    "year": null,
+    "supports": "is thought to be a natural defence against being eaten by animals"
+   },
+   {
+    "url": "https://www.livescience.com/why-slicing-onions-makes-you-cry",
+    "type": "institution",
+    "study_type": "Live Science explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "It's likely that both ... evolved as defense mechanisms"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "A sharp knife damages fewer cells, so less tear gas forms",
+  "where": "narration+visual",
+  "scene": "loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.livescience.com/why-slicing-onions-makes-you-cry",
+    "type": "institution",
+    "study_type": "Live Science explainer",
+    "sample": "n/a",
+    "year": null,
+    "supports": "a sharp knife, which damages fewer cells and creates less 'tear gas' than a dull knife"
+   },
+   {
+    "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+    "type": "institution",
+    "study_type": "RSC education article",
+    "sample": "n/a",
+    "year": null,
+    "supports": "a very sharp knife will minimise cellular damage"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "On-screen care card: 'Eye pain or irritation that won't go away? Talk to a doctor.'",
+  "where": "label",
+  "scene": "defense",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/24607-eye-irritation",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": null,
+    "supports": "See a healthcare provider if your eye bothers you for more than a few days and home remedies don't help."
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/003032.htm",
+    "type": "institution",
+    "study_type": "MedlinePlus Medical Encyclopedia",
+    "sample": "n/a",
+    "year": null,
+    "supports": "If the pain is severe, does not go away, or reduces your vision, seek medical attention immediately."
+   }
+  ]
+ }
+]
