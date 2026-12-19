@@ -328,5 +328,11 @@
   "channel": "secretfootfiles",
   "gpt_sha256": "fe59e9ecad0be5dbb611adffe14a00e8586db2bb771cc6ea3de91a890b30f1fe",
   "recorded_at": "2026-12-19T08:45:38+00:00"
+ },
+ {
+  "folder": "2026-12-18-mt-currency-choice",
+  "channel": "moneytrap",
+  "gpt_sha256": "726c7cb02201c0fd0db585f4694f87c2a344689d5faa418ac77b2547a34c7fb4",
+  "recorded_at": "2026-12-19T11:53:05+00:00"
  }
 ]
