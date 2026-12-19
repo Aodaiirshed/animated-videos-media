@@ -1,0 +1,236 @@
+[
+ {
+  "id": "c1",
+  "text": "A small child (the son of the daughter of al-Harith) walked to Khubayb while he was a captive awaiting execution and he had a razor in his hand",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3045",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (al-Jihad wa al-Siyar, ch. man raka'a rak'atayn 'ind al-qatl)",
+    "number": "3045",
+    "grading": "sahih",
+    "supports": "استعار منها موسى يستحد بها فأعارته، فأخذ ابنا لي وأنا غافلة حين أتاه… والموسى بيده"
+   },
+   {
+    "url": "https://sunnah.com/abudawud:3112",
+    "type": "hadith",
+    "collection": "Sunan Abi Dawud (al-Jana'iz) — al-Albani: صحيح",
+    "number": "3112",
+    "grading": "sahih",
+    "supports": "فغفلت عن صبي لها فدرج إليه… فوجدته مخليا وهو على فخذه والموسى بيده"
+   },
+   {
+    "url": "https://dorar.net/h/nu8QFs6R",
+    "type": "hadith",
+    "collection": "Musnad Ahmad (ed. Shakir 15/230) — Shakir: إسناده صحيح",
+    "number": "Shakir 15/230",
+    "grading": "sahih",
+    "supports": "فغفلتُ عن صبيٍّ لي، فدرجَ إليهِ… والموسى في يدِه"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "His mother found the child seated on his thigh, was terrified, and he said: Do you fear I would kill him? I would never do that",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3045",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (al-Jihad wa al-Siyar, ch. man raka'a rak'atayn 'ind al-qatl)",
+    "number": "3045",
+    "grading": "sahih",
+    "supports": "فوجدته مجلسه على فخذه والموسى بيده ففزعت فزعة عرفها خبيب في وجهي فقال: تخشين أن أقتله؟ ما كنت لأفعل ذلك"
+   },
+   {
+    "url": "https://sunnah.com/abudawud:3112",
+    "type": "hadith",
+    "collection": "Sunan Abi Dawud (al-Jana'iz) — al-Albani: صحيح",
+    "number": "3112",
+    "grading": "sahih",
+    "supports": "ففزعت فزعة عرفها فيها فقال: أتخشين أن أقتله؟ ما كنت لأفعل ذلك"
+   },
+   {
+    "url": "https://dorar.net/h/nu8QFs6R",
+    "type": "hadith",
+    "collection": "Musnad Ahmad (ed. Shakir 15/230) — Shakir: إسناده صحيح",
+    "number": "Shakir 15/230",
+    "grading": "sahih",
+    "supports": "فزعت فزعا عرفه… أتخشين أن أقتله؟ ما كنت لأفعل إن شاء الله"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Khubayb ibn Adi, a companion, was sold as a captive in Makkah (bought by Banu al-Harith ibn Amir ibn Nawfal of Quraysh)",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3045",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (al-Jihad wa al-Siyar, ch. man raka'a rak'atayn 'ind al-qatl)",
+    "number": "3045",
+    "grading": "sahih",
+    "supports": "فابتاع خبيبا بنو الحارث بن عامر بن نوفل… فلبث خبيب عندهم أسيرا"
+   },
+   {
+    "url": "https://sunnah.com/abudawud:3112",
+    "type": "hadith",
+    "collection": "Sunan Abi Dawud (al-Jana'iz) — al-Albani: صحيح",
+    "number": "3112",
+    "grading": "sahih",
+    "supports": "ابتاع بنو الحارث بن عامر بن نوفل خبيبا"
+   },
+   {
+    "url": "https://dorar.net/h/nu8QFs6R",
+    "type": "hadith",
+    "collection": "Musnad Ahmad (ed. Shakir 15/230) — Shakir: إسناده صحيح",
+    "number": "Shakir 15/230",
+    "grading": "sahih",
+    "supports": "فاشترى خبيبا بنو الحارث بن عامر بن نوفل"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "She used to say: I saw him eating from a bunch of grapes while bound in iron, and there was no fruit in Makkah; it was provision Allah gave Khubayb",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3045",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (al-Jihad wa al-Siyar, ch. man raka'a rak'atayn 'ind al-qatl)",
+    "number": "3045",
+    "grading": "sahih",
+    "supports": "لقد وجدته يوما يأكل من قطف عنب في يده وإنه لموثق في الحديد وما بمكة من ثمر، وكانت تقول: إنه لرزق من الله رزقه خبيبا"
+   },
+   {
+    "url": "https://dorar.net/h/nu8QFs6R",
+    "type": "hadith",
+    "collection": "Musnad Ahmad (ed. Shakir 15/230) — Shakir: إسناده صحيح",
+    "number": "Shakir 15/230",
+    "grading": "sahih",
+    "supports": "قد رأيته يأكل من قطف عنب وما بمكة يومئذ ثمرة… وما كان إلا رزقا رزقه الله إياه"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "When they took him out of the Haram to kill him he said: Let me pray two rak'ahs; then: were it not that you would think I am afraid, I would have prolonged them",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3045",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (al-Jihad wa al-Siyar, ch. man raka'a rak'atayn 'ind al-qatl)",
+    "number": "3045",
+    "grading": "sahih",
+    "supports": "فلما خرجوا من الحرم ليقتلوه في الحل قال لهم خبيب: ذروني أركع ركعتين… لولا أن تظنوا أن ما بي جزع لطولتها"
+   },
+   {
+    "url": "https://dorar.net/h/nu8QFs6R",
+    "type": "hadith",
+    "collection": "Musnad Ahmad (ed. Shakir 15/230) — Shakir: إسناده صحيح",
+    "number": "Shakir 15/230",
+    "grading": "sahih",
+    "supports": "ثم خرجوا به من الحرم ليقتلوه… دعوني أصلي ركعتين… لولا أن تروا ما بي جزعا من الموت لزدت"
+   },
+   {
+    "url": "https://hadithunlocked.com/bukhari:7402",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (al-Tawhid)",
+    "number": "7402",
+    "grading": "sahih",
+    "supports": "فلما خرجوا من الحرم ليقتلوه"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Khubayb was the first to establish the two rak'ahs for every Muslim killed in captivity (qutila sabran)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3045",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (al-Jihad wa al-Siyar, ch. man raka'a rak'atayn 'ind al-qatl)",
+    "number": "3045",
+    "grading": "sahih",
+    "supports": "فكان خبيب هو سن الركعتين لكل امرئ مسلم قتل صبرا"
+   },
+   {
+    "url": "https://dorar.net/h/nu8QFs6R",
+    "type": "hadith",
+    "collection": "Musnad Ahmad (ed. Shakir 15/230) — Shakir: إسناده صحيح",
+    "number": "Shakir 15/230",
+    "grading": "sahih",
+    "supports": "وكان أول من سن الركعتين عند القتل هو"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "The daughter of al-Harith said: By Allah, I never saw a captive better than Khubayb",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "who": "daughter of al-Harith ibn Amir",
+  "when": "after Khubayb's captivity in Makkah (4 AH, after al-Raji')",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3045",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (al-Jihad wa al-Siyar, ch. man raka'a rak'atayn 'ind al-qatl)",
+    "number": "3045",
+    "grading": "sahih",
+    "supports": "والله ما رأيت أسيرا قط خيرا من خبيب"
+   },
+   {
+    "url": "https://dorar.net/h/nu8QFs6R",
+    "type": "hadith",
+    "collection": "Musnad Ahmad (ed. Shakir 15/230) — Shakir: إسناده صحيح",
+    "number": "Shakir 15/230",
+    "grading": "sahih",
+    "supports": "ما رأيت أسيرا خيرا من خبيب"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Visual: no people drawn; Khubayb, the child and the mother are lanterns; razor, iron, grapes and prayer are symbolic; no depiction of the killing",
+  "where": "visual",
+  "scene": "all",
+  "label": "sahih",
+  "sources": [
+   {
+    "url": "https://sunnah.com/bukhari:3045",
+    "type": "hadith",
+    "collection": "Sahih al-Bukhari (al-Jihad wa al-Siyar, ch. man raka'a rak'atayn 'ind al-qatl)",
+    "number": "3045",
+    "grading": "sahih",
+    "supports": "objects named in the hadith: موسى، الحديد، قطف عنب، ركعتين"
+   },
+   {
+    "url": "https://dorar.net/h/nu8QFs6R",
+    "type": "hadith",
+    "collection": "Musnad Ahmad (ed. Shakir 15/230) — Shakir: إسناده صحيح",
+    "number": "Shakir 15/230",
+    "grading": "sahih",
+    "supports": "same objects"
+   }
+  ]
+ }
+]
