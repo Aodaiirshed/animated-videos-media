@@ -24,6 +24,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-16 | 17 | دفعَ ثمنَ سنتين… واشترى سنةً واحدة (GPT pitch: extended warranty overlap, EP16 review) | extended-warranty | reviews/2026-12-16-mt-extended-warranty |
 | 2026-12-17 | 18 | ألفانِ بخمسةٍ بالمئة… فلماذا أخذَ ستّين؟ (GPT pitch: cashback cap, EP17 review) | cashback-cap | reviews/2026-12-17-mt-cashback-cap |
 | 2026-12-18 | 19 | سؤالٌ واحدٌ على الشاشة… جعلَ سامي يدفعُ أكثر (GPT pitch: currency choice at the terminal / DCC, EP18 review) | currency-choice | reviews/2026-12-18-mt-currency-choice |
+| 2026-12-19 | 20 | الغرفةُ بمئة… فلماذا نقصَ رصيدُ سامي مئةً وخمسين؟ (GPT pitch: hotel incidental hold, EP19 review) | hotel-hold | reviews/2026-12-19-mt-hotel-hold |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

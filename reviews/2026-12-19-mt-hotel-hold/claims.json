@@ -1,0 +1,25 @@
+[
+ {"id":"c1","text":"قصة سامي (غرفة بمئة يورو، حجز مؤقت بخمسين) مثال توضيحي بلا فندق مسمّى؛ الفنادق قد تضع حجزًا على البطاقة يتجاوز ثمن الغرفة لتغطية المصاريف الإضافية","where":"label","scene":"situation","label":"confirmed","sources":[
+  {"type":"state banking regulator","url":"https://ndbf.nebraska.gov/node/919","supports":"'Hotels may hold extra funds for incidentals like room service or damages.'"},
+  {"type":"bank guidance","url":"https://www.chase.com/personal/credit-cards/education/basics/what-are-credit-card-holds","supports":"'the hold may cover the cost of the room as well as potential charges for incidentals like room service'"},
+  {"type":"bank guidance","url":"https://www.capitalone.com/learn-grow/money-management/credit-card-hold/","supports":"hotels listed among businesses that 'commonly use credit card holds'"}]},
+ {"id":"c2","text":"الحجز مؤقت وليس دفعة نهائية","where":"narration","scene":"reveal","label":"confirmed","sources":[
+  {"type":"state banking regulator","url":"https://ndbf.nebraska.gov/node/919","supports":"'A hold is a temporary authorization—not the final payment'"},
+  {"type":"bank guidance","url":"https://www.capitalone.com/learn-grow/money-management/credit-card-hold/","supports":"'No, a credit card hold isn't a charge.'"}]},
+ {"id":"c3","text":"إن لم تُستخدم المصاريف الإضافية يُرفع الحجز ويُخصم المبلغ النهائي فقط","where":"narration","scene":"reveal","label":"confirmed","sources":[
+  {"type":"regulator (FTC)","url":"https://consumer.ftc.gov/articles/when-company-declines-your-credit-or-debit-card","supports":"paying with the same card, the final charge 'will most likely replace the block in a day or two'; 'ask when the prior block will be removed'"},
+  {"type":"bank guidance","url":"https://www.capitalone.com/learn-grow/money-management/credit-card-hold/","supports":"'it won't become a posted purchase until the final transaction has been processed'"}]},
+ {"id":"c4","text":"الحجز يُنقص الرصيد المتاح","where":"narration","scene":"evidence","label":"confirmed","sources":[
+  {"type":"regulator (FTC)","url":"https://consumer.ftc.gov/articles/when-company-declines-your-credit-or-debit-card","supports":"'This reduces the amount of credit or cash available in your account.'"},
+  {"type":"state banking regulator","url":"https://ndbf.nebraska.gov/node/919","supports":"'the hold reduces your available balance'"}]},
+ {"id":"c5","text":"قد يبقى الحجز أيامًا بعد المغادرة (المدة تختلف)","where":"narration","scene":"evidence","label":"confirmed","sources":[
+  {"type":"regulator (FTC)","url":"https://consumer.ftc.gov/articles/when-company-declines-your-credit-or-debit-card","supports":"'the block may last up to 15 days' (if paid by another method)"},
+  {"type":"state banking regulator","url":"https://ndbf.nebraska.gov/node/919","supports":"hotels: 'checkout plus a few additional days (often 3–7 days after the final charge is processed)'; depends on merchant and bank"},
+  {"type":"bank guidance","url":"https://www.chase.com/personal/credit-cards/education/basics/what-are-credit-card-holds","supports":"'These holds can last from a few days to a week'"}]},
+ {"id":"c6","text":"مع بطاقة الخصم المباشر قد تُرفض مدفوعات أخرى أثناء الحجز","where":"narration","scene":"debit","label":"confirmed","sources":[
+  {"type":"regulator (FTC)","url":"https://consumer.ftc.gov/articles/when-company-declines-your-credit-or-debit-card","supports":"'If they block your debit card, your account balance may get low, you may bounce a check'"},
+  {"type":"bank guidance","url":"https://www.capitalone.com/learn-grow/money-management/credit-card-hold/","supports":"debit holds: 'it could cause checks to bounce or other payments to be declined.'"}]},
+ {"id":"c7","text":"نصيحة: اسأل الفندق عن مبلغ الحجز ومتى يُرفع","where":"label","scene":"payoff","label":"confirmed","sources":[
+  {"type":"regulator (FTC)","url":"https://consumer.ftc.gov/articles/when-company-declines-your-credit-or-debit-card","supports":"'What's the amount of the block?' 'How long does the block last?'"},
+  {"type":"bank guidance","url":"https://www.chase.com/personal/credit-cards/education/basics/what-are-credit-card-holds","supports":"'ask for specifics about why the hold was placed and the expected time for it to be released'"}]}
+]

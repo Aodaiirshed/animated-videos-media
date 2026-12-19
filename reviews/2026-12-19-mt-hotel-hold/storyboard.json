@@ -1,0 +1,51 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.133,
+  "t1": 3.867,
+  "narration": "الغرفةُ بمئة… فلماذا نقصَ رصيدُ سامي مئةً وخمسين؟",
+  "visual": "Frame 0: Sami large (~40% height) looks up, shocked, at two aligned cards: right a wine hotel keycard €100 (pulses on «بمئة»), left his balance already falling (−20 → −100 on «مئةً» → −150 on «وخمسين», red glow + shake); red ؟ between them."
+ },
+ {
+  "scene": "situation",
+  "t0": 4.133,
+  "t1": 12.027,
+  "narration": "عندَ الوصول، أعطى سامي بطاقتَه. وفي التطبيق سطران: مئةٌ للغرفة… وخمسونَ مُعلَّقة. فهل دفعَ خمسينَ زيادة؟",
+  "visual": "Wide lobby (key rack, bell, desk terminal): Sami walks in and hands his card (terminal flashes green). Cut to the app close-up: two rows in one unit (€) — «الغرفة» €100 pops on «مئةٌ», dashed amber «معلّق» €50 + hourglass on «وخمسون»; «مثال» badge; Sami small, puzzled; +€50 chip and red ؟ on «زيادة»."
+ },
+ {
+  "scene": "reveal",
+  "t0": 12.381,
+  "t1": 23.66,
+  "narration": "لا. هذه هي اللعبة: الخمسونَ حجزٌ مؤقّت، وليست دفعة. يحجزُها الفندقُ لما قد تطلبُه، كخدمةِ الغرف. فإن لم يطلبْ شيئًا، يُرفَعُ الحجز، ويبقى المئةُ فقط.",
+  "visual": "«لا»: red ✗ beside the +€50 chip, flash. «هذه هي اللعبة». Pending row becomes «حجز مؤقّت» with a padlock; stamp «ليست دفعة». Signature: the app slides left, the €50 bill flies into the hotel's glass hold-box with a padlock; room-service cloche appears, then slides away («لم يطلب شيئًا»); lock opens, bill flies back, the hold row disappears; app re-centres with only €100 + «فقط» stamp, held alone to the cut."
+ },
+ {
+  "scene": "evidence",
+  "t0": 23.97,
+  "t1": 31.81,
+  "narration": "لكنْ متى؟ تقولُ جهاتٌ رقابيّةٌ أمريكيّة إنّ الحجزَ يُنقصُ رصيدَك المتاح، وقد يبقى أيامًا بعدَ المغادرة.",
+  "visual": "«متى؟» clock spinning → regulator shield + «جهات رقابية أمريكية» + «الرصيد المتاح» bar; on «ينقص» an amber locked segment eats into the green bar (−€50, ▼). Source line FTC · Nebraska DBF. Then Sami leaves through a door with his suitcase while a calendar flips with the padlock still on («أيامًا», «بعد المغادرة»)."
+ },
+ {
+  "scene": "debit",
+  "t0": 32.075,
+  "t1": 35.952,
+  "narration": "ومعَ بطاقةِ الخصمِ المباشر، قد تُرفَضُ مدفوعاتُك وهو مُعلَّق.",
+  "visual": "Debit card «خصم مباشر» next to the locked balance bar; a café terminal declines (red ✗, shake, «مرفوضة»); Sami's face drops; lock pulses on «معلّق»."
+ },
+ {
+  "scene": "payoff",
+  "t0": 36.217,
+  "t1": 40.125,
+  "narration": "فعندَ الوصول، اسألْ: كم مبلغُ الحجز؟ ومتى يُرفَع؟",
+  "visual": "Lobby desk, Sami in front raising his hand: two aligned question cards pop on their words — «كم الحجز؟» (padlock) and «متى يُرفع؟» (clock); «اسأل» header."
+ },
+ {
+  "scene": "outro",
+  "t0": 40.39,
+  "t1": 42.773,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», app card showing only الغرفة €100 with a green ✓, Sami nods; slogan words light up in sync, «الثمن» in gold."
+ }
+]
