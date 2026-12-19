@@ -1,0 +1,314 @@
+[
+ {
+  "id": "c1",
+  "text": "Wenger's Arsenal won the tie, then Wenger offered to replay it (gave the win back)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.goal.com/en/news/the-story-of-arsenal-vs-sheffield-united-game-that-was-wiped/1x0k39woxiqna19qpmzw194p7j",
+    "type": "article",
+    "supports": "Wenger immediately offering to replay the game"
+   },
+   {
+    "url": "https://arsenal.com/node/23844",
+    "type": "article",
+    "supports": "offered United manager Steve Bruce a chance to replay the match"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/overmars-goal-sparks-chaos-1.153101",
+    "type": "article",
+    "supports": "Arsene Wenger who immediately offered the replay solution"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The tie was an FA Cup fifth-round match that Arsenal had won 2-1",
+  "where": "narration",
+  "scene": "cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.11v11.com/matches/arsenal-v-sheffield-united-23-february-1999-25361/",
+    "type": "article",
+    "supports": "FA Cup 5th round"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/overmars-goal-sparks-chaos-1.153101",
+    "type": "article",
+    "supports": "Arsenal's FA Cup fifth round tie against Sheffield United"
+   },
+   {
+    "url": "https://arsenal.com/node/23844",
+    "type": "article",
+    "supports": "drawn at home against Sheffield United in the Fifth Round ... beat the Yorkshire team 2-1"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Score was 1-1 at Highbury when the incident happened",
+  "where": "narration",
+  "scene": "kickout",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://inside.fifa.com/fr/news/fevrier-1999-arsenal-fair-play-vainqueurs-2281396",
+    "type": "article",
+    "supports": "Le score est de 1-1 le 13 février à Highbury"
+   },
+   {
+    "url": "https://www.goal.com/en/news/the-story-of-arsenal-vs-sheffield-united-game-that-was-wiped/1x0k39woxiqna19qpmzw194p7j",
+    "type": "article",
+    "supports": "Marcelo's header cancelled out Patrick Vieira's opener to make it 1-1"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/overmars-goal-sparks-chaos-1.153101",
+    "type": "article",
+    "supports": "Goals: Vieira 28, Overmars 76; Marcelo 48"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Sheffield United keeper (Alan Kelly) kicked the ball out so injured teammate (Lee Morris) could be treated",
+  "where": "narration",
+  "scene": "kickout",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.goal.com/en/news/the-story-of-arsenal-vs-sheffield-united-game-that-was-wiped/1x0k39woxiqna19qpmzw194p7j",
+    "type": "article",
+    "supports": "keeper Alan Kelly had kicked the ball out of play so that striker Lee Morris"
+   },
+   {
+    "url": "https://www.11v11.com/matches/arsenal-v-sheffield-united-23-february-1999-25361/",
+    "type": "article",
+    "supports": "keeper Alan Kelly had kicked the ball out of play for an injured colleague to receive treatment"
+   },
+   {
+    "url": "https://inside.fifa.com/fr/news/fevrier-1999-arsenal-fair-play-vainqueurs-2281396",
+    "type": "article",
+    "supports": "Kelly sort la balle en touche ... Lee Morris"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Ray Parlour threw the ball back towards Sheffield United, as is customary",
+  "where": "narration",
+  "scene": "throw",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.goal.com/en/news/the-story-of-arsenal-vs-sheffield-united-game-that-was-wiped/1x0k39woxiqna19qpmzw194p7j",
+    "type": "article",
+    "supports": "The ball was in the hands of Ray Parlour ... throw it back"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/overmars-goal-sparks-chaos-1.153101",
+    "type": "article",
+    "supports": "which Ray Parlour aimed at Sheffield goalkeeper Alan Kelly"
+   },
+   {
+    "url": "https://inside.fifa.com/fr/news/fevrier-1999-arsenal-fair-play-vainqueurs-2281396",
+    "type": "article",
+    "supports": "Ray Parlour effectue la touche ... comme de coutume"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Kanu, about ten minutes into his Arsenal debut, was unaware of the custom",
+  "where": "narration",
+  "scene": "kanu",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.goal.com/en/news/the-story-of-arsenal-vs-sheffield-united-game-that-was-wiped/1x0k39woxiqna19qpmzw194p7j",
+    "type": "article",
+    "supports": "just 10 minutes into his Arsenal debut"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/overmars-goal-sparks-chaos-1.153101",
+    "type": "article",
+    "supports": "had made his Highbury bow just eleven minutes earlier; 'I thought the game was going on as normal'"
+   },
+   {
+    "url": "https://www.11v11.com/matches/arsenal-v-sheffield-united-23-february-1999-25361/",
+    "type": "article",
+    "supports": "On his Arsenal debut"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Kanu ran on, Overmars scored, 2-1",
+  "where": "narration",
+  "scene": "goal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://arsenal.com/node/23844",
+    "type": "article",
+    "supports": "Kanu ... squared for Overmars to score"
+   },
+   {
+    "url": "https://www.goal.com/en/news/the-story-of-arsenal-vs-sheffield-united-game-that-was-wiped/1x0k39woxiqna19qpmzw194p7j",
+    "type": "article",
+    "supports": "Kanu collected the loose ball and squared it"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/overmars-goal-sparks-chaos-1.153101",
+    "type": "article",
+    "supports": "Overmars 76"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Sheffield United manager (Steve Bruce) tried to call his players off the pitch",
+  "where": "narration",
+  "scene": "fury",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/overmars-goal-sparks-chaos-1.153101",
+    "type": "article",
+    "supports": "Furious United manager Steve Bruce tried to call his team off the pitch"
+   },
+   {
+    "url": "https://www.goal.com/en/news/the-story-of-arsenal-vs-sheffield-united-game-that-was-wiped/1x0k39woxiqna19qpmzw194p7j",
+    "type": "article",
+    "supports": "Bruce ... calling for his team to return to the changing room"
+   },
+   {
+    "url": "https://inside.fifa.com/fr/news/fevrier-1999-arsenal-fair-play-vainqueurs-2281396",
+    "type": "article",
+    "supports": "envisage ... de demander à ses joueurs de quitter la pelouse"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Wenger offered to play the whole match again",
+  "where": "narration",
+  "scene": "offer",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.goal.com/en/news/the-story-of-arsenal-vs-sheffield-united-game-that-was-wiped/1x0k39woxiqna19qpmzw194p7j",
+    "type": "article",
+    "supports": "offering to replay the game"
+   },
+   {
+    "url": "https://arsenal.com/node/23844",
+    "type": "article",
+    "supports": "a chance to replay the match at Highbury"
+   },
+   {
+    "url": "https://www.dawn.com/news/94681",
+    "type": "article",
+    "supports": "Arsenal immediately offered to replay the tie"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "The FA agreed and the result was void",
+  "where": "narration",
+  "scene": "void",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/overmars-goal-sparks-chaos-1.153101",
+    "type": "article",
+    "supports": "The FA have declared ... only the result is void"
+   },
+   {
+    "url": "https://www.11v11.com/matches/arsenal-v-sheffield-united-23-february-1999-25361/",
+    "type": "article",
+    "supports": "declared void after Arsenal's plea for a replay was accepted by the FA"
+   },
+   {
+    "url": "https://www.goal.com/en/news/the-story-of-arsenal-vs-sheffield-united-game-that-was-wiped/1x0k39woxiqna19qpmzw194p7j",
+    "type": "article",
+    "supports": "the result would be expunged"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Replay ten days later, 23 February 1999",
+  "where": "narration",
+  "scene": "replay",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.11v11.com/matches/arsenal-v-sheffield-united-23-february-1999-25361/",
+    "type": "article",
+    "supports": "Arsenal v Sheffield United, 23 February 1999"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/same-score-different-result-1.156355",
+    "type": "article",
+    "supports": "replay report 24 Feb 1999"
+   },
+   {
+    "url": "https://arsenal.com/node/23844",
+    "type": "article",
+    "supports": "the rematch took place 10 days later"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Arsenal won the replay 2-1 again (same score)",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.11v11.com/matches/arsenal-v-sheffield-united-23-february-1999-25361/",
+    "type": "article",
+    "supports": "2-1, Overmars 15, Bergkamp 37; Morris 86"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/same-score-different-result-1.156355",
+    "type": "article",
+    "supports": "Same score, different result"
+   },
+   {
+    "url": "https://inside.fifa.com/fr/news/fevrier-1999-arsenal-fair-play-vainqueurs-2281396",
+    "type": "article",
+    "supports": "le deuxième match se terminera également sur le score de 2-1"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "text": "On-screen: scoreboards ARSENAL 1-1 / 2-1 SHEFF UTD, dates 13 FEB 1999 and 23 FEB 1999, HIGHBURY",
+  "where": "label",
+  "scene": "all",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/overmars-goal-sparks-chaos-1.153101",
+    "type": "article",
+    "supports": "Vieira 28, Overmars 76; Marcelo 48; Highbury"
+   },
+   {
+    "url": "https://www.11v11.com/matches/arsenal-v-sheffield-united-23-february-1999-25361/",
+    "type": "article",
+    "supports": "23 February 1999, Highbury"
+   },
+   {
+    "url": "https://inside.fifa.com/fr/news/fevrier-1999-arsenal-fair-play-vainqueurs-2281396",
+    "type": "article",
+    "supports": "13 février à Highbury"
+   }
+  ]
+ }
+]

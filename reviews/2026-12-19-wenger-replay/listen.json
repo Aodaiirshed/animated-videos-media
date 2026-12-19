@@ -1,0 +1,68 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 44.82,
+ "words": 125,
+ "wpm": 167.3,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.112,
+  "changed": [
+   {
+    "script": "arsène",
+    "heard": "arson"
+   },
+   {
+    "script": "fifthround",
+    "heard": "fifth round"
+   },
+   {
+    "script": "oneall",
+    "heard": "one all"
+   },
+   {
+    "script": "parlour",
+    "heard": "parlor"
+   },
+   {
+    "script": "ten",
+    "heard": "10"
+   },
+   {
+    "script": "twoone",
+    "heard": "2 1"
+   },
+   {
+    "script": "ten",
+    "heard": "10"
+   },
+   {
+    "script": "nineteen ninetynine",
+    "heard": "1999"
+   },
+   {
+    "script": "twoone",
+    "heard": "2 1"
+   }
+  ],
+  "names_checked": [
+   "Wenger",
+   "Cup",
+   "Highbury",
+   "United's",
+   "Parlour",
+   "Kanu",
+   "Arsenal",
+   "February"
+  ],
+  "names_not_heard": [],
+  "transcript": "Arson  Wenger  won  the  cup  tie.  Then  gave  it  back.  An  FA  Cup  fifth  round  win,  risked  on  purpose.  It's  one  all  at  Highbury.  Sheffield  United's  keeper  kicks  the  ball  out  so  an  injured  teammate  can  be  treated.  Ray  Parlor  throws  it  back  to  them,  the  way  players  always  do.  But  Kanu,  10  minutes  into  his  Arsenal  debut,  doesn't  know  the  custom.  He  runs  onto  it.  Overmars  scores,  2 -1.  Sheffield  United's  manager  tries  to  call  his  players  off  the  pitch.  Then  Wenger  makes  an  offer.  Play  the  whole  match  again.  The  FA  agrees.  The  win  is  wiped  out.  10  days  later,  in  February  1999,  they  play  it  again.  Arsenal  win  by  the  same  score,  2 -1.  Same  score,  only  this  time  nobody  had  to  give  it  back."
+ },
+ "verdict": "PASS"
+}
