@@ -1,70 +1,59 @@
-# Competitor outliers — scan 2026-12-13 (YouTube Shorts, free)
+# Competitor outliers — scan 2026-12-20 (YouTube, free)
 
-Method: `yt-dlp --flat-playlist --playlist-end 80` on each `/shorts` tab still lists the newest 80 Shorts (titles and order), **but YouTube no longer returns view counts in that list** (checked with yt-dlp 2026.12.12 and 2026.12.6). Fetching each Short directly hits "sign in to confirm you're not a bot", and no login was attempted (rule). View counts therefore come from each channel's public Shorts RSS feed (`feeds/videos.xml?playlist_id=UUSH…`), which only holds **15 Shorts per channel**. So medians are 15-Short medians, not 48–80, and outliers are ≥3× that median (2–3× listed as near-outliers). **No subtitles or comments were read** (same bot check). TikTok/IG were not scanned: the laptop was not connected. No vidIQ credits were used. Historical Mysteries is left out (channel stopped 12 Dec).
+Method: `yt-dlp --flat-playlist --playlist-end 80` lists each channel's newest 80 Shorts (titles only; YouTube no longer returns view counts there). View counts come from each channel's public RSS feed (latest 15 uploads), matched to the Shorts list where possible; "n" below is how many RSS items are Shorts. Median and × are over those items. Subtitles: **not read** — every per-video request hit YouTube's "confirm you're not a bot" wall (HTTP 429), same as 13 Dec. TikTok/IG: not scanned (laptop not connected). No vidIQ credits used. Mechanisms only; nothing to copy.
 
 ## 1. Medical / human body (EN)
-| Handle | Shorts listed | Views sampled | Median (15) | Outliers ≥3× |
-|---|---|---|---|---|
-| @Zackdfilms | 80 | 15 (10–12 Dec) | 2.82M | 0 (3 at 2.4–2.8×) |
-| @theAnatomyLab | 80 | 15 (17 Nov–8 Dec) | 42K | 0 (2 at 2.7–2.8×) |
-| @DoctorMike | 80 | 15 (21 Sep–9 Dec) | 2.29M | 3 |
-| @nucleusmedicalmedia | 25 | 15 (feed returns 2021–2025 Shorts) | 94K | 3 |
+| Handle | Shorts in RSS sample | Median | Outliers ≥3× |
+|---|---|---|---|
+| @Zackdfilms | 15 (17–19 Dec) | 2.80M | 0 (top 2.8×) |
+| @theAnatomyLab | 12 (18 Nov–8 Dec) | 48K | 0 (top 2.9×) |
+| @DoctorMike | 5 (28 Nov–9 Dec) | 3.55M | 0 (top 1.4×) |
+| @nucleusmedicalmedia | 0 (RSS = long-form, 2025–26) | 49K (long-form) | n/a for Shorts |
+
+| Channel | Video | Views | × |
+|---|---|---|---|
+| Zackdfilms | They Disguised McDonald's As Organic Food | 7.84M | 2.8× |
+| Zackdfilms | How The Krukenberg Hand Surgery Works | 5.06M | 1.8× |
+| Zackdfilms | What Too Much Tuna Does To Your Body | 4.31M | 1.5× |
+| theAnatomyLab | Look At This Unhealthy Knee / Look At These Foot Muscles! | 139K / 131K | 2.9× / 2.7× |
+| theAnatomyLab | What's Inside Your Ear Hole? | 96K | 2.0× |
+
+**Mechanisms**
+- "What too much X does to your body" (Zack 1.5×): a consequence the viewer could cause today. Same lever as our daily-body-moment topics; ours stop at ~1K, so the gap is the first 2 s, not the topic.
+- "How the ___ surgery works" (Zack, a strange procedure): the oddity is in the title, the process is the payoff.
+- "Look at this ___" / "What's inside your ___?" (AnatomyLab): the first frame *is* the body part, named in 3–4 words.
+- No ≥3× outlier this week in this niche: their medians are steady, so the copyable lever is consistency of the opening, not one format.
+
+## 2. Football (EN)
+| Handle | Shorts in RSS sample | Median | Outliers ≥3× |
+|---|---|---|---|
+| @Offsidemannn | 15 (30 Nov–15 Dec) | 26K | 1 |
+| @Tifo | 9 (9–19 Dec) | 492K | 0 (2 at 2.6×) |
+| @442oons | 6 (29 Nov–16 Dec) | 186K | 2 |
 
 | Channel | Short | Views | × |
 |---|---|---|---|
-| Nucleus | What is Stage 1 of Labor? | 21.4M | 227× (evergreen, same as last scan) |
-| Nucleus | How Does An IUD Prevent Pregnancy? | 944K | 10× |
-| DoctorMike | Fake it till you make it? | 10.4M | 4.5× |
-| DoctorMike | It was living inside of him… | 7.4M | 3.3× |
-| AnatomyLab | Look At This Unhealthy Knee / Look At These Foot Muscles! | 120K / 114K | 2.8× / 2.7× |
-| Zackdfilms | How Street Gum Became Sneaker Soles / How A Man In The Middle Attack Works | 6.9M / 6.7M | 2.5× / 2.4× |
+| Offsideman | Never Disrespect Cristiano Ronaldo | 205K | 7.8× |
+| 442oons | Interactive Gyokeres handball! Thumb up, thumb down! | 680K | 3.7× |
+| 442oons | Gyokeres handball! | 676K | 3.6× |
+| Tifo | Who's on my head? Barcola or Odegaard / Ronaldo or Guardiola | 1.27M each | 2.6× |
 
 **Mechanisms**
-- "Look at this ___" on a real body part (AnatomyLab's knee and foot muscles): the first frame *is* the body part, named in 3 words. Fits WonderSynapse: open on the inside view, not on the person.
-- "It was living inside of him…": a body-horror reveal held back by an ellipsis. Same curiosity gap as our "That squiggle isn't on your eye."
-- "How X works / became Y" (Zack): a plain process title, one object, 30–60 s. Matches our "daily body moment → what happens inside" topics; Head Rush (2,657 YT) was our best this week.
-- Procedure explainers ("What is …?") stay evergreen for years (Nucleus): plain title, clean 3D, no hype.
-
-## 2. Football mini-docs (EN)
-| Handle | Shorts listed | Median (15) | Outliers ≥3× |
-|---|---|---|---|
-| @Offsidemannn | 80 | 26K | 0 (1 at 2.5×) |
-| @Tifo | 80 | 354K | 2 (+3 at 2.6–2.9×) |
-| @442oons | 80 | 120K | 3 |
-
-| Channel | Short | Views | × |
-|---|---|---|---|
-| Tifo | Who's on my head? Carlos Tevez or Cafu | 1.29M | 3.6× |
-| Tifo | Who's on my head? Romelu Lukaku or David De Gea | 1.20M | 3.4× |
-| Tifo | Who's on my head? Raul or Kaka / Stones or Van der Sar / Ronaldo or Guardiola | 0.92–1.02M | 2.6–2.9× |
-| 442oons | Interactive Gyokeres handball! Thumb up, thumb down! | 666K | 5.5× |
-| 442oons | YAMAL PLAYS GTA6 | 372K | 3.1× |
-| Offsideman | Real Madrid Defeat and Break Their Arsenal Curse | 66K | 2.5× |
-
-**Mechanisms**
-- **Two-option guess** is the comment engine: Tifo's numbered "Who's on my head? A or B" series fills its top 5; 442oons' "thumb up, thumb down" verdict is 5.5×. Viewers comment because answering takes one word. Our emoji prompt got 0 comments in 3 posts, so a binary "A or B?" caption question is the natural next test. That is the user's call because the emoji prompt was his request (9 Dec).
-- Topical controversy (a handball, a curse broken) travels when it is days old. Our conflict stories (Cantona–Leeds, Ronaldo 1998, Baggio, Figo) are the evergreen version and our best performers.
-- Series numbering ("Who's on my head?" every few days) builds return viewers.
+- A one-word verdict prompt still drives the top Shorts: 442oons' "thumb up, thumb down" and Tifo's "A or B" series (now every 1–3 days, 4 of their 9 recent Shorts). Answering costs one word, so comments come.
+- A famous name + a confrontation ("Never disrespect…") is Offsideman's 7.8× — conflict with a star, shown, not told.
+- Topical controversy travels when it is days old (Gyokeres handball). Our evergreen conflict stories (Sparwasser 1,757, Ronaldo 1998 1,663) are our best YouTube Shorts.
 
 ## 3. Arabic Islamic history (AR)
-| Handle | Shorts listed | Median (15) | Outliers ≥3× |
+| Handle | Shorts in RSS sample | Median | Outliers ≥3× |
 |---|---|---|---|
-| @astoor | 80 | 18.7K | 1 (+2 at 2.2×) |
-| @قناة_هاشتاق | 80 | 6.5K | 0 |
-| @ummahtoon | 80 | 3.6K | 0 (1 at 2.3×) |
+| @astoor | 0 (RSS = long-form) | 38K (long-form) | n/a for Shorts |
+| @قناة_هاشتاق | 1 (RSS mostly long-form) | 5.1K (mixed) | n/a |
+| @ummahtoon | 13 (20 Nov–13 Dec) | 3.0K | 0 (top 1.7×) |
 
-| Channel | Short | Views | × |
-|---|---|---|---|
-| astoor | من للعراق؟ | 118K | 6.3× |
-| astoor | جبروت الحجاج بن يوسف / شتم النبي وهاجم مكة والمدينة | 40K | 2.2× |
-| ummahtoon | «حاضر»… الكلمة اللي قيس بيخاف منها! \| ردّك جاهز | 8.2K | 2.3× |
+Long-form outliers (context only, not Shorts): astoor «مصير قتلة عثمان بن عفان.. ما مات منهم رجل طبيعيا» 383K (10×), «لولا الاسلام لأكلت تغلب العرب» 178K (4.7×); هاشتاق «موسوعة النوادر والدهاء» 25K (4.9×).
 
-**Mechanisms**
-- A **question title naming a crisis** ("من للعراق؟", who will take on Iraq?) is astoor's top Short. It is the same "challenge → who answers it" shape as al-Baqillani in the last scan and as our Ja'far before al-Najashi (1,746 IG, top this week).
-- Strong, morally loaded figures (al-Hajjaj) and an attack on the sacred draw attention; a decisive answer is the payoff.
-- "ردّك جاهز" (your ready answer) is a series built on one short, quotable reply. It fits a sahaba line that ends on a single sentence.
-
-## What to try next week (fits v3.0; daily runs read these via the learnings files)
-- WonderSynapse: open on the body part itself ("look at this…" framing) and reach the inside view by ~4 s.
-- SecretFootFiles: keep one conflict story every 2–3 days. Proposal for the user: replace the emoji comment prompt with a two-option question ("Tevez or Cafu?" style).
-- Daftar Noor: favour a challenge → decisive answer; try a question-form hook line on one reel.
+**Mechanisms (from views where available, otherwise titles of the latest Shorts)**
+- Fate/consequence hooks: "what happened to the people who did X" (astoor 10×). For Daftar Noor: open on the consequence a companion's choice caused, then go back.
+- A question that names a person and a crisis («من للعراق؟», «نادى النبي ﷺ قتلى بدر بأسمائهم… فماذا قال عمر؟»): a named figure + an unresolved reaction.
+- Clever-reply stories («فأجابه بجملة أسكتته», «فأنقذه رد ذكي»): the payoff is one line. Daftar Noor's best reels (Ja'far 1,746 IG) are this shape.
+- Science/"civilisation" topics are absent from these channels' recent Shorts, which matches our weak adjacent results.
