@@ -1,0 +1,51 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.139,
+  "t1": 4.75,
+  "narration": "حتى لا يخسرَ نقاطًا قيمتُها خمسة… كادَ سامي يدفعُ خمسةً وثلاثين.",
+  "visual": "Frame 0: Sami (≈50% height, shocked O-mouth) raises a red shirt with a 40 tag; above him, aligned: wallet (left) with bills already slipping out and the points star-coin «5» (right) with its deadline ring draining. Star pulses on «خمسة»; −35 rolls in under the wallet on «خمسة وثلاثين»; shake + red ؟."
+ },
+ {
+  "scene": "situation",
+  "t0": 5.028,
+  "t1": 11.657,
+  "narration": "رسالةٌ على هاتفه: نقاطُك تنتهي الليلة. وفي يدِه قَميصٌ بأربعين، لم يكنْ ينوي شراءَه.",
+  "visual": "Phone already on screen with the notification «نقاطك تنتهي الليلة»; countdown clock pops on «تنتهي», moon on «الليلة». Phone slides out; Sami lifts the shirt, tag 40 pops on «بأربعين»; thought bubble of his plan, the shirt crossed out on «ينوي… شراءه»."
+ },
+ {
+  "scene": "choice",
+  "t0": 11.935,
+  "t1": 16.046,
+  "narration": "فأيُّهما يخسرُ فيه أكثر: أن يتركَ النقاط… أم أن يشتري؟",
+  "visual": "Prediction beat: two aligned cards — right «يتركها» (star 5), left «يشتري» (shirt 40); badge «أيّهما أغلى؟». Right card lifts on «يترك», left on «يشتري»; «اختر» badge. No answer shown until the question ends."
+ },
+ {
+  "scene": "reveal",
+  "t0": 16.417,
+  "t1": 27.394,
+  "narration": "إن تركَها، خسرَ خمسة. وإن اشترى، دفعَ من جيبِه خمسةً وثلاثين على شيءٍ لا يحتاجُه. هذه هي اللعبة: الموعدُ قد يجعلُ الخسارةَ الصغيرةَ تبدو كبيرة.",
+  "visual": "Same two cards: −5 pops under «يتركها» on «خسر خمسة»; the star hops onto the 40 tag on «دفع… جيبه» and −35 rolls in under «يشتري» on «خمسة وثلاثين»; shirt crossed on «لا يحتاجه». Badge «هذه هي اللعبة»; deadline clock on «الموعد»; a magnifying lens makes the −5 grow huge on «تبدو كبيرة»."
+ },
+ {
+  "scene": "evidence",
+  "t0": 27.718,
+  "t1": 34.477,
+  "narration": "وقد وجدتْ دراساتٌ أنّ المواعيدَ النهائيّةَ تدفعُ بعضَ النّاسِ إلى الاستعمالِ والشراءِ قبلَ أن تنتهي.",
+  "visual": "Two research papers; an illustrative chart («شكل توضيحي») where use stays flat then spikes just before the red «الموعد» line, drawn on the words; a row of five Samis — two rush on «بعض الناس»; star (use) and cart (buy) icons. Source line: Inman & McAlister JMR 1994 · Breugelmans & Liu-Thompkins Marketing Letters 2017."
+ },
+ {
+  "scene": "payoff",
+  "t0": 34.755,
+  "t1": 41.642,
+  "narration": "فقبلَ أن تشتريَ لأجلِ النقاط، اسألْ: هل كنتُ سأشتريه بلا نقاط؟ إن كانَ الجوابُ نعم، فاستعملْها.",
+  "visual": "Question card «هل كنتُ سأشتريه بلا نقاط؟»; Sami with gold ؟, lifts the shirt on «سأشتريه». Two aligned answer cards: «لا ← اتركها» (wallet stays shut) and «نعم ← استعملها» (star slides in, ✓)."
+ },
+ {
+  "scene": "outro",
+  "t0": 41.919,
+  "t1": 44.34,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», closed wallet with ✓, the fading star, Sami nods; slogan words light up one by one, «الثمن» in gold."
+ }
+]

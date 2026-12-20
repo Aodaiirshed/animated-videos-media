@@ -1,0 +1,17 @@
+[
+ {"id":"c1","text":"قصة سامي (نقاط قيمتها خمسة تنتهي الليلة، قميص بأربعين) مثال توضيحي بلا متجر أو برنامج مسمّى؛ بعض برامج الولاء تضع تاريخ انتهاء للنقاط","where":"label","scene":"situation","label":"confirmed","sources":[
+  {"type":"regulator (CFPB issue spotlight, May 2024)","url":"https://files.consumerfinance.gov/f/documents/cfpb_credit-card-rewards_issue-spotlight_2024-05.pdf","supports":"'financial institutions revoking rewards on open accounts through expiration policies'"},
+  {"type":"peer-reviewed (Breugelmans & Liu-Thompkins, Marketing Letters 28(4):537-550, 2017)","url":"https://link.springer.com/doi/10.1007/s11002-017-9438-1","supports":"studies a retail loyalty program's 'finite expiration policy'"}]},
+ {"id":"c2","text":"الحساب: قميص بأربعين ناقص نقاط بخمسة = خمسة وثلاثون من الجيب؛ ترك النقاط = خسارة خمسة","where":"narration","scene":"reveal","label":"confirmed","sources":[
+  {"type":"arithmetic","url":"https://files.consumerfinance.gov/f/documents/cfpb_credit-card-rewards_issue-spotlight_2024-05.pdf","supports":"40 - 5 = 35 (fictional figures, badged مثال)"},
+  {"type":"arithmetic","url":"https://link.springer.com/doi/10.1007/s11002-017-9438-1","supports":"points are redeemed against a purchase; remainder paid by the customer"}]},
+ {"id":"c3","text":"وجدت دراسات أن المواعيد النهائية تدفع بعض الناس إلى الاستعمال والشراء قبل أن تنتهي","where":"narration","scene":"evidence","label":"confirmed","sources":[
+  {"type":"peer-reviewed (Inman & McAlister, JMR 31(3):423-428, 1994)","url":"https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/1072225","supports":"'expiration dates induce a second mode in the redemption pattern just prior to the expiration date' — 'Results are consistent with their prediction'"},
+  {"type":"peer-reviewed (Breugelmans & Liu-Thompkins, 2017)","url":"https://ideas.repec.org/a/kap/mktlet/v28y2017i4d10.1007_s11002-017-9438-1.html","supports":"'a finite expiration policy can affect purchases positively but only for consumers who have the flexibility' (hence 'بعض الناس', not everyone)"}]},
+ {"id":"c4","text":"تفسير مُحوَّط في السرد بـ«قد» (theory, may): الموعد قد يجعل خسارة صغيرة تبدو كبيرة (نفور من الخسارة)","where":"narration","scene":"reveal","label":"theory","sources":[
+  {"type":"peer-reviewed (Kahneman & Tversky, Econometrica 47(2), 1979)","url":"https://doi.org/10.2307/1914185","supports":"prospect theory: losses loom larger than gains"},
+  {"type":"peer-reviewed (Inman & McAlister, 1994)","url":"https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/1072225","supports":"redemption peaks just before expiry"}]},
+ {"id":"c5","text":"نصيحة: اسأل هل كنت سأشتريه بلا نقاط؛ إن نعم فاستعملها (النقاط قيمة حقيقية، والانتهاء يضيعها)","where":"label","scene":"payoff","label":"confirmed","sources":[
+  {"type":"regulator (CFPB press release, 9 May 2024)","url":"https://www.consumerfinance.gov/about-us/newsroom/cfpb-report-highlights-consumer-frustrations-with-credit-card-rewards-programs","supports":"rewards lost to 'expiration policies' are a real loss to consumers"},
+  {"type":"peer-reviewed (Breugelmans & Liu-Thompkins, 2017)","url":"https://link.springer.com/doi/10.1007/s11002-017-9438-1","supports":"expiration policy raises purchases for some consumers — so ask whether the purchase was planned"}]}
+]
