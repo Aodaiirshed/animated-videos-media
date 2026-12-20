@@ -1,0 +1,14 @@
+[
+ {"id":"c1","text":"أمر النبي ﷺ أصحابه بالصدقة؛ وافق ذلك مالًا عند عمر؛ قال: اليوم أسبق أبا بكر إن سبقته يومًا","where":"narration","scene":"s2/s3","label":"hasan","sources":[
+  {"type":"hadith","url":"https://hadithprophet.com/hadith-61886.html","collection":"Jami at-Tirmidhi","number":"3675","grading":"hasan","supports":"«أمرنا رسول الله ﷺ أن نتصدق فوافق ذلك عندي مالا، فقلت: اليوم أسبق أبا بكر إن سبقته يوما» — Tirmidhi: حسن صحيح"},
+  {"type":"hadith","url":"https://dorar.net/hadith/sharh/28264","collection":"Sunan Abi Dawud","number":"1678","grading":"hasan","supports":"same report, al-Albani Sahih Abi Dawud 1678: حسن; takhrij Abu Dawud 1678, Tirmidhi 3675, Darimi"}]},
+ {"id":"c2","text":"جاء عمر بنصف ماله؛ سأله النبي ﷺ: ما أبقيت لأهلك؟ قال: مثله","where":"narration","scene":"s1/s2","label":"hasan","sources":[
+  {"type":"hadith","url":"https://hadithprophet.com/hadith-61886.html","collection":"Jami at-Tirmidhi","number":"3675","grading":"hasan","supports":"«فجئت بنصف مالي، فقال رسول الله ﷺ: ما أبقيت لأهلك؟ قلت: مثله»"},
+  {"type":"hadith","url":"https://dorar.net/hadith/sharh/28264","collection":"Sunan Abi Dawud","number":"1678","grading":"hasan","supports":"same wording (al-Albani: حسن)"}]},
+ {"id":"c3","text":"جاء أبو بكر بكل ما عنده؛ يا أبا بكر ما أبقيت لأهلك؟ قال: أبقيت لهم الله ورسوله","where":"narration","scene":"s4/reveal","label":"hasan","sources":[
+  {"type":"hadith","url":"https://hadithprophet.com/hadith-61886.html","collection":"Jami at-Tirmidhi","number":"3675","grading":"hasan","supports":"«وأتى أبو بكر بكل ما عنده، فقال: يا أبا بكر ما أبقيت لأهلك؟ قال: أبقيت لهم الله ورسوله»"},
+  {"type":"hadith","url":"https://dorar.net/hadith/sharh/28264","collection":"Sunan Abi Dawud","number":"1678","grading":"hasan","supports":"same (al-Albani: حسن)"}]},
+ {"id":"c4","text":"قال عمر: لا أسبقه إلى شيء أبدًا","where":"narration","scene":"s6","label":"hasan","sources":[
+  {"type":"hadith","url":"https://hadithprophet.com/hadith-61886.html","collection":"Jami at-Tirmidhi","number":"3675","grading":"hasan","supports":"«قلت: لا أسبقه إلى شيء أبدا» (Tirmidhi wording)"},
+  {"type":"hadith","url":"https://dorar.net/hadith/sharh/28264","collection":"Sunan Abi Dawud","number":"1678","grading":"hasan","supports":"Abu Dawud wording «لا أسابقك إلى شيء أبدا» — same meaning"}]}
+]
