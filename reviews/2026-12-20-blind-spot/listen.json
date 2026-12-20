@@ -1,0 +1,27 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 39.33,
+ "words": 109,
+ "wpm": 166.3,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.018,
+  "changed": [
+   {
+    "script": "lightsensing",
+    "heard": "light sensing"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Each  eye  is  blind  in  one  spot.  Cover  your  left  eye.  Stare  at  the  cross.  Slowly  bring  your  phone  closer.  At  one  distance,  the  dot  disappears.  Why?  Light -sensing  cells  line  the  back  of  your  eye,  each  wired  to  your  brain.  And  all  those  wires  leave  through  one  exit,  the  optic  nerve.  That  exit  has  no  light  sensors.  Light  that  lands  there  is  never  seen.  So  why  don't  you  see  a  hole?  Your  other  eye  covers  it,  and  your  brain  fills  the  gap  with  what's  around  it.  That's  why  the  dot  didn't  go  black.  It  became  background.  Shut  one  eye,  and  part  of  your  view  is  your  brain's  best  guess."
+ },
+ "verdict": "PASS"
+}

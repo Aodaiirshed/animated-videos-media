@@ -131,3 +131,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-19 · for channel/topics-covered.md
 | 2026-12-19 | WonderSynapse | Why onions make you cry (cutting bursts cells → sulfur compound meets enzyme → syn-propanethial-S-oxide gas → corneal nerves → tear glands flood the eye; defense hedged; sharp knife = fewer burst cells) | videos/2026-12-19/wonder-onion-tears.mp4 |
+
+## 2026-12-20 · for channel/autopilot-log.md
+| 2026-12-20 16:20 | WONDER | blind-spot | Each eye is blind in one spot. | V3; TOPIC: blind spot (optic disc, no photoreceptors; other eye + brain fill-in; viewer test) 75/100; HOOK: contradiction + viewer test at 2.6 s; HOOKTEST: cutaway; QC: 87 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked 19.4 dB under, hit/whoosh/beep/chime SFX, −14.2 LUFS; VOICE: Gemini Kore ($0.0081, 0 regens); LEN 40.2 s; FRAME0 lilac-white key; RETENTION test: mechanism frame 0 + early viewer test; GPT review: none pending | TikTok + IG scheduled 18:00 (vidIQ); YT C8A5OPnzqYg via vidIQ (slot 3/3) | 1aa81d30-f39e-461d-acc4-ac09aa854318 | loop ending |
+
+## 2026-12-20 · for channel/topics-covered.md
+| 2026-12-20 | WonderSynapse | Your eye's blind spot (ganglion-cell axons exit through the optic disc, no photoreceptors there → blind spot; one-eye cross/dot test; other eye covers it, brain fills in with background) | videos/2026-12-20/wonder-blind-spot.mp4 |

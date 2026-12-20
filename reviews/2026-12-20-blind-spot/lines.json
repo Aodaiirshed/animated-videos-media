@@ -1,0 +1,11 @@
+[["hook","Each eye is blind in one spot.",0.3],
+["test","Cover your left eye. Stare at the cross.",0.4],
+["closer","Slowly bring your phone closer.",2.2],
+["vanish","At one distance, the dot disappears.",0.4],
+["wires","Why? Light-sensing cells line the back of your eye, each wired to your brain.",0.2],
+["exit","And all those wires leave through one exit: the optic nerve.",0.3],
+["reveal","That exit has no light sensors. Light that lands there is never seen.",0.5],
+["question","So why don't you see a hole?",0.3],
+["fill","Your other eye covers it, and your brain fills the gap with what's around it.",0.4],
+["payoff","That's why the dot didn't go black. It became background.",0.4],
+["loop","Shut one eye, and part of your view is your brain's best guess.",0.6]]

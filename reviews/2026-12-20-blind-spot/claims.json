@@ -1,0 +1,227 @@
+[
+ {
+  "id": "c1",
+  "text": "Each eye has a blind spot: a patch of retina with no photoreceptors, insensitive to light",
+  "where": "narration+visual+label",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+    "type": "textbook",
+    "study_type": "Purves et al., Neuroscience 2nd ed. (NCBI Bookshelf)",
+    "sample": "n/a",
+    "year": 2001,
+    "supports": "This region of the retina contains no photoreceptors and, because it is insensitive to light, produces the perceptual phenomenon known as the blind spot"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/24687-scotoma",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Everyone has a scotoma at the point where the optic nerve goes through the retina."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Test: shut one eye, stare at a cross, move the page closer; at a certain distance the dot to the side vanishes (left eye covered -> dot on the right, the temporal side)",
+  "where": "narration+visual",
+  "scene": "test",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/mind-the-gap-2008-05/",
+    "type": "institution",
+    "study_type": "Scientific American (Ramachandran) review article",
+    "sample": "n/a",
+    "year": 2008,
+    "supports": "With the right eye shut, look at the center... slowly move it toward you and away from you. At a certain distance the disk on the left vanishes."
+   },
+   {
+    "url": "https://www.umt.edu/spectrum/collaborations/bigskybrainproject/bsbp-pdf/find-your-blind-spot.pdf",
+    "type": "institution",
+    "study_type": "Univ. of Montana Spectrum lab handout",
+    "sample": "n/a",
+    "year": null,
+    "supports": "slowly move the sheet towards your face as you continue to stare at the + sign. At some point, the dot should disappear."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Light-sensing cells (photoreceptors) line the back of the eye; their signals leave via ganglion-cell axons (drawn as wires on the innermost layer)",
+  "where": "narration+visual",
+  "scene": "wires",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://open.lib.umn.edu/sensationandperception/chapter/the-retinal-network-draft/",
+    "type": "textbook",
+    "study_type": "Univ. of Minnesota Sensation and Perception open text",
+    "sample": "n/a",
+    "year": null,
+    "supports": "The axons of RGCs, which lie at the innermost layer of the retina, collect at the optic disc and leave the eye as the optic nerve"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+    "type": "textbook",
+    "study_type": "Purves et al., Neuroscience 2nd ed. (NCBI Bookshelf)",
+    "sample": "n/a",
+    "year": 2001,
+    "supports": "Ganglion cell axons exit the retina through a circular region in its nasal part called the optic disk"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "All the wires bundle and leave through one exit: the optic nerve (optic disc, on the nasal side of the retina)",
+  "where": "narration+visual+label",
+  "scene": "exit",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+    "type": "textbook",
+    "study_type": "Purves et al., Neuroscience 2nd ed. (NCBI Bookshelf)",
+    "sample": "n/a",
+    "year": 2001,
+    "supports": "where they bundle together to form the optic nerve"
+   },
+   {
+    "url": "https://open.lib.umn.edu/sensationandperception/chapter/the-retinal-network-draft/",
+    "type": "textbook",
+    "study_type": "Univ. of Minnesota Sensation and Perception open text",
+    "sample": "n/a",
+    "year": null,
+    "supports": "collect at the optic disc and leave the eye as the optic nerve"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The exit has no light sensors; light landing there is not detected",
+  "where": "narration+visual+label",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://opentext.uoregon.edu/neurobiology/chapter/vision-the-retina/",
+    "type": "textbook",
+    "study_type": "Univ. of Oregon open neurobiology text",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Where the optic nerve leaves, there are no photoreceptors since the axons from the neurons are coming together."
+   },
+   {
+    "url": "https://open.lib.umn.edu/sensationandperception/chapter/the-retinal-network-draft/",
+    "type": "textbook",
+    "study_type": "Univ. of Minnesota Sensation and Perception open text",
+    "sample": "n/a",
+    "year": null,
+    "supports": "In the blind spot, there are no photoreceptors because all of the axons are leaving the eye."
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The other eye covers the blind spot, and the brain fills the gap with the surrounding colour/pattern",
+  "where": "narration+visual",
+  "scene": "fill",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/mind-the-gap-2008-05/",
+    "type": "institution",
+    "study_type": "Scientific American (Ramachandran) review article",
+    "sample": "n/a",
+    "year": 2008,
+    "supports": "The region corresponding to the disk is 'filled in' by the background color... the other eye usually compensates"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/24687-scotoma",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Usually, it's not noticeable because your brain fills in the empty spot."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "So the vanished dot appears as background, not black",
+  "where": "narration+visual",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/mind-the-gap-2008-05/",
+    "type": "institution",
+    "study_type": "Scientific American (Ramachandran) review article",
+    "sample": "n/a",
+    "year": 2008,
+    "supports": "The region corresponding to the disk is 'filled in' by the background color."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/24687-scotoma",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "your brain fills in the empty spot"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "With one eye shut, part of what you see is filled in by the brain",
+  "where": "narration",
+  "scene": "loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/mind-the-gap-2008-05/",
+    "type": "institution",
+    "study_type": "Scientific American (Ramachandran) review article",
+    "sample": "n/a",
+    "year": 2008,
+    "supports": "filled in by the background color (one eye shut demonstration)"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/24687-scotoma",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "your brain fills in the empty spot"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "On-screen card: 'Changes in your vision? Talk to a doctor.'",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/visual-field-defects",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Visit an eye doctor if you notice any changes in your eyes or vision. Go to the emergency room if you experience sudden vision loss."
+   },
+   {
+    "url": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/sudden-vision-loss",
+    "type": "institution",
+    "study_type": "MSD Manual Consumer Version",
+    "sample": "n/a",
+    "year": null,
+    "supports": "Sudden vision loss warrants prompt medical evaluation (paraphrase)"
+   }
+  ]
+ }
+]
