@@ -1,0 +1,65 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 47.05,
+ "words": 127,
+ "wpm": 162.0,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Hoeness, Maier (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.079,
+  "changed": [
+   {
+    "script": "hoeness",
+    "heard": "hurnes"
+   },
+   {
+    "script": "fourthree",
+    "heard": "for three"
+   },
+   {
+    "script": "maier",
+    "heard": "meyer"
+   },
+   {
+    "script": "nineteen seventysix twoall",
+    "heard": "1976 two all"
+   },
+   {
+    "script": "maier",
+    "heard": "meyer"
+   },
+   {
+    "script": "fivethree",
+    "heard": "5 3"
+   }
+  ],
+  "names_checked": [
+   "Euros",
+   "West",
+   "Germany",
+   "Germany's",
+   "Uli",
+   "Hoeness",
+   "Panenka",
+   "Sepp",
+   "Maier",
+   "June",
+   "Bohemians",
+   "Czechoslovakia"
+  ],
+  "names_not_heard": [
+   "Hoeness",
+   "Maier"
+  ],
+  "transcript": "Panenka  chipped  the  kick  that  won  the  Euros.  Miss  it,  and  West  Germany  are  back  in  the  final.  West  Germany's  Uli  Hurnes  has  just  blasted  his  over -the -bar  for  three.  Now  it's  Panenka  against  Sepp  Meyer,  keeper  of  the  holders.  Belgrade  June  1976,  two  all  after  extra  time.  The  first  Euros  final  ever  settled  on  penalties.  Panenka  runs  up,  Meyer  dives,  and  Panenka  chips  it,  softly  down  the  middle.  Two  years  earlier,  after  training  at  Bohemians,  he'd  bet  his  keeper  chocolate  or  beer  on  penalties,  and  kept  losing.  Then,  he  learned  to  wait  for  the  dive.  He  later  said  a  miss  could  have  sent  him  to  work  in  a  factory.  Instead,  it  won  Czechoslovakia  their  first  major  trophy.  5 -3.  And  every  chipped  penalty  since  carries  his  name."
+ },
+ "verdict": "FAIL"
+}

@@ -1,0 +1,328 @@
+[
+ {
+  "id": "c1",
+  "text": "Panenka's chipped penalty won the EURO 1976 final for Czechoslovakia",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b2fd33353-cdc961ca4218-1000--panenka-makes-his-name-as-czechoslovakia-beat-west-german/",
+    "type": "article",
+    "supports": "Antonín Panenka applied the coup de grace ... chipping down the middle"
+   },
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/025a-0eb2be3e9998-da51342d4529-1000--euro-1976-all-you-need-to-know",
+    "type": "article",
+    "supports": "Panenka's penalty settled the 1976 UEFA European Championship final"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/euro-moments-antonin-panenka-the-original-and-best-1.2650660",
+    "type": "article",
+    "supports": "clipped it delicately down the middle of the goal"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Before Panenka's kick Czechoslovakia led 4-3; a miss would leave West Germany a kick to level (back in it)",
+  "where": "narration",
+  "scene": "cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.itv.com/news/2016-05-17/panenka-talks-about-that-penalty-40-years-on",
+    "type": "article",
+    "supports": "Czechoslovakia were 4-3 up in the shoot-out"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final",
+    "type": "article",
+    "supports": "Flohe and Bongartz scored ... 4–3; Hoeneß missed; Panenka then scored"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Uli Hoeness blasted West Germany's fourth penalty over the bar, 4-3",
+  "where": "narration",
+  "scene": "hoeness",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.itv.com/news/2016-05-17/panenka-talks-about-that-penalty-40-years-on",
+    "type": "article",
+    "supports": "Uli Hoeness ballooned the Germans' fourth penalty over the crossbar"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/euro-moments-antonin-panenka-the-original-and-best-1.2650660",
+    "type": "article",
+    "supports": "Uli Hoeness ... skied the Germans' fourth kick"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/day-euros-june-20-germans-lose-penalties",
+    "type": "article",
+    "supports": "Uli Hoeness thrashed his effort way over the bar"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Goalkeeper Sepp Maier; West Germany were the holders (EURO 1972 winners)",
+  "where": "narration",
+  "scene": "keeper",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b2fd33353-cdc961ca4218-1000--panenka-makes-his-name-as-czechoslovakia-beat-west-german/",
+    "type": "article",
+    "supports": "Hoeness fired over for the holders ... waiting for Maier to dive"
+   },
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/025a-0eb2be3e9998-da51342d4529-1000--euro-1976-all-you-need-to-know",
+    "type": "article",
+    "supports": "deceiving goalkeeper Sepp Maier"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final",
+    "type": "article",
+    "supports": "West Germany, the defending champions"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Final in Belgrade, 20 June 1976",
+  "where": "narration",
+  "scene": "setup",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.itv.com/news/2016-05-17/panenka-talks-about-that-penalty-40-years-on",
+    "type": "article",
+    "supports": "at the Red Star Stadium in Belgrade on June 20, 1976"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final",
+    "type": "article",
+    "supports": "on 20 June 1976 ... Stadion Crvena Zvezda, Belgrade"
+   },
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/025a-0eb2be3e9998-da51342d4529-1000--euro-1976-all-you-need-to-know",
+    "type": "article",
+    "supports": "Stadion Crvena zvezda in Belgrade ... the 20 June tie"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "2-2 after extra time",
+  "where": "narration",
+  "scene": "setup",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b2fd33353-cdc961ca4218-1000--panenka-makes-his-name-as-czechoslovakia-beat-west-german/",
+    "type": "article",
+    "supports": "Czechoslovakia 2-2 West Germany ... in extra time"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/euro-moments-antonin-panenka-the-original-and-best-1.2650660",
+    "type": "article",
+    "supports": "Czechoslovakia 2 West Germany 2 AET"
+   },
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/025a-0eb2be3e9998-da51342d4529-1000--euro-1976-all-you-need-to-know",
+    "type": "article",
+    "supports": "ended 2-2 after 120 minutes of football"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "The first EURO final settled on penalties",
+  "where": "narration",
+  "scene": "setup",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b2fd33353-cdc961ca4218-1000--panenka-makes-his-name-as-czechoslovakia-beat-west-german/",
+    "type": "article",
+    "supports": "for the first time, a major international tournament final went to penalties"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/euro-moments-antonin-panenka-the-original-and-best-1.2650660",
+    "type": "article",
+    "supports": "the Euros would be decided by a penalty shootout for the first time"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final",
+    "type": "article",
+    "supports": "for the first time in the tournament's history"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Panenka waited for Maier to dive, then chipped it softly down the middle",
+  "where": "narration",
+  "scene": "runup",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b2fd33353-cdc961ca4218-1000--panenka-makes-his-name-as-czechoslovakia-beat-west-german/",
+    "type": "article",
+    "supports": "waiting for Maier to dive before chipping down the middle"
+   },
+   {
+    "url": "https://www.itv.com/news/2016-05-17/panenka-talks-about-that-penalty-40-years-on",
+    "type": "article",
+    "supports": "Maier dived to his left and Panenka's penalty sailed beyond him"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/person/player/if-id-missed-that-penalty-they-might-have-sent-me-down-a-mine-for-50-years-instead-i-became-a-national-hero-antonin-panenka-on-the-origin-of-his-historic-penalty",
+    "type": "interview",
+    "supports": "Sepp Maier dived to his left and the ball floated gently (Panenka, FourFourTwo, Jul 2026)"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "About two years before the Euros, after training at Bohemians, he played penalties against his club keeper (Zdenek Hruska) for chocolate or beer and kept losing",
+  "where": "narration",
+  "scene": "bets",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.itv.com/news/2016-05-17/panenka-talks-about-that-penalty-40-years-on",
+    "type": "interview",
+    "supports": "his team-mate, Bohemians goalkeeper Zdenek Hruska ... 'I had started doing it about two years before' ... 'it was starting to cost me a lot of money!' (Panenka to PA, May 2016)"
+   },
+   {
+    "url": "https://www.goal.com/en/news/i-wasnt-nervous-at-all-panenka-proud-of-legendary-penalty/1exnk6ksbmmfa1q0a9rh7b8nyn",
+    "type": "interview",
+    "supports": "After every practice, I competed with our goalkeeper Zdenek Hruska ... I was losing a lot of money, chocolates (Panenka to Goal, Oct 2019)"
+   },
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b2fd33353-cdc961ca4218-1000--panenka-makes-his-name-as-czechoslovakia-beat-west-german/",
+    "type": "article",
+    "supports": "we would play for a bar of chocolate or a glass of beer ... it became an expensive proposition for me"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "He learned to wait for the keeper's dive (the chip technique)",
+  "where": "narration",
+  "scene": "learn",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b2fd33353-cdc961ca4218-1000--panenka-makes-his-name-as-czechoslovakia-beat-west-german/",
+    "type": "article",
+    "supports": "waiting for Maier to dive before chipping"
+   },
+   {
+    "url": "https://www.goal.com/en/news/i-wasnt-nervous-at-all-panenka-proud-of-legendary-penalty/1exnk6ksbmmfa1q0a9rh7b8nyn",
+    "type": "interview",
+    "supports": "I just figured that every keeper always jumps to one side (Panenka to Goal, Oct 2019)"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Paraphrase: Panenka later said a miss could have sent him to work in a factory",
+  "where": "narration",
+  "scene": "factory",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.goal.com/en/news/i-wasnt-nervous-at-all-panenka-proud-of-legendary-penalty/1exnk6ksbmmfa1q0a9rh7b8nyn",
+    "type": "interview",
+    "supports": "'I guess I would have to go to work in a factory for the rest of my life if I failed it!' Panenka to Goal, 22 Oct 2019"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/person/player/if-id-missed-that-penalty-they-might-have-sent-me-down-a-mine-for-50-years-instead-i-became-a-national-hero-antonin-panenka-on-the-origin-of-his-historic-penalty",
+    "type": "interview",
+    "supports": "'they probably would have forced me to work in a factory, or even down a mine for the next 50 years' Panenka to FourFourTwo, 25 Jul 2026"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Czechoslovakia won 5-3, their first major trophy",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.itv.com/news/2016-05-17/panenka-talks-about-that-penalty-40-years-on",
+    "type": "article",
+    "supports": "the Czechs' first - and so far only - senior success in a major international tournament"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/person/player/if-id-missed-that-penalty-they-might-have-sent-me-down-a-mine-for-50-years-instead-i-became-a-national-hero-antonin-panenka-on-the-origin-of-his-historic-penalty",
+    "type": "interview",
+    "supports": "to win us our first major international trophy (Panenka)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final",
+    "type": "article",
+    "supports": "Czechoslovakia won 5–3 on penalties"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/euro-moments-antonin-panenka-the-original-and-best-1.2650660",
+    "type": "article",
+    "supports": "Czechoslovakia win 5-3 on penalties"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "text": "The chipped penalty is named after him (a 'Panenka')",
+  "where": "narration",
+  "scene": "loop",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/soccer/international/euro-moments-antonin-panenka-the-original-and-best-1.2650660",
+    "type": "article",
+    "supports": "Antonin Panenka: the original and best"
+   },
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b2fd33353-cdc961ca4218-1000--panenka-makes-his-name-as-czechoslovakia-beat-west-german/",
+    "type": "article",
+    "supports": "Panenka makes his name ... 'If it were patentable, I'd have it patented'"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final",
+    "type": "article",
+    "supports": "Panenka's penalty"
+   }
+  ]
+ },
+ {
+  "id": "c14",
+  "text": "On-screen: boards CZE 4-3 FRG / 5-3, 2-2 A.E.T., 20 JUNE 1976 · BELGRADE, 89' Hölzenbein (if shown), FIRST EURO FINAL ON PENALTIES",
+  "where": "label",
+  "scene": "all",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final",
+    "type": "article",
+    "supports": "20 June 1976; 2–2 aet; 5–3 pens; Hölzenbein 89'"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/day-euros-june-20-germans-lose-penalties",
+    "type": "article",
+    "supports": "89th minute ... first-ever penalty shootout"
+   },
+   {
+    "url": "https://www.itv.com/news/2016-05-17/panenka-talks-about-that-penalty-40-years-on",
+    "type": "article",
+    "supports": "June 20, 1976; 4-3 up"
+   }
+  ]
+ }
+]
