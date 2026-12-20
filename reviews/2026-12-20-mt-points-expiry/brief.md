@@ -26,7 +26,7 @@ Visuals: storyboard.json. Signature (18.9–27 s): the star hops onto the 40 tag
 - Take 1 (job 20261220T120017-moneytrap-5040e851): listen_check FAIL — «لينقذَ/تنقذَ» heard as «لينقظ/تنقظ» in both passes, «قميص» as «قمص». Regeneration 1 (job 20261220T120347-moneytrap-42468b85, used): «لينقذ» → «حتى لا يخسرَ», «تنقذَ نقاطَك» → «تشتريَ لأجلِ النقاط», tashkeel «قَميصٌ».
 - Tempo T = 1.08 (rubberband, formants preserved). Raw 48.5 s → 44.9 s VO. Speech-only ≈146 wpm (target 138–150); listen_check 129.6 wpm incl. pauses.
 - listen_check (Whisper medium, --channel daftarnoor): PASS, WER 0.031, no names missed; align_ar 97/97. Per-scene pass: all numbers heard correctly; «المواعيدَ النهائيّةَ» heard as «الموعد/الموعيد النهائي» in both passes (possible slurred plural; captions show the correct text); «اشترى» → «اشتر» (ASR variant).
-- narration_cost_usd 0.0221 (2 jobs) · shared_month_spend_usd 1.97 of $6 · backend_job_id 20261220T120347-moneytrap-42468b85.
+- narration_cost_usd 0.0216 (2 jobs: 0.0111 + 0.0106) · shared_month_spend_usd 1.97 of $6 · backend_job_id 20261220T120347-moneytrap-42468b85.
 
 ## Verified sources (claims.json, claims_check --kind history: CLAIMS OK)
 - Inman & McAlister, "Do coupon expiration dates affect consumer behavior?", JMR 31(3):423-428, 1994: expiration dates "induce a second mode in the redemption pattern just prior to the expiration date"; "Results are consistent with their prediction."
