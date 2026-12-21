@@ -1,0 +1,10 @@
+[["hook","You hit your shin. Days later, it's green.",0.3],
+["crush","The hit crushes tiny vessels under the skin, and blood leaks out.",0.2],
+["trapped","The skin isn't broken, so it's trapped. Cut off from oxygen, it looks dark purple.",0.4],
+["question","So why does purple turn green?",0.3],
+["cleanup","Immune cells move in and swallow the leaked blood cells.",0.2],
+["reveal","Inside them, an enzyme splits the red pigment. The leftover is green: biliverdin.",0.3],
+["yellow","Then it's converted again, into yellow bilirubin.",0.3],
+["brown","What's left can look brown, until it's all cleared away.",0.4],
+["payoff","So the colours aren't the injury getting worse. They're your body breaking the blood down.",0.4],
+["loop","Green means the cleanup has started.",0.6]]

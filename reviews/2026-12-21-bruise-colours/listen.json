@@ -1,0 +1,31 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 37.94,
+ "words": 102,
+ "wpm": 161.3,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.02,
+  "changed": [
+   {
+    "script": "biliverdin",
+    "heard": "biliverton"
+   },
+   {
+    "script": "colours",
+    "heard": "colors"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "You  hit  your  shin.  Days  later,  it's  green.  The  hit  crushes  tiny  vessels  under  the  skin,  and  blood  leaks  out.  The  skin  isn't  broken,  so  it's  trapped.  Cut  off  from  oxygen,  it  looks  dark  purple.  So  why  does  purple  turn  green?  Immune  cells  move  in  and  swallow  the  leaked  blood  cells.  Inside  them,  an  enzyme  splits  the  red  pigment.  The  leftover  is  green,  biliverton.  Then  it's  converted  again  into  yellow  bilirubin.  What's  left  can  look  brown  until  it's  all  cleared  away.  So  the  colors  aren't  the  injury  getting  worse.  They're  your  body  breaking  the  blood  down.  Green  means  the  cleanup  has  started."
+ },
+ "verdict": "PASS"
+}

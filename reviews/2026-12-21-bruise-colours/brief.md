@@ -1,0 +1,46 @@
+Channel: WonderSynapse
+# bruise-colours — Why Do Bruises Turn Green? (2026-12-21)
+Topic: bruise colour sequence (crushed capillaries leak blood → trapped, deoxygenated = dark purple → macrophages swallow red cells → heme oxygenase splits heme → green biliverdin → yellow bilirubin → brown iron leftovers → cleared) | pillar: "why does your body do this?" daily body moment, act on a big body part (learnings 17 Dec) | evidence: runner-up on 20 Dec (rec 10); no fresh outlier scan this week → exploratory
+Scores: cur 8 emo 6 rec 10 nov 7 vis 10 prog 9 pay 9 share 8 | evid 5 | stakes 4 | total 76/100 | Runner-up: ringing ears after a concert (stakes 8, but the ringing mechanism is debated → accuracy risk). Dropped: hypnic jerk, side stitch, eye twitch (mechanisms unsettled).
+Hooks: 1) "You hit your shin. Days later, it's green." (symptom + contradiction, 8.5) 2) "Your bruise is a clock." (extraordinary, 7: vague, overpromises timing) 3) "Why does a bruise turn green?" (question, 7: no stakes, no act) → used 1 | HOOKTEST symptom (odd date): frame 0 = the knock landing (table corner on the shin, hit SFX), wincing face, bruise already blooming
+FRAME0: subject = face + shin ~75 % of height, 4 words "WHY BRUISES TURN GREEN" (104 px Bebas), key colour pale mint-white + purple/coral, cyan rim (new vs 18 Dec pale teal, 19 Dec warm cream, 20 Dec lilac-white)
+Growth V4: repo rev 2ef47dc (skills 3076f9d) | experiment HOOKTEST symptom; LEN natural 38.8 s | 0–2 s knock + wince, bruise blooms red→purple, time-sweep arcs start | 2–3 s patch turns green on "green" (mint ring) | answer (enzyme → green) 17.6–23.2 s = 45–60 % | editorial hook score 8.5
+Applied from 2026-12-19-onion-tears (last approved symptom-arm episode): readable face on frame 0, one recurring object changing state (the shin patch: red → purple → green → yellow → brown → clear), 46 px care card in the payoff slot, consequence ending. Weakness picked from it: Onion's 4–10 s stayed inside a cell grid; here 3–12 s shows the cause moving (corner crushes vessels → cells spill → oxygen leaves → darkens) before any term.
+RETENTION: ref = Onion Tears (19 Dec, last approved, same arm) | test = owner 18 Dec: cause in motion before technical terms (no term until "enzyme" at 19.0 s; "biliverdin" at 21.9 s) + symptom arm with a readable expression | frame-zero action = table corner hitting the shin, face wincing, bruise blooming | 4–10 s = vessels crushed and broken, red cells spill and pool, skin seal holds, O2 bubbles leave, cells darken to purple | timed proof = enzyme splits the red ring and it turns green 19.4–21.9 s; chain turns yellow 24.0–25.8 s; patch on the shin goes brown → clear 27.5–30.2 s | QC evidence = qc_gate PASS 100 + 22 decoded frames of the final encode | metric = 12 s retention + avg view duration vs Onion (symptom) and Blind Spot (cutaway) at 24 h/48 h/D7, native stayed separately | next = if 12–17 s dips (the purple→green question card), test cutting the side-by-side squares and staying on the shin
+## Script by scene (t = narration start, s)
+|0.15|hook|You hit your shin. Days later, it's green.|
+|3.10|crush|The hit crushes tiny vessels under the skin, and blood leaks out.|
+|7.18|trapped|The skin isn't broken, so it's trapped. Cut off from oxygen, it looks dark purple.|
+|12.06|question|So why does purple turn green?|
+|14.41|cleanup|Immune cells move in and swallow the leaked blood cells.|
+|17.59|reveal|Inside them, an enzyme splits the red pigment. The leftover is green: biliverdin.|
+|23.51|yellow|Then it's converted again, into yellow bilirubin.|
+|27.22|brown|What's left can look brown, until it's all cleared away.|
+|30.42|payoff|So the colours aren't the injury getting worse. They're your body breaking the blood down.|
+|35.21|loop|Green means the cleanup has started.|
+## Visual plan (Bruise.tsx; Focus camera pattern, v5 Face/HookTitle/fx; all story scenes new)
+hook: mint clinic set, wincing Face (bun, cyan rim), side-view shin (shorts at the knee, sneaker), coffee-table corner on the shin at frame 0, sun/moon arcs sweep = days pass, patch turns green with a mint ring | crush: iris from the shin into a skin cross-section (epidermis/dermis capillaries/fat), corner presses, two capillaries break, red cells spill | trapped: mint seal on the intact surface, cyan O2 bubbles leave, cells darken; pull back to the purple shin | question: whip, purple square → green square over the shin | cleanup: four macrophages crawl in from the sides and engulf the cells | reveal: travel into one immune cell; red pigment ring (Fe centre), cyan enzyme cuts one bond, ring opens into a green chain, Fe drifts off; BILIVERDIN stamp | yellow: coral enzyme turns the chain yellow; BILIRUBIN stamp; cut to the yellow-green shin | brown: patch browns, iron specks drift away, fades to skin; CLEARED | payoff: 5-step colour track with a mint cleanup cursor, "GETTING WORSE?" arrow crossed out, CLEANUP stamp, doctor card | loop: back to the frame-0 shin, green patch with mint ring, relieved face, CLEANUP STARTED
+## Claims (claims.json, claims_check OK)
+- Crushed capillaries leak blood under the skin → The Scientist (what-makes-bruises-change-color-over-time-73383) + Cleveland Clinic Bruises (15235) + Nebraska Medicine Bruising 101
+- Intact skin traps it; deoxygenated haemoglobin looks dark blue/purple → The Scientist + Canesin 2020 Front Immunol review (PMC7005208)
+- Macrophages clear the leaked red cells → Seneviratne 2020 Circ Res experimental study, mouse + human haematoma (PMC7478221) + Nebraska Medicine + PMC7005208
+- Heme oxygenase splits heme → green biliverdin (+ iron, CO); biliverdin reductase → yellow bilirubin → PMC7005208 (review) + The Scientist; bruise colour sequence reflects HO-1 → PMC7478221
+- Brown = iron leftovers until cleared; most fade within ~2 weeks → The Scientist + Cleveland Clinic
+- Card "Bruises with no clear cause, or lasting 2+ weeks? Talk to a doctor." → Cleveland Clinic (call a provider: >2 weeks, unexplained bruising) + Nebraska Medicine
+Accuracy 9/10: one primary mechanism (heme breakdown); enzyme shown as a generic cutter (heme oxygenase/biliverdin reductase not drawn molecularly), heme as a simplified 4-unit ring, capillaries and macrophage scale exaggerated; colour order shown without days or numbers; leg side view stylised (shin = front edge, knee left, foot right).
+## QC
+QC machine: PASS auto 100 | LUFS -14.3 TP -1.2 | beats 11.35/10s max gap 2.25 s | 38.84 s | vs ref wonder-funny-bone: OK
+QC creative: hook 8.5 script 9 pacing 8.5 animation 8.5 motion 8.5 camera 8.5 audio 8.5 curiosity 8.5 readability 8.5 accuracy 9 = 86.5/100. Renders: 1 full (stills pass first: frame 0 read as an arm — shorts were shirt-coloured, foot a blob, table a wedge; fixed with dark shorts, sneaker, slab table; CLEANUP stamp moved off "GETTING WORSE?").
+Weak spots: the leg floats in front of the torso (no seated body); 12–14 s question card is a still-ish beat; "Fe" leaving is small; macrophages don't visibly turn green inside (the colour change is shown in the zoom instead); "GETTING WORSE?" fades fast.
+Playback audit: sampled only — 18 preview stills + 5 re-stills after the fix, qc_gate 10-still sheet, 22 decoded frames of the final encode (0, 0.5, 1, 1.5, 2, 2.9, 3.4, 7.0, 7.4, 11.9, 12.4, 14.3, 14.8, 17.6, 18.2, 20.5, 23.4, 24.2, 27.1, 30.3, 35.0, 38.7 s) and measured audio (ebur128, voice-music balance in speech); no real-time playback with sound, no phone-device playback. Opening poses compared muted: v1 (arm-like leg, wedge table) vs v2 (shorts/sneaker/slab table) → v2 used.
+## Narration
+- gemini-3.8-flash-tts, Kore (1.05) · public/audio/WonderBruise_vo.wav · 37.94 s · 161.3 wpm incl. pauses (range 150–185) · listen_check PASS, Whisper small WER 2 %: "biliverdin" heard as "biliverton" (medium.en: "Bill Averton") — stress correct, d/t ambiguous; "bilirubin" heard correctly
+- Regenerations: 1 (pron respelling "billy-VER-dinn" made it worse: "bill of verdun"); reverted pron/en.json and restored the first take from the cache ($0) · voice/music: music 19.4 dB under voice in speech, ducked; final −14.3 LUFS, TP −1.2 dB (volume +2.4 dB + alimiter) · subtitle sync: align.py matched 102/102 words
+- narration_cost_usd: final take $0 (cache restore); the first generation's cost and backend_job_id were not captured (the cache-restore run overwrote _narration.json) · shared_month_spend_usd: not reported by the backend this run · fallback_used false
+- Retention vs pre-Gemini median: pending analytics
+## Questions for GPT
+1. Muted at phone size, does frame 0 read as "hit my shin" in under a second, or does the leg in front of the torso confuse it?
+2. Is the purple → green squares card (12–14 s) a useful hanger or a pause that costs the 12 s point?
+3. Does "Green means the cleanup has started" land as a loop to the hook's green patch?
+MP4: videos/2026-12-21/wonder-bruise-colours.mp4
+Distribution: requested 18:00 Asia/Jerusalem (16:00 UTC) | vidIQ post 05139c43-46c7-45e1-887d-fe1b65a5b02f | YouTube 0F_q9e2ksoA uploaded via vidIQ (slot 3 of 3), private until publishAt 18:00 (not verified public at write time) | TikTok + Instagram scheduled 16:00 UTC | Metadata: "Send this to…" caption, AI voice + illustrative animation disclosed, TikTok isAiGenerated, sources in YouTube description; music = Pixabay library track.

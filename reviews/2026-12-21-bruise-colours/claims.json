@@ -1,0 +1,276 @@
+[
+ {
+  "id": "c1",
+  "text": "A knock crushes small vessels (capillaries) under the skin and blood leaks out into the tissue",
+  "where": "narration+visual",
+  "scene": "crush",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.the-scientist.com/what-makes-bruises-change-color-over-time-73383",
+    "type": "institution",
+    "study_type": "The Scientist explainer (PhD-authored)",
+    "sample": "n/a",
+    "year": "n/a (undated page)",
+    "supports": "small blood vessels under the skin, called capillaries, can get crushed, leading to localized bleeding"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/15235-bruises",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "These form when blood pools under your skin. They're caused by a blood vessel break."
+   },
+   {
+    "url": "https://www.nebraskamed.com/primary-care/bruising-101",
+    "type": "institution",
+    "study_type": "Nebraska Medicine (UNMC academic medical centre) patient article",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "Bruises occur when blood comes out of blood vessels into the skin or just below the skin's surface."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Skin intact, so the blood stays trapped under it",
+  "where": "narration+visual",
+  "scene": "trapped",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.the-scientist.com/what-makes-bruises-change-color-over-time-73383",
+    "type": "institution",
+    "study_type": "The Scientist explainer (PhD-authored)",
+    "sample": "n/a",
+    "year": "n/a (undated page)",
+    "supports": "the blood cells have nowhere to go and thus accumulate in a clump at the site of trauma"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/15235-bruises",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "blood pools under your skin"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Out of the vessels the hemoglobin loses oxygen and the bruise looks dark blue/purple at first",
+  "where": "narration+visual",
+  "scene": "trapped",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.the-scientist.com/what-makes-bruises-change-color-over-time-73383",
+    "type": "institution",
+    "study_type": "The Scientist explainer (PhD-authored)",
+    "sample": "n/a",
+    "year": "n/a (undated page)",
+    "supports": "the hemoglobin in the red blood cells deoxygenates, imparting a black and blue hue to the bruise"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7005208/",
+    "type": "review",
+    "study_type": "narrative review, Frontiers in Immunology (Canesin et al.)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "the initial dark purple is due to heme release from damaged red blood cells (RBC)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Bruises change colour as they heal: purple then green, yellow, brown",
+  "where": "narration+visual+label",
+  "scene": "question",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.the-scientist.com/what-makes-bruises-change-color-over-time-73383",
+    "type": "institution",
+    "study_type": "The Scientist explainer (PhD-authored)",
+    "sample": "n/a",
+    "year": "n/a (undated page)",
+    "supports": "red or purplish ... slowly transitions to green, yellow, and finally brown, before disappearing entirely"
+   },
+   {
+    "url": "https://www.ahajournals.org/doi/10.1161/CIRCRESAHA.119.315528",
+    "type": "primary-study",
+    "study_type": "experimental study, Circulation Research (Seneviratne et al.; PMC7478221), mouse + human hematoma",
+    "sample": "animal model",
+    "year": 2020,
+    "supports": "Classical bruise evolution (blue/black-brown-green-yellow) reflects HO-1 activity"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/15235-bruises",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "the bruise may turn a lighter shade of brown, green or yellow"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Immune cells (macrophages) come in and clear (swallow) the leaked red blood cells",
+  "where": "narration+visual+label",
+  "scene": "cleanup",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ahajournals.org/doi/10.1161/CIRCRESAHA.119.315528",
+    "type": "primary-study",
+    "study_type": "experimental study, Circulation Research (Seneviratne et al.; PMC7478221), mouse + human hematoma",
+    "sample": "animal model",
+    "year": 2020,
+    "supports": "Hemorrhage resolution is understood to be dependent on macrophages; fluorescent erythrocyte components tracked into macrophages"
+   },
+   {
+    "url": "https://www.nebraskamed.com/primary-care/bruising-101",
+    "type": "institution",
+    "study_type": "Nebraska Medicine (UNMC academic medical centre) patient article",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "the body's immune system (white blood cells) breaks down the blood"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7005208/",
+    "type": "review",
+    "study_type": "narrative review, Frontiers in Immunology (Canesin et al.)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "senescent erythrocytes phagocyted by macrophages"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Inside the cells an enzyme (heme oxygenase) splits heme; the product biliverdin is green",
+  "where": "narration+visual+label",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7005208/",
+    "type": "review",
+    "study_type": "narrative review, Frontiers in Immunology (Canesin et al.)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "heme catabolized by heme oxygenases into biliverdin (BV), iron, and carbon monoxide; the green color corresponds to BV"
+   },
+   {
+    "url": "https://www.the-scientist.com/what-makes-bruises-change-color-over-time-73383",
+    "type": "institution",
+    "study_type": "The Scientist explainer (PhD-authored)",
+    "sample": "n/a",
+    "year": "n/a (undated page)",
+    "supports": "Enzymes within the immune cells start to break down hemoglobin into a green colored pigment called biliverdin"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Biliverdin is converted to yellow bilirubin",
+  "where": "narration+visual+label",
+  "scene": "yellow",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7005208/",
+    "type": "review",
+    "study_type": "narrative review, Frontiers in Immunology (Canesin et al.)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "Biliverdin is in turn converted to bilirubin by biliverdin reductase A; the yellow color is BR"
+   },
+   {
+    "url": "https://www.the-scientist.com/what-makes-bruises-change-color-over-time-73383",
+    "type": "institution",
+    "study_type": "The Scientist explainer (PhD-authored)",
+    "sample": "n/a",
+    "year": "n/a (undated page)",
+    "supports": "further metabolized into a yellow tinged waste product called bilirubin"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Leftovers (iron-containing) can look brown until cleared; the bruise fades",
+  "where": "narration+visual",
+  "scene": "brown",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.the-scientist.com/what-makes-bruises-change-color-over-time-73383",
+    "type": "institution",
+    "study_type": "The Scientist explainer (PhD-authored)",
+    "sample": "n/a",
+    "year": "n/a (undated page)",
+    "supports": "what's left is the iron component of hemoglobin, which makes the bruise appear brown"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/15235-bruises",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Most bruises fade away within two weeks without treatment"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "The colour changes reflect the blood being broken down (healing), not the injury worsening",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nebraskamed.com/primary-care/bruising-101",
+    "type": "institution",
+    "study_type": "Nebraska Medicine (UNMC academic medical centre) patient article",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "Bruises heal as the body's immune system (white blood cells) breaks down the blood ... colors ... as they evolve over a week or so"
+   },
+   {
+    "url": "https://www.ahajournals.org/doi/10.1161/CIRCRESAHA.119.315528",
+    "type": "primary-study",
+    "study_type": "experimental study, Circulation Research (Seneviratne et al.; PMC7478221), mouse + human hematoma",
+    "sample": "animal model",
+    "year": 2020,
+    "supports": "HO-1 mediates the classic color sequence of bruise resolution"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "On-screen card: bruises with no known cause or lasting more than 2 weeks -> talk to a doctor",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/15235-bruises",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "call a healthcare provider if you experience: Bruising that lasts more than two weeks. Unexplained bruising."
+   },
+   {
+    "url": "https://www.nebraskamed.com/primary-care/bruising-101",
+    "type": "institution",
+    "study_type": "Nebraska Medicine (UNMC academic medical centre) patient article",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "Multiple unexplained bruises, or one that keeps returning ... have it checked by your doctor"
+   }
+  ]
+ }
+]

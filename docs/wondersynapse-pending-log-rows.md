@@ -137,3 +137,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-20 · for channel/topics-covered.md
 | 2026-12-20 | WonderSynapse | Your eye's blind spot (ganglion-cell axons exit through the optic disc, no photoreceptors there → blind spot; one-eye cross/dot test; other eye covers it, brain fills in with background) | videos/2026-12-20/wonder-blind-spot.mp4 |
+
+## 2026-12-21 · for channel/autopilot-log.md
+| 2026-12-21 15:40 | WONDER | bruise-colours | You hit your shin. Days later, it's green. | V3; TOPIC: bruise colours (crushed capillaries → trapped deoxygenated blood → macrophages → heme oxygenase → biliverdin green → bilirubin yellow → brown → cleared) 76/100; HOOK: symptom + contradiction; HOOKTEST: symptom; QC: 86.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked 19.4 dB under, knock/thump/squish/bubble/snip/chime SFX, −14.3 LUFS; VOICE: Gemini Kore (final take from cache $0; first-gen cost not captured; 1 pron regen reverted); LEN 38.8 s; FRAME0 pale mint-white key; RETENTION test: cause in motion before terms (first term at 19 s); GPT review: none pending | TikTok + IG scheduled 18:00 (vidIQ); YT 0F_q9e2ksoA via vidIQ (slot 3/3) | 05139c43-46c7-45e1-887d-fe1b65a5b02f | loop ending |
+
+## 2026-12-21 · for channel/topics-covered.md
+| 2026-12-21 | WonderSynapse | Why bruises turn green (knock crushes capillaries, blood trapped under intact skin, deoxygenated = dark purple; macrophages swallow red cells; heme oxygenase splits heme → green biliverdin → yellow bilirubin; iron leftovers brown; colours = cleanup, not worsening) | videos/2026-12-21/wonder-bruise-colours.mp4 |
