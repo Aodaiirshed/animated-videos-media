@@ -1,0 +1,259 @@
+{
+ "video": "/home/claude/ep22/final.mp4",
+ "channel": "moneytrap",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 43.833333,
+  "video_duration": 43.833333,
+  "audio_duration": 43.818,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 64.8133316040039,
+  "f0_std": 39.76089096069336,
+  "f05_mean": 42.987022399902344,
+  "f0_to_05_diff": 23.046173095703125
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   1.5,
+   2.25,
+   3.0,
+   3.75,
+   4.25,
+   5.0,
+   5.5,
+   6.0,
+   6.75,
+   8.5,
+   9.75,
+   10.5,
+   11.75,
+   12.25,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.25,
+   16.0,
+   16.75,
+   17.25,
+   17.75,
+   18.75,
+   19.25,
+   20.0,
+   20.5,
+   21.0,
+   21.5,
+   22.0,
+   23.25,
+   24.25,
+   24.75,
+   25.25,
+   25.75,
+   26.5,
+   27.25,
+   28.25,
+   28.75,
+   30.25,
+   30.75,
+   31.25,
+   31.75,
+   33.0,
+   33.5,
+   34.0,
+   34.5,
+   35.0,
+   35.75,
+   36.5,
+   38.0,
+   38.75,
+   39.75,
+   40.25,
+   40.75,
+   41.75,
+   42.25
+  ],
+  "max_gap_s": 1.75,
+  "max_gap_at_s": 6.75,
+  "beats_per_10s": 13.26,
+  "gaps_over_limit": 0,
+  "mean_motion": 3.94,
+  "caption_rows_masked": []
+ },
+ "loudness": {
+  "integrated_lufs": -14.3,
+  "true_peak_db": -1.4,
+  "lra": 3.1
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 43.83,
+   "expect": [
+    27,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 43.83,
+   "expect": [
+    30,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 64.8,
+    "std": 39.8
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 64.8,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 64.8,
+    "t0.5": 43.0
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 23.05,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 1.75,
+    "at_s": 6.75,
+    "beats_per_10s": 13.26
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.015,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.3,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.4,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 131.5,
+   "expect": [
+    125,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/ep22/sheet.png",
+  "times_s": [
+   0.0,
+   6.57,
+   10.96,
+   15.34,
+   19.72,
+   24.11,
+   28.49,
+   32.87,
+   37.26,
+   41.64
+  ]
+ }
+}

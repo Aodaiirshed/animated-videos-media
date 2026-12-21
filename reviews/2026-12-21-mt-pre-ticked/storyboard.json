@@ -1,0 +1,51 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.127,
+  "t1": 3.5,
+  "narration": "علامتانِ لم يضعْهما سامي… أخذتا منه أربعين.",
+  "visual": "Frame 0: Sami (≈45% height, shocked, arm pointing) beside a card with two glowing pre-ticked boxes +25/+15; aligned tags «اختار» 200 → «دفع» 240; two coins fly on «أخذتا», −40 chip lands with shake on «أربعين»."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.754,
+  "t1": 13.212,
+  "narration": "حجزَ رحلةً بمئتين. وفي صفحةِ الدفع، مربّعانِ محدَّدانِ مسبقًا: تأمينُ إلغاءٍ بخمسةٍ وعشرين، وأولويةُ صعودٍ بخمسةَ عشر. ولم ينتبهْ لهما.",
+  "visual": "Sami + boarding pass, 200 tag pops on «بمئتين»; whip to the checkout page (same panel for the rest of the video); rows slide in already ticked, ticks glow on «محددان»; +25 pops on «بخمسة وعشرين», +15 on «بخمسة عشر»; total hidden «؟»; cut to Sami admiring the pass, the page small behind him on «ولم ينتبه»."
+ },
+ {
+  "scene": "choice",
+  "t0": 13.466,
+  "t1": 15.691,
+  "narration": "ثمّ ضغطَ زرَّ الدفع… فكم دفع؟",
+  "visual": "Finger travels to «ادفع», presses on «ضغط» (flash + squash); total «؟» pulses red; answer withheld until «دفع؟» ends."
+ },
+ {
+  "scene": "reveal",
+  "t0": 16.03,
+  "t1": 24.169,
+  "narration": "مئتينِ وأربعين. لم يُزِلِ العلامتين، فأُضيفَ الاثنانِ إلى الفاتورة. هذه هي اللعبة: كثيرونَ يتركونَ الخيارَ الجاهزَ كما هو.",
+  "visual": "Total 200 on «مئتين»; +25 then +15 fly into the total on «وأربعين» (225 → 240, one unit at a time); crossed-out finger on «لم يزل»; receipt prints 200/+25/+15 = 240; «هذه هي اللعبة»; four mini checkouts, shoppers pass, ticks stay (one removed), «كثيرون» + «شكل توضيحي»."
+ },
+ {
+  "scene": "evidence",
+  "t0": 24.465,
+  "t1": 31.567,
+  "narration": "وفي الاتحادِ الأوروبي وبريطانيا، لا يُعَدُّ المربّعُ المحدَّدُ مسبقًا موافقةً على دفعِ مبلغٍ إضافي، ومن حقِّ المستهلكِ استردادُه.",
+  "visual": "Ticked +40 box on screen from frame 1; UK and EU roundels on their words; gavel swings + stamp «ليس موافقة» on «موافقة»; +40 struck, coins fly back into the wallet ↩ on «استرداده»; source line."
+ },
+ {
+  "scene": "payoff",
+  "t0": 31.821,
+  "t1": 40.042,
+  "narration": "فقبلَ أن تضغطَ ادفع، انزلْ إلى السعرِ النهائي، وأزِلْ كلَّ علامةٍ لم تضعْها بنفسِك. وإن أردتَ الإضافة، فاخترْها أنت.",
+  "visual": "Stamp «لحظة!» under the panel; page scrolls to the final price (240 glows); finger unticks insurance (215) on «وأزل», priority (200) on «علامة»; on «فاخترها أنت» Sami’s own green tick re-adds insurance (225) + check."
+ },
+ {
+  "scene": "outro",
+  "t0": 40.296,
+  "t1": 42.396,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo, boarding pass, green (own) tick, Sami nods; slogan word by word."
+ }
+]
