@@ -1,0 +1,272 @@
+[
+ {
+  "id": "c1",
+  "text": "Lampard's shot crossed the line but no goal was given; play went on",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2014/06/26/ap-soc-wcup-day-june-27",
+    "type": "article",
+    "supports": "struck the underside of the bar and television replays showed it bouncing a yard behind the German goal line"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2010-frank-lampards-goal-that-changed-everything-1593162044000",
+    "type": "article",
+    "supports": "It landed around a foot over the line ... Neuer smothered it ... quickly launched a German counter-attack"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Goal-line_technology",
+    "type": "article",
+    "supports": "bounced off the crossbar and over the line; the ball came back out and the goal was disallowed"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "England were 2-1 down to Germany; the goal would have made it 2-2 (World Cup last 16)",
+  "where": "narration",
+  "scene": "cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2010-frank-lampards-goal-that-changed-everything-1593162044000",
+    "type": "article",
+    "supports": "England trailed Germany 2-1 in the 38th minute ... last-16"
+   },
+   {
+    "url": "https://fourfourtwo.com/news/goal-line-technology-gets-green-light",
+    "type": "article",
+    "supports": "Germany, leading 2-1 at the time, went on to win 4-1"
+   },
+   {
+    "url": "https://www.inkl.com/news/frank-lampard-ghost-goal-controversy-manuel-neuer-admission-and-fifa-apology",
+    "type": "article",
+    "supports": "just 53 seconds after Matthew Upson had got a goal back"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Lampard lofted the ball over keeper Manuel Neuer, it hit the underside of the bar, bounced over the line and came back out",
+  "where": "narration",
+  "scene": "bar",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2010-frank-lampards-goal-that-changed-everything-1593162044000",
+    "type": "article",
+    "supports": "managed to loft it over Germany goalkeeper Manuel Neuer ... struck the crossbar and deflected downwards"
+   },
+   {
+    "url": "https://www.inkl.com/news/frank-lampard-ghost-goal-controversy-manuel-neuer-admission-and-fifa-apology",
+    "type": "article",
+    "supports": "a looping half-volley ... bounce down off the underside of the crossbar"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Goal-line_technology",
+    "type": "article",
+    "supports": "the ball came back out"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Neuer grabbed the ball and quickly played on",
+  "where": "narration",
+  "scene": "grab",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2010-frank-lampards-goal-that-changed-everything-1593162044000",
+    "type": "article",
+    "supports": "Neuer smothered it on the line ... quickly launched a German counter-attack"
+   },
+   {
+    "url": "https://www.socceramerica.com/germany-keeper-neuer-admits-fooling-referee/",
+    "type": "article",
+    "supports": "He grabbed the ball ... and quickly put it back in play"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Quote, Manuel Neuer after the match (reported 28 June 2010): \"I realised it was over the line\"",
+  "where": "narration",
+  "scene": "admit",
+  "label": "confirmed",
+  "who": "Manuel Neuer",
+  "when": "after Germany 4-1 England, 27 June 2010; Soccer America 28 June 2010",
+  "sources": [
+   {
+    "url": "https://www.socceramerica.com/germany-keeper-neuer-admits-fooling-referee/",
+    "type": "interview",
+    "supports": "I realized it was over the line and I think the way I carried on so quickly fooled the referee"
+   },
+   {
+    "url": "https://www.inkl.com/news/frank-lampard-ghost-goal-controversy-manuel-neuer-admission-and-fifa-apology",
+    "type": "interview",
+    "supports": "Neuer admitted at the time: I realised it was over the line"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Referee Jorge Larrionda (Uruguay) did not award the goal; Germany won 4-1; 2010 World Cup round of 16",
+  "where": "narration",
+  "scene": "result",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.socceramerica.com/germany-keeper-neuer-admits-fooling-referee/",
+    "type": "article",
+    "supports": "fooling Uruguayan referee Jorge Larrionda into believing it was not a goal"
+   },
+   {
+    "url": "https://www.si.com/soccer/2014/06/26/ap-soc-wcup-day-june-27",
+    "type": "article",
+    "supports": "round of 16 ... eventually losing 4-1"
+   },
+   {
+    "url": "https://www.goal.com/en-us/news/lampard-my-disallowed-england-goal-changed-football/bltf9228ad5cafb1733",
+    "type": "article",
+    "supports": "Uruguayan referee Jorge Larrionda ... 4-1 defeat in last-16 clash"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "1966 final: Geoff Hurst's shot hit the crossbar, was given as a goal; England beat West Germany 4-2 and won the World Cup (44 years before 2010)",
+  "where": "narration",
+  "scene": "hurst",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2014/06/26/ap-soc-wcup-day-june-27",
+    "type": "article",
+    "supports": "Geoff Hurst's second goal cannoned off the crossbar and was adjudged to have crossed the line ... England would go on to win 4-2"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2010-frank-lampards-goal-that-changed-everything-1593162044000",
+    "type": "article",
+    "supports": "Geoff Hurst's second goal in the 1966 World Cup final"
+   },
+   {
+    "url": "https://bleacherreport.com/articles/412159-2010-fifa-world-cup-frank-lampard-no-goal-pays-44-year-debt-to-germany",
+    "type": "article",
+    "supports": "no goal pays 44-year debt to Germany"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "On 29 June 2010 FIFA president Sepp Blatter apologised and reopened the goal-line technology debate",
+  "where": "narration",
+  "scene": "apology",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2010/06/29/fifa-apologizes-for-lampards-world-cup-no-goal-will-discuss-the-introduction-of-goal-line-technology-at-next-meeting",
+    "type": "article",
+    "supports": "FIFA apologizes for Lampard's World Cup no-goal, will discuss the introduction of goal-line technology (29 June 2010)"
+   },
+   {
+    "url": "https://www.si.com/soccer/2014/06/26/ap-soc-wcup-day-june-27",
+    "type": "article",
+    "supports": "Sepp Blatter apologized and reopened the debate over goal-line technology"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Goal-line_technology",
+    "type": "article",
+    "supports": "Blatter announced that FIFA would reopen the goal-line technology discussion"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "IFAB approved goal-line technology on 5 July 2012",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.aljazeera.com/sports/2012/7/5/ifab-approve-goal-line-technology",
+    "type": "article",
+    "supports": "voted to approve both the Hawk-Eye and the GoalRef systems (5 Jul 2012)"
+   },
+   {
+    "url": "https://fourfourtwo.com/news/goal-line-technology-gets-green-light",
+    "type": "article",
+    "supports": "approved by world football's rulemakers on Thursday (5 July 2012)"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "At the 2014 World Cup a camera-based system (GoalControl) judged the line; first goal it gave: France v Honduras, 15 June 2014",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Goal-line_technology",
+    "type": "article",
+    "supports": "GoalControl was used at the 2014 FIFA World Cup. The first goal given by the technology was on 15 June 2014 ... France and Honduras"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2010-frank-lampards-goal-that-changed-everything-1593162044000",
+    "type": "article",
+    "supports": "first outing to award a goal to France in their group-stage victory over Honduras"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "The Lampard no-goal drove the rule change (Blatter dropped his opposition after it)",
+  "where": "narration",
+  "scene": "loop",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Goal-line_technology",
+    "type": "article",
+    "supports": "Blatter had been opposed to goal-line technology until Frank Lampard's disallowed goal"
+   },
+   {
+    "url": "https://www.goal.com/en-om/news/the-games-that-defined-modern-football-germany-4-1-england-2010/9zp9n250eav81gmrbd0x21pep",
+    "type": "article",
+    "supports": "One solitary event ... had changed everything"
+   },
+   {
+    "url": "https://fourfourtwo.com/news/goal-line-technology-gets-green-light",
+    "type": "article",
+    "supports": "Blatter: 'thank you Lampard'"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "On-screen boards: GER 2-1 ENG (at the shot), GER 4-1 ENG (final), 1966 ENG 4-2 W.GER, 29.06.2010, IFAB 5.7.2012, 2014 GOAL-LINE TECH; FILE CLOSED / REOPENED card (FIFA had shut the door on goal-line technology in March 2010, reopened after this match)",
+  "where": "label",
+  "scene": "all",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://fourfourtwo.com/news/goal-line-technology-gets-green-light",
+    "type": "article",
+    "supports": "leading 2-1 ... won 4-1; approved 5 July 2012"
+   },
+   {
+    "url": "https://www.si.com/soccer/2014/06/26/ap-soc-wcup-day-june-27",
+    "type": "article",
+    "supports": "4-1; 1966 4-2; apology; tech used in Brazil"
+   },
+   {
+    "url": "https://www.inkl.com/news/frank-lampard-ghost-goal-controversy-manuel-neuer-admission-and-fifa-apology",
+    "type": "article",
+    "supports": "only four months prior FIFA had voted to 'shut the door' on goal-line technology"
+   }
+  ]
+ }
+]

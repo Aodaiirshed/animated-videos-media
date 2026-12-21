@@ -1,0 +1,69 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 43.87,
+ "words": 123,
+ "wpm": 168.2,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Geoff (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.106,
+  "changed": [
+   {
+    "script": "twoall",
+    "heard": "two all"
+   },
+   {
+    "script": "realised",
+    "heard": "realized"
+   },
+   {
+    "script": "sixteen twentyten",
+    "heard": "16 2010"
+   },
+   {
+    "script": "fourone fortyfour",
+    "heard": "4 1 44"
+   },
+   {
+    "script": "geoff",
+    "heard": "jeff"
+   },
+   {
+    "script": "apologised",
+    "heard": "apologized"
+   },
+   {
+    "script": "goalline",
+    "heard": "goal line"
+   },
+   {
+    "script": "twentytwelve",
+    "heard": "2012"
+   }
+  ],
+  "names_checked": [
+   "Germany",
+   "World",
+   "Cup",
+   "Manuel",
+   "Neuer",
+   "Geoff",
+   "Hurst's",
+   "England",
+   "FIFA's"
+  ],
+  "names_not_heard": [
+   "Geoff"
+  ],
+  "transcript": "Lampard  scored.  The  referee  waved  play  on.  That  was  two -all  against  Germany  at  a  World  Cup.  Gone.  Rewind.  Lampard  lifts  it  over  keeper  Manuel  Neuer.  It  hits  the  bar,  drops  over  the  line,  and  spins  back  out.  Neuer  grabs  it  and  plays  on,  fast.  After  the  match  he  admitted,  I  realized  it  was  over  the  line.  Last  16,  2010.  The  referee  never  gave  it.  Germany  won  4 -1.  44  years  earlier,  Jeff  Hurst's  shot  hit  the  bar  too.  That  one  was  given,  and  England  won  the  World  Cup.  Two  days  later,  FIFA's  president  apologized  and  reopened  goal -line  technology.  In  2012,  it  was  approved.  By  the  next  World  Cup,  cameras  were  judging  the  line.  Football  changed  its  rules  because  of  a  goal  that  never  counted."
+ },
+ "verdict": "FAIL"
+}
