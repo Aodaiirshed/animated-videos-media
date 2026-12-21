@@ -1,0 +1,264 @@
+[
+ {
+  "id": "c1",
+  "text": "اشتد القتل يوم اليمامة بقراء القرآن",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-35556.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4986",
+    "grading": "sahih",
+    "supports": "«إن القتل قد استحر يوم اليمامة بقراء القرآن»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/tirmidhi/3103/",
+    "collection": "Jami at-Tirmidhi",
+    "number": "3103",
+    "grading": "sahih",
+    "supports": "«إن القتل قد استحر بقراء القرآن يوم اليمامة» — Tirmidhi: حسن صحيح; al-Albani: صحيح"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "عمر أتى أبا بكر يخشى ذهاب كثير من القرآن ويرى أن يأمر بجمعه (indirect speech)",
+  "where": "narration",
+  "scene": "s2/s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-35556.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4986",
+    "grading": "sahih",
+    "supports": "«وإني أخشى أن يستحر القتل بالقراء بالمواطن فيذهب كثير من القرآن، وإني أرى أن تأمر بجمع القرآن»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/tirmidhi/3103/",
+    "collection": "Jami at-Tirmidhi",
+    "number": "3103",
+    "grading": "sahih",
+    "supports": "same report, Umar to Abu Bakr"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "قال أبو بكر لعمر: كيف تفعل شيئا لم يفعله رسول الله ﷺ؟ حتى شرح الله صدره",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "quote_by": "Abu Bakr",
+  "quote_when": "after Yamama, 11-12 AH",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-35556.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4986",
+    "grading": "sahih",
+    "supports": "«قلت لعمر: كيف تفعل شيئا لم يفعله رسول الله ﷺ… فلم يزل عمر يراجعني حتى شرح الله صدري لذلك»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/3839",
+    "collection": "Sahih al-Bukhari",
+    "number": "4679",
+    "grading": "sahih",
+    "supports": "Bukhari 4679 same wording; dorar: صحيح"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "أرسل إلى زيد بن ثابت، شاب كان يكتب الوحي",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-35556.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4986",
+    "grading": "sahih",
+    "supports": "«إنك رجل شاب عاقل لا نتهمك، وقد كنت تكتب الوحي لرسول الله ﷺ»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/tirmidhi/3103/",
+    "collection": "Jami at-Tirmidhi",
+    "number": "3103",
+    "grading": "sahih",
+    "supports": "same, Tirmidhi 3103"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "زيد: والله لو كلفوني نقل جبل… ما كان أثقل علي",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "quote_by": "Zayd ibn Thabit",
+  "quote_when": "when ordered to collect the Quran",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-35556.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4986",
+    "grading": "sahih",
+    "supports": "«فوالله لو كلفوني نقل جبل من الجبال ما كان أثقل علي مما أمرني به من جمع القرآن»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/3839",
+    "collection": "Sahih al-Bukhari",
+    "number": "4679",
+    "grading": "sahih",
+    "supports": "Bukhari 4679, same"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "تتبع القرآن من العسب (جريد النخل) واللخاف (الحجارة الرقيقة) وصدور الرجال",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-35556.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4986",
+    "grading": "sahih",
+    "supports": "«فتتبعت القرآن أجمعه من العسب واللخاف وصدور الرجال»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/tirmidhi/3103/",
+    "collection": "Jami at-Tirmidhi",
+    "number": "3103",
+    "grading": "sahih",
+    "supports": "same list in Tirmidhi 3103"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "وجد آخر سورة التوبة مكتوبة عند رجل واحد من الأنصار (Bukhari: أبو خزيمة؛ Tirmidhi: خزيمة بن ثابت — name left out on purpose; «مكتوبة» per Fath al-Bari and dorar sharh)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-35556.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4986",
+    "grading": "sahih",
+    "supports": "«حتى وجدت آخر سورة التوبة مع أبي خزيمة الأنصاري، لم أجدها مع أحد غيره»; Fath al-Bari on page: «أي مكتوبة»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/3839",
+    "collection": "Sahih al-Bukhari",
+    "number": "4679",
+    "grading": "sahih",
+    "supports": "sharh: «لم أجدهما… مع أحد غيره مكتوبتين»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/tirmidhi/3103/",
+    "collection": "Jami at-Tirmidhi",
+    "number": "3103",
+    "grading": "sahih",
+    "supports": "«مع خزيمة بن ثابت»"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "كانت الصحف عند أبي بكر ثم عمر ثم حفصة",
+  "where": "narration",
+  "scene": "s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-35556.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4986",
+    "grading": "sahih",
+    "supports": "«فكانت الصحف عند أبي بكر حتى توفاه الله، ثم عند عمر حياته، ثم عند حفصة بنت عمر»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/tirmidhi/3103/",
+    "collection": "Jami at-Tirmidhi",
+    "number": "3103",
+    "grading": "sahih",
+    "supports": "same ending in Tirmidhi 3103"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "ومنها نسخ عثمان المصاحف",
+  "where": "narration",
+  "scene": "s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/151065",
+    "collection": "Sahih al-Bukhari",
+    "number": "4987",
+    "grading": "sahih",
+    "supports": "«أن أرسلي إلينا بالصحف ننسخها في المصاحف ثم نردها إليك… وأرسل إلى كل أفق بمصحف مما نسخوا»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/tirmidhi/3104/",
+    "collection": "Jami at-Tirmidhi",
+    "number": "3104",
+    "grading": "sahih",
+    "supports": "«أرسلي إلينا بالصحف ننسخها في المصاحف» — Tirmidhi: حسن صحيح; al-Albani: صحيح"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "مهمة أثقل من جبل… ونحن نقرأ ثمرتها كل يوم (narrator reflection, not a quote)",
+  "where": "narration",
+  "scene": "s8",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-35556.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4986",
+    "grading": "sahih",
+    "supports": "«ما كان أثقل علي» is Zayd's own comparison"
+   },
+   {
+    "type": "hadith",
+    "url": "https://en.tohed.com/hadith/tirmidhi/3104/",
+    "collection": "Jami at-Tirmidhi",
+    "number": "3104",
+    "grading": "sahih",
+    "supports": "masahif copied from the suhuf and sent to every region"
+   }
+  ]
+ }
+]
