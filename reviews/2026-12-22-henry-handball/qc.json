@@ -1,0 +1,289 @@
+{
+ "video": "/root/work/kitv3/out/final.mp4",
+ "channel": "secretfootfiles",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 44.933333,
+  "video_duration": 44.933333,
+  "audio_duration": 44.912,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 64.62440490722656,
+  "f0_std": 46.22248840332031,
+  "f05_mean": 65.95162200927734,
+  "f0_to_05_diff": 8.892005920410156
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   3.0,
+   3.75,
+   4.75,
+   5.25,
+   6.25,
+   7.25,
+   8.0,
+   8.75,
+   9.25,
+   9.75,
+   10.5,
+   11.25,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   14.0,
+   14.5,
+   15.0,
+   15.5,
+   16.0,
+   16.75,
+   17.25,
+   18.25,
+   18.75,
+   19.25,
+   19.75,
+   20.75,
+   21.75,
+   22.25,
+   22.75,
+   23.25,
+   23.75,
+   24.5,
+   25.25,
+   25.75,
+   26.75,
+   27.25,
+   28.5,
+   29.0,
+   29.5,
+   30.0,
+   30.75,
+   32.0,
+   32.5,
+   33.0,
+   33.5,
+   34.0,
+   34.75,
+   35.75,
+   36.5,
+   37.0,
+   37.75,
+   38.25,
+   38.75,
+   39.5,
+   40.25,
+   40.75,
+   41.5,
+   42.25,
+   42.75,
+   43.75
+  ],
+  "max_gap_s": 1.25,
+  "max_gap_at_s": 27.25,
+  "beats_per_10s": 14.89,
+  "gaps_over_limit": 0,
+  "mean_motion": 8.69,
+  "caption_rows_masked": []
+ },
+ "loudness": {
+  "integrated_lufs": -14.1,
+  "true_peak_db": -1.4,
+  "lra": 2.5
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 44.93,
+   "expect": [
+    30,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 44.93,
+   "expect": [
+    35,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 64.6,
+    "std": 46.2
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 64.6,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 64.6,
+    "t0.5": 66.0
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 8.89,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 1.25,
+    "at_s": 27.25,
+    "beats_per_10s": 14.89
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": -0.021,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.1,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.4,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "mirrored_text",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "skipped": "wordfreq not installed"
+   },
+   "expect": "skipped"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 168.8,
+   "expect": [
+    155,
+    195
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/root/work/henry/sheet.png",
+  "times_s": [
+   0.0,
+   6.74,
+   11.23,
+   15.73,
+   20.22,
+   24.71,
+   29.21,
+   33.7,
+   38.19,
+   42.69
+  ]
+ },
+ "comparison": {
+  "reference": "videos/v3/SecretFootFiles_Adriano_v2.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 24.4,
+   "beats_per_10s": 10.23,
+   "max_beat_gap_s": -3.5,
+   "integrated_lufs": 1.1,
+   "duration_s": -10.77
+  },
+  "verdict": "OK"
+ }
+}

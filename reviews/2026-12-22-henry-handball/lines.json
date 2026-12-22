@@ -1,0 +1,57 @@
+[
+[
+"hook",
+"Thierry Henry handled it. The goal still counted.",
+0.1
+],
+[
+"cost",
+"That goal sent France to the World Cup. Not Ireland.",
+0.1
+],
+[
+"rewind",
+"Rewind. Extra time at the Stade de France. The ball drops to Henry.",
+0.05
+],
+[
+"touch",
+"It's going out. His hand stops it. His hand controls it.",
+0.1
+],
+[
+"cross",
+"He crosses. William Gallas scores. The referee never saw it.",
+0.15
+],
+[
+"admit",
+"After the match, Henry admitted the handball.",
+0.1
+],
+[
+"replay",
+"Ireland begged FIFA for a replay. FIFA said no.",
+0.1
+],
+[
+"secret",
+"But in twenty-fifteen, Ireland's FA boss revealed a secret.",
+0.15
+],
+[
+"payoff",
+"FIFA had paid them five million euros. He said it was a payment to not proceed with a legal case.",
+0.1
+],
+[
+"stadium",
+"FIFA called it a loan, then wrote it off. The money went into Dublin's new stadium.",
+0.1
+],
+[
+"loop",
+"One hand cost Ireland a World Cup. And cost FIFA five million.",
+0.1
+]
+]

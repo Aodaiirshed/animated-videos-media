@@ -1,0 +1,70 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 44.43,
+ "words": 125,
+ "wpm": 168.8,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Gallas (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.064,
+  "changed": [
+   {
+    "script": "henry",
+    "heard": "henri"
+   },
+   {
+    "script": "henry",
+    "heard": "henri"
+   },
+   {
+    "script": "gallas",
+    "heard": "gallos"
+   },
+   {
+    "script": "henry",
+    "heard": "henri"
+   },
+   {
+    "script": "twentyfifteen",
+    "heard": "2015"
+   },
+   {
+    "script": "secret",
+    "heard": ""
+   },
+   {
+    "script": "five",
+    "heard": "5"
+   },
+   {
+    "script": "five",
+    "heard": "5"
+   }
+  ],
+  "names_checked": [
+   "Henry",
+   "France",
+   "World",
+   "Cup",
+   "Ireland",
+   "Stade",
+   "Gallas",
+   "FIFA",
+   "Ireland's",
+   "Dublin's"
+  ],
+  "names_not_heard": [
+   "Gallas"
+  ],
+  "transcript": "Thierry  Henri  handled  it.  The  goal  still  counted.  That  goal  sent  France  to  the  World  Cup.  Not  Ireland.  Rewind.  Extra  time  at  the  Stade  de  France.  The  ball  drops  to  Henri.  It's  going  out.  His  hand  stops  it.  His  hand  controls  it.  He  crosses.  William  Gallos  scores.  The  referee  never  saw  it.  After  the  match,  Henri  admitted  the  handball.  Ireland  begged  FIFA  for  a  replay.  FIFA  said  no.  But  in  2015,  Ireland's  FA  boss  revealed  a  FIFA  had  paid  them  5  million  euros.  He  said  it  was  a  payment  to  not  proceed  with  a  legal  case.  FIFA  called  it  a  loan.  Then  wrote  it  off.  The  money  went  into  Dublin's  new  stadium.  One  hand  cost  Ireland  a  World  Cup.  And  cost  FIFA  5  million."
+ },
+ "verdict": "FAIL"
+}

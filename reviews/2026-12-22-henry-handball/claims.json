@@ -1,0 +1,41 @@
+[
+{"id":"c1","text":"Henry handled the ball (twice: stopped it going out, then controlled it) before the goal; the goal stood","where":"narration","scene":"hook","label":"confirmed","sources":[
+ {"url":"https://www.fourfourtwo.com/news/henry-admits-handball","type":"article","supports":"appeared to handle the ball twice before feeding Gallas ... first stopped the ball from going out with his arm, then controlled it with his hand"},
+ {"url":"https://www.goal.com/en/news/thierry-henry-handball-france-vs-ireland-world-cup-2010-play-off-controversy-explained/bltbd0d04e8348f4b96","type":"article","supports":"He handled the ball twice to bring it back into his path"}]},
+{"id":"c2","text":"The goal sent France to the 2010 World Cup; Ireland eliminated (1-1 on the night, 2-1 aggregate)","where":"narration","scene":"cost","label":"confirmed","sources":[
+ {"url":"https://global.espn.com/football/story/_/id/37419709/fifa-paid-ireland-settle-thierry-henry-handball","type":"article","supports":"finished 1-1 to give France a 2-1 aggregate win"},
+ {"url":"https://www.npr.org/sections/thetwo-way/2015/06/05/412314082/irish-soccer-details-7-million-fifa-payment-over-handball","type":"article","supports":"France won on aggregate goals, 2-1"}]},
+{"id":"c3","text":"Extra time, 103rd minute, Stade de France, World Cup play-off second leg, 18 Nov 2009","where":"narration","scene":"rewind","label":"confirmed","sources":[
+ {"url":"https://www.sbs.com.au/news/article/infamous-handball-looms-large-as-france-take-on-ireland/uykm5u0t5","type":"article","supports":"The action in the 103rd minute ... deep in extra time"},
+ {"url":"https://www.goal.com/en/news/thierry-henry-handball-france-vs-ireland-world-cup-2010-play-off-controversy-explained/bltbd0d04e8348f4b96","type":"article","supports":"in the 103rd minute; 18 November 2009, Stade de France; play-off second leg"},
+ {"url":"https://www.fourfourtwo.com/news/henry-admits-handball","type":"article","supports":"on 103 minutes ... in extra time"}]},
+{"id":"c4","text":"Henry crossed, William Gallas scored","where":"narration","scene":"cross","label":"confirmed","sources":[
+ {"url":"https://www.fourfourtwo.com/news/henry-admits-handball","type":"article","supports":"Gallas bundled home from close range"},
+ {"url":"https://www.goal.com/en/news/thierry-henry-handball-france-vs-ireland-world-cup-2010-play-off-controversy-explained/bltbd0d04e8348f4b96","type":"article","supports":"crossed to Gallas, who diverted it into the Irish net"}]},
+{"id":"c5","text":"The referee (Martin Hansson, Sweden) did not see the handball","where":"narration","scene":"cross","label":"confirmed","sources":[
+ {"url":"https://global.espn.com/football/story/_/id/37419709/fifa-paid-ireland-settle-thierry-henry-handball","type":"article","supports":"was not spotted by Swedish referee Martin Hansson"},
+ {"url":"https://www.espn.com/soccer/story/_/id/37451015","type":"article","supports":"Swedish referee Martin Hansson and his officials totally missed the act"},
+ {"url":"https://www.fourfourtwo.com/news/henry-admits-handball","type":"article","supports":"The ball bounced off my hand, the referee did not see it and I played on (Henry)"}]},
+{"id":"c6","text":"After the match Henry admitted the handball (paraphrase)","where":"narration","scene":"admit","label":"confirmed","sources":[
+ {"url":"https://www.fourfourtwo.com/news/henry-admits-handball","type":"article","supports":"Yes, there is handball but I am not the referee (Henry to reporters, 18/19 Nov 2009)"},
+ {"url":"https://www.sbs.com.au/news/article/infamous-handball-looms-large-as-france-take-on-ireland/uykm5u0t5","type":"article","supports":"soon admitted he had handled the ball and apologised"}]},
+{"id":"c7","text":"Ireland asked FIFA for a replay; FIFA refused","where":"narration","scene":"replay","label":"confirmed","sources":[
+ {"url":"https://www.npr.org/sections/thetwo-way/2009/11/soccer_world_in_uproar_ireland.html","type":"article","supports":"the result of the match cannot be changed and the match cannot be replayed (FIFA)"},
+ {"url":"https://www.sbs.com.au/news/article/infamous-handball-looms-large-as-france-take-on-ireland/uykm5u0t5","type":"article","supports":"demands for a replay and a 33rd place were turned down"}]},
+{"id":"c8","text":"In June 2015 FAI chief executive John Delaney revealed FIFA had paid the FAI (RTE Radio 1, 4 Jun 2015)","where":"narration","scene":"secret","label":"confirmed","sources":[
+ {"url":"https://www.rte.ie/sport/soccer/2015/0604/705872-delaney-confirm-fifa-payment-to-fai","type":"article","supports":"Delaney told RTE Radio 1's Ray D'Arcy show ... FAI felt it had grounds for legal proceedings"},
+ {"url":"https://global.espn.com/football/story/_/id/37419709/fifa-paid-ireland-settle-thierry-henry-handball","type":"article","supports":"revealed on Thursday (4 Jun 2015) on RTE Radio 1"}]},
+{"id":"c9","text":"Amount: 5 million euros (paid January 2010)","where":"narration","scene":"payoff","label":"confirmed","sources":[
+ {"url":"https://www.irishtimes.com/sport/soccer/fai-confirms-fifa-paid-5m-for-controversial-thierry-henry-handball-1.2238093","type":"article","supports":"FAI confirms Fifa paid 5m euro"},
+ {"url":"https://www.rte.ie/sport/soccer/2015/0604/705872-delaney-confirm-fifa-payment-to-fai","type":"article","supports":"5 million euro paid in January 2010"},
+ {"url":"https://global.espn.com/football/story/_/id/37419709/fifa-paid-ireland-settle-thierry-henry-handball","type":"article","supports":"FIFA later clarified that the payment was not US dollars but 5m euro"}]},
+{"id":"c10","text":"Quote: \"It was a payment to the association to not proceed with a legal case.\" (John Delaney, RTE Radio 1, 4 Jun 2015)","where":"label","scene":"payoff","label":"confirmed","quote":{"who":"John Delaney, FAI chief executive","when":"4 June 2015, RTE Radio 1"},"sources":[
+ {"url":"https://global.espn.com/football/story/_/id/37419709/fifa-paid-ireland-settle-thierry-henry-handball","type":"article","supports":"It was a payment to the association to not proceed with a legal case."},
+ {"url":"https://www.irishexaminer.com/sport/soccer/arid-30680220.html","type":"article","supports":"It was a payment to the association to not proceed with a legal case."}]},
+{"id":"c11","text":"FIFA called it a loan for a stadium and wrote it off (31 Dec 2014); FAI put the 5m euro into the Aviva Stadium project, Dublin","where":"narration","scene":"stadium","label":"confirmed","sources":[
+ {"url":"https://www.rte.ie/sport/soccer/2015/0604/705872-delaney-confirm-fifa-payment-to-fai","type":"article","supports":"FIFA decided to write off the loan as per 31 December 2014; enabled the Association to put 5m into the Aviva stadium project"},
+ {"url":"https://global.espn.com/football/story/_/id/37419709/fifa-paid-ireland-settle-thierry-henry-handball","type":"article","supports":"FIFA granted FAI a loan ... for the construction of a stadium in Ireland; write off; Aviva on the Lansdowne Road site"}]},
+{"id":"c12","text":"On-screen boards: FRA 1-1 IRL (2-1 AGG), 103', 18.11.2009, EUR 5,000,000, JAN 2010, WRITTEN OFF 31.12.2014, 04.06.2015","where":"label","scene":"all","label":"confirmed","sources":[
+ {"url":"https://www.goal.com/en/news/thierry-henry-handball-france-vs-ireland-world-cup-2010-play-off-controversy-explained/bltbd0d04e8348f4b96","type":"article","supports":"France 1-1 Ireland (2-1 agg); 103rd minute; 18 November 2009"},
+ {"url":"https://www.rte.ie/sport/soccer/2015/0604/705872-delaney-confirm-fifa-payment-to-fai","type":"article","supports":"5m euro, January 2010, written off 31 December 2014"}]}
+]
