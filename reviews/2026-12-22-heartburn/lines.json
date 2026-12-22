@@ -1,0 +1,11 @@
+[["hook","Heartburn isn't coming from your heart.",0.3],
+["escape","It's stomach acid, splashing up your food pipe.",0.2],
+["neighbour","That pipe runs right behind your breastbone.",0.4],
+["question","But your stomach holds acid all day. Why doesn't that burn?",0.3],
+["shield","Its lining is coated in thick, protective mucus.",0.2],
+["reveal","Your food pipe has no such shield. Acid seeps in and fires its pain nerves.",0.4],
+["valve","So how does acid escape? A muscle ring at the bottom should close after you swallow.",0.2],
+["bigmeal","A big meal stretches your stomach and pushes on that ring until it loosens.",0.3],
+["lie","Lie down, and gravity stops holding the acid down.",0.4],
+["payoff","The burn is your food pipe meeting acid it was never built for.",0.4],
+["loop","Your heart was just the neighbour.",0.6]]

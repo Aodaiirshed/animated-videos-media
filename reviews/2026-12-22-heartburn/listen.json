@@ -1,0 +1,27 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 41.67,
+ "words": 113,
+ "wpm": 162.7,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.009,
+  "changed": [
+   {
+    "script": "neighbour",
+    "heard": "neighbor"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Heartburn  isn't  coming  from  your  heart.  It's  stomach  acid,  splashing  up  your  food  pipe.  That  pipe  runs  right  behind  your  breastbone.  But  your  stomach  holds  acid  all  day.  Why  doesn't  that  burn?  Its  lining  is  coated  in  thick  protective  mucus.  Your  food  pipe  has  no  such  shield.  Acid  seeps  in  and  fires  its  pain  nerves.  So  how  does  acid  escape?  A  muscle  ring  at  the  bottom  should  close  after  you  swallow.  A  big  meal  stretches  your  stomach  and  pushes  on  that  ring  until  it  loosens.  Lie  down  and  gravity  stops  holding  the  acid  down.  The  burn  is  your  food  pipe  meeting  acid  it  was  never  built  for.  Your  heart  was  just  the  neighbor."
+ },
+ "verdict": "PASS"
+}

@@ -1,0 +1,283 @@
+[
+ {
+  "id": "c1",
+  "text": "Heartburn is not from the heart; it's a burning felt in the chest",
+  "where": "narration+label",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/9617-heartburn-overview",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "It's not really in your heart, though."
+   },
+   {
+    "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain/heartburn-or-heart-attack",
+    "type": "institution",
+    "study_type": "American Heart Association page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "What does heartburn have to do with your heart? Nothing!"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "It's stomach acid flowing back up into the esophagus (food pipe)",
+  "where": "narration+visual",
+  "scene": "escape",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/heartburn/symptoms-causes/syc-20373223",
+    "type": "institution",
+    "study_type": "Mayo Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "stomach acid can flow back up into the esophagus"
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/003114.htm",
+    "type": "institution",
+    "study_type": "NIH/NLM MedlinePlus encyclopedia",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "food or stomach acid can back up (reflux) into the esophagus"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The burn is felt behind the breastbone, where the esophagus runs (heart drawn beside it)",
+  "where": "narration+visual",
+  "scene": "neighbour",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/heartburn/symptoms-causes/syc-20373223",
+    "type": "institution",
+    "study_type": "Mayo Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "Heartburn is a burning pain in the chest, just behind the breastbone."
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/003114.htm",
+    "type": "institution",
+    "study_type": "NIH/NLM MedlinePlus encyclopedia",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "just below or behind the breastbone. Most of the time, it comes from the esophagus."
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK441938/",
+    "type": "textbook",
+    "study_type": "StatPearls GERD (NCBI Bookshelf, archived 2023)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "a retrosternal burning sensation or discomfort"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The stomach lining is protected by a thick mucus layer",
+  "where": "narration+visual",
+  "scene": "shield",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/9617-heartburn-overview",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "Your stomach has a thick mucous lining that protects it from these substances, but your esophagus doesn't."
+   },
+   {
+    "url": "https://www.nature.com/gimo/contents/pt1/full/gimo15.html",
+    "type": "review",
+    "study_type": "Orlando 2006, Esophageal mucosal defense mechanisms (GI Motility Online review)",
+    "sample": "n/a",
+    "year": 2006,
+    "supports": "the preepithelial defense is well developed, creating a substantial buffer zone (stomach/duodenum)"
+   },
+   {
+    "url": "https://www.livescience.com/health/why-doesnt-stomach-acid-burn-through-our-stomachs",
+    "type": "institution",
+    "study_type": "Live Science explainer quoting Monash Univ. and UChicago Medicine gastroenterologists",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "it protects the stomach lining from its own acid"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The esophagus has no such mucus shield; acid seeps into the lining and fires pain nerves (nociceptors)",
+  "where": "narration+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nature.com/gimo/contents/pt1/full/gimo15.html",
+    "type": "review",
+    "study_type": "Orlando 2006, Esophageal mucosal defense mechanisms (GI Motility Online review)",
+    "sample": "n/a",
+    "year": 2006,
+    "supports": "the esophagus lacks a mucus layer and its surface cells do not secrete bicarbonate ions"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2995989",
+    "type": "review",
+    "study_type": "Orlando 2010, Best Pract Res Clin Gastroenterol review",
+    "sample": "n/a",
+    "year": 2010,
+    "supports": "acidification of the intercellular space by paracellular diffusion of H+ triggers the firing of pH-sensitive nociceptors within the esophageal mucosa"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/9617-heartburn-overview",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "Your stomach has a thick mucous lining ... but your esophagus doesn't."
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "A ring of muscle at the bottom of the esophagus (lower esophageal sphincter) closes after you swallow",
+  "where": "narration+visual+label",
+  "scene": "valve",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/heartburn/symptoms-causes/syc-20373223",
+    "type": "institution",
+    "study_type": "Mayo Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "relaxes to allow food and liquid to flow down into the stomach. Then the muscle tightens again."
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/003114.htm",
+    "type": "institution",
+    "study_type": "NIH/NLM MedlinePlus encyclopedia",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "a band of muscle at the lower end of your esophagus closes off the esophagus"
+   },
+   {
+    "url": "https://www.nature.com/gimo/contents/pt1/full/gimo14.html",
+    "type": "review",
+    "study_type": "Mittal & Goyal 2006, Sphincter mechanisms at the lower end of the esophagus (review)",
+    "sample": "n/a",
+    "year": 2006,
+    "supports": "relaxation of sphincters in the absence of swallow ... allows retrograde transport of gastric contents into the esophagus"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "A big meal stretches the stomach and presses on the ring, which can loosen/relax and let acid up",
+  "where": "narration+visual",
+  "scene": "bigmeal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/9617-heartburn-overview",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "A heavy meal that stretches your stomach and stays in it longer (listed as a cause of the LES weakening or relaxing too much)"
+   },
+   {
+    "url": "https://medlineplus.gov/ency/article/003114.htm",
+    "type": "institution",
+    "study_type": "NIH/NLM MedlinePlus encyclopedia",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "lying down with a full stomach causes the stomach contents to press harder against the lower esophageal sphincter"
+   },
+   {
+    "url": "https://www.nature.com/gimo/contents/pt1/full/gimo14.html",
+    "type": "review",
+    "study_type": "Mittal & Goyal 2006, Sphincter mechanisms at the lower end of the esophagus (review)",
+    "sample": "n/a",
+    "year": 2006,
+    "supports": "Gastric distention is a potent stimulus for TLESR (summary)"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Lying down after eating lets acid flow up more easily; gravity helps keep it down when upright",
+  "where": "narration+visual",
+  "scene": "lie",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain/heartburn-or-heart-attack",
+    "type": "institution",
+    "study_type": "American Heart Association page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "allows gravity to help keep your stomach contents in the stomach"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/heartburn/symptoms-causes/syc-20373223",
+    "type": "institution",
+    "study_type": "Mayo Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "worsens when lying down or bending over"
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK441938/",
+    "type": "textbook",
+    "study_type": "StatPearls GERD (NCBI Bookshelf, archived 2023)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "when in a reclined position"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Card: Severe chest pain? Get help now. Heartburn often? Talk to a doctor.",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://medlineplus.gov/ency/article/003114.htm",
+    "type": "institution",
+    "study_type": "NIH/NLM MedlinePlus encyclopedia",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "Sometimes people who think they have heartburn are having a heart attack."
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/heartburn/symptoms-causes/syc-20373223",
+    "type": "institution",
+    "study_type": "Mayo Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "Seek help right away if you have severe chest pain or pressure ... Heartburn occurs more than twice a week (make an appointment)"
+   },
+   {
+    "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain/heartburn-or-heart-attack",
+    "type": "institution",
+    "study_type": "American Heart Association page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "many people mistake heartburn for angina and vice versa"
+   }
+  ]
+ }
+]
