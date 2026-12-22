@@ -1,0 +1,51 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.126,
+  "t1": 2.748,
+  "narration": "أرادَ علبةَ زبادي بستّة… فدفعَ عشرين.",
+  "visual": "Frame 0: shocked Sami (≈46% height, left) holding the one cup he wanted; aligned tags «أراد» 6 → «دفع» 20 above; red basket with four cups. 6 pulses on «بستّة», coins fly on «فدفع», 20 slams with shake and the four cups bump one at a time on «عشرين»."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.0,
+  "t1": 10.412,
+  "narration": "على الرفّ: العلبةُ بستّة، والأربعُ بعشرين، أي خمسةٌ للواحدة. فقالَ سامي: صفقة! وأخذَ الأربع.",
+  "visual": "Lit dairy cooler: single cup (right) and four cups (left) on one shelf from the first frames; 6 tag on «بستّة», 20 tag on «بعشرين», four 5-tags pop one per cup on «خمسةٌ للواحدة». Cooler shrinks right, Sami enters with «صفقة!» bubble, the four cups fly into his basket on «وأخذ الأربع»; single cup dims."
+ },
+ {
+  "scene": "choice",
+  "t0": 10.665,
+  "t1": 15.003,
+  "narration": "أكلَ اثنتين، وانتهتْ صلاحيةُ اثنتين. فكم كلّفتْه كلُّ علبةٍ أكلَها؟",
+  "visual": "Home counter, same four cups in a row; Sami eats (spoon) — two cups open/empty with green ✓ on «أكل اثنتين»; calendar ring and the other two turn grey-green with red ✕ on «وانتهت صلاحية اثنتين». 20 tag top right; «؟» tags over the two eaten cups appear only on «كلُّ علبةٍ أكلَها», answer withheld."
+ },
+ {
+  "scene": "reveal",
+  "t0": 15.339,
+  "t1": 24.444,
+  "narration": "عشرة! عشرونَ على علبتينِ فقط، بدلَ ستّةٍ لو أخذَ واحدة. هذه هي اللعبة: العرضُ يجعلُك تحسبُ سعرَ الواحدة… لا ما ستأكلُه فعلًا.",
+  "visual": "«عشرة!»: the 20 tag splits into two red 10s that land on the eaten cups (shake + ka-ching); formula 20 ÷ 2 = 10; expired cups slide out and a fresh single cup with gold 6 + ✓ slides in on «بدلَ ستّةٍ» («لو أخذ واحدة»). Then «هذه هي اللعبة» badge and signature flip: the gold «للواحدة في العرض 5» tag flips to red «لكل علبة أكلها 10» on «لا ما ستأكلُه فعلًا»."
+ },
+ {
+  "scene": "evidence",
+  "t0": 24.738,
+  "t1": 32.49,
+  "narration": "وفي تجربةٍ ميدانيةٍ في متاجرَ سويدية، باعَ عرضُ القطعتينِ وحداتٍ أكثرَ من تخفيضٍ بالسعرِ نفسِه على القطعةِ الواحدة.",
+  "visual": "Swedish-flag chip on «سويدية»; two cucumber crates: «2× عرض القطعتين» (right) vs «1× تخفيض للقطعة» (left), «بالسعر نفسه»; unit-sold bars grow (no figure), multi-unit taller with «أكثر» badge; source line Gravert & Mormann, Scientific Reports 2025."
+ },
+ {
+  "scene": "payoff",
+  "t0": 32.742,
+  "t1": 40.146,
+  "narration": "العرضُ يُوَفِّرُ فعلًا إذا استهلكتَ الكلّ. فقبلَ أن تأخذَه، اقسمِ السعرَ على ما ستستخدمُه حقًّا، لا على ما في العبوة.",
+  "visual": "Back to the cooler pair: all four 5-tags turn green with ✓ on «إذا استهلكت الكل» (fair line); «لحظة!» stamp + finger; cooler shrinks low, rule card «اقسم على ما ستستخدمه» with 20 ÷ 2 = 10 and struck 20 ÷ 4 = 5, «لا على ما في العبوة»; Sami (right) watches; the single 6 cup lifts with ✓ = his decision."
+ },
+ {
+  "scene": "outro",
+  "t0": 40.398,
+  "t1": 42.759,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», Sami holding the single cup, 6 tag, ✓; slogan words light up with the voice, «الثمن» gold."
+ }
+]
