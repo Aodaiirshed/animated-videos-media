@@ -1,0 +1,278 @@
+[
+ {
+  "id": "c1",
+  "text": "صاع من شعير وشاة صغيرة (بهيمة داجن / عناق)",
+  "where": "narration",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "«فأخرجت إليّ جرابًا فيه صاع من شعير، ولنا بهيمة داجن»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "«فيه صاع من شعير ولنا بهيمة داجن»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4101",
+    "collection": "Sahih al-Bukhari",
+    "number": "4101",
+    "grading": "sahih",
+    "supports": "«عندي شعير وعناق»"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "كانوا ألفًا (الضيوف = أهل الخندق)",
+  "where": "narration",
+  "scene": "s1/reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "«وهم ألف»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "«وهم ألف»"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "يوم حفر الخندق ذُبحت الشاة وطُحن الشعير ووُضعت البرمة على النار",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "«لما حُفر الخندق… فذبحتها وطحنت الشعير… وجعلت اللحم في البرمة»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "same report: ذبحتها، طحنت، البرمة"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4101",
+    "collection": "Sahih al-Bukhari",
+    "number": "4101",
+    "grading": "sahih",
+    "supports": "«فذبحت العناق وطحنت الشعير حتى جعلنا اللحم في البرمة»"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "الطعام لنفر قليل: دعاه جابر سرًّا هو ونفرًا معه",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "«فجئته فساررته… فتعال أنت ونفر معك»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "«فساررته… فتعال أنت في نفر معك»"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "نادى النبي ﷺ: يا أهل الخندق (quote verbatim)",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "«فصاح النبي ﷺ: يا أهل الخندق، إن جابرًا قد صنع سورًا فحيّ هلا بكم»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "«يا أهل الخندق»"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "أوصى ألّا تُنزل البرمة حتى يجيء (indirect speech)",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "«لا تُنزلنّ برمتكم ولا تخبزنّ عجينكم حتى أجيء»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "«لا تنزلن برمتكم ولا تخبزن عجينتكم حتى أجيء»"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "فجاء وبارك فيها (الحديث: «فبصق فيها وبارك»؛ اكتفينا بالبركة)",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "«فبصق فيه وبارك… فبصق وبارك» (dough, then pot)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "«فبصق فيها وبارك»"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "أقسم جابر بالله: أكلوا حتى انصرفوا والبرمة تغلي كما هي (indirect; تغطّ = تغلي ولها صوت)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "«فأُقسم بالله لقد أكلوا حتى تركوه وانحرفوا، وإن برمتنا لتغطّ كما هي»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "«فأقسم بالله لأكلوا حتى تركوه وانحرفوا، وإن برمتنا لتغط كما هي»"
+   },
+   {
+    "type": "sharh",
+    "url": "https://dorar.net/hadith/sharh/150667",
+    "supports": "dorar: البخاري 4102 [صحيح]، أخرجه البخاري (4102) ومسلم (2039)"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "جابر بن عبد الله هو صاحب القصة والراوي",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "narrator: جابر بن عبد الله"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "Saʿīd b. Mīnāʾ > Jābir b. ʿAbdullāh"
+   },
+   {
+    "type": "compilation",
+    "url": "https://hadeethenc.com/ar/browse/hadith/5818",
+    "supports": "رياض الصالحين: متفق عليه، صحيح"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "الخاتمة: قليلٌ إذا باركه الله كفى ألفًا — lesson drawn from c1+c2+c8, no new fact",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4102",
+    "collection": "Sahih al-Bukhari",
+    "number": "4102",
+    "grading": "sahih",
+    "supports": "small food (صاع + بهيمة) fed ألف after «بارك»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/muslim:2039",
+    "collection": "Sahih Muslim",
+    "number": "2039",
+    "grading": "sahih",
+    "supports": "same"
+   }
+  ]
+ }
+]
