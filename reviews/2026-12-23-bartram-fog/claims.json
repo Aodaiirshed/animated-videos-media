@@ -1,0 +1,241 @@
+[
+ {
+  "id": "c1",
+  "text": "Chelsea v Charlton was abandoned in fog; Charlton goalkeeper Sam Bartram stayed in goal not knowing",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/",
+    "type": "fact-check",
+    "supports": "a genuine incident; contemporaneous 1937 articles backed up Bartram's account"
+   },
+   {
+    "url": "https://www.votvonline.com/home/the-2013-14-blogs/happy-100th-birthday-mr-bartram/",
+    "type": "article",
+    "supports": "He had not heard the whistle. He thought the game was still in progress (Chelsea programme)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sam_Bartram",
+    "type": "encyclopedia",
+    "supports": "Bartram's account of the fogbound match"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Christmas Day (25 Dec) 1937, Stamford Bridge",
+  "where": "narration",
+  "scene": "fog",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sam_Bartram",
+    "type": "encyclopedia",
+    "supports": "25 December 1937, Stamford Bridge"
+   },
+   {
+    "url": "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/",
+    "type": "fact-check",
+    "supports": "Christmas Day 1937, Stamford Bridge"
+   },
+   {
+    "url": "https://gulfnews.com/sport/football/sam-bartram-the-goalkeeper-who-kept-playing-after-everyone-went-home-on-christmas-day-1.500390559",
+    "type": "article",
+    "supports": "Christmas Day 1937, Stamford Bridge"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Score was 1-1 when the match was abandoned (around the 61st minute, early second half)",
+  "where": "narration",
+  "scene": "fog",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/",
+    "type": "fact-check",
+    "supports": "1-1, 61st minute (ESPN narration)"
+   },
+   {
+    "url": "https://gulfnews.com/sport/football/sam-bartram-the-goalkeeper-who-kept-playing-after-everyone-went-home-on-christmas-day-1.500390559",
+    "type": "article",
+    "supports": "1-1, 61st minute"
+   },
+   {
+    "url": "https://www.votvonline.com/home/the-2013-14-blogs/happy-100th-birthday-mr-bartram/",
+    "type": "article",
+    "supports": "fog impenetrable 16 minutes into the second half, referee abandoned the game"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The referee abandoned the game; the other players left; Bartram did not hear the whistle",
+  "where": "narration",
+  "scene": "whistle",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.votvonline.com/home/the-2013-14-blogs/happy-100th-birthday-mr-bartram/",
+    "type": "article",
+    "supports": "referee abandoned the game; He had not heard the whistle"
+   },
+   {
+    "url": "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/",
+    "type": "fact-check",
+    "supports": "match abandoned; Bartram remained in goal"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Quote: 'We were on top at this time' (Sam Bartram, autobiography)",
+  "where": "narration",
+  "scene": "ontop",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/",
+    "type": "fact-check",
+    "supports": "We were on top at this time (book passage quoted)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sam_Bartram",
+    "type": "encyclopedia",
+    "supports": "We were on top at this time"
+   },
+   {
+    "url": "https://kottke.org/25/04/the-goalkeeper-who-got-lost-in-the-fog",
+    "type": "blog",
+    "supports": "same quoted passage"
+   }
+  ],
+  "quote": true,
+  "who": "Sam Bartram (autobiography)",
+  "when": "autobiography, recalling 25 Dec 1937"
+ },
+ {
+  "id": "c6",
+  "text": "A policeman found him in the fog",
+  "where": "narration",
+  "scene": "figure",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/",
+    "type": "fact-check",
+    "supports": "a policeman found him (AP 1937 says a searching party)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sam_Bartram",
+    "type": "encyclopedia",
+    "supports": "policeman in the autobiography quote"
+   },
+   {
+    "url": "https://gulfnews.com/sport/football/sam-bartram-the-goalkeeper-who-kept-playing-after-everyone-went-home-on-christmas-day-1.500390559",
+    "type": "article",
+    "supports": "a police officer"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Quote (policeman, as recalled in Bartram's autobiography): 'The game was stopped a quarter of an hour ago. The field's completely empty.'",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/",
+    "type": "fact-check",
+    "supports": "verbatim"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sam_Bartram",
+    "type": "encyclopedia",
+    "supports": "verbatim"
+   },
+   {
+    "url": "https://www.votvonline.com/home/the-2013-14-blogs/happy-100th-birthday-mr-bartram/",
+    "type": "article",
+    "supports": "verbatim"
+   }
+  ],
+  "quote": true,
+  "who": "Sam Bartram (autobiography)",
+  "when": "autobiography, recalling 25 Dec 1937"
+ },
+ {
+  "id": "c8",
+  "text": "Quote (Bartram, autobiography): teammates 'already out of the bath and in their civvies, were convulsed with laughter'",
+  "where": "narration",
+  "scene": "bath",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/",
+    "type": "fact-check",
+    "supports": "verbatim"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sam_Bartram",
+    "type": "encyclopedia",
+    "supports": "verbatim"
+   }
+  ],
+  "quote": true,
+  "who": "Sam Bartram (autobiography)",
+  "when": "autobiography, recalling 25 Dec 1937"
+ },
+ {
+  "id": "c9",
+  "text": "Over 600 (623) appearances for Charlton, 1934-1956",
+  "where": "narration",
+  "scene": "legacy",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://londonremembers.com/memorials/sam-bartram",
+    "type": "memorial",
+    "supports": "plinth: 623 appearances 1934-1956"
+   },
+   {
+    "url": "https://www.votvonline.com/home/the-2013-14-blogs/happy-100th-birthday-mr-bartram/",
+    "type": "article",
+    "supports": "623 appearances"
+   },
+   {
+    "url": "https://gulfnews.com/sport/football/sam-bartram-the-goalkeeper-who-kept-playing-after-everyone-went-home-on-christmas-day-1.500390559",
+    "type": "article",
+    "supports": "623 appearances"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "A (bronze) statue of Bartram stands outside The Valley (unveiled 2005/2006; year not stated on screen)",
+  "where": "narration",
+  "scene": "legacy",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.kentonline.co.uk/kent/sport/amp/statue-of-club-legend-set-to-be--a18714/",
+    "type": "article",
+    "supports": "sited outside the main reception area in the West Stand"
+   },
+   {
+    "url": "https://www.votvonline.com/home/the-2013-14-blogs/happy-100th-birthday-mr-bartram/",
+    "type": "article",
+    "supports": "giant bronze statue erected outside of The Valley"
+   },
+   {
+    "url": "https://londonremembers.com/memorials/sam-bartram",
+    "type": "memorial",
+    "supports": "Floyd Road, The Valley"
+   }
+  ]
+ }
+]

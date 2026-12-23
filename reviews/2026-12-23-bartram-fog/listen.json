@@ -1,0 +1,44 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 48.23,
+ "words": 128,
+ "wpm": 159.2,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.039,
+  "changed": [
+   {
+    "script": "oneall",
+    "heard": "one all"
+   },
+   {
+    "script": "twentyone",
+    "heard": "21"
+   },
+   {
+    "script": "six hundred",
+    "heard": "600"
+   }
+  ],
+  "names_checked": [
+   "Sam",
+   "Bartram",
+   "Day",
+   "Stamford",
+   "Bridge",
+   "Charlton",
+   "The",
+   "Valley"
+  ],
+  "names_not_heard": [],
+  "transcript": "The  match  was  over.  Nobody  told  Sam  Bartram.  Charlton's  goalkeeper  was  still  in  goal.  Alone,  guarding  an  empty  pitch.  Christmas  Day  at  Stamford  Bridge.  Fog  rolls  in.  One  all.  The  referee  calls  it  off.  21  players  walk  away.  Bartram  can't  see  them.  He  thinks  Charlton  are  attacking.  In  his  words,  we  were  on  top  at  this  time.  So  he  waits.  And  waits,  staring  into  the  white.  Then,  a  figure  walks  out  of  the  fog.  A  policeman.  The  game  was  stopped  a  quarter  of  an  hour  ago.  The  field's  completely  empty.  In  the  dressing  room,  his  teammates  were  already  out  of  the  bath,  convulsed  with  laughter.  He  played  over  600  games  for  Charlton.  Today,  a  statue  of  him  stands  outside  the  valley.  The  keeper  who  never  left  his  goal."
+ },
+ "verdict": "PASS"
+}
