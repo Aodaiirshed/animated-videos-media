@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 3.533,
+  "narration": "دَينُ سامي ألفان… والكشفُ يقول: ادفعْ ستّينَ فقط.",
+  "visual": "Frame 0: Sami (≈45% height, left) holds the card statement toward camera; «المستحق» 2000 (red) and the gold «الحد الأدنى» 60 row already readable; thud + light flash. 2000 bumps on «ألفان», finger slides to the 60 on «ادفع», 60 glows on «ستّين», red «فقط؟» badge on «فقط»."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.782,
+  "t1": 11.377,
+  "narration": "أمامَه طريقان: يدفعُ الحدَّ الأدنى كلَّ شهر، أو يُثبّتُ الستّينَ نفسَها كلَّ شهر. والفائدةُ اثنانِ بالمئةِ شهريًّا.",
+  "visual": "Statement shrinks to bottom-centre; two dashed paths split to two columns (right «الحد الأدنى» gold, left «مبلغ ثابت» white). One chip per word: right 60 → 59.4 → 58.8 (shrinking), left 60 = 60 = 60. Red «+2%» chip + «فائدة كل شهر» and three calendar pages on «شهريًّا». Caveat «مثال افتراضي»."
+ },
+ {
+  "scene": "choice",
+  "t0": 11.627,
+  "t1": 15.523,
+  "narration": "الطريقانِ يبدآنِ بستّين. فكم سنةً يحتاجُ كلٌّ منهما؟",
+  "visual": "Same board. Both first chips pulse with «=» on «بستّين». Two gold «؟» finish cards with «سنة» on «سنة… منهما»; answers withheld until the question ends."
+ },
+ {
+  "scene": "reveal",
+  "t0": 15.857,
+  "t1": 25.938,
+  "narration": "الحدُّ الأدنى: قرابةَ اثنتي عشرةَ سنة، ويدفعُ نحوَ أربعةِ آلافٍ وتسعِمئة. الستّونَ الثابتة: أقلُّ من خمسِ سنوات، ونحوُ ثلاثةِ آلافٍ وثلاثِمئة.",
+  "visual": "Same board, right panel lit red: «قرابة» → 12 «سنة», one red year block per year stacks (12), coins pour into total 4,887 rolling on «ويدفع… وتسعمئة». Left panel lights green on «الستّون الثابتة»: «أقل من» 5 «سنوات», ~4⅔ green blocks, total 3,329. «المدفوع كله» label. Sami reacts."
+ },
+ {
+  "scene": "mechanism",
+  "t0": 26.23,
+  "t1": 33.392,
+  "narration": "السِّرُّ: الحدُّ الأدنى نسبةٌ من الرصيد، فيصغرُ كلّما سَدَّدْتَ. ومن أوّلِ ستّين، أربعونَ تذهبُ فائِدَةً.",
+  "visual": "«السر» badge. Balance bar 2000 with a glowing 3% slice → minimum chip 60; bar steps 2000→1500→1000 and the chip 60→45→30 on «فيصغر/كلّما/سدّدت». Signature: the first 60 becomes six coins; four fly into the red «فائدة» jar (counter 40), two into «من الدين» (20)."
+ },
+ {
+  "scene": "evidence",
+  "t0": 33.642,
+  "t1": 40.042,
+  "narration": "وفي تجربةٍ بجامعةِ وارْوِك البريطانية، دفعَ كثيرونَ أقلَّ حينَ ظهرَ لهم الحدُّ الأدنى على الكشف.",
+  "visual": "«جامعة وارويك». Two mock bills (right shows the minimum, left blank). Repayment bars grow: right shorter, red «دفعوا أقل» badge. Source line Stewart 2009 · FCA 2018 (direction only, no figure)."
+ },
+ {
+  "scene": "payoff",
+  "t0": 40.292,
+  "t1": 44.294,
+  "narration": "فاخترْ مبلغًا ثابتًا تقدرُ عليه، ولا تدعِ الرقمَ الأصغرَ يختارُ عنك.",
+  "visual": "Big statement: minimum row struck and dimmed on «الأصغر»; green row «مبلغ ثابت» 60 «كل شهر · تقدر عليه» lands on «فاختر»; padlock clamps on «ثابتًا»; Sami nods. Caveat «ليست نصيحة مالية فردية»."
+ },
+ {
+  "scene": "outro",
+  "t0": 44.544,
+  "t1": 46.691,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», Sami with the locked statement, slogan words light one by one, gold flash on «الثمن», 0.9 s hold."
+ }
+]

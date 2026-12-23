@@ -28,6 +28,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-20 | 21 | حتى لا يخسرَ نقاطًا قيمتُها خمسة… كادَ سامي يدفعُ خمسةً وثلاثين (GPT backup pitch: expiring loyalty points, EP13/EP14 reviews) | points-expiry | reviews/2026-12-20-mt-points-expiry |
 | 2026-12-21 | 22 | علامتانِ لم يضعْهما سامي… أخذتا منه أربعين (GPT backup pitch: pre-ticked paid add-ons at checkout, EP15 review) | pre-ticked | reviews/2026-12-21-mt-pre-ticked |
 | 2026-12-22 | 23 | أرادَ علبةَ زبادي بستّة… فدفعَ عشرين (GPT backup pitch: multi-buy «أربع قطع بعشرين», EP10/EP11 reviews) | multi-buy | reviews/2026-12-22-mt-multi-buy |
+| 2026-12-23 | 24 | دَينُ سامي ألفان… والكشفُ يقول: ادفعْ ستّينَ فقط (exploratory: credit-card minimum payment vs fixed payment; no GPT pitch left) | minimum-payment | reviews/2026-12-23-mt-minimum-payment |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟
