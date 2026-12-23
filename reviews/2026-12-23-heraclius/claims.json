@@ -1,0 +1,299 @@
+[
+ {
+  "id": "c1",
+  "text": "استدعى هرقل تجارًا من قريش في إيلياء أيام الهدنة",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "«أرسل إليه في ركب من قريش… في المدة التي كان رسول الله مادّ فيها أبا سفيان… فأتوه وهم بإيلياء»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/7192",
+    "collection": "Sahih al-Bukhari 2681 (dorar sharh)",
+    "number": "2681",
+    "grading": "sahih",
+    "supports": "«في ركب من قريش، وكانوا تجارًا بالشأم في المدة التي… وهم بإيلياء»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1773a",
+    "collection": "Sahih Muslim",
+    "number": "1773a",
+    "grading": "sahih",
+    "supports": "«انطلقت في المدة…» (no إيلياء in Muslim)"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "قدّم أقربهم نسبًا إلى النبي ﷺ",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "«أيكم أقرب نسبًا بهذا الرجل… فقلت أنا أقربهم نسبًا… أدنوه مني»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1773a",
+    "collection": "Sahih Muslim",
+    "number": "1773a",
+    "grading": "sahih",
+    "supports": "«أيكم أقرب نسبًا من هذا الرجل»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/7192",
+    "collection": "Sahih al-Bukhari 2681 (dorar sharh; takhrij Muslim 1773)",
+    "number": "2681",
+    "grading": "sahih",
+    "supports": "«أيُّكم أقرب نسبًا»"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "جعل رفاقه خلف ظهره وقال: إن كذب فكذّبوه",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "«فاجعلوهم عند ظهره… فإن كذبني فكذبوه»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1773a",
+    "collection": "Sahih Muslim",
+    "number": "1773a",
+    "grading": "sahih",
+    "supports": "«وأجلسوا أصحابي خلفي… فإن كذبني فكذبوه»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/7192",
+    "collection": "Sahih al-Bukhari 2681 (dorar sharh; takhrij Muslim 1773)",
+    "number": "2681",
+    "grading": "sahih",
+    "supports": "«فاجعلوهم عند ظهره… فإن كذبني فكذّبوه»"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "أبو سفيان: والله لولا الحياء من أن يأثروا عليّ كذبًا لكذبت عنه (quote, who: Abu Sufyan, when: narrating the audience with Heraclius)",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "«فوالله لولا الحياء من أن يأثروا عليّ كذبًا لكذبت عنه»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/7182",
+    "collection": "Sahih al-Bukhari (dorar sharh; takhrij: Muslim 1773)",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "same wording"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1773a",
+    "collection": "Sahih Muslim",
+    "number": "1773a",
+    "grading": "sahih",
+    "supports": "variant «لولا مخافة أن يؤثر عليّ الكذب لكذبت»"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "سأله: هل كنتم تتهمونه بالكذب؟ قال لا. فهل يغدر؟ قال لا. (questions shortened: «قبل أن يقول ما قال» dropped)",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "«فهل كنتم تتهمونه بالكذب قبل أن يقول ما قال؟ قلت لا… فهل يغدر؟ قلت لا»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1773a",
+    "collection": "Sahih Muslim",
+    "number": "1773a",
+    "grading": "sahih",
+    "supports": "same two questions and answers"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/7192",
+    "collection": "Sahih al-Bukhari 2681 (dorar sharh; takhrij Muslim 1773)",
+    "number": "2681",
+    "grading": "sahih",
+    "supports": "«فهل كنتم تتهمونه بالكذب قبل أن يقول ما قال؟ قلت: لا… فهل يغدر؟ قلت: لا»"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "هرقل: إن كان ما تقول حقًا فسيملك موضع قدميّ هاتين (quote, who: Heraclius, when: end of the audience at Iliya)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "«فإن كان ما تقول حقًا فسيملك موضع قدميّ هاتين»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/7192",
+    "collection": "Sahih al-Bukhari 2681 (dorar sharh)",
+    "number": "2681",
+    "grading": "sahih",
+    "supports": "«فسيملك موضع قدميّ هاتين»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1773a",
+    "collection": "Sahih Muslim",
+    "number": "1773a",
+    "grading": "sahih",
+    "supports": "same meaning: «وليبلغنّ ملكه ما تحت قدميّ»"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "أبو سفيان بن حرب: ما زلت موقنًا أنه سيظهر حتى أدخل الله عليّ الإسلام (quote, who: Abu Sufyan, when: after leaving Heraclius)",
+  "where": "narration",
+  "scene": "s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "«فما زلت موقنًا أنه سيظهر حتى أدخل الله عليّ الإسلام»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1773a",
+    "collection": "Sahih Muslim",
+    "number": "1773a",
+    "grading": "sahih",
+    "supports": "«فما زلت موقنًا بأمر رسول الله… حتى أدخل الله عليّ الإسلام»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/7192",
+    "collection": "Sahih al-Bukhari 2681 (dorar sharh; takhrij Muslim 1773)",
+    "number": "2681",
+    "grading": "sahih",
+    "supports": "«فما زلت موقنًا أنه سيظهر حتى أدخل الله عليّ الإسلام»"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "أبو سفيان صار من أصحاب النبي ﷺ (أسلم)",
+  "where": "narration",
+  "scene": "s8",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "«حتى أدخل الله عليّ الإسلام»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1773a",
+    "collection": "Sahih Muslim",
+    "number": "1773a",
+    "grading": "sahih",
+    "supports": "«حتى أدخل الله عليّ الإسلام»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/7192",
+    "collection": "Sahih al-Bukhari 2681 (dorar sharh; takhrij Muslim 1773)",
+    "number": "2681",
+    "grading": "sahih",
+    "supports": "«حتى أدخل الله عليّ الإسلام»"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Visual: the 'place of the two feet' under the throne lights up; no person drawn (Heraclius = purple-ring lantern on the throne, Abu Sufyan = amber lantern on a stool, companions = lanterns behind him)",
+  "where": "visual",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "supports": "«موضع قدميّ هاتين»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1773a",
+    "collection": "Sahih Muslim",
+    "number": "1773a",
+    "grading": "sahih",
+    "supports": "«ما تحت قدميّ»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/7192",
+    "collection": "Sahih al-Bukhari 2681 (dorar sharh; takhrij Muslim 1773)",
+    "number": "2681",
+    "grading": "sahih",
+    "supports": "«فسيملك موضع قدميّ هاتين»"
+   }
+  ]
+ }
+]
