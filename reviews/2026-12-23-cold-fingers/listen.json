@@ -1,0 +1,22 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 39.13,
+ "words": 100,
+ "wpm": 153.4,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.0,
+  "changed": [],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Your  fingers  fumble  in  the  cold,  on  purpose.  Watch  the  blood  vessels  in  your  hand.  They  squeeze  narrow.  Less  warm  blood  reaches  your  fingers.  More  stays  deep  in  your  body.  But  why  would  your  body  give  up  on  your  fingers?  To  protect  your  core.  Your  heart  and  vital  organs  need  that  heat  more.  Without  warm  blood,  your  fingertips  cool  fast.  Cold  skin  senses  less  touch,  so  your  fingers  go  numb.  And  cold  muscles  pull  slower  and  weaker.  So  keys  slip  and  buttons  win.  Clumsy  fingers  are  the  price  of  a  warm  heart.  Your  body  chose  your  heart  over  your  hands."
+ },
+ "verdict": "PASS"
+}

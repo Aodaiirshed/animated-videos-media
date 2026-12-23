@@ -1,0 +1,252 @@
+[
+ {
+  "id": "c1",
+  "text": "In the cold, fingers become clumsy (loss of manual dexterity)",
+  "where": "narration+visual",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://research.vu.nl/en/publications/physiological-criteria-for-functioning-of-hands-in-the-cold-a-rev/",
+    "type": "review",
+    "study_type": "Heus, Daanen & Havenith 1995, Applied Ergonomics, review",
+    "sample": "n/a",
+    "year": 1995,
+    "supports": "In general, cold means loss of dexterity."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843861/",
+    "type": "review",
+    "study_type": "Cheung 2015, Temperature 2(1):105-120, narrative review",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "impairs tactile sensitivity, manual dexterity, and muscle contractile characteristics"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The fumbling is a side effect of a deliberate (normal, regulated) body response, not damage",
+  "where": "narration",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/why-are-my-hands-and-feet-always-cold-and-should-i-worry",
+    "type": "institution",
+    "study_type": "Cleveland Clinic Health Essentials (vascular physician quoted)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Blood vessels in your hands and feet constrict as a normal, healthy response to cold."
+   },
+   {
+    "url": "https://www.mayoclinic.org/symptoms/cold-hands/basics/causes/sym-20050648",
+    "type": "institution",
+    "study_type": "Mayo Clinic symptom page",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "having cold hands is just one of the ways the body tries to control its temperature."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Blood vessels in the hands narrow in the cold (vasoconstriction)",
+  "where": "narration+visual",
+  "scene": "squeeze",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/why-are-my-hands-and-feet-always-cold-and-should-i-worry",
+    "type": "institution",
+    "study_type": "Cleveland Clinic Health Essentials (vascular physician quoted)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Blood vessels in your hands and feet constrict as a normal, healthy response to cold."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843861/",
+    "type": "review",
+    "study_type": "Cheung 2015, Temperature 2(1):105-120, narrative review",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "a sympathetically-mediated vasoconstriction reducing blood flow to the peripheries"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Less warm blood reaches the fingers; more blood is kept in the torso/core",
+  "where": "narration+visual",
+  "scene": "core",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/symptoms/17861-cold-hands",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "Your body naturally restricts blood flow to your hands to protect your organs when you're in a cold environment."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843861/",
+    "type": "review",
+    "study_type": "Cheung 2015, Temperature 2(1):105-120, narrative review",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "central pooling of blood in the torso and deep body core"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The purpose is to protect the core temperature and vital organs like the heart",
+  "where": "narration+label",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/why-are-my-hands-and-feet-always-cold-and-should-i-worry",
+    "type": "institution",
+    "study_type": "Cleveland Clinic Health Essentials (vascular physician quoted)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "This process preserves your core temperature and protects vital organs, like your heart."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843861/",
+    "type": "review",
+    "study_type": "Cheung 2015 narrative review",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "vasoconstriction ... favouring central pooling of blood in the torso and deep body core (heat conservation)"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "With less warm blood the fingertips cool (skin temperature falls)",
+  "where": "narration+visual",
+  "scene": "cool",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843861/",
+    "type": "review",
+    "study_type": "Cheung 2015, Temperature 2(1):105-120, narrative review",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "vasoconstriction ... with digit cooling; hand cooling to <8 C local skin temperature in studies"
+   },
+   {
+    "url": "https://research.vu.nl/en/publications/physiological-criteria-for-functioning-of-hands-in-the-cold-a-rev/",
+    "type": "review",
+    "study_type": "Heus, Daanen & Havenith 1995, Applied Ergonomics, review",
+    "sample": "n/a",
+    "year": 1995,
+    "supports": "criteria: a local skin temperature of 15 C, a nerve temperature of 20 C and a muscle temperature of 28 C"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Cold skin senses touch less well; fingers can feel numb",
+  "where": "narration+label",
+  "scene": "numb",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843861/",
+    "type": "review",
+    "study_type": "Cheung 2015, Temperature 2(1):105-120, narrative review",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "impairs tactile sensitivity ... the decreased or otherwise altered tactile sensitivity with digit cooling"
+   },
+   {
+    "url": "https://www.mayoclinic.org/symptoms/cold-hands/basics/causes/sym-20050648",
+    "type": "institution",
+    "study_type": "Mayo Clinic symptom page",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "The affected areas may feel cold and numb until blood flow improves, usually after warming up."
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Cold muscles contract more slowly and with less force",
+  "where": "narration+visual",
+  "scene": "weak",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843861/",
+    "type": "review",
+    "study_type": "Cheung 2015, Temperature 2(1):105-120, narrative review",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "cooling the first dorsal interosseous reduced evoked twitch force, delayed peak tension, slower half-relaxation"
+   },
+   {
+    "url": "https://research.vu.nl/en/publications/physiological-criteria-for-functioning-of-hands-in-the-cold-a-rev/",
+    "type": "review",
+    "study_type": "Heus, Daanen & Havenith 1995, Applied Ergonomics, review",
+    "sample": "n/a",
+    "year": 1995,
+    "supports": "muscle temperature of 28 C as a criterion for hand function; cold means loss of dexterity"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Card: 'Colour changes that don't fade after warming, or sores? Talk to a doctor.'",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/why-are-my-hands-and-feet-always-cold-and-should-i-worry",
+    "type": "institution",
+    "study_type": "Cleveland Clinic Health Essentials (vascular physician quoted)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Seek medical care right away if you have cold hands or feet along with skin color changes that don't improve with warming."
+   },
+   {
+    "url": "https://www.mayoclinic.org/symptoms/cold-hands/basics/causes/sym-20050648",
+    "type": "institution",
+    "study_type": "Mayo Clinic symptom page",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "cold hands and skin color changes in extremely cold weather could be a warning sign of frostbite ... Open sores or blisters"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Visual: a finger-bending muscle sits in the forearm and pulls a tendon that curls the finger",
+  "where": "visual+label",
+  "scene": "weak",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-upper-limb/flexor-digitorum-profundus/18692",
+    "type": "textbook",
+    "study_type": "Elsevier Complete Anatomy (cites Gray's Anatomy 41st ed.)",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "one of the muscles of the deep part of the anterior compartment of the forearm ... divides into four tendons ... Action: Flexes index, middle, ring, and little fingers."
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30252302/",
+    "type": "textbook",
+    "study_type": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Profundus Muscle (title from search listing; page blocked by captcha this run)",
+    "sample": "n/a",
+    "year": "n/a",
+    "supports": "StatPearls anatomy chapter on the forearm flexor of the fingers (not opened this run)"
+   }
+  ]
+ }
+]

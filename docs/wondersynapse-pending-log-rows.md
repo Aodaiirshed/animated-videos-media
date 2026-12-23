@@ -149,3 +149,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-22 · for channel/topics-covered.md
 | 2026-12-22 | WonderSynapse | Why heartburn burns (stomach acid refluxes into the esophagus behind the breastbone, beside the heart; stomach lining has a thick mucus shield, esophagus has none so acid fires pain nerves; LES closes after a swallow, a big meal stretches the stomach and presses it until it loosens; lying down removes gravity's help) | videos/2026-12-22/wonder-heartburn.mp4 |
+
+## 2026-12-23 · for channel/autopilot-log.md
+| 2026-12-23 15:45 | WONDER | cold-fingers | Your fingers fumble in the cold. On purpose. | V3; TOPIC: cold fingers (vasoconstriction keeps warmth in the core; fingertips cool, touch fades, cold muscles weaker) 73/100; HOOK: contradiction; HOOKTEST: symptom; QC: 85 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked, −14.3 LUFS; VOICE: Gemini Kore $0.0082; LEN 40 s; GPT review: none pending | scheduled 18:00 (TikTok + IG scheduled; YT UGjaAbufg80 private until 18:00) | 632a7a4c-17d3-4b9d-9ecf-4987c002f228 | loop ending |
+
+## 2026-12-23 · for channel/topics-covered.md
+| 2026-12-23 | WonderSynapse | Why cold fingers go numb and clumsy (cold → hand vasoconstriction, less warm blood to the fingers, warmth kept in the core to protect heart/vital organs; fingertips cool, touch sensitivity drops, cold muscles contract slower and weaker) | videos/2026-12-23/wonder-cold-fingers.mp4 |
