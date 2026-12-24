@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.127,
+  "t1": 3.831,
+  "narration": "خمسةٌ بالمئة أم ثمانية… أيُّهما أرخصُ لسيّارةِ سامي؟",
+  "visual": "Frame 0: Sami (≈45 % height) in front of a red car, two loan-offer cards side by side above him — gold 5% (right) and white 8% (left); 5% pulses on «خمسة», 8% on «ثمانية», gold «؟» disc between them on «أيهما», headlight flash on «لسيارة»."
+ },
+ {
+  "scene": "situation",
+  "t0": 4.085,
+  "t1": 10.771,
+  "narration": "القرضُ مئةُ ألفٍ لخمسِ سنوات. العرضُ الأوّل: خمسةٌ بالمئة ثابتة. والثاني: ثمانيةٌ بالمئة على الرصيدِ المتناقِص.",
+  "visual": "Cards stay (steady board). 100,000 banknote brick drops between them on «مئة ألف», five numbered year blocks land one per beat on «لخمس سنوات», then brick parks between the cards. «ثابتة» label + full-width red bar «على القرض كله» under 5%; «متناقصة» + red bar that shrinks against a dashed full outline «على الرصيد» under 8%; each card punches when named."
+ },
+ {
+  "scene": "choice",
+  "t0": 11.025,
+  "t1": 14.429,
+  "narration": "سامي يميلُ إلى الخمسة… فأيُّهما يكلّفُه فوائدَ أقلّ؟",
+  "visual": "Gold ring on the 5% card as Sami leans/points to it on «يميل إلى الخمسة»; two «؟» boxes labelled «الفوائد» land under both columns only on «فوائد أقل» (answer withheld until the question ends)."
+ },
+ {
+  "scene": "reveal",
+  "t0": 14.768,
+  "t1": 21.581,
+  "narration": "الثمانية. فوائدُها نحوَ واحدٍ وعشرينَ ألفًا وسبعِمئة. أمّا الخمسةُ الثابتة: خمسةٌ وعشرونَ ألفًا كاملة.",
+  "visual": "«الثمانية»: green spotlight + check on the 8% column. Green interest bar grows with a rolling counter to 21,658 as «واحد وعشرين ألفًا وسبعمئة» is spoken (coins pour in); then the red 5% bar grows to 25,000 on «خمسة وعشرون ألفًا كاملة», lands with a shake, «+3,342» chip."
+ },
+ {
+  "scene": "mechanism",
+  "t0": 21.878,
+  "t1": 29.692,
+  "narration": "السِّرُّ: الثابتةُ تُحسَبُ على المئةِ ألفٍ كلَّ سنة، حتى بعدَ أن يُسدِّدَ سامي نصفَها. فهي تعادلُ نحوَ تسعةٍ بالمئةِ متناقصة.",
+  "visual": "Signature: «السر» badge, formula «5% × 100,000 = 5,000». Five yearly columns: dashed gold outline = the full original 100,000, grey bar = what is still owed; a red «5,000» interest chip lands on every year. On «يسدد سامي نصفها» the grey bars step down (100→20 %) while the 5,000 chips stay; «نصفها مدفوع» tag on year 3. Then «5% ثابتة = ≈9% متناقصة» cards («؟» until «تسعة»)."
+ },
+ {
+  "scene": "evidence",
+  "t0": 29.946,
+  "t1": 35.115,
+  "narration": "ولهذا تُلزِمُ جهاتٌ رقابيّة، كمصرفِ الإماراتِ المركزي، بإعلانِ النسبةِ على الرصيدِ المتناقِص.",
+  "visual": "Generic regulator notice (no logo) titled «جهة رقابية» → «مصرف الإمارات المركزي» on the word; highlighted row «النسبة على الرصيد المتناقص» fills on «بإعلان…المتناقص»; red «إلزامي» stamp; the 5% card gets a green «≈9%» tag. Source line u.ae · CBUAE rulebook · Bank Negara Malaysia."
+ },
+ {
+  "scene": "payoff",
+  "t0": 35.369,
+  "t1": 39.98,
+  "narration": "فقبلَ أن توقّعَ، اسألْ عن النسبةِ السنويّةِ الفعليّة، وقارنْ مجموعَ الفوائد.",
+  "visual": "Loan contract; Sami's pen stops above the signature line on «توقّع»; «النسبة السنوية الفعلية» field glows with «؟» on «اسأل». On «وقارن مجموع الفوائد» a balance scale: 25,000 (ثابتة) sinks vs 21,658 (متناقصة)."
+ },
+ {
+  "scene": "outro",
+  "t0": 40.234,
+  "t1": 42.251,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», Sami beside the car with the 8% card ticked; slogan words light up as spoken; gold flash on «الثمن»; 0.9 s hold."
+ }
+]
