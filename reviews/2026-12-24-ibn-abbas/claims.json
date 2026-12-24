@@ -1,0 +1,127 @@
+[
+ {
+  "id": "c1",
+  "text": "كان عمر يُدخِل ابن عباس (وهو شاب) مع أشياخ بدر",
+  "where": "narration+visual",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/150944",
+    "collection": "Sahih al-Bukhari",
+    "number": "4970",
+    "grading": "sahih",
+    "supports": "«كان عمر يُدخلني مع أشياخ بدر… لمَ تُدخِلُ هذا معنا ولنا أبناءٌ مثلُه؟!»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3377",
+    "collection": "Riyad al-Salihin (رواه البخاري)",
+    "number": "hadeethenc 3377",
+    "grading": "sahih",
+    "supports": "«كان عمر رضي الله عنه يُدْخِلُنِي مع أَشْيَاخِ بَدْرٍ»"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "سألهم عمر عن «إذا جاء نصر الله والفتح» فقال بعضهم: أُمرنا أن نحمد الله ونستغفره",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/150944",
+    "collection": "Sahih al-Bukhari",
+    "number": "4970",
+    "grading": "sahih",
+    "supports": "«فقال بعضُهم: أُمِرنا أن نحمدَ اللهَ ونستغفرَه إذا نُصِرنا وفُتِحَ علينا، وسكتَ بعضُهم فلم يقل شيئًا»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3377",
+    "collection": "Riyad al-Salihin (رواه البخاري)",
+    "number": "hadeethenc 3377",
+    "grading": "sahih",
+    "supports": "same hadith, Riyad al-Salihin, صحيح"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "«أكذاك تقول يا ابن عباس؟» قال: لا. «هو أجل رسول الله ﷺ أعلمه له»",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/150944",
+    "collection": "Sahih al-Bukhari",
+    "number": "4970",
+    "grading": "sahih",
+    "supports": "«أكَذاكَ تقولُ يا ابنَ عبّاسٍ؟ … قلتُ: هو أجَلُ رسولِ اللهِ صلى الله عليه وسلم أعلَمَه له»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3377",
+    "collection": "Riyad al-Salihin (رواه البخاري)",
+    "number": "hadeethenc 3377",
+    "grading": "sahih",
+    "supports": "«أكذلك تقولُ يا ابنَ عباس؟» (variant wording)"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "قال عمر: «ما أعلم منها إلا ما تقول»",
+  "where": "narration+card",
+  "scene": "reveal",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/150944",
+    "collection": "Sahih al-Bukhari",
+    "number": "4970",
+    "grading": "sahih",
+    "supports": "«فقال عمرُ: ما أعلَمُ منها إلّا ما تقولُ»"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3377",
+    "collection": "Riyad al-Salihin (رواه البخاري)",
+    "number": "hadeethenc 3377",
+    "grading": "sahih",
+    "supports": "same hadith, صحيح"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "دعا له النبي ﷺ: «اللهم فقّهه في الدين» (بعد أن وضع له وَضوءه)",
+  "where": "narration+visual+card",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/3792",
+    "collection": "Sahih al-Bukhari",
+    "number": "143",
+    "grading": "sahih",
+    "supports": "«اللَّهُمَّ فَقِّهْهُ فِي الدِّينِ» — وضع له وضوءًا فقال: من وضع هذا؟ فأُخبر; أخرجه مسلم (2477)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65701",
+    "collection": "Sahih Muslim 2477 / al-Bukhari (hadeethenc)",
+    "number": "2477",
+    "grading": "sahih",
+    "supports": "«اللهم فقِّهْهُ في الدِّين» درجة الحديث: صحيح"
+   }
+  ]
+ }
+]
