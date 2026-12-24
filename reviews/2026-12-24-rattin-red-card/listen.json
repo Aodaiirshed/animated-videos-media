@@ -1,0 +1,50 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 49.66,
+ "words": 126,
+ "wpm": 152.2,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Rattín (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.048,
+  "changed": [
+   {
+    "script": "rattín",
+    "heard": "ratine"
+   },
+   {
+    "script": "nilnil rattín",
+    "heard": "nil nil ratine"
+   },
+   {
+    "script": "onenil",
+    "heard": "one nil"
+   }
+  ],
+  "names_checked": [
+   "Rattín",
+   "German",
+   "World",
+   "Cup",
+   "Wembley",
+   "Argentina",
+   "Queen",
+   "Charlton",
+   "Ken",
+   "Aston"
+  ],
+  "names_not_heard": [
+   "Rattín"
+  ],
+  "transcript": "Antonio  Ratine  was  sent  off.  He  refused  to  leave.  Argentina's  captain.  No  red  card,  no  yellow.  Just  a  German  referee  he  couldn't  understand.  A  World  Cup  quarterfinal  at  Wembley,  England  against  Argentina,  nil  nil.  Ratine  asked  for  an  interpreter.  For  minutes,  the  whole  game  simply  stopped.  On  his  way  off,  he  crumpled  a  corner  flag,  then  sat  down  on  the  red  carpet  meant  for  the  queen.  England  won  one  nil.  But  in  the  chaos,  nobody  was  sure  who  had  even  been  booked.  Jack  Charlton  found  out  from  the  newspaper.  Driving  home  from  Wembley,  the  head  of  referees,  Ken  Aston,  stopped  at  a  traffic  light.  Yellow  meant  caution,  red  meant  off.  At  the  1970  World  Cup,  football  used  cards  for  the  first  time.  All  because  one  captain  wouldn't  leave."
+ },
+ "verdict": "FAIL"
+}

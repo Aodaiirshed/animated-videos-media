@@ -1,0 +1,208 @@
+[
+ {
+  "id": "c1",
+  "text": "Antonio Rattín, Argentina's captain, was sent off and refused to leave the pitch",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2018/06/06/world-cup-countdown-8-days-go-what-if-antonio-rattin-hadnt-been-sent",
+    "type": "article",
+    "supports": "eight minutes of fierce debate; the luckless captain of Argentina"
+   },
+   {
+    "url": "https://www.referee.com/1966-world-cup-england-argentina-card-system/",
+    "type": "article",
+    "supports": "the towering Argentine captain Antonio Rattin ... a long seven minutes"
+   },
+   {
+    "url": "https://gulfnews.com/sport/football/world-cup/how-england-vs-argentinas-fiercest-rivalry-began-with-argentinas-robbery-claim-in-the-1966-world-cup-1.500607833",
+    "type": "news",
+    "supports": "refused to leave the pitch"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Sent off by German referee Rudolf Kreitlein; neither understood the other's language; no cards existed",
+  "where": "narration",
+  "scene": "nocard",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/yellow-red-cards-1966-world-cup",
+    "type": "article",
+    "supports": "the German referee Rudolf Kreitlein ... Red and yellow cards would be introduced at the 1970 World Cup"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rudolf_Kreitlein",
+    "type": "encyclopedia",
+    "supports": "neither man understood each other's native language"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "World Cup quarter-final, Wembley, 23 July 1966, England v Argentina, 0-0 at the sending-off (36th minute; goal came 13 minutes from the end)",
+  "where": "narration",
+  "scene": "stakes",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/yellow-red-cards-1966-world-cup",
+    "type": "article",
+    "supports": "23 July 1966 quarter-final"
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/49336785/argentine-antonio-rattin-inspired-red-yellow-cards-dies-89",
+    "type": "news (AP)",
+    "supports": "Wembley ... In the 36th minute"
+   },
+   {
+    "url": "https://www.si.com/soccer/2018/06/06/world-cup-countdown-8-days-go-what-if-antonio-rattin-hadnt-been-sent",
+    "type": "article",
+    "supports": "in only the 36th minute ... Geoff Hurst's headed goal thirteen minutes from the end"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Rattín asked for an interpreter; the game was held up for minutes (7-10)",
+  "where": "narration",
+  "scene": "interp",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://gulfnews.com/sport/football/world-cup/how-england-vs-argentinas-fiercest-rivalry-began-with-argentinas-robbery-claim-in-the-1966-world-cup-1.500607833",
+    "type": "news",
+    "supports": "repeatedly asked for an interpreter and refused to leave the pitch"
+   },
+   {
+    "url": "https://www.referee.com/1966-world-cup-england-argentina-card-system/",
+    "type": "article",
+    "supports": "I only asked the referee for an interpreter (Rattín)"
+   },
+   {
+    "url": "https://www.history.com/articles/yellow-red-cards-1966-world-cup",
+    "type": "article",
+    "supports": "stayed on the pitch for somewhere between 7 and 10 minutes"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "On his way off he crumpled a corner flag with the English flag, then sat on the red carpet reserved for the Queen",
+  "where": "narration",
+  "scene": "carpet",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://global.espn.com/football/story/_/id/49336785/argentine-antonio-rattin-inspired-red-yellow-cards-dies-89",
+    "type": "news (AP)",
+    "supports": "crumpled one of the corner flags ... sat down on the red carpet reserved for the late Queen Elizabeth II"
+   },
+   {
+    "url": "https://gulfnews.com/sport/football/world-cup/how-england-vs-argentinas-fiercest-rivalry-began-with-argentinas-robbery-claim-in-the-1966-world-cup-1.500607833",
+    "type": "news",
+    "supports": "sat defiantly on the red carpet in front of the Royal Box"
+   },
+   {
+    "url": "https://www.history.com/articles/yellow-red-cards-1966-world-cup",
+    "type": "article",
+    "supports": "he did grab the corner flag when he was sent off and yanked it (Foster)"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "England won 1-0 (Geoff Hurst header)",
+  "where": "narration",
+  "scene": "win",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://gulfnews.com/sport/football/world-cup/how-england-vs-argentinas-fiercest-rivalry-began-with-argentinas-robbery-claim-in-the-1966-world-cup-1.500607833",
+    "type": "news",
+    "supports": "England went on to win the match 1-0"
+   },
+   {
+    "url": "https://www.si.com/soccer/2018/06/06/world-cup-countdown-8-days-go-what-if-antonio-rattin-hadnt-been-sent",
+    "type": "article",
+    "supports": "Geoff Hurst's headed goal"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "It was unclear who had been booked; Jack Charlton learned from the newspaper",
+  "where": "narration",
+  "scene": "charlton",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/yellow-red-cards-1966-world-cup",
+    "type": "article",
+    "supports": "Bobby Charlton and Jack Charlton were unsure if their names had been written down"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ken_Aston",
+    "type": "encyclopedia",
+    "supports": "the information that he had read within the newspaper"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rudolf_Kreitlein",
+    "type": "encyclopedia",
+    "supports": "discover[ed] the fact the next day from the newspaper report"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Ken Aston, head of World Cup referees, driving from Wembley, stopped at traffic lights on Kensington High Street and got the colour-coding idea (yellow caution, red off)",
+  "where": "narration",
+  "scene": "aston",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ken_Aston",
+    "type": "encyclopedia",
+    "supports": "stopped at a traffic light junction at Kensington High Street ... Head of World Cup Referees"
+   },
+   {
+    "url": "https://www.history.com/articles/yellow-red-cards-1966-world-cup",
+    "type": "article",
+    "supports": "As he drove back from the game at Wembley, Aston stopped on Kensington High Street and stared at the traffic lights"
+   },
+   {
+    "url": "https://www.referee.com/1966-world-cup-england-argentina-card-system/",
+    "type": "article",
+    "supports": "Yellow — caution. Red — stop."
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Yellow and red cards were first used at the 1970 World Cup (Mexico)",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.history.com/articles/yellow-red-cards-1966-world-cup",
+    "type": "article",
+    "supports": "Red and yellow cards would be introduced at the 1970 World Cup"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ken_Aston",
+    "type": "encyclopedia",
+    "supports": "first used in the 1970 World Cup"
+   },
+   {
+    "url": "https://www.referee.com/1966-world-cup-england-argentina-card-system/",
+    "type": "article",
+    "supports": "introduced at the opening game of the 1970 World Cup finals (Mexico vs. Russia)"
+   }
+  ]
+ }
+]
