@@ -155,3 +155,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-23 · for channel/topics-covered.md
 | 2026-12-23 | WonderSynapse | Why cold fingers go numb and clumsy (cold → hand vasoconstriction, less warm blood to the fingers, warmth kept in the core to protect heart/vital organs; fingertips cool, touch sensitivity drops, cold muscles contract slower and weaker) | videos/2026-12-23/wonder-cold-fingers.mp4 |
+
+## 2026-12-24 · for channel/autopilot-log.md
+| 2026-12-24 15:40 | WONDER | ear-ringing | That ringing in your ears isn't sound. | V3; TOPIC: ears ringing after loud noise (hair cells sway + signal; blast damages them → less input; scientists think the brain turns up its own gain → ringing; recovers in hours/days; human hair cells don't regrow) 77/100; HOOK: contradiction; HOOKTEST: cutaway; QC: 86.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked 19.3 dB under, silence beat 17–20 s, thump/boom/spark/tone/chime SFX, −14.2 LUFS; VOICE: Gemini Kore $0.0085; LEN 40.6 s; FRAME0 hot magenta + gold stage, x-ray lens on the ear; RETENTION test: cause in motion before terms (no technical term spoken); GPT review: none pending | TikTok + IG scheduled 18:00 (vidIQ); YT eA9Eag507tA via vidIQ (slot 3/3) | afd9c736-733b-4299-8adf-3a6d37b57365 | loop ending |
+
+## 2026-12-24 · for channel/topics-covered.md
+| 2026-12-24 | WonderSynapse | Why your ears ring after a loud concert (inner-ear hair cells sway with sound and send electrical signals; loud blast damages them → less signal; scientists think the brain turns up its own gain and hears its background activity as ringing; hearing often recovers in hours/days; human hair cells don't regrow → repeated damage permanent) | videos/2026-12-24/wonder-ear-ringing.mp4 |

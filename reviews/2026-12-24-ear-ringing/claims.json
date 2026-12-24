@@ -1,0 +1,358 @@
+[
+ {
+  "id": "c1",
+  "text": "Ringing in the ears (tinnitus) often follows loud noise such as a concert or fireworks; there is no external sound",
+  "where": "narration",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/health/tinnitus",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Many people experience tinnitus after being exposed to loud noise ... a sporting event or concert"
+   },
+   {
+    "url": "https://ears.ucsf.edu/en/understanding/noise-induced-hearing-loss",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "My ears ring after concerts ... It can be a sign your ears were overexposed"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/21776-noise-induced-hearing-loss-nihl",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "ringing ... may happen right after you're exposed to a loud noise"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Tiny hair cells in the inner ear (cochlea) have bundles that sway with sound vibrations",
+  "where": "narration",
+  "scene": "sway",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/health/how-does-noise-damage-your-hearing",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "The cochlea ... is lined with sensory hair cells ... which sways with sound vibrations"
+   },
+   {
+    "url": "https://ears.ucsf.edu/en/understanding/noise-induced-hearing-loss",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "about 15,000 hair cells ... help convert sound vibrations into signals"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Hair cells turn the movement into electrical signals sent to the brain",
+  "where": "narration",
+  "scene": "signal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/health/how-does-noise-damage-your-hearing",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "change sound into electrical signals ... auditory nerve carries these signals to the brain"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/21776-noise-induced-hearing-loss-nihl",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "The cells change the sounds you hear into signals that are sent to your brain"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Very loud sound damages the hair cells / their bundles",
+  "where": "narration",
+  "scene": "blast",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/health/how-does-noise-damage-your-hearing",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "sounds that are too loud can damage these hair cell bundles"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/21776-noise-induced-hearing-loss-nihl",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "loud noises damage tiny sensory hair cells in your inner ear"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988324/",
+    "type": "review",
+    "study_type": "narrative review",
+    "sample": "n/a",
+    "year": 2016,
+    "supports": "damage to and loss of cochlear hair cells ... damaging the stereocilia themselves"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Damaged hair cells send less signal to the brain (reduced input)",
+  "where": "narration",
+  "scene": "less",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://ears.ucsf.edu/en/understanding/tinnitus-science",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "when input from the ear drops ... the brain may increase internal sensitivity"
+   },
+   {
+    "url": "https://www.nidcd.nih.gov/health/tinnitus",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "damage to the inner ear changes the signal"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Scientists think the brain turns up its own sensitivity (central gain) to compensate, and that boosted activity is heard as ringing",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "debated",
+  "sources": [
+   {
+    "url": "https://ears.ucsf.edu/en/understanding/tinnitus-science",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "A common idea is that ... it compensates by increasing sensitivity\u2014like turning up the gain on a microphone"
+   },
+   {
+    "url": "https://www.nidcd.nih.gov/health/tinnitus",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "One leading theory ... the phantom sounds are instead generated by your brain"
+   },
+   {
+    "url": "https://noisyplanet.nidcd.nih.gov/have-you-heard/research-tests-new-treatments-for-tinnitus",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "a possible root cause of tinnitus in the brain"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Often hearing recovers within hours or days after a loud event",
+  "where": "narration",
+  "scene": "recover",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/21776-noise-induced-hearing-loss-nihl",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Your symptoms may go away quickly or last for hours or days"
+   },
+   {
+    "url": "https://ears.ucsf.edu/en/understanding/noise-induced-hearing-loss",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "ringing or muffled hearing that improves over hours to days"
+   },
+   {
+    "url": "https://www.nidcd.nih.gov/health/how-does-noise-damage-your-hearing",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Your hearing might return to normal a day or two after"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988324/",
+    "type": "review",
+    "study_type": "narrative review",
+    "sample": "n/a",
+    "year": 2016,
+    "supports": "may be relatively fast (minutes to hours) or slow (days to weeks)"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Human hair cells don't grow back; repeated loud exposure can make the loss permanent",
+  "where": "narration",
+  "scene": "stakes",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/21776-noise-induced-hearing-loss-nihl",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Once damaged, they can't heal or regenerate (grow back)"
+   },
+   {
+    "url": "https://ears.ucsf.edu/en/understanding/noise-induced-hearing-loss",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "In humans, damaged cochlear hair cells do not regenerate, so noise injury can be permanent ... Repeating that cycle increases the odds of permanent change"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988324/",
+    "type": "review",
+    "study_type": "narrative review",
+    "sample": "n/a",
+    "year": 2016,
+    "supports": "Continuous or repeated exposures to noise that only induce a TTS, may evolve to a PTS"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Ringing after noise is a warning sign that sound was too loud",
+  "where": "narration",
+  "scene": "loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/21776-noise-induced-hearing-loss-nihl",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Have ringing in your ears ... sign sounds may be too loud"
+   },
+   {
+    "url": "https://ears.ucsf.edu/en/understanding/noise-induced-hearing-loss",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "ringing after noise exposure ... can be a sign of temporary threshold shift"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "On-screen card: ringing that won't fade, or sudden hearing loss? Talk to a doctor.",
+  "where": "label",
+  "scene": "stakes",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/21776-noise-induced-hearing-loss-nihl",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Talk to a provider if it's hard to hear or you have ringing in your ears"
+   },
+   {
+    "url": "https://www.nidcd.nih.gov/health/tinnitus",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "If you have tinnitus, first see your primary care doctor"
+   },
+   {
+    "url": "https://ears.ucsf.edu/en/understanding/tinnitus-science",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Seek same-day urgent care for sudden hearing loss"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Visual: cochlea is a snail-shaped spiral in the inner ear; rows of hair cells with bundles on top; auditory nerve to the brainstem/brain",
+  "where": "visual",
+  "scene": "sway",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/health/how-does-noise-damage-your-hearing",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "The cochlea\u2014a snail-shaped structure in your inner ear\u2014is lined with sensory hair cells"
+   },
+   {
+    "url": "https://ears.ucsf.edu/en/understanding/tinnitus-science",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "connections between inner hair cells and auditory nerve fibers"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "text": "Caption/description safety: earplugs or moving away from loud sound protects hearing",
+  "where": "label",
+  "scene": "description",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/21776-noise-induced-hearing-loss-nihl",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Wear earplugs or earmuffs ... Walk away. If you can, move away from the source"
+   },
+   {
+    "url": "https://noisyplanet.nidcd.nih.gov/have-you-heard/research-tests-new-treatments-for-tinnitus",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Wear hearing protectors, such as earplugs ... Move away from the noise"
+   }
+  ]
+ }
+]

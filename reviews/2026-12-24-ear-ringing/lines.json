@@ -1,0 +1,57 @@
+[
+[
+"hook",
+"That ringing in your ears isn't sound.",
+0.35
+],
+[
+"sway",
+"Deep in your ear, rows of tiny hair cells sway with sound.",
+0.2
+],
+[
+"signal",
+"Each sway sends your brain an electric signal.",
+0.3
+],
+[
+"blast",
+"But a blast this loud shoves them too hard. They get damaged.",
+0.3
+],
+[
+"less",
+"Damaged cells send your brain less signal.",
+0.3
+],
+[
+"question",
+"So why do you hear ringing in total silence?",
+0.35
+],
+[
+"reveal",
+"Scientists think your brain turns up its own volume to make up for it.",
+0.2
+],
+[
+"static",
+"It boosts its own background noise. That's the ring.",
+0.4
+],
+[
+"recover",
+"Often, hearing recovers within hours or days.",
+0.3
+],
+[
+"stakes",
+"But human hair cells don't grow back. Too loud, too often, and the loss is permanent.",
+0.4
+],
+[
+"loop",
+"That ringing isn't sound. It's a warning.",
+0.5
+]
+]
