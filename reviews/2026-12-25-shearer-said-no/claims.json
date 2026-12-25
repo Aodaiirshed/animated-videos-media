@@ -1,0 +1,193 @@
+[
+ {
+  "id": "c1",
+  "text": "Shearer rejected Manchester United and won no major trophy after joining Newcastle in 1996",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alan_Shearer",
+    "type": "encyclopedia",
+    "supports": "After Euro 96, Manchester United and Real Madrid again sought to sign Shearer ... joined his hometown club"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/news/shearer-id-chosen-house-ahead-man-united-move",
+    "type": "magazine",
+    "supports": "would win no trophies - twice an FA Cup runner-up"
+   },
+   {
+    "url": "https://newcastleunited.com/en/hall-of-fame/alan-shearer",
+    "type": "club",
+    "supports": "£15m offers tabled from Newcastle and Manchester United"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Both clubs wanted him; he met Keegan and Ferguson on the same day, Keegan first",
+  "where": "narration",
+  "scene": "offer",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/us/news/shearer-id-chosen-house-ahead-man-united-move",
+    "type": "interview (Shearer, FourFourTwo Feb 2015)",
+    "supports": "On that same day, in that same house, I would also meet Fergie ... 'Am I first or has Keegan got to you?'"
+   },
+   {
+    "url": "https://www.goal.com/en-in/news/i-was-going-to-man-utd-shearer-reveals-how-close-old/fz9rwv07ird51exnj4a3eb71n",
+    "type": "news (Shearer to BBC, Apr 2020)",
+    "supports": "I sat down with Kevin Keegan and Sir Alex on the same day (Keegan in the morning)"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Man United won the 1995-96 title after being 12 points behind Newcastle",
+  "where": "narration",
+  "scene": "stakes",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.premierleague.com/en/news/59007",
+    "type": "league",
+    "supports": "from being 12 points behind pacesetters Newcastle United ... won the league by a margin of four points"
+   },
+   {
+    "url": "https://theanalyst.com/articles/on-this-day-man-utd-confirm-newcastle-failure-5-may-1996",
+    "type": "analysis",
+    "supports": "12 points clear ... as late as 21 January 1996"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Newcastle_United_F.C._season",
+    "type": "encyclopedia",
+    "supports": "at one stage held a 12-point lead over their rivals"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "He joined boyhood/hometown club Newcastle on 30 July 1996 for a world-record £15m",
+  "where": "narration",
+  "scene": "choice",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alan_Shearer",
+    "type": "encyclopedia",
+    "supports": "On 30 July 1996, for a world transfer record-breaking £15 million ... his hometown club"
+   },
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37488814/i-knew-alan-shearer-choose-newcastle-freddie-shepherd",
+    "type": "news",
+    "supports": "smashed the world transfer record"
+   },
+   {
+    "url": "https://newcastleunited.com/en/hall-of-fame/alan-shearer",
+    "type": "club",
+    "supports": "smashing the world transfer record ... his hometown club"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "1998 FA Cup final, Wembley, 16 May 1998: Shearer hit the post, Arsenal won 2-0",
+  "where": "narration",
+  "scene": "f1998",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/1998_FA_Cup_final",
+    "type": "encyclopedia",
+    "supports": "his left-foot shot hit the foot of the post ... Arsenal 2-0"
+   },
+   {
+    "url": "https://www.11v11.com/matches/arsenal-v-newcastle-united-16-may-1998-25450/",
+    "type": "stats",
+    "supports": "Arsenal 2-0 Newcastle United, FA Cup Final, 16 May 1998"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "1999 FA Cup final, 22 May 1999: Man United 2-0 Newcastle, second leg of the treble",
+  "where": "narration",
+  "scene": "f1999",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/1999_FA_Cup_final",
+    "type": "encyclopedia",
+    "supports": "Manchester United 2-0 Newcastle; Sheringham, Scholes; treble"
+   },
+   {
+    "url": "https://www.manutd.com/en/news/detail/twenty-years-since-man-utd-won-the-1999-fa-cup-against-newcastle",
+    "type": "club",
+    "supports": "the second leg of the Treble, on 22 May 1999"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "206 goals for Newcastle, the club record",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alan_Shearer",
+    "type": "encyclopedia",
+    "supports": "his 206th and final goal ... 4-1 win at Sunderland, 17 April 2006"
+   },
+   {
+    "url": "https://newcastleunited.com/en/hall-of-fame/alan-shearer",
+    "type": "club",
+    "supports": "206th goal in a 4-1 win at Sunderland; record goalscorer"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "260 Premier League goals, still the all-time record",
+  "where": "narration",
+  "scene": "record",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alan_Shearer",
+    "type": "encyclopedia",
+    "supports": "With 260 goals, Shearer is the Premier League's all-time record goalscorer (retrieved Dec 2026)"
+   },
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37488814/i-knew-alan-shearer-choose-newcastle-freddie-shepherd",
+    "type": "news",
+    "supports": "260 remains the figure to beat 10 years after his retirement"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "A statue of Shearer stands outside St James' Park (unveiled 12 Sep 2016, goal celebration)",
+  "where": "narration",
+  "scene": "loop",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.skysports.com/football/news/11678/10575391/alan-shearer-proud-and-honoured-as-he-unveils-newcastle-statue",
+    "type": "news",
+    "supports": "unveiled a bronze statue of himself outside St James Park"
+   },
+   {
+    "url": "https://www.newcastleunited.com/news/archive/shearer-statue-unveiled-at-st-james-park/",
+    "type": "club",
+    "supports": "famous goal celebration ... South West corner of the stadium"
+   },
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37488814/i-knew-alan-shearer-choose-newcastle-freddie-shepherd",
+    "type": "news",
+    "supports": "statue unveiled outside St James' Park, commissioned by Freddy Shepherd"
+   }
+  ]
+ }
+]

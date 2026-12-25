@@ -1,0 +1,59 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 44.92,
+ "words": 120,
+ "wpm": 160.3,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.133,
+  "changed": [
+   {
+    "script": "twelve",
+    "heard": "12"
+   },
+   {
+    "script": "worldrecord fifteen",
+    "heard": "world record 15"
+   },
+   {
+    "script": "twonil",
+    "heard": "2 0"
+   },
+   {
+    "script": "twonil",
+    "heard": "2 0"
+   },
+   {
+    "script": "two hundred and six",
+    "heard": "206"
+   },
+   {
+    "script": "two hundred and sixty",
+    "heard": "260"
+   }
+  ],
+  "names_checked": [
+   "Shearer",
+   "Manchester",
+   "United",
+   "Kevin",
+   "Keegan",
+   "Alex",
+   "Ferguson",
+   "Newcastle",
+   "Cup",
+   "Premier",
+   "League"
+  ],
+  "names_not_heard": [],
+  "transcript": "Alan  Shearer  said  no  to  Manchester  United.  He  never  won  another  trophy.  Both  clubs  wanted  him.  Same  day,  he  met  Kevin  Keegan,  then  Alex  Ferguson.  United  had  just  beaten  Newcastle  to  the  title  from  12  points  behind,  but  Newcastle  was  home.  He  picked  his  boyhood  club  for  a  world  record  15  million  pounds.  The  goals  came,  the  trophies  didn't.  FA  Cup  final,  he  hit  the  post,  Arsenal  won  2 -0.  A  year  later,  another  final,  Manchester  United  beat  him  2 -0  on  their  way  to  the  treble.  But  he  scored  206  goals  for  Newcastle,  still  the  club  record,  and  260  in  the  Premier  League.  Nobody  has  beaten  it.  No  trophies,  just  a  statue  outside  his  hometown  ground."
+ },
+ "verdict": "PASS"
+}
