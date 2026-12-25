@@ -1,0 +1,235 @@
+[
+ {
+  "id": "c1",
+  "text": "A sudden loud bang (startle) sets off the fight-or-flight stress response; the heart speeds up",
+  "where": "narration",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "The heart beats faster than normal ... combination of reactions to stress is also known as the 'fight-or-flight' response"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/23038-adrenaline",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Your heart beats faster ... prepares your body to face a stressful 'fight or flight' situation"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Information from the ears reaches a brain alarm (amygdala) which signals the hypothalamus command centre",
+  "where": "narration+visual",
+  "scene": "alarm",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "the eyes or ears (or both) send the information to the amygdala ... instantly sends a distress signal to the hypothalamus"
+   },
+   {
+    "url": "https://www.webmd.com/a-to-z-guides/what-to-know-adrenaline-rush",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "amygdala sends a signal to your hypothalamus ... the hormonal control center of your body"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The signal travels down the spinal cord to the adrenal glands, which sit on top of the kidneys",
+  "where": "narration+visual",
+  "scene": "spine",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/body/22611-epinephrine-adrenaline",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "nerves in an area of your brain called the hypothalamus send a signal down your spinal cord ... hat-shaped glands that sit on top of each kidney"
+   },
+   {
+    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "activates the sympathetic nervous system by sending signals through the autonomic nerves to the adrenal glands"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/23038-adrenaline",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Each is just above one of your two kidneys"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "The adrenal glands release adrenaline into the bloodstream",
+  "where": "narration",
+  "scene": "flood",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "pumping the hormone epinephrine (also known as adrenaline) into the bloodstream"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/23038-adrenaline",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Your adrenal glands make the hormone adrenaline and send it into your bloodstream"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "The heart beats faster and harder, pushing more blood to the muscles",
+  "where": "narration+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/body/22611-epinephrine-adrenaline",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Heart pumps harder and faster to deliver more oxygenated blood to areas most in need, like your muscles"
+   },
+   {
+    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "The heart beats faster than normal, pushing blood to the muscles, heart, and other vital organs"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Breathing speeds up; the body is prepared to fight or flee",
+  "where": "narration",
+  "scene": "ready",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "starts to breathe more rapidly ... helps someone to fight the threat off or flee to safety"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/23038-adrenaline",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "You breathe faster ... prepares your body to face a stressful 'fight or flight' situation"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "After the threat has passed, the effects of adrenaline can linger for a while (heart still pounding, jittery)",
+  "where": "narration",
+  "scene": "linger",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.webmd.com/a-to-z-guides/what-to-know-adrenaline-rush",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "You may feel these symptoms for up to an hour after the stressor or danger has passed"
+   },
+   {
+    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "When the threat passes, cortisol levels fall. The parasympathetic nervous system ... then dampens the stress response"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The response evolved for survival and can be triggered by things that are not real danger (overreaction to non-threats)",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "it evolved as a survival mechanism ... the body can also overreact to stressors that are not life-threatening"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/23038-adrenaline",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "prepares your body to face a stressful 'fight or flight' situation ... tell your healthcare provider if you have frequent adrenaline rushes that aren't related to dangerous situations"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Card: 'Racing heart with no trigger, or chest pain? Talk to a doctor.'",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/body/23038-adrenaline",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "tell your healthcare provider if you have frequent adrenaline rushes that aren't related to dangerous situations"
+   },
+   {
+    "url": "https://www.webmd.com/a-to-z-guides/what-to-know-adrenaline-rush",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Negative effects ... chest pain ... irregular heartbeat, palpitations"
+   }
+  ]
+ }
+]
