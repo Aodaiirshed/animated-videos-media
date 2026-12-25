@@ -30,6 +30,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-22 | 23 | أرادَ علبةَ زبادي بستّة… فدفعَ عشرين (GPT backup pitch: multi-buy «أربع قطع بعشرين», EP10/EP11 reviews) | multi-buy | reviews/2026-12-22-mt-multi-buy |
 | 2026-12-23 | 24 | دَينُ سامي ألفان… والكشفُ يقول: ادفعْ ستّينَ فقط (exploratory: credit-card minimum payment vs fixed payment; no GPT pitch left) | minimum-payment | reviews/2026-12-23-mt-minimum-payment |
 | 2026-12-24 | 25 | خمسةٌ بالمئة أم ثمانية… أيُّهما أرخصُ لسيّارةِ سامي؟ (exploratory: flat-rate vs reducing-balance loan interest; no GPT pitch left) | flat-rate | reviews/2026-12-24-mt-flat-rate |
+| 2026-12-25 | 26 | خصمانِ أم خصمٌ واحد… أيُّهما أرخصُ لمعطفِ سامي؟ (exploratory: stacked discounts 50% + extra 20% = 60%; no GPT pitch left) | stacked-discount | reviews/2026-12-25-mt-stacked-discount |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

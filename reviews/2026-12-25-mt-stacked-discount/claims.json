@@ -1,0 +1,107 @@
+[
+ {
+  "id": "c1",
+  "text": "قصة سامي مثال افتراضي بلا متجر مسمّى: معطف بألف؛ المتجر الأول خصم خمسين بالمئة ثم عشرين إضافية، والثاني خصم خمسة وستين بالمئة",
+  "where": "label",
+  "scene": "situation",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "open university textbook (Watts, Business and Financial Mathematics, eCampusOntario, CC BY-NC-SA 4.0)",
+    "url": "https://ecampusontario.pressbooks.pub/businessfinancialmath/chapter/1-1-discounts/",
+    "supports": "series discounts: N = L×(1−d1)×(1−d2)…; 'The second discount is always applied to the net price after the first discount is applied.'"
+   },
+   {
+    "type": "peer-reviewed (Chen & Rao 2007, Journal of Consumer Research 34(3):327-340)",
+    "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2024-06/Chen%20and%20Rao%202007.pdf",
+    "supports": "'a 20% discount on a $100 price followed by an additional 25% discount yields a final price of $60' — same calculation method"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "المعطف بخصم واحد خمسة وستين بالمئة بثلاثمئة وخمسين، وبالخصمين أربعمئة (حساب مثال افتراضي: 1000×0.5×0.8=400؛ 1000×0.35=350)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "open university textbook (eCampusOntario)",
+    "url": "https://ecampusontario.pressbooks.pub/businessfinancialmath/chapter/1-1-discounts/",
+    "supports": "net price formula N = L×(1−d1)×(1−d2); arithmetic code-checked"
+   },
+   {
+    "type": "peer-reviewed (Chen & Rao 2007, JCR)",
+    "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2024-06/Chen%20and%20Rao%202007.pdf",
+    "supports": "overall effect of two changes is not their sum; net effect a + b + ab"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "الخصم الإضافي يُحسب على السعر بعد الخصم الأول لا على السعر الأصلي، فخمسون ثم عشرون تعادل ستين بالمئة لا سبعين",
+  "where": "narration",
+  "scene": "mechanism",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "open university textbook (eCampusOntario)",
+    "url": "https://ecampusontario.pressbooks.pub/businessfinancialmath/chapter/1-1-discounts/",
+    "supports": "'this is NOT a 30% + 10% = 40% discount. The second discount is always applied to the net price after the first discount is applied.'; 'the single equivalent discount rate is NOT equal to the sum of the discounts'"
+   },
+   {
+    "type": "peer-reviewed (Chen & Rao 2007, JCR)",
+    "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2024-06/Chen%20and%20Rao%202007.pdf",
+    "supports": "participants 'erroneously added percentages without recognizing that the first percentage change shifts the base'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "في دراسة أمريكية جمع أكثر من نصف المشاركين النسبتين (Chen & Rao 2007، الدراسة 1: 59% جمعوا، 26% أجابوا صحيحًا؛ طلاب جامعة مينيسوتا)",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "peer-reviewed (Chen & Rao 2007, JCR, Study 1 p.332)",
+    "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2024-06/Chen%20and%20Rao%202007.pdf",
+    "supports": "'a large proportion of participants (i.e., 59%) erroneously added percentages… This compares to 26% of the participants who selected the correct answer.' Participants from introductory marketing classes at the University of Minnesota"
+   },
+   {
+    "type": "university news release (EurekAlert, Journal of Consumer Research / University of Chicago Press)",
+    "url": "https://www.eurekalert.org/news-releases/608155",
+    "supports": "'59 percent of the respondents – students at a large university – erroneously added the two percentages… Only 26 percent of students got the answer right.'"
+   },
+   {
+    "type": "science news (phys.org, Sept 2007)",
+    "url": "https://phys.org/news/2007-09-discounts-consumers.html",
+    "supports": "'consumers often mistakenly believe the total discount is 45 percent off the original price when, in fact, the true discount is 40 percent.'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "الخصمان المتتاليان ليسا غشًّا بحد ذاتهما؛ نصيحة عامة: احسب السعر بعد كل خصم وقارن المبلغ النهائي. (لا نقول إن المتاجر تقصد الخداع؛ الأبحاث تجد أن الخصم المزدوج يبيع أكثر من الخصم المعادل)",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "peer-reviewed (Chen & Rao 2007 abstract via RePEc)",
+    "url": "https://ideas.repec.org/a/oup/jconrs/v34y2007i3p327-340.html",
+    "supports": "'sequential percentage discounts generate more purchasers, sales, revenue, and profit than the economically equivalent single percentage discount' (field test, one retailer; authors call it tentative)"
+   },
+   {
+    "type": "peer-reviewed (Marketing Science 38(2):317-342, 2019, 'On the Profitability of Stacked Discounts')",
+    "url": "https://pubsonline.informs.org/doi/fpi/10.1287/mksc.2018.1137",
+    "supports": "'Previous research demonstrates that stacked discounts increase retail revenue… \"20% off, plus an extra 25% off\" than… \"40% off\"'"
+   },
+   {
+    "type": "open university textbook (eCampusOntario)",
+    "url": "https://ecampusontario.pressbooks.pub/businessfinancialmath/chapter/1-1-discounts/",
+    "supports": "single equivalent discount d_e = 1 − (1−d1)(1−d2): the method to compare offers"
+   }
+  ]
+ }
+]

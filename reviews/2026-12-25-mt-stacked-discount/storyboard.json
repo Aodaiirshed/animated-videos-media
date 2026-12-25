@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 3.625,
+  "narration": "خصمانِ أم خصمٌ واحد… أيُّهما أرخصُ لمِعْطَفِ سامي؟",
+  "visual": "Frame 0: Sami (≈37 % height) holds a camel coat tagged 1,000; deal cards side by side: store 1 «50% +20%» (gold, right) vs store 2 «65%» (white, left); white hit flash; ؟ badge on «أيهما»."
+ },
+ {
+  "scene": "situation",
+  "t0": 3.875,
+  "t1": 11.099,
+  "narration": "المِعْطَفُ بألف. المحلُّ الأوّل: خمسونَ بالمئة، ثمّ عشرونَ إضافيّة. والثاني: خمسةٌ وستّونَ بالمئة فقط.",
+  "visual": "Same board; 1,000 tag punches on «بألف»; store-1 card punches on «الأول», 50% glows, +20% sticker punches on «عشرون/إضافية»; store-2 punches, 65% glows, red underline on «فقط». Sami looks to each."
+ },
+ {
+  "scene": "choice",
+  "t0": 11.349,
+  "t1": 15.457,
+  "narration": "سامي جَمَعَ: خمسونَ وعشرون… سبعون. فأيُّهما أرخصُ فعلًا؟",
+  "visual": "Thought bubble builds 50% + 20% = 70% term by term on each spoken number; the sum flies onto store 1 as a «70%?» sticker; ؟ «تدفع» boxes under both cards (answer withheld until «فعلًا؟» ends)."
+ },
+ {
+  "scene": "reveal",
+  "t0": 15.79,
+  "t1": 21.651,
+  "narration": "الخصمُ الواحد. المِعْطَفُ هناك بثلاثِمئةٍ وخمسين. أمّا الخصمان: أربعُمئةٍ كاملة.",
+  "visual": "Green column + check on store 2; paid bars roll 1,000→350 (green) and 1,000→400 (red, shake on «كاملة»); «70%?» crossed; «+50» chip."
+ },
+ {
+  "scene": "mechanism",
+  "t0": 21.942,
+  "t1": 29.882,
+  "narration": "السِّرُّ: العشرونَ الإضافيّةُ تُحسَبُ على الخمسِمئةِ الباقية، لا على الألف. فهي مئةٌ فقط، والخصمُ الحقيقيُّ ستّونَ بالمئة.",
+  "visual": "Signature: ten 100-blocks (=1,000). Top five leave one by one (−50%) → 500; bracket «20% × 500»; dashed outline of the whole 1,000 with «20% × 1,000» struck on «الألف»; one red block leaves «= 100» → 400; «70%» struck, «60%» lands; six ghost slots."
+ },
+ {
+  "scene": "evidence",
+  "t0": 30.132,
+  "t1": 35.964,
+  "narration": "الخصمانِ صحيحان، لكنّ أكثرَ من نصفِ المشاركينَ في دراسةٍ أمريكيّة جمعوا النسبتينِ مثلَ سامي.",
+  "visual": "Store-1 card + green check «خصمان حقيقيان»; 10×10 people grid fills red to the half line then to 59 on «المشاركين», «59%» lands; «50% + 20% = 70%» bubble; Sami nods on «مثل سامي». Source: Chen & Rao, JCR 2007."
+ },
+ {
+  "scene": "payoff",
+  "t0": 36.214,
+  "t1": 40.681,
+  "narration": "فقبلَ أن تدفعَ، احسبِ السعرَ بعدَ كلِّ خصمٍ على حِدة، وقارنِ المبلغَ النهائيّ.",
+  "visual": "Two price ladders appear one step per word: 1,000 → −50% → 500 → −20% → 400 vs 1,000 → −65% → 350; on «وقارن» 400 turns red, 350 green; Sami takes the coat from store 2 (check, ka-ching)."
+ },
+ {
+  "scene": "outro",
+  "t0": 40.931,
+  "t1": 43.081,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Sami with the coat, store-2 card ✓ and 350; logo + slogan word by word."
+ }
+]
