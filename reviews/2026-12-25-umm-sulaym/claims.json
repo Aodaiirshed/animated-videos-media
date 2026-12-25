@@ -1,0 +1,317 @@
+[
+ {
+  "id": "c1",
+  "text": "مات ابنٌ لأبي طلحة وهو خارج البيت",
+  "where": "narration+visual",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-8957.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "5470 (+ Muslim 2144)",
+    "grading": "sahih",
+    "supports": "كان ابن لأبي طلحة يشتكي، فخرج أبو طلحة فقُبض الصبي"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-94776.html",
+    "collection": "Musnad Ahmad",
+    "number": "14065 (takhrij Bukhari 5470, Muslim 2144)",
+    "grading": "sahih",
+    "supports": "death of Abu Talha's son while he was away | grading note: sahih (Shu'ayb: isnad sahih on Muslim's condition)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/9622",
+    "collection": "Sahih al-Bukhari",
+    "number": "1301 (takhrij: Muslim 2144)",
+    "grading": "sahih",
+    "supports": "death of Abu Talha's son; Bukhari 1301 [صحيح]"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "هيّأته ووضعته في جانب البيت؛ عاد فسأل: كيف الغلام؟",
+  "where": "narration+visual",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-8957.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "1301",
+    "grading": "sahih",
+    "supports": "هيّأت شيئًا ونحّته في جانب البيت… كيف الغلام؟"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-8957.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "5470 (+ Muslim 2144)",
+    "grading": "sahih",
+    "supports": "فلما رجع أبو طلحة قال: ما فعل ابني؟"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/9622",
+    "collection": "Sahih al-Bukhari",
+    "number": "1301 (takhrij: Muslim 2144)",
+    "grading": "sahih",
+    "supports": "هيّأت شيئًا، ونحّته في جانب البيت… كيف الغلام"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "«قد هدأت نفسه، وأرجو أن يكون قد استراح» وظن أنها صادقة",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-8957.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "1301",
+    "grading": "sahih",
+    "supports": "قد هدأت نفسه، وأرجو أن يكون قد استراح، وظنّ أبو طلحة أنها صادقة"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-8957.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "5470 (+ Muslim 2144)",
+    "grading": "sahih",
+    "supports": "«هو أسكن ما كان» (same answer, other wording)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/9622",
+    "collection": "Sahih al-Bukhari",
+    "number": "1301 (takhrij: Muslim 2144)",
+    "grading": "sahih",
+    "supports": "قد هدأت نفسه… وظنّ أبو طلحة أنها صادقة"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "قدّمت له العشاء فأكل",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-8957.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "5470",
+    "grading": "sahih",
+    "supports": "فقرّبت إليه العشاء فتعشّى"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-94776.html",
+    "collection": "Musnad Ahmad",
+    "number": "14065",
+    "grading": "sahih",
+    "supports": "وضعت بين يديه طعامًا فأكل | grading note: sahih (Shu'ayb)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-32171.html",
+    "collection": "Sahih al-Bukhari + Fath al-Bari (Ibn Hajar)",
+    "number": "1301 (Muslim 2144 cited)",
+    "grading": "sahih",
+    "supports": "Fath citing Muslim: فقرّبت إليه العشاء فتعشّى"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "مثل العاريّة: «ليس لهم ذلك، إن العارية مؤدّاة إلى أهلها» «فإن ابنك كان عارية من الله… وقد قبضه»",
+  "where": "narration",
+  "scene": "s5,s6",
+  "label": "sahih",
+  "note": "question summarised (not in quote marks); Abu Talha's and her answers verbatim from Ahmad 14065",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-94776.html",
+    "collection": "Musnad Ahmad",
+    "number": "14065",
+    "grading": "sahih",
+    "supports": "ليس لهم ذلك؛ إن العارية مؤداة إلى أهلها… فإن ابنك كان عارية من الله عز وجل، وإن الله قد قبضه | grading note: sahih (Shu'ayb: على شرط مسلم)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/Clm5zNg2?sims=1",
+    "collection": "Sahih Ibn Hibban",
+    "number": "7188",
+    "grading": "sahih",
+    "supports": "أرأيت أهل بيت أعاروا أهل بيت عارية… بل يردونها… احتسب | grading note: sahih (in his Sahih)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-94775.html",
+    "collection": "Siyar A'lam al-Nubala 2/311",
+    "number": "-",
+    "grading": "sahih",
+    "supports": "استعاروا عارية… فمنعوها… ما أنصفوا | grading note: isnad sahih (Shu'ayb)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-32171.html",
+    "collection": "Sahih al-Bukhari + Fath al-Bari (Ibn Hajar)",
+    "number": "1301 (Muslim 2144 cited)",
+    "grading": "sahih",
+    "supports": "Fath citing Muslim 2144: أرأيت لو أن قومًا أعاروا أهل بيت عارية…"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "استرجع، وغدا إلى النبي ﷺ فأخبره، فدعا: «بارك الله لكما في ليلتكما»",
+  "where": "narration",
+  "scene": "s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-94775.html",
+    "collection": "Siyar A'lam al-Nubala 2/311",
+    "number": "-",
+    "grading": "sahih",
+    "supports": "فلما أصبح غدا إلى رسول الله… بارك الله لكما في ليلتكما | grading note: isnad sahih (Shu'ayb)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/Clm5zNg2?sims=1",
+    "collection": "Sahih Ibn Hibban",
+    "number": "7187/7188",
+    "grading": "sahih",
+    "supports": "فانطلق إلى النبي ﷺ فأخبره… بارك الله لكما في (غابر) ليلتكما"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-94776.html",
+    "collection": "Musnad Ahmad",
+    "number": "14065",
+    "grading": "sahih",
+    "supports": "istirja' after her words; بارك الله لهما في ليلتهما | grading note: sahih (Shu'ayb)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-32171.html",
+    "collection": "Sahih al-Bukhari + Fath al-Bari (Ibn Hajar)",
+    "number": "1301 (Muslim 2144 cited)",
+    "grading": "sahih",
+    "supports": "Fath citing Hammad/Humayd: بارك الله لكما في ليلتكما; Bukhari 1301: لعل الله أن يبارك لكما في ليلتكما"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "وُلد غلام فحنّكه النبي ﷺ بتمر وسمّاه عبد الله",
+  "where": "narration+visual",
+  "scene": "s8",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-8957.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "5470 (+ Muslim 2144)",
+    "grading": "sahih",
+    "supports": "فجعلها في في الصبي وحنّكه به وسمّاه عبد الله"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-94776.html",
+    "collection": "Musnad Ahmad",
+    "number": "14065",
+    "grading": "sahih",
+    "supports": "فحنّكه وسمّاه عبد الله | grading note: sahih (Shu'ayb)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithprophet.com/hadith-32171.html",
+    "collection": "Sahih al-Bukhari + Fath al-Bari (Ibn Hajar)",
+    "number": "1301 (Muslim 2144 cited)",
+    "grading": "sahih",
+    "supports": "Fath: قصة تحنيكه, عبد الله بن أبي طلحة"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "قال رجل من الأنصار: فرأيت لهما تسعة أولاد كلهم قد قرأ القرآن",
+  "where": "narration",
+  "scene": "s9",
+  "label": "sahih",
+  "note": "Sufyan's report of an Ansari man, inside Bukhari 1301; attributed as such on screen",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-8957.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "1301",
+    "grading": "sahih",
+    "supports": "قال سفيان: فقال رجل من الأنصار: فرأيت لهما تسعة أولاد كلهم قد قرأ القرآن"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-94776.html",
+    "collection": "Musnad Ahmad (editor's note)",
+    "number": "14065",
+    "grading": "sahih",
+    "supports": "nine children who read the Qur'an (commentary)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/9622",
+    "collection": "Sahih al-Bukhari",
+    "number": "1301 (takhrij: Muslim 2144)",
+    "grading": "sahih",
+    "supports": "تسعة أولاد كلهم قد قرأ القرآن (hadith text, Bukhari 1301)"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "اسماها: أم سليم وأبو طلحة",
+  "where": "narration+visual",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-8957.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "5470",
+    "grading": "sahih",
+    "supports": "ابن لأبي طلحة… أم سليم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/Clm5zNg2?sims=1",
+    "collection": "Sahih Ibn Hibban",
+    "number": "7188",
+    "grading": "sahih",
+    "supports": "أبو طلحة وأم سليم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/9622",
+    "collection": "Sahih al-Bukhari",
+    "number": "1301 (takhrij: Muslim 2144)",
+    "grading": "sahih",
+    "supports": "Abu Talha and Umm Sulaym, Bukhari 1301"
+   }
+  ]
+ }
+]
