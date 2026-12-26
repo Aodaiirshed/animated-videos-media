@@ -1,0 +1,292 @@
+[
+ {
+  "id": "c1",
+  "text": "A runny nose in the cold is a normal reaction, not a sign of being sick",
+  "where": "narration+label",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.npr.org/2009/01/24/99844567/why-does-cold-weather-cause-runny-noses",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2009,
+    "supports": "It's a normal reaction sort of taken to the extreme ... it's a good reaction. It should happen. (Dr Andrew Lane, Johns Hopkins Sinus Center)"
+   },
+   {
+    "url": "https://theconversation.com/ive-always-wondered-why-your-nose-runs-when-its-cold-83220",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2017,
+    "supports": "Even if you're not sick, your nose runs when it's cold (David King, Univ. of Queensland)"
+   },
+   {
+    "url": "https://wexnermedical.osu.edu/blog/is-the-cold-weather-causing-your-runny-nose",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "It's a compensatory mechanism that's trying to maintain ideal conditions inside the nose (Dr Farag, OSU Wexner)"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The nose warms and humidifies inhaled air before it reaches the lungs",
+  "where": "narration+visual",
+  "scene": "warm",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3650956",
+    "type": "review",
+    "study_type": "literature review",
+    "sample": "n/a",
+    "year": 2009,
+    "supports": "A major function of the nose is to warm and humidify inspired air"
+   },
+   {
+    "url": "https://wexnermedical.osu.edu/blog/is-the-cold-weather-causing-your-runny-nose",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Its job is to warm, filter and clean the air preparing it for the lungs"
+   },
+   {
+    "url": "https://www.npr.org/2009/01/24/99844567/why-does-cold-weather-cause-runny-noses",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2009,
+    "supports": "to warm and humidify the air that we breathe"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Winter air is cold and dry",
+  "where": "narration",
+  "scene": "cold",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://theconversation.com/ive-always-wondered-why-your-nose-runs-when-its-cold-83220",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2017,
+    "supports": "Cold, dry air stimulates the nerves inside your nose"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3650956",
+    "type": "review",
+    "study_type": "literature review",
+    "sample": "n/a",
+    "year": 2009,
+    "supports": "Cruz showed the effect of atropine on cold, dry air challenge of the upper airway"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Nerves in the nose sense cold dry air and trigger a reflex",
+  "where": "narration+visual",
+  "scene": "nerves",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18417052/",
+    "type": "review",
+    "study_type": "narrative review",
+    "sample": "n/a",
+    "year": 2008,
+    "supports": "Sensory nerve activation generates a cholinergic reflex that leads to rhinorrhea"
+   },
+   {
+    "url": "https://theconversation.com/ive-always-wondered-why-your-nose-runs-when-its-cold-83220",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2017,
+    "supports": "Cold, dry air stimulates the nerves inside your nose"
+   },
+   {
+    "url": "https://wexnermedical.osu.edu/blog/is-the-cold-weather-causing-your-runny-nose",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "via a cholinergic reflex or pathway"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Blood vessels in the nose widen to warm the incoming air",
+  "where": "narration+visual",
+  "scene": "flood",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://theconversation.com/ive-always-wondered-why-your-nose-runs-when-its-cold-83220",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2017,
+    "supports": "increasing the blood flow to the nose ... these dilated blood vessels warm the air passing over them"
+   },
+   {
+    "url": "https://wexnermedical.osu.edu/blog/is-the-cold-weather-causing-your-runny-nose",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "It causes the vessels in the nasal cavity to expand and become engorged"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Glands in the nose release watery fluid to moisten the air",
+  "where": "narration+visual",
+  "scene": "flood",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3650956",
+    "type": "review",
+    "study_type": "literature review",
+    "sample": "n/a",
+    "year": 2009,
+    "supports": "Stimulation of the parasympathetic nervous system leads to glandular activation, which produces watery secretions"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-does-my-nose-run-when-its-cold-180958383/",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2016,
+    "supports": "mediated by chemical neurotransmitters that control the glands that produce mucous ... The fluid has to keep nasal tissue, and hence, the lungs moist"
+   },
+   {
+    "url": "https://www.npr.org/2009/01/24/99844567/why-does-cold-weather-cause-runny-noses",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2009,
+    "supports": "reflexes that are in place that allow the nose to increase its fluid production"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "More fluid is made than the cold dry air needs; the excess drips out",
+  "where": "narration+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://theconversation.com/ive-always-wondered-why-your-nose-runs-when-its-cold-83220",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2017,
+    "supports": "moisture in excess of that needed to humidify this cold, dry air will drip from the nostrils"
+   },
+   {
+    "url": "https://www.npr.org/2009/01/24/99844567/why-does-cold-weather-cause-runny-noses",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2009,
+    "supports": "It's a normal reaction sort of taken to the extreme"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Warm exhaled breath condenses into droplets on the cold nose (second source)",
+  "where": "narration+visual",
+  "scene": "breath",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-does-my-nose-run-when-its-cold-180958383/",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2016,
+    "supports": "The second cause of a cold-air-induced runny nose is simple condensation"
+   },
+   {
+    "url": "https://www.npr.org/2009/01/24/99844567/why-does-cold-weather-cause-runny-noses",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2009,
+    "supports": "that fluid is going to recondense onto the surface of the nose"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "The drip is part of the nose protecting the lungs from cold dry air",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-does-my-nose-run-when-its-cold-180958383/",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2016,
+    "supports": "The fluid has to keep nasal tissue, and hence, the lungs moist"
+   },
+   {
+    "url": "https://wexnermedical.osu.edu/blog/is-the-cold-weather-causing-your-runny-nose",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "warm, filter and clean the air preparing it for the lungs ... compensatory mechanism"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3650956",
+    "type": "review",
+    "study_type": "literature review",
+    "sample": "n/a",
+    "year": 2009,
+    "supports": "A major function of the nose is to warm and humidify inspired air"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Card: Runny nose that won't go away? Talk to a doctor.",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://wexnermedical.osu.edu/blog/is-the-cold-weather-causing-your-runny-nose",
+    "type": "institution",
+    "study_type": "n/a",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "it's important to see your doctor to figure out what's behind your symptoms"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18417052/",
+    "type": "review",
+    "study_type": "narrative review",
+    "sample": "n/a",
+    "year": 2008,
+    "supports": "Cold air-induced rhinitis ... rhinorrhea, nasal congestion, and nasal burning ... within minutes of exposure (a recognised condition clinicians assess)"
+   }
+  ]
+ }
+]

@@ -1,0 +1,50 @@
+Channel: WonderSynapse
+# runny-nose — Why Does Your Nose Run When It's Cold? (2026-12-26)
+Topic: runny nose in the cold — the nose warms and wets every breath; freezing, dry air sets off nerves in the nose → reflex: vessels swell (heat) + the nose pours out fluid (wet); it makes more than the air can soak up → the extra drips; second source = warm breath out condensing on the cold nose | pillar: "why does your body do this?" daily body moment (winter) | evidence: exploratory (no fresh outlier scan; rec 10, seasonal, "why does my nose run when it's cold" is a common search phrasing) | not in topics-covered
+Scores: cur 8 emo 6 rec 10 nov 7 vis 9 prog 8 pay 8 share 8 | evid 5 | stakes 5 | total 74/100 | Runner-up: wind knocked out of you (stakes 8) — dropped: mechanism mostly from lay sources, diaphragm-spasm explanation not firm in ≥2 reliable sources. Stakes 5 → frame 0 leans on the x-ray lens with a drop already sliding out.
+Hooks: 1) "Your nose isn't sick. It's working overtime." (contradiction, 8.5) 2) "Step outside, and your nose starts dripping." (act, 7.5, no gap) 3) "Why does cold air make your nose run?" (question, 7) → used 1 | HOOKTEST cutaway (even date): frame 0 = x-ray lens on the nose (icy crystals streaming in, fluid pooling, drop out of the nostril) linked to a cold face whose drop is already sliding
+FRAME0: lens + face span y 340–1450 (~58 %), 3 words "NOT SICK. OVERTIME." (118 px Bebas, OVERTIME tangerine), key colour frost white + tangerine scarf and lamp glow, cyan beanie (new vs 19 cream, 20 lilac, 21 mint, 22 apricot, 23 periwinkle, 24 magenta, 25 emerald)
+Growth V4: repo rev 6a71ef2 (main at run start; MP4 commit bed0c9a) | experiment HOOKTEST cutaway; LEN natural 39.6 s | 0–0.15 s wind + sniff, voice 0.15 s; 0–1 s crystals stream through the lens, drop lengthens; 1–2.4 s gaze to the lens, drop falls with a plip (2.2 s) | answer (core) 19.7–23.7 s = 50–60 %
+Applied from 2026-12-25-scare-heart (last episode) + 2026-12-24-ear-ringing (last cutaway arm): x-ray lens on a lit face at frame 0, one recurring object changing state (the drop: forming → pool → overflow → falls → beads → falls again), care card in the payoff slot, loop ending. Weakness picked from Scare Heart: payoff cards were the plainest frames → payoff here is a camera travel down the windpipe to a lung that lights up, no cards.
+RETENTION: ref = Scare Heart (25 Dec, symptom) + Ear Ringing (24 Dec, cutaway) | test = owner 18 Dec: cause in motion before terms (no technical term spoken; "rhinitis" only in the YT description) + cutaway day leads with the mechanism (lens) | frame-zero action = icy crystals pour into the nose, drop sliding out | 4–10 s = air warms (orange) and gets wetted, camera follows it down to the lungs (6.3 s), whips back up as crystals freeze the tip (7.6 s) | timed proof = nerves light + signal to brainstem and back + REFLEX ON 11–13.3 s, vessels swell 13.6 s, fluid pours 16 s, pool + drop 18–19.4 s, air saturated 21 s, OVERFLOW + drip runs out 22.5–23.7 s, flow reverses 24.6 s, beads on the tip 28.3 s, window fog 30.3 s, lung shield 33.6 s, drop falls again 37.4 s | QC evidence = qc_gate PASS 100 + 20 decoded frames of the final encode + ~25 preview stills | metric = 12 s retention + avg view duration vs Ear Ringing (cutaway) and Scare Heart at 24 h/48 h/D7, native stayed separately | next = if 6–11 s (lungs detour then back up) dips, keep the camera on the nose and show the lungs only in the payoff
+## Script by scene (t = narration start, s)
+|0.15|hook|Your nose isn't sick. It's working overtime.|
+|2.91|warm|Each breath, your nose warms and wets the air before it reaches your lungs.|
+|6.98|cold|But winter air comes in freezing, and bone dry.|
+|10.83|nerves|Nerves in your nose sense it, and flip a switch.|
+|13.51|flood|Blood vessels swell to heat the air. Your nose pours out fluid to wet it.|
+|18.02|question|So why does it drip?|
+|19.65|reveal|But it makes more water than the air can soak up. The extra runs out.|
+|24.01|second|And there's a second source.|
+|25.71|breath|Every warm breath out hits your cold nose, and turns to droplets, like breath on a window.|
+|31.51|payoff|That drip means your nose is protecting your lungs from cold, dry air.|
+|35.98|loop|Your nose isn't sick. It's working overtime.|
+## Visual plan (Nose.tsx; Focus camera pattern, v5 Face/HookTitle/fx; all story scenes new)
+hook: winter street, frost-white sky, lamp glow, snow in 2 depths, cold Face (beanie, tangerine scarf, red nose, breath puff), x-ray lens on the nose, drop slides | warm: whip into a sagittal head cutaway (3 turbinates, palate, throat, windpipe, lung), air particles turn orange (WARMED), get droplets (+ WETTED), camera follows down to the lung (→ LUNGS) | cold: camera back up, particles become ice crystals, frost on the tip, lining pales (FREEZING / BONE DRY) | nerves: lining nerves glow, signal runs to the brainstem and back, switch flips (REFLEX: ON) | flood: turbinates swell red (MORE BLOOD = HEAT), glands spray fluid (MORE FLUID = WET), pool forms | question: push to the nostril floor, drop trembling (WHY DRIP?) | reveal: particles fill with water (AIR IS FULL), pool overflows, drip runs out (OVERFLOW) | second: flow reverses (SOURCE #2) | breath: warm breath out, beads form on the cold tip (→ DROPLETS), whip to a window fogging with droplets (BREATH ON GLASS) | payoff: travel down the windpipe, lung shield (LUNGS PROTECTED) + care card | loop: frame-0 framing, drop falls, OVERTIME
+## Claims (claims.json, claims_check OK)
+- Normal reaction, not illness → NPR/Johns Hopkins Sinus Center (Dr A. Lane, 2009) + The Conversation (D. King, UQ, 2017) + OSU Wexner (Dr A. Farag)
+- Nose warms + humidifies inhaled air before the lungs → Naclerio 2009 World Allergy Organ J (PMC3650956, literature review) + OSU Wexner + NPR
+- Cold, dry air stimulates nasal nerves → cholinergic reflex → rhinorrhea → Curr Allergy Asthma Rep 2008;8:111 (PubMed 18417052, narrative review) + The Conversation + OSU Wexner
+- Vessels dilate/engorge to warm the air → The Conversation + OSU Wexner
+- Glands release watery fluid → Naclerio 2009 (parasympathetic → glandular watery secretions) + Smithsonian (Dr M. Grayson, MCW) + NPR
+- More fluid than the air needs drips out → The Conversation ("moisture in excess of that needed … will drip") + NPR
+- Condensation of warm breath on the cold nose → Smithsonian + NPR
+- Protects the lungs (keeps tissue and lungs moist) → Smithsonian + OSU Wexner + Naclerio
+- Card "Runny nose that won't go away? Talk to a doctor." → OSU Wexner ("see your doctor to figure out what's behind your symptoms")
+Accuracy 9/10: one primary mechanism; no numbers on screen; nose faces right in a sagittal cutaway, 3 turbinates stylised as lobes, one lung drawn in side view; reflex route simplified (lining → brainstem → glands, cranial-nerve names not drawn); mast-cell contribution not shown; "flip a switch" = the reflex.
+## QC
+QC machine: PASS auto 100 | LUFS -14.0 TP -1.5 | beats 13.9/10s max gap 2.0 s | 39.6 s | vs ref wonder-funny-bone: OK
+QC creative: hook 8.5 script 9 pacing 8.5 animation 8 motion 8 camera 8.5 audio 8.5 curiosity 8.5 readability 9 accuracy 9 = 85.5/100. Renders: 1 full.
+Weak spots: hook 0–1 s changes little beyond the flowing crystals and the drop; the face is flat-lit next to the lens; the window beat (30.3–31.1 s) is short and its droplets are small at phone size; the cutaway is the same side view for 30 s (variety comes from camera and colour only); the brainstem line reads as a grey bar.
+Playback audit: sampled only. Two opening poses compared muted on grayscale stills (A: face low-left with the lens top-right linked to the nose, vs B: face centred with the lens above the head → A: lens unobstructed, mechanism leads; title-off not checked); qc_gate 10-still sheet; 20 decoded frames of the final encode (0, 0.5, 1, 1.5, 2, 2.4, 2.6, 2.75, 2.9, 3.1, 10.6, 13.3, 19.6, 22.5, 24, 29.9, 30.3, 30.6, 34, 38.5 s) and measured audio (ebur128; voice 18.9 dB over music in speech). No real-time playback with sound, no phone-device playback.
+## Narration
+- gemini-3.8-flash-tts, Kore (1.05) · public/audio/WonderNose_vo.wav · 38.70 s · 181 wpm incl. pauses (listen_check, range 150–185) · listen_check PASS, Whisper small WER 0.9 % ("But" not heard at 19.7 s) · Regenerations: 2 — take 1 "glands" heard as "glans" (small + medium, p 0.58) → line reworded to "the lining"; take 2 "lining" heard as "learning/larning" (p 0.59) → "Your nose pours out fluid"; take 3 clean. No pron/en.json change (wording fix).
+- voice/music: music 18.9 dB under voice in speech, ducked, near-silence 0.3 s before the payoff line (px_ambient-electronic-background-explainer); wind/sniff/plip/whoosh/spark/beep/chime SFX; final −14.0 LUFS, TP −1.5 dB (volume +2.4 dB + alimiter) · subtitle sync: align.py matched 116/117 words
+- narration_cost_usd $0.00810 (final take; run total $0.0256 for 3 takes) · shared_month_spend_usd $3.00 · fallback_used false · backend_job_id 20261226T133226-wondersynaps-c2424f9b
+- Retention vs pre-Gemini median: pending analytics
+## Questions for GPT
+1. Muted at phone size, does the lens (ice crystals flowing in, a drop sliding out) read as "inside a cold, runny nose" in under a second, or is the face carrying the meaning?
+2. Is the detour down to the lungs at 6 s (then back up for the cold) a clear "what the nose is for", or a 4–10 s stall?
+3. Does the second source (condensation + window) feel like an escalation, or would ending at OVERFLOW (≈24 s) hold better?
+MP4: videos/2026-12-26/wonder-runny-nose.mp4
+Distribution: requested 18:00 Asia/Jerusalem (16:00 UTC) | vidIQ post 75b28c91-be14-4b51-bb5d-01d5fabf6d52 | YouTube PJPg8-O89Ug uploaded via vidIQ (slot 3 of 3), private until publishAt 18:00 (not verified public at write time) | TikTok + Instagram scheduled 16:00 UTC (status "scheduled", not yet delivered) | Metadata: "Send this to…" caption, AI voice + illustrative animation disclosed, TikTok isAiGenerated, sources in YouTube description; music = Pixabay library track.

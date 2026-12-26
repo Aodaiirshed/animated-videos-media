@@ -1,0 +1,57 @@
+[
+[
+"hook",
+"Your nose isn't sick. It's working overtime.",
+0.35
+],
+[
+"warm",
+"Each breath, your nose warms and wets the air before it reaches your lungs.",
+0.2
+],
+[
+"cold",
+"But winter air comes in freezing, and bone dry.",
+0.3
+],
+[
+"nerves",
+"Nerves in your nose sense it, and flip a switch.",
+0.2
+],
+[
+"flood",
+"Blood vessels swell to heat the air. Your nose pours out fluid to wet it.",
+0.35
+],
+[
+"question",
+"So why does it drip?",
+0.25
+],
+[
+"reveal",
+"But it makes more water than the air can soak up. The extra runs out.",
+0.35
+],
+[
+"second",
+"And there's a second source.",
+0.2
+],
+[
+"breath",
+"Every warm breath out hits your cold nose, and turns to droplets, like breath on a window.",
+0.4
+],
+[
+"payoff",
+"That drip means your nose is protecting your lungs from cold, dry air.",
+0.4
+],
+[
+"loop",
+"Your nose isn't sick. It's working overtime.",
+0.5
+]
+]

@@ -1,0 +1,27 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 38.7,
+ "words": 117,
+ "wpm": 181.4,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.009,
+  "changed": [
+   {
+    "script": "but",
+    "heard": ""
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Your  nose  isn't  sick.  It's  working  overtime.  Each  breath,  your  nose  warms  and  wets  the  air  before  it  reaches  your  lungs.  But  winter  air  comes  in  freezing  and  bone  dry.  Nerves  in  your  nose  sense  it  and  flip  a  switch.  Blood  vessels  swell  to  heat  the  air.  Your  nose  pours  out  fluid  to  wet  it.  So  why  does  it  drip?  It  makes  more  water  than  the  air  can  soak  up.  The  extra  runs  out.  And  there's  a  second  source.  Every  warm  breath  out  hits  your  cold  nose  and  turns  to  droplets  like  breath  on  a  window.  That  drip  means  your  nose  is  protecting  your  lungs  from  cold  dry  air.  Your  nose  isn't  sick.  It's  working  overtime."
+ },
+ "verdict": "PASS"
+}
