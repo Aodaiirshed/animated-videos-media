@@ -1,0 +1,233 @@
+[
+ {
+  "id": "c1",
+  "text": "يوم بدر دنا المشركون",
+  "where": "narration+visual",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/152317",
+    "collection": "Sahih Muslim",
+    "number": "1901 (Anas; من أفراد مسلم)",
+    "grading": "sahih",
+    "supports": "حتى سبقوا المشركين إلى بدر… فدنا المشركون (Mishkat: وجاء المشركون)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/mishkat:3810",
+    "collection": "Mishkat al-Masabih (رواه مسلم)",
+    "number": "3810",
+    "grading": "sahih",
+    "supports": "حتى سبقوا المشركين إلى بدر… فدنا المشركون (Mishkat: وجاء المشركون)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/sgsdDCJ8",
+    "collection": "Fiqh al-Sira (al-Albani) — takhrij Muslim 1901, Ahmad 12398, al-Hakim 5798",
+    "number": "227",
+    "grading": "sahih",
+    "supports": "حتى سبقوا المشركين إلى بدر… فدنا المشركون (Mishkat: وجاء المشركون)"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "قال النبي ﷺ: قوموا إلى جنة عرضها السماوات والأرض",
+  "where": "narration+visual",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/152317",
+    "collection": "Sahih Muslim",
+    "number": "1901 (Anas; من أفراد مسلم)",
+    "grading": "sahih",
+    "supports": "فقال رسول الله ﷺ: قوموا إلى جنة عرضها السماوات والأرض — who: the Prophet ﷺ; when: Badr"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/mishkat:3810",
+    "collection": "Mishkat al-Masabih (رواه مسلم)",
+    "number": "3810",
+    "grading": "sahih",
+    "supports": "فقال رسول الله ﷺ: قوموا إلى جنة عرضها السماوات والأرض — who: the Prophet ﷺ; when: Badr"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/sgsdDCJ8",
+    "collection": "Fiqh al-Sira (al-Albani) — takhrij Muslim 1901, Ahmad 12398, al-Hakim 5798",
+    "number": "227",
+    "grading": "sahih",
+    "supports": "فقال رسول الله ﷺ: قوموا إلى جنة عرضها السماوات والأرض — who: the Prophet ﷺ; when: Badr"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "قال أنصاري (عمير بن الحمام): بخ بخ؛ فسأله: ما يحملك على قولك بخ بخ؟",
+  "where": "narration+visual",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/152317",
+    "collection": "Sahih Muslim",
+    "number": "1901 (Anas; من أفراد مسلم)",
+    "grading": "sahih",
+    "supports": "يقول عمير بن الحمام الأنصاري… بخٍ بخٍ، فقال رسول الله ﷺ: ما يحملك على قولك بخ بخ؟ — who: Umayr / the Prophet ﷺ; when: Badr"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/mishkat:3810",
+    "collection": "Mishkat al-Masabih (رواه مسلم)",
+    "number": "3810",
+    "grading": "sahih",
+    "supports": "يقول عمير بن الحمام الأنصاري… بخٍ بخٍ، فقال رسول الله ﷺ: ما يحملك على قولك بخ بخ؟ — who: Umayr / the Prophet ﷺ; when: Badr"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/sgsdDCJ8",
+    "collection": "Fiqh al-Sira (al-Albani) — takhrij Muslim 1901, Ahmad 12398, al-Hakim 5798",
+    "number": "227",
+    "grading": "sahih",
+    "supports": "يقول عمير بن الحمام الأنصاري… بخٍ بخٍ، فقال رسول الله ﷺ: ما يحملك على قولك بخ بخ؟ — who: Umayr / the Prophet ﷺ; when: Badr"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "رجاءَ أن أكون من أهلها؛ فإنك من أهلها",
+  "where": "narration+visual",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/152317",
+    "collection": "Sahih Muslim",
+    "number": "1901 (Anas; من أفراد مسلم)",
+    "grading": "sahih",
+    "supports": "لا والله يا رسول الله إلا رجاءةَ (Ahmad/Albani: رجاءَ) أن أكون من أهلها، قال: فإنك من أهلها — who: Umayr / the Prophet ﷺ; when: Badr"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/mishkat:3810",
+    "collection": "Mishkat al-Masabih (رواه مسلم)",
+    "number": "3810",
+    "grading": "sahih",
+    "supports": "لا والله يا رسول الله إلا رجاءةَ (Ahmad/Albani: رجاءَ) أن أكون من أهلها، قال: فإنك من أهلها — who: Umayr / the Prophet ﷺ; when: Badr"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/sgsdDCJ8",
+    "collection": "Fiqh al-Sira (al-Albani) — takhrij Muslim 1901, Ahmad 12398, al-Hakim 5798",
+    "number": "227",
+    "grading": "sahih",
+    "supports": "لا والله يا رسول الله إلا رجاءةَ (Ahmad/Albani: رجاءَ) أن أكون من أهلها، قال: فإنك من أهلها — who: Umayr / the Prophet ﷺ; when: Badr"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "أكل من تمراته ثم قال: لئن أنا حييت حتى آكل تمراتي هذه إنها لحياة طويلة",
+  "where": "narration+visual",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/152317",
+    "collection": "Sahih Muslim",
+    "number": "1901 (Anas; من أفراد مسلم)",
+    "grading": "sahih",
+    "supports": "فأخرج تمرات من قرنه فجعل يأكل منهن ثم قال: لئن أنا حييت حتى آكل تمراتي هذه إنها لحياة طويلة — who: Umayr; when: Badr"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/mishkat:3810",
+    "collection": "Mishkat al-Masabih (رواه مسلم)",
+    "number": "3810",
+    "grading": "sahih",
+    "supports": "فأخرج تمرات من قرنه فجعل يأكل منهن ثم قال: لئن أنا حييت حتى آكل تمراتي هذه إنها لحياة طويلة — who: Umayr; when: Badr"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/sgsdDCJ8",
+    "collection": "Fiqh al-Sira (al-Albani) — takhrij Muslim 1901, Ahmad 12398, al-Hakim 5798",
+    "number": "227",
+    "grading": "sahih",
+    "supports": "فأخرج تمرات من قرنه فجعل يأكل منهن ثم قال: لئن أنا حييت حتى آكل تمراتي هذه إنها لحياة طويلة — who: Umayr; when: Badr"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "رمى بالتمر وقاتل حتى قتل",
+  "where": "narration+visual",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/152317",
+    "collection": "Sahih Muslim",
+    "number": "1901 (Anas; من أفراد مسلم)",
+    "grading": "sahih",
+    "supports": "فرمى بما كان معه من التمر ثم قاتلهم حتى قتل"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/mishkat:3810",
+    "collection": "Mishkat al-Masabih (رواه مسلم)",
+    "number": "3810",
+    "grading": "sahih",
+    "supports": "فرمى بما كان معه من التمر ثم قاتلهم حتى قتل"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/sgsdDCJ8",
+    "collection": "Fiqh al-Sira (al-Albani) — takhrij Muslim 1901, Ahmad 12398, al-Hakim 5798",
+    "number": "227",
+    "grading": "sahih",
+    "supports": "فرمى بما كان معه من التمر ثم قاتلهم حتى قتل"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "اسمه عمير بن الحمام الأنصاري",
+  "where": "narration+visual",
+  "scene": "s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/152317",
+    "collection": "Sahih Muslim",
+    "number": "1901 (Anas; من أفراد مسلم)",
+    "grading": "sahih",
+    "supports": "عمير بن الحمام الأنصاري (Muslim 1901 names him)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/mishkat:3810",
+    "collection": "Mishkat al-Masabih (رواه مسلم)",
+    "number": "3810",
+    "grading": "sahih",
+    "supports": "عمير بن الحمام الأنصاري (Muslim 1901 names him)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/sgsdDCJ8",
+    "collection": "Fiqh al-Sira (al-Albani) — takhrij Muslim 1901, Ahmad 12398, al-Hakim 5798",
+    "number": "227",
+    "grading": "sahih",
+    "supports": "عمير بن الحمام الأنصاري (Muslim 1901 names him)"
+   }
+  ]
+ }
+]
