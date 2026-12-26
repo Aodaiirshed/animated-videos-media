@@ -1,0 +1,95 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 42.51,
+ "words": 106,
+ "wpm": 149.6,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Leggat (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.236,
+  "changed": [
+   {
+    "script": "tenone",
+    "heard": "10 1"
+   },
+   {
+    "script": "nineteen sixtythree",
+    "heard": "1963"
+   },
+   {
+    "script": "leggat",
+    "heard": "leggett"
+   },
+   {
+    "script": "topflight",
+    "heard": "top flight"
+   },
+   {
+    "script": "fiftytwo",
+    "heard": "52"
+   },
+   {
+    "script": "tenone",
+    "heard": "10 1"
+   },
+   {
+    "script": "eighttwo",
+    "heard": "8 2"
+   },
+   {
+    "script": "topflight",
+    "heard": "top flight"
+   },
+   {
+    "script": "sixtysix",
+    "heard": "66"
+   },
+   {
+    "script": "fourtwo",
+    "heard": "4 2"
+   },
+   {
+    "script": "them",
+    "heard": "him"
+   },
+   {
+    "script": "let",
+    "heard": "led"
+   },
+   {
+    "script": "a hundred and twentyone",
+    "heard": "121"
+   },
+   {
+    "script": "nineteen sixtysix",
+    "heard": "1966"
+   }
+  ],
+  "names_checked": [
+   "Ramsey",
+   "England",
+   "Day",
+   "Leggat",
+   "West",
+   "Ham",
+   "Ipswich",
+   "Fulham",
+   "Alf",
+   "World",
+   "Cup"
+  ],
+  "names_not_heard": [
+   "Leggat"
+  ],
+  "transcript": "Ipswich  won  the  league,  then  they  lost  10 -1.  Alf  Ramsey  took  them  to  the  title  in  their  first  season  up,  then  England  hired  him  away.  Boxing  Day  1963,  Fulham  away.  Graham  Leggett  scored  three  goals  in  about  three  minutes,  a  top  flight  record  for  52  years.  By  full  time,  it  was  10 -1.  And  it  wasn't  just  them,  Blackburn  won  8 -2  at  West  Ham.  Ten  top  flight  games  that  day,  66  goals.  Two  days  later,  Ipswich  beat  Fulham  4 -2.  It  didn't  save  him.  They  led  in  121  goals  and  finished  bottom,  relegated.  And  Alf  Ramsey,  in  1966,  he  won  the  World  Cup  with  England."
+ },
+ "verdict": "FAIL"
+}

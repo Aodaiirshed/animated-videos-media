@@ -1,0 +1,232 @@
+[
+ {
+  "id": "c1",
+  "text": "Ipswich won the league (1961-62) and then lost 10-1 (to Fulham, 26 Dec 1963)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/1961%E2%80%9362_Ipswich_Town_F.C._season",
+    "type": "encyclopedia",
+    "supports": "first season in the top tier ... first to win the First Division at their first attempt"
+   },
+   {
+    "url": "https://www.espn.com/soccer/english-premier-league/23/blog/post/2214921/rewind-to-boxing-day-1963-story-of-66-goals-in-10-matches",
+    "type": "news (ESPN)",
+    "supports": "Ipswich, champions 18 months earlier ... Fulham 10-1"
+   },
+   {
+    "url": "https://nationalfootballmuseum.com/stories/12-games-1963",
+    "type": "museum",
+    "supports": "Fulham 10-1 Ipswich Town"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Alf Ramsey took Ipswich to the title in their first top-flight season, then left to become England manager (agreed Oct 1962, started May 1963)",
+  "where": "narration",
+  "scene": "decision",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.thefa.com/news/2015/Apr/28/sir-alf-ramsey",
+    "type": "governing body (The FA, 2015)",
+    "supports": "lifting the Championship in 1962 ... appointed Walter Winterbottom's successor as England team manager"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1961%E2%80%9362_Ipswich_Town_F.C._season",
+    "type": "encyclopedia",
+    "supports": "It was Ipswich's first season in the top tier"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Alf_Ramsey",
+    "type": "encyclopedia",
+    "supports": "left after the following season to become England manager"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Boxing Day 1963, Fulham v Ipswich at Craven Cottage: Graham Leggat scored three goals in about three minutes",
+  "where": "narration",
+  "scene": "cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://nationalfootballmuseum.com/stories/12-games-1963",
+    "type": "museum",
+    "supports": "three times in as many minutes"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
+    "type": "magazine",
+    "supports": "scoring three times between the 17th and 20th minutes"
+   },
+   {
+    "url": "https://www.espn.com/soccer/english-premier-league/23/blog/post/2214921/rewind-to-boxing-day-1963-story-of-66-goals-in-10-matches",
+    "type": "news (ESPN)",
+    "supports": "a three-minute blitz"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Leggat's hat-trick was the fastest in the top flight for 52 years, until Sadio Mane (2 min 56 s, 2015)",
+  "where": "narration",
+  "scene": "record",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://nationalfootballmuseum.com/stories/12-games-1963",
+    "type": "museum",
+    "supports": "record stood for 52 years"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
+    "type": "magazine",
+    "supports": "fastest treble in top-flight history ... Mane two minutes and 56 seconds"
+   },
+   {
+    "url": "https://www.squawka.com/en/features/boxing-day-1963-scores-first-division/",
+    "type": "news (Squawka)",
+    "supports": "fastest hat-trick ... at the time ... 2 min 56 s"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Final score Fulham 10-1 Ipswich",
+  "where": "narration",
+  "scene": "rout",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.espn.com/soccer/english-premier-league/23/blog/post/2214921/rewind-to-boxing-day-1963-story-of-66-goals-in-10-matches",
+    "type": "news (ESPN)",
+    "supports": "Fulham's record league win and Ipswich's heaviest defeat"
+   },
+   {
+    "url": "https://nationalfootballmuseum.com/stories/12-games-1963",
+    "type": "museum",
+    "supports": "Fulham 10-1 Ipswich Town"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1963%E2%80%9364_Ipswich_Town_F.C._season",
+    "type": "encyclopedia",
+    "supports": "heaviest ever defeat"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Blackburn won 8-2 at West Ham (Upton Park) the same day",
+  "where": "narration",
+  "scene": "day",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.espn.com/soccer/english-premier-league/23/blog/post/2214921/rewind-to-boxing-day-1963-story-of-66-goals-in-10-matches",
+    "type": "news (ESPN)",
+    "supports": "Blackburn won 8-2 against West Ham away from home"
+   },
+   {
+    "url": "https://www.squawka.com/en/features/boxing-day-1963-scores-first-division/",
+    "type": "news (Squawka)",
+    "supports": "at Upton Park"
+   },
+   {
+    "url": "https://nationalfootballmuseum.com/stories/12-games-1963",
+    "type": "museum",
+    "supports": "ten-goal feast in East London"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "66 goals in the 10 First Division games on 26 Dec 1963",
+  "where": "narration",
+  "scene": "day",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.espn.com/soccer/english-premier-league/23/blog/post/2214921/rewind-to-boxing-day-1963-story-of-66-goals-in-10-matches",
+    "type": "news (ESPN)",
+    "supports": "66 were scored in the 10 matches in the top flight"
+   },
+   {
+    "url": "https://nationalfootballmuseum.com/stories/12-games-1963",
+    "type": "museum",
+    "supports": "66 goals were scored across the day's ten fixtures"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
+    "type": "magazine",
+    "supports": "Sixty six goals across a mere 10 matches"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Two days later (28 Dec 1963) Ipswich beat Fulham 4-2 at Portman Road",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.espn.com/soccer/english-premier-league/23/blog/post/2214921/rewind-to-boxing-day-1963-story-of-66-goals-in-10-matches",
+    "type": "news (ESPN)",
+    "supports": "Ipswich also turned the tide on Fulham and won 4-2 at Portman Road"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1963%E2%80%9364_Ipswich_Town_F.C._season",
+    "type": "encyclopedia",
+    "supports": "28 December 1963 ... Ipswich Town 4-2 ... Attendance 15,808"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Ipswich conceded 121 league goals in 1963-64, finished bottom and were relegated",
+  "where": "narration",
+  "scene": "fall",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/1963%E2%80%9364_Ipswich_Town_F.C._season",
+    "type": "encyclopedia",
+    "supports": "finished bottom of the table and were relegated ... shipped 121 league goals"
+   },
+   {
+    "url": "https://www.squawka.com/en/features/boxing-day-1963-scores-first-division/",
+    "type": "news (Squawka)",
+    "supports": "They shipped 121 goals across the campaign"
+   },
+   {
+    "url": "https://nationalfootballmuseum.com/stories/12-games-1963",
+    "type": "museum",
+    "supports": "relegated in Milburn's sole season in charge"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Three years later (1966) Ramsey won the World Cup with England",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.thefa.com/news/2015/Apr/28/sir-alf-ramsey",
+    "type": "governing body (The FA, 2015)",
+    "supports": "Three years later England were World Champions"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Alf_Ramsey",
+    "type": "encyclopedia",
+    "supports": "guiding them to victory in the 1966 FIFA World Cup"
+   }
+  ]
+ }
+]
