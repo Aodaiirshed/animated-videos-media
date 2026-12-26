@@ -1,0 +1,102 @@
+[
+ {
+  "id": "c1",
+  "text": "قصة سامي مثال افتراضي بلا متجر أو علامة: كيس قهوة مئتا غرام بستين؛ العرض الأول ثلاثمئة غرام بالسعر نفسه (+50% مجانًا)، والثاني الكيس نفسه بتسعة وثلاثين (خصم 35%)",
+  "where": "label",
+  "scene": "situation",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "peer-reviewed (Chen, Marmorstein, Tsiros & Rao 2012, Journal of Marketing 76(4):64-77)",
+    "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2024-06/Chen%2C%20Marmorstein%2C%20Tsiros%20and%20Rao%202012.pdf",
+    "supports": "Study 1 compared exactly 'a bonus pack of 50% more free' vs a '35%' price discount; Study 3 used coffee beans"
+   },
+   {
+    "type": "business-school research summary (INSEAD Knowledge, P. Chandon, 10 Mar 2015)",
+    "url": "https://knowledge.insead.edu/marketing/so-you-think-your-customers-understand-percentages",
+    "supports": "'a choice between 50 percent more product per dollar and a 35 percent price reduction'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "الخصم أرخص: كل مئة غرام بالخصم بتسعة عشر ونصف، وبالزيادة بعشرين (60÷3=20؛ 39÷2=19.5)",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "peer-reviewed (Chen, Marmorstein, Tsiros & Rao 2012, Journal of Marketing 76(4):64-77)",
+    "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2024-06/Chen%2C%20Marmorstein%2C%20Tsiros%20and%20Rao%202012.pdf",
+    "supports": "'even though a 35% price discount is economically slightly superior to a 50% bonus pack'"
+   },
+   {
+    "type": "business-school research summary (INSEAD Knowledge, P. Chandon, 10 Mar 2015)",
+    "url": "https://knowledge.insead.edu/marketing/so-you-think-your-customers-understand-percentages",
+    "supports": "'The 35 percent cost reduction leads to a 54 percent ... improvement in price per unit ... whereas the 50 percent ... only ... a 50 percent improvement'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "زيادة خمسين بالمئة مجانًا تعادل خصم الثلث فقط (33.33%) لأن الخمسين تُحسب على الكمية الأصلية: كل مئة غرام تنزل من ثلاثين إلى عشرين",
+  "where": "narration",
+  "scene": "mechanism",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "peer-reviewed (Chen, Marmorstein, Tsiros & Rao 2012, Journal of Marketing 76(4):64-77)",
+    "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2024-06/Chen%2C%20Marmorstein%2C%20Tsiros%20and%20Rao%202012.pdf",
+    "supports": "'Economically, a bonus pack of 50% more free is equivalent to a price discount of 33.33% off.' / consumers 'ignore the base value associated with a percentage'"
+   },
+   {
+    "type": "business-school research summary (INSEAD Knowledge, P. Chandon, 10 Mar 2015)",
+    "url": "https://knowledge.insead.edu/marketing/so-you-think-your-customers-understand-percentages",
+    "supports": "percentage cost discounts beat equal-looking percentage bonuses; .35/(1-.35)=.54 vs .50"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "محل أمريكي جرّب العرضين نفسيهما (+50% مجانًا مقابل خصم 35%) فباع بالزيادة أكثر بنحو ثلاثة وسبعين بالمئة (متجر واحد، كريم لليدين، ستة عشر أسبوعًا، 2008)",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "peer-reviewed (Chen, Marmorstein, Tsiros & Rao 2012, Journal of Marketing 76(4):64-77)",
+    "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2024-06/Chen%2C%20Marmorstein%2C%20Tsiros%20and%20Rao%202012.pdf",
+    "supports": "Study 1 field experiment, small US suburban retail store, Jan-May 2008: 'the store was able to sell 73% (i.e., 3.38 vs. 1.88) more by using a bonus pack promotion'"
+   },
+   {
+    "type": "university news release (University of Miami via PR Newswire, 7 Aug 2012)",
+    "url": "https://www.prnewswire.com/news-releases/shoppers-losing-out-on-bargains-due-to-poor-math-skills-says-university-of-miami-discounting-study-165295026.html",
+    "supports": "University of Miami release: shoppers bought 73% more hand lotion with the '50 percent more' offer than with '35 percent off'"
+   },
+   {
+    "type": "university research portal record (University of Minnesota Experts)",
+    "url": "https://experts.umn.edu/en/publications/when-more-is-less-the-impact-of-base-value-neglect-on-consumer-pr/",
+    "supports": "bibliographic record of the same paper (title seen in search; not used as independent evidence)"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "نصيحة عامة: اقسم السعر على الكمية واشترِ الأرخص لكل مئة غرام (تثقيف عام، ليست نصيحة مالية فردية)",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "type": "business-school research summary (INSEAD Knowledge, P. Chandon, 10 Mar 2015)",
+    "url": "https://knowledge.insead.edu/marketing/so-you-think-your-customers-understand-percentages",
+    "supports": "with rate (per-unit) information present, 57% ranked correctly vs 8% without: per-unit comparison helps"
+   },
+   {
+    "type": "peer-reviewed (Chen, Marmorstein, Tsiros & Rao 2012, Journal of Marketing 76(4):64-77)",
+    "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2024-06/Chen%2C%20Marmorstein%2C%20Tsiros%20and%20Rao%202012.pdf",
+    "supports": "preference for bonus pack disappears when attention to base values is high (Study 2, β=-.08 n.s.)"
+   }
+  ]
+ }
+]

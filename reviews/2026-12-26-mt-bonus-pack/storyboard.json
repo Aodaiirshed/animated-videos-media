@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.12,
+  "t1": 5.06,
+  "narration": "خمسونَ بالمئةِ مجانًا، أم خصمُ خمسةٍ وثلاثين… أيُّهما أرخصُ لقهوةِ سامي؟",
+  "visual": "Frame 0: Sami (≈39 % height) holds a 200g kraft coffee bag tagged 60; offer cards aligned side by side: offer 1 «+50% مجانًا» (gold, right) vs offer 2 «35% خصم» (white, left); white hit flash; offer 1 punches on «مجانا», offer 2 on «خصم», gold ؟ badge on «أيهما», bag shakes on «لقهوة»."
+ },
+ {
+  "scene": "situation",
+  "t0": 5.31,
+  "t1": 12.79,
+  "narration": "الكيسُ مئتا غرامٍ بستّين. العرضُ الأوّل: ثلاثُمئةِ غرامٍ بالسعرِ نفسِه. والثاني: الكيسُ نفسُه بتسعةٍ وثلاثين.",
+  "visual": "Same board. Bag punches on «الكيس», 200g label glows on «مئتا», tag 60 punches on «بستين»; on «العرض» the bag splits into one bag under each offer; offer-1 bag grows 200g→300g with a dashed gold free band on «ثلاثمئة», «السعر نفسه» ribbon; offer-2 tag 60 struck → 39 rolls on «بتسعة وثلاثين». Label «مثال افتراضي»."
+ },
+ {
+  "scene": "choice",
+  "t0": 13.04,
+  "t1": 18.27,
+  "narration": "سامي قارَنَ الرقمين: خمسونَ أكبرُ من خمسةٍ وثلاثين. فأيُّهما أرخصُ فعلًا؟",
+  "visual": "Board stays. Thought bubble builds 50 > 35 term by term on the spoken numbers; offer 1 glows (Sami's belief); on «أرخص» ؟ boxes with /100g under both bags; answer withheld until «فعلا؟» ends."
+ },
+ {
+  "scene": "reveal",
+  "t0": 18.6,
+  "t1": 23.77,
+  "narration": "الخصمُ أرخص. كلُّ مئةِ غرامٍ هناك بتسعةَ عشرَ ونصف، وفي الزيادةِ بعشرين.",
+  "visual": "Offer-2 column turns green + check on «الخصم»; per-100g box rolls 30→19.5 on «بتسعة عشر ونصف» (land shake), then offer 1 rolls 30→20 on «بعشرين». Quantities and prices stay on screen."
+ },
+ {
+  "scene": "mechanism",
+  "t0": 24.06,
+  "t1": 32.67,
+  "narration": "السِّرّ: الخمسونَ تُحسَبُ على الكيسِ الصغير، فالستّونَ تتوزّعُ على ثلاثِمئةِ غرام، وتنزلُ كلُّ مئةٍ من ثلاثينَ إلى عشرين: خصمُ ثُلُثٍ فقط.",
+  "visual": "Signature: two 100g blocks with three 10-coins each (30 per 100g); «200g» dashed bracket on «الكيس الصغير», «+50% = +100g» chip, gold third block drops in; on «تتوزع/ثلاثمئة» one coin from each block flies to the new block (2 coins each); old 30s struck; gold row highlight on «كل مئة»; all rows roll to 20 on «عشرين»; «−33%» lands on «ثلث», «33% < 35%» on «فقط»."
+ },
+ {
+  "scene": "evidence",
+  "t0": 32.92,
+  "t1": 39.28,
+  "narration": "لكنّ محلًّا أمريكيًّا جرّبَ العرضينِ نفسَيهما، فباعَ بالزيادةِ أكثرَ بنحوِ ثلاثةٍ وسبعينَ بالمئة.",
+  "visual": "Storefront with lotion bottles; window sign flips between «+50% مجانًا» and «35% خصم» (weekly alternation in the study) on «جرب العرضين»; cross-dissolve to bars 1.88 vs 3.38 units/week on «فباع بالزيادة», «+73%» chip on «ثلاثة وسبعين». Source line: Chen, Marmorstein, Tsiros & Rao, Journal of Marketing 2012, 1 US store, hand lotion."
+ },
+ {
+  "scene": "payoff",
+  "t0": 39.53,
+  "t1": 43.68,
+  "narration": "فقبلَ أن تختار، اقسِمِ السعرَ على الكمّيّة، واشترِ الأرخصَ لكلِّ مئةِ غرام.",
+  "visual": "Both bags with tags 60 / 39 from frame 0, Sami looks between them; «السعر ÷ الكمية» on «اقسم»; 60 ÷ 3 = 20 and 39 ÷ 2 = 19.5 build on «السعر/الكمية»; 19.5 turns green + check on «الأرخص»; Sami picks up the 200g bag on «لكل مئة غرام»."
+ },
+ {
+  "scene": "outro",
+  "t0": 43.93,
+  "t1": 45.55,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», Sami holding the 200g bag, offer-2 card with check, 19.5 /100g box; slogan words light up one by one; gold flash on «الثمن»."
+ }
+]
