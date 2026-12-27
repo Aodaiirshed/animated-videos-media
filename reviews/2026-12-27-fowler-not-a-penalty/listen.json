@@ -1,0 +1,92 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 40.33,
+ "words": 104,
+ "wpm": 154.7,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: FIFA's, Sepp, Highbury (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.163,
+  "changed": [
+   {
+    "script": "he'd",
+    "heard": "he"
+   },
+   {
+    "script": "highbury",
+    "heard": "hybrid"
+   },
+   {
+    "script": "ninetyseven",
+    "heard": "97"
+   },
+   {
+    "script": "twoone",
+    "heard": "2 1"
+   },
+   {
+    "script": "fifa's sepp",
+    "heard": "fifa set"
+   },
+   {
+    "script": "fined",
+    "heard": "find"
+   },
+   {
+    "script": "nine hundred",
+    "heard": "900"
+   },
+   {
+    "script": "highbury",
+    "heard": "hybrid"
+   },
+   {
+    "script": "brann",
+    "heard": "bran"
+   },
+   {
+    "script": "tshirt",
+    "heard": "t shirt"
+   },
+   {
+    "script": "fined",
+    "heard": "find"
+   },
+   {
+    "script": "tshirt",
+    "heard": "t shirt"
+   }
+  ],
+  "names_checked": [
+   "Fowler",
+   "David",
+   "Seaman",
+   "England",
+   "McAteer",
+   "March",
+   "FIFA's",
+   "Sepp",
+   "Blatter",
+   "UEFA",
+   "Highbury",
+   "Brann",
+   "Tshirt",
+   "Liverpool"
+  ],
+  "names_not_heard": [
+   "FIFA's",
+   "Sepp",
+   "Highbury"
+  ],
+  "transcript": "Robbie  Fowler  begged  the  ref  no  penalty.  He  jumped  over  David  Seaman  his  England  teammate  and  fallen  He  got  straight  up  waving  it  off  the  referee  pointed  to  the  spot  anyway  So  Fowler  took  it  Seaman  saved  it  Jason  McAteer  smashed  in  the  rebound  Hybrid  March  97  Liverpool  won  2 -1  at  their  title  rivals  Then  a  fax  arrived  from  FIFA  set  Blatter  praising  his  sportsmanship,  but  then  UEFA  find  him  900  pounds  Four  days  before  hybrid  he'd  scored  against  Bran  and  lifted  his  shirt  underneath  a  t -shirt  backing  sacked  Liverpool  dockers  Praised  for  his  honesty  find  for  a  t -shirt  in  the  same  week"
+ },
+ "verdict": "FAIL"
+}

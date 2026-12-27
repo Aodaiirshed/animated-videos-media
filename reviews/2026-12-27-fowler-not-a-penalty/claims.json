@@ -1,0 +1,226 @@
+[
+ {
+  "id": "c1",
+  "text": "Robbie Fowler tried to get the referee to reverse a penalty awarded to him (Arsenal v Liverpool, Highbury, 24 Mar 1997)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.givemesport.com/1788215-liverpool-vs-arsenal-when-robbie-fowler-won-an-award-for-telling-ref-not-to-give-penalty",
+    "type": "news (GiveMeSport)",
+    "supports": "tried to convince the official to change his mind"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/870/page/2",
+    "type": "news (The Observer, 4 Sep 2005, via lfchistory)",
+    "supports": "told the referee in vain, he had not been fouled by opposing goalkeeper David Seaman"
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/righteous-robbie-reputation-tarnished-1.56744",
+    "type": "news (Irish Times, 28 Mar 1997)",
+    "supports": "trying to turn down a penalty"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Fowler went over David Seaman, his England team-mate, and fell; he said it was not a penalty. Quote: 'It wasn't a penalty and because he was my mate from the England side, I just said it wasn't a pen.' (Robbie Fowler, Liverpool Echo interview, c. 2015, reproduced by Daily Post)",
+  "where": "narration",
+  "scene": "decision",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dailypost.co.uk/sport/football/football-news/robbie-fowler-recalls-day-refused-8916746",
+    "type": "news (Daily Post, 2015)",
+    "supports": "I just lost momentum when I jumped over him and fell over ... my mate from the England side"
+   },
+   {
+    "url": "https://www.givemesport.com/1788215-liverpool-vs-arsenal-when-robbie-fowler-won-an-award-for-telling-ref-not-to-give-penalty",
+    "type": "news (GiveMeSport, quoting Liverpool Echo)",
+    "supports": "It wasn't a penalty and because he was my mate from the England side, I just said it wasn't a pen."
+   }
+  ],
+  "quote": {
+   "who": "Robbie Fowler",
+   "when": "c. 2015 (Liverpool Echo interview, 18th anniversary)"
+  }
+ },
+ {
+  "id": "c3",
+  "text": "Referee Gerald Ashby gave the penalty anyway",
+  "where": "narration",
+  "scene": "ruling",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.lfchistory.net/SeasonArchive/Game/2111",
+    "type": "club history archive",
+    "supports": "Referee: Ashby GR"
+   },
+   {
+    "url": "https://www.givemesport.com/1788215-liverpool-vs-arsenal-when-robbie-fowler-won-an-award-for-telling-ref-not-to-give-penalty",
+    "type": "news",
+    "supports": "referee Gerald Ashby pointed to the spot"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/870/page/2",
+    "type": "news",
+    "supports": "told the referee in vain"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Fowler took the penalty, Seaman saved, Jason McAteer scored the rebound",
+  "where": "narration",
+  "scene": "cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.dailypost.co.uk/sport/football/football-news/robbie-fowler-recalls-day-refused-8916746",
+    "type": "news",
+    "supports": "Seaman saved ... McAteer"
+   },
+   {
+    "url": "https://www.planetfootball.com/quick-reads/robbie-fowler-10-reasons-hell-always-god-liverpool-fans",
+    "type": "news (Planet Football, 2026)",
+    "supports": "McAteer scored the rebound"
+   },
+   {
+    "url": "https://www.lfchistory.net/SeasonArchive/Game/2111",
+    "type": "club history archive",
+    "supports": "Robbie Fowler missed penalty; Jason McAteer (2-0)"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Highbury, March 1997: Arsenal 1-2 Liverpool, title rivals (Liverpool 2nd, Arsenal 3rd)",
+  "where": "narration",
+  "scene": "result",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.lfchistory.net/SeasonArchive/Game/2111",
+    "type": "club history archive",
+    "supports": "Monday 24 March 1997, Highbury, Arsenal 1-2 Liverpool; table Liverpool 2nd, Arsenal 3rd"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/liverpool/on-this-day/feature/otd-liverpool-win-away-at-title-rivals_145997.html",
+    "type": "news (Sports Mole, on this day)",
+    "supports": "Liverpool win away at title rivals Arsenal"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "FIFA's Sepp Blatter sent Fowler a fax praising his sportsmanship",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/righteous-robbie-reputation-tarnished-1.56744",
+    "type": "news (Irish Times, 28 Mar 1997)",
+    "supports": "a fax from FIFA's general secretary Sepp Blatter congratulating him on his sportsmanship in trying to turn down a penalty"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/870/page/2",
+    "type": "news (The Observer, 2005)",
+    "supports": "a personal fax from Sepp Blatter in which Fifa's president praised the way he had tried to encourage the referee to reverse a decision"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "UEFA then fined Fowler \u00a3900",
+  "where": "narration",
+  "scene": "turn",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/righteous-robbie-reputation-tarnished-1.56744",
+    "type": "news (Irish Times, 28 Mar 1997)",
+    "supports": "fined \u00a3900 by UEFA barely 24 hours after receiving a fax"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/870/page/2",
+    "type": "news (The Observer, 2005)",
+    "supports": "Uefa fined Fowler \u00a3900 ... Two days earlier Fowler had received a personal fax"
+   },
+   {
+    "url": "https://www.planetfootball.com/quick-reads/robbie-fowler-10-reasons-hell-always-god-liverpool-fans",
+    "type": "news",
+    "supports": "fined \u00a3900 by UEFA"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Four days before Highbury (Liverpool 3-0 Brann, Anfield, 20 Mar 1997) Fowler scored and lifted his shirt to show a T-shirt supporting sacked Liverpool dockers",
+  "where": "narration",
+  "scene": "why",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.lfchistory.net/games/2110",
+    "type": "club history archive",
+    "supports": "Thursday 20 March 1997 ... Fowler unveiled a t-shirt showing his support for the sacked Liverpool dockers after scoring in the 3-0 win"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/870/page/2",
+    "type": "news (The Observer, 2005)",
+    "supports": "after scoring against Brann Bergen ... a mock Calvin Klein T-shirt in support of striking Liverpool dockers"
+   },
+   {
+    "url": "https://www.wsc.co.uk/?p=4064",
+    "type": "magazine (When Saturday Comes)",
+    "supports": "a T-shirt proclaiming support for sacked dockers"
+   },
+   {
+    "url": "https://www.thisisanfield.com/?p=217673",
+    "type": "news (This Is Anfield)",
+    "supports": "a t-shirt in support of sacked dockers"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Praised for honesty and fined for a T-shirt in the same week (fax and fine both after 24 Mar, reported 28 Mar 1997)",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.irishtimes.com/sport/righteous-robbie-reputation-tarnished-1.56744",
+    "type": "news (Irish Times, 28 Mar 1997)",
+    "supports": "fined ... barely 24 hours after receiving a fax"
+   },
+   {
+    "url": "https://www.lfchistory.net/articles/870/page/2",
+    "type": "news (The Observer, 2005)",
+    "supports": "Two days earlier Fowler had received a personal fax from Sepp Blatter"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "UEFA fair play recognition for Fowler (caption/label only: 'FAIR PLAY' not shown as an award name)",
+  "where": "label",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.planetfootball.com/quick-reads/robbie-fowler-10-reasons-hell-always-god-liverpool-fans",
+    "type": "news",
+    "supports": "UEFA went on to give Fowler a fair play award"
+   },
+   {
+    "url": "https://www.givemesport.com/1788215-liverpool-vs-arsenal-when-robbie-fowler-won-an-award-for-telling-ref-not-to-give-penalty",
+    "type": "news",
+    "supports": "a commendation from UEFA for his honesty"
+   }
+  ]
+ }
+]
