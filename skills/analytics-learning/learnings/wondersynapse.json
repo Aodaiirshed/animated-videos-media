@@ -1,31 +1,31 @@
 {
  "channel": "wondersynapse",
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.",
  "learnings": [
   {
-   "date": "2026-12-20",
-   "finding": "YouTube sits on a ~1,000-view plateau: main-slot median 1,004 (n=11, 7-19 Dec, public counts), 983-1,367 except Teeth-Cold 122. Nothing broke out; the 1K ceiling is the problem to solve, not a dip.",
-   "metric": "youtube views (public RSS)",
-   "n": 11,
+   "date": "2026-12-27",
+   "finding": "YouTube plateau holds: main-slot median 1,000 (n=7, 14-20 Dec) and every Short since 9 Dec lands 900-1,300 except Teeth-Cold 123 and Nasal Cycle 1,300. The extra puzzle uploads land the same ~1,000. Views alone can't separate videos here; judge by retention once Studio/Windsor data returns.",
+   "metric": "youtube public views",
+   "n": 13,
    "status": "lean",
-   "source": "weekly review 2026-12-20"
+   "source": "weekly review 2026-12-27"
   },
   {
-   "date": "2026-12-20",
-   "finding": "TikTok held its 9 Dec recovery: median 418 views 9-18 Dec vs 150 before (n=10 vs 13), shares 0.9/1k vs 0. Platform swing; never judge a format on TikTok views.",
+   "date": "2026-12-27",
+   "finding": "TikTok steady: median 436 views 14-20 Dec (n=7) vs 418 the week before; Held Sneeze 731 (3 shares) and Phosphenes 585 lead. TikTok refused the 23 and 26 Dec posts (app's daily creator limit), so TikTok has gaps.",
    "metric": "tiktok views, shares",
-   "n": 23,
+   "n": 9,
    "status": "confounder",
-   "source": "weekly review 2026-12-20"
+   "source": "weekly review 2026-12-27"
   },
   {
-   "date": "2026-12-20",
-   "finding": "HOOKTEST and LEN can't be closed this week: Windsor reads were paused, so no IG/YT retention. Keep logging arms; verdict when retention data is back.",
-   "metric": "data gap",
-   "n": null,
-   "status": "confounder",
-   "source": "weekly review 2026-12-20"
+   "date": "2026-12-27",
+   "finding": "HOOKTEST: YouTube no difference (cutaway 1,004 vs symptom 1,007, n=7/6); TikTok cutaway leads 538 vs 427 views (n=5/5, ranges overlap). Hint only; keep alternating and log the arm.",
+   "metric": "tiktok/youtube views",
+   "n": 23,
+   "status": "hint",
+   "source": "weekly review 2026-12-27"
   },
   {
    "date": "2026-12-17",
@@ -72,14 +72,6 @@
    "finding": "Daily body moments win: Head Rush 2,657 YT (best, 8 shares, 5 subs), Knuckle Crack 2,276 IG. Pick a sensation the viewer had today.",
    "metric": "youtube/instagram views",
    "n": 3,
-   "status": "hint",
-   "source": "weekly review 2026-12-13"
-  },
-  {
-   "date": "2026-12-13",
-   "finding": "HOOKTEST cutaway 8 vs symptom 5: IG symptom 42% vs 37% viewed, TT cutaway 26% vs 23%. No winner; 1 more symptom, then close.",
-   "metric": "pct_viewed",
-   "n": 13,
    "status": "hint",
    "source": "weekly review 2026-12-13"
   },

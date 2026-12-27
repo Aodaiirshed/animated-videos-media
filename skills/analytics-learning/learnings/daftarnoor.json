@@ -1,31 +1,39 @@
 {
  "channel": "daftarnoor",
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "rules": "n<3 hint, 3-5 lean (>=15% gap, no overlap), >=6 decided (>=10% gap). Hints never override the prompt.",
  "learnings": [
   {
-   "date": "2026-12-20",
-   "finding": "Adjacent science topics flop: Biruni, Haytham, Khwarizmi 3-19 IG views (YT 13, 309) vs core ~1,300 IG / ~1,000 YT; Fatima 987. Next adjacent needs an Islamic-civilisation anchor in the hook.",
+   "date": "2026-12-27",
+   "finding": "LEN (IG, >=50 views): long 8 vs short 11 tie on % viewed (38%) and views, but long keeps 19 s vs 13 s watch, 34% vs 43% skip. Don't trim a story to fit 25-35 s; default length is the owner's call.",
+   "metric": "instagram pct_viewed, avg_watch_s, skip_rate; youtube views",
+   "n": 19,
+   "status": "lean",
+   "source": "weekly review 2026-12-27"
+  },
+  {
+   "date": "2026-12-27",
+   "finding": "Named challenge + one decisive line wins: Zayd ibn Thabit 2,188 IG, 25 saves; Sabq 2,108 YT; Ja'far 1,746 IG.",
+   "metric": "instagram views, saves; youtube views",
+   "n": 3,
+   "status": "hint",
+   "source": "weekly review 2026-12-27"
+  },
+  {
+   "date": "2026-12-27",
+   "finding": "Adjacent untested since 14 Dec (1 of last 14 reels; target 10-20%). All 4 so far 3-987 IG vs core ~1,400. Next one: open on an Islamic-civilisation anchor, not a science fact.",
    "metric": "instagram/youtube views",
-   "n": 5,
+   "n": 4,
    "status": "hint",
-   "source": "weekly review 2026-12-20"
+   "source": "weekly review 2026-12-27"
   },
   {
-   "date": "2026-12-20",
-   "finding": "IG reach collapsed again 13-16 Dec while YouTube held ~1,000: account-level; ignore <50-view posts.",
+   "date": "2026-12-27",
+   "finding": "IG reach collapses (2-8, 13-16, 21 Dec) hit single reels while YouTube gives them 1,000-2,100: account-level. Ignore <50-view IG posts.",
    "metric": "instagram views vs youtube views",
-   "n": 8,
+   "n": 6,
    "status": "confounder",
-   "source": "weekly review 2026-12-20"
-  },
-  {
-   "date": "2026-12-20",
-   "finding": "LEN long 4 vs short 8: % viewed tie (38%), but long keeps 20 s vs 13 s watch and 36% vs 44% skip. Keep alternating to n=6.",
-   "metric": "instagram pct_viewed, avg_watch_s, skip_rate",
-   "n": 12,
-   "status": "hint",
-   "source": "weekly review 2026-12-20"
+   "source": "weekly review 2026-12-27"
   },
   {
    "date": "2026-12-17",
@@ -41,22 +49,6 @@
    "metric": "instagram pct_viewed, skip_rate, avg_watch_s",
    "n": 17,
    "status": "decided",
-   "source": "weekly review 2026-12-13"
-  },
-  {
-   "date": "2026-12-13",
-   "finding": "IG reach also collapsed 2-8 Dec.",
-   "metric": "instagram views",
-   "n": 12,
-   "status": "confounder",
-   "source": "weekly review 2026-12-13"
-  },
-  {
-   "date": "2026-12-13",
-   "finding": "Favour challenge -> decisive answer: Ja'far 1,746 IG (top this week); competitor outliers agree.",
-   "metric": "instagram views; competitor views",
-   "n": 3,
-   "status": "hint",
    "source": "weekly review 2026-12-13"
   }
  ]
