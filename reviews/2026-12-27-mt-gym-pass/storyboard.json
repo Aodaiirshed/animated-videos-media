@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.133,
+  "t1": 5.053,
+  "narration": "اشتراكٌ بسبعينَ في الشهر، أم عشرةٌ لكلِّ زيارة… أيُّهما أرخصُ لسامي؟",
+  "visual": "Frame 0: Sami (≈41% height) holds a gold «عضوية» card; aligned plan cards: right «اشتراك شهري 70 في الشهر» (gold) vs left «بالزيارة 10 لكل زيارة» (white); cards pulse on «بسبعين»/«عشرة», per-visit ticket pops on «زيارة», ؟ medallion on «أيهما»."
+ },
+ {
+  "scene": "situation",
+  "t0": 5.053,
+  "t1": 10.434,
+  "narration": "سامي نوى أن يتمرّنَ ثلاثَ مرّاتٍ كلَّ أسبوع، فتصبحُ الزيارةُ بأقلَّ من ستّة. فاشترك.",
+  "visual": "Cards stay; 4-week calendar on frame 1; on «ثلاث مرات» 12 planned dumbbells pop (3 per week); rate box «70 ÷ 12 < 6» built term by term; «فاشترك»: monthly card glows + check, Sami raises his card (ka-ching)."
+ },
+ {
+  "scene": "choice",
+  "t0": 10.434,
+  "t1": 15.832,
+  "narration": "لكنّه بعدَ شهرٍ ذهبَ أربعَ مرّاتٍ فقط. فكم دفعَ في الزيارةِ الواحدة؟",
+  "visual": "Day cursor sweeps 28 days: 4 planned days turn green (went), 8 get a red X; counter «4» on «أربع»; Sami tired on «فقط»; calendar dims, Sami steps to centre, «70 ÷ 4 = ؟» with ؟ only after «الواحدة»."
+ },
+ {
+  "scene": "reveal",
+  "t0": 15.832,
+  "t1": 20.071,
+  "narration": "سبعةَ عشرَ ونصفًا. أغلى من الدفعِ بالزيارةِ بسبعةٍ ونصف.",
+  "visual": "؟ → «17.5» with shake on «سبعة عشر ونصفا»; cost-per-visit bars rise (17.5 red «بالاشتراك» vs 10 white «بالزيارة»); per-visit card checked; dashed gap + «+7.5» chip on «بسبعة ونصف»."
+ },
+ {
+  "scene": "evidence",
+  "t0": 20.071,
+  "t1": 26.627,
+  "narration": "وفي ثلاثةِ نوادٍ أمريكيّة، دفعَ المشتركونَ أكثرَ من سبعينَ شهريًّا، فكلّفتْهم الزيارةُ أكثرَ من سبعةَ عشر.",
+  "visual": "Three club buildings pop on «ثلاثة/نوادٍ/أمريكيّة»; member cards fly into a «> 70 في الشهر» tag (ka-ching on «سبعين»); arrow to red «> 17 للزيارة» with shake on «سبعة عشر». Source line AER 2006."
+ },
+ {
+  "scene": "mechanism",
+  "t0": 26.627,
+  "t1": 34.815,
+  "narration": "السِّرّ: نختارُ الاشتراكَ على الزياراتِ التي نتوقّعُها، لا التي نقومُ بها. ودراسةٌ كنديّةٌ وجدَتِ الفجوةَ نفسَها.",
+  "visual": "«السر» badge; row «ما نتوقّعه»: 12 gold dumbbells on «نتوقّعها»; row «ما نفعله»: 4 green + 8 crossed, red «الفجوة» line; Sami slides left, Montreal study bars «متوقَّع» vs «فعلي» (no numbers) with «الفجوة» pill. Source JEBO 2015."
+ },
+ {
+  "scene": "payoff",
+  "t0": 34.815,
+  "t1": 42.727,
+  "narration": "فقبلَ أن تجدّد، اقسِمِ الاشتراكَ على زياراتِك في الشهرِ الماضي. إن زادَ على سعرِ الزيارة، فالأرخصُ أن تدفعَ لكلِّ زيارة.",
+  "visual": "Renewal card «تجديد» big at centre, then the rule «الاشتراك ÷ زياراتك»; «70 ÷ 4 = 17.5», then «17.5 > 10»; ticket glows green + check on «فالأرخص», Sami takes the ticket, membership card greys."
+ },
+ {
+  "scene": "outro",
+  "t0": 42.727,
+  "t1": 45.326,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», Sami holding the per-visit ticket, checked «بالزيارة 10» card, slogan words lit on time, gold flash on «الثمن»."
+ }
+]

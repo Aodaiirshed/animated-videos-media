@@ -1,0 +1,126 @@
+[
+ {
+  "id": "c1",
+  "where": "label",
+  "scene": "hook",
+  "label": "confirmed",
+  "text": "قصة سامي مثال افتراضي بلا نادٍ أو علامة: اشتراك شهري بسبعين مقابل دفع عشرة لكل زيارة؛ هذه هي المقارنة نفسها التي درسها الباحثون (عقد شهري مقابل الدفع بالزيارة)",
+  "sources": [
+   {
+    "type": "peer-reviewed (DellaVigna & Malmendier 2006, American Economic Review 96(3):694-719)",
+    "url": "https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf",
+    "supports": "'flat monthly fee of over $70' vs 'they could pay $10 per visit using a 10-visit pass'"
+   },
+   {
+    "type": "news (WCCO/CBS Minnesota, 12 Jan 2016)",
+    "url": "https://www.cbsnews.com/minnesota/news/good-question-are-gym-memberships-worth-it",
+    "supports": "'many health club subscribers would be better off paying per visit rather than paying for a monthly membership'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "where": "narration",
+  "scene": "situation",
+  "label": "confirmed",
+  "text": "حساب افتراضي: ثلاث مرات أسبوعيًا ≈ اثنتا عشرة زيارة شهريًا؛ 70÷12 = 5.83 أي أقل من ستة",
+  "sources": [
+   {
+    "type": "peer-reviewed (DellaVigna & Malmendier 2006, American Economic Review 96(3):694-719)",
+    "url": "https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf",
+    "supports": "cost per visit = monthly fee ÷ visits (price per expected visit)"
+   },
+   {
+    "type": "working paper (Garon, Masse & Michaud 2013, CIRPEE 13-17)",
+    "url": "https://depot.erudit.org/bitstream/003814dd/1/CIRPEE13-17.pdf",
+    "supports": "'average cost per visit using actual visits' computed as fee ÷ visits"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "text": "حساب افتراضي: 70÷4 = 17.5 لكل زيارة؛ 17.5 − 10 = 7.5 أغلى من الدفع بالزيارة",
+  "sources": [
+   {
+    "type": "peer-reviewed (DellaVigna & Malmendier 2006, American Economic Review 96(3):694-719)",
+    "url": "https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf",
+    "supports": "same fee÷attendance comparison against the $10 per-visit price"
+   },
+   {
+    "type": "peer-reviewed (Garon, Masse & Michaud 2015, J. Economic Behavior & Organization 119:364-374)",
+    "url": "https://econpapers.repec.org/RePEc:eee:jeborg:v:119:y:2015:i:c:p:364-374",
+    "supports": "'the actual cost per visit with the contract is higher than the pay-per-visit option' for 56.83% of members"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "text": "في ثلاثة نوادٍ أمريكية دفع المشتركون الشهريون أكثر من سبعين شهريًا، فكلّفتهم الزيارة أكثر من سبعة عشر (لا نذكر متوسط عدد الزيارات لأن نسختي الدراسة تختلفان: 4.3 و4.8)",
+  "sources": [
+   {
+    "type": "peer-reviewed (DellaVigna & Malmendier 2006, American Economic Review 96(3):694-719)",
+    "url": "https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf",
+    "supports": "'three U.S. health clubs'; 'flat monthly fee of over $70'; 'price per expected visit of more than $17'"
+   },
+   {
+    "type": "news (WCCO/CBS Minnesota, 12 Jan 2016)",
+    "url": "https://www.cbsnews.com/minnesota/news/good-question-are-gym-memberships-worth-it",
+    "supports": "'three U.S. health clubs ... a monthly fee of more than $70 ... That equals about $17/visit'"
+   },
+   {
+    "type": "journal record/abstract (AER 96(3):694-719, RePEc)",
+    "url": "https://econpapers.repec.org/RePEc:aea:aecrev:v:96:y:2006:i:3:p:694-719",
+    "supports": "AER abstract: same figures"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "where": "narration",
+  "scene": "mechanism",
+  "label": "confirmed",
+  "text": "نختار الاشتراك على عدد الزيارات المتوقع لا الفعلي: المشتركون توقعوا زيارات أكثر مما قاموا به، ودراسة كندية (مونتريال) وجدت الفجوة نفسها",
+  "sources": [
+   {
+    "type": "peer-reviewed (DellaVigna & Malmendier 2006, American Economic Review 96(3):694-719)",
+    "url": "https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf",
+    "supports": "'Overconfident agents overestimate attendance'; survey predicted 9.50 visits/month vs 4.17 actual"
+   },
+   {
+    "type": "working paper (Garon, Masse & Michaud 2013, CIRPEE 13-17)",
+    "url": "https://depot.erudit.org/bitstream/003814dd/1/CIRPEE13-17.pdf",
+    "supports": "'members overestimate the number of visits'; expected 3.0 vs actual 1.3 per week, 14 Montreal-area clubs"
+   },
+   {
+    "type": "peer-reviewed (Garon, Masse & Michaud 2015, J. Economic Behavior & Organization 119:364-374)",
+    "url": "https://econpapers.repec.org/RePEc:eee:jeborg:v:119:y:2015:i:c:p:364-374",
+    "supports": "'nearly all members would have paid less ... if they had exercised as often as they initially planned'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "text": "نصيحة عامة (تثقيف عام لا نصيحة مالية شخصية): اقسم الاشتراك على زياراتك الفعلية في الشهر الماضي، وإن زاد على سعر الزيارة فالأرخص أن تدفع لكل زيارة. الاشتراك الشهري ليس خداعًا؛ هو مناسب لمن يذهب كثيرًا",
+  "sources": [
+   {
+    "type": "peer-reviewed (DellaVigna & Malmendier 2006, American Economic Review 96(3):694-719)",
+    "url": "https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf",
+    "supports": "80% of monthly members 'would have been better off had they paid per visit for the same number of visits'"
+   },
+   {
+    "type": "peer-reviewed (Garon, Masse & Michaud 2015, J. Economic Behavior & Organization 119:364-374)",
+    "url": "https://econpapers.repec.org/RePEc:eee:jeborg:v:119:y:2015:i:c:p:364-374",
+    "supports": "cost per visit with contract vs pay-per-visit comparison; contract cheaper for those who attend as planned"
+   }
+  ]
+ }
+]

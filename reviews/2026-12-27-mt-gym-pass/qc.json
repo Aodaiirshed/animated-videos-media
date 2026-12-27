@@ -1,0 +1,259 @@
+{
+ "video": "/home/claude/work/ep28/final.mp4",
+ "channel": "moneytrap",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 46.233,
+  "video_duration": 46.2,
+  "audio_duration": 46.233,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 64.49751281738281,
+  "f0_std": 48.33103561401367,
+  "f05_mean": 42.8901252746582,
+  "f0_to_05_diff": 30.353395462036133
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   1.0,
+   1.75,
+   2.25,
+   2.75,
+   3.5,
+   5.0,
+   7.75,
+   8.25,
+   8.75,
+   9.25,
+   9.75,
+   10.25,
+   11.0,
+   11.5,
+   12.25,
+   13.5,
+   14.0,
+   14.75,
+   15.75,
+   16.75,
+   17.25,
+   17.75,
+   18.25,
+   18.75,
+   19.25,
+   20.0,
+   20.75,
+   21.25,
+   22.5,
+   23.0,
+   23.5,
+   24.0,
+   25.75,
+   26.25,
+   26.75,
+   27.75,
+   29.75,
+   31.75,
+   32.75,
+   33.25,
+   33.75,
+   34.75,
+   35.75,
+   36.25,
+   36.75,
+   37.25,
+   38.0,
+   39.0,
+   39.5,
+   40.5,
+   41.25,
+   41.75,
+   42.75,
+   44.25,
+   44.75
+  ],
+  "max_gap_s": 2.75,
+  "max_gap_at_s": 5.0,
+  "beats_per_10s": 12.11,
+  "gaps_over_limit": 0,
+  "mean_motion": 2.94,
+  "caption_rows_masked": [
+   8
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.1,
+  "true_peak_db": -1.7,
+  "lra": 3.4
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 46.23,
+   "expect": [
+    27,
+    56
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 46.23,
+   "expect": [
+    30,
+    50
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 64.5,
+    "std": 48.3
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 64.5,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 64.5,
+    "t0.5": 42.9
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 30.35,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": true,
+   "hard": false,
+   "value": {
+    "max_gap_s": 2.75,
+    "at_s": 5.0,
+    "beats_per_10s": 12.11
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.033,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.1,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.7,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 137.7,
+   "expect": [
+    125,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [],
+ "auto_score": 100.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/work/ep28/sheet.png",
+  "times_s": [
+   0.0,
+   6.93,
+   11.56,
+   16.18,
+   20.8,
+   25.43,
+   30.05,
+   34.67,
+   39.3,
+   43.92
+  ]
+ }
+}

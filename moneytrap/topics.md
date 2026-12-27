@@ -32,6 +32,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-24 | 25 | خمسةٌ بالمئة أم ثمانية… أيُّهما أرخصُ لسيّارةِ سامي؟ (exploratory: flat-rate vs reducing-balance loan interest; no GPT pitch left) | flat-rate | reviews/2026-12-24-mt-flat-rate |
 | 2026-12-25 | 26 | خصمانِ أم خصمٌ واحد… أيُّهما أرخصُ لمعطفِ سامي؟ (exploratory: stacked discounts 50% + extra 20% = 60%; no GPT pitch left) | stacked-discount | reviews/2026-12-25-mt-stacked-discount |
 | 2026-12-26 | 27 | خمسونَ بالمئةِ مجانًا أم خصمُ خمسةٍ وثلاثين… أيُّهما أرخص؟ (exploratory: bonus pack +50% = 33% off vs 35% discount; no GPT pitch left) | bonus-pack | reviews/2026-12-26-mt-bonus-pack |
+| 2026-12-27 | 28 | اشتراكٌ بسبعين أم عشرةٌ لكلِّ زيارة… أيُّهما أرخصُ لسامي؟ (exploratory: gym flat monthly fee vs pay-per-visit, cost per actual visit; no GPT pitch left) | gym-pass | reviews/2026-12-27-mt-gym-pass |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟
