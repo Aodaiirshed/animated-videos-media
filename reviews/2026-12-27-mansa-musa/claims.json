@@ -1,0 +1,225 @@
+[
+ {
+  "id": "c1",
+  "scene": "s1+s2",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "A king (Mansa Musa of Mali) passed through Cairo on his way to the Hajj, 724 AH / 1324 CE, carrying loads of gold",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://worldhistorycommons.org/al-umaris-account-mansa-musas-visit-cairo",
+    "collection": "al-Umari, Masalik al-Absar (Levtzion & Hopkins, Corpus of Early Arabic Sources for West African History, CUP 1981)",
+    "number": "pp. 269-273",
+    "grading": "historical (primary via edition)",
+    "supports": "'a visit to Cairo in 1324'; he came on the pilgrimage with gold"
+   },
+   {
+    "type": "history",
+    "url": "https://gate.ahram.org.eg/News/4278311.aspx",
+    "collection": "al-Maqrizi, al-Suluk + Ibn Khaldun, al-Ibar (quoted, Al-Ahram 2023)",
+    "number": "-",
+    "grading": "historical (primary via edition)",
+    "supports": "سنة 724هـ-1324م؛ ابن خلدون: ثمانين حملًا من تبر الذهب؛ العمري: مائة حمل ذهب"
+   },
+   {
+    "type": "history",
+    "url": "https://www.noonpost.com/content/26846",
+    "collection": "Ibn Khaldun, al-Ibar (quoted, Noon Post 2019)",
+    "number": "-",
+    "grading": "historical (primary via edition)",
+    "supports": "سنة أربع وعشرين… مائة جمل من التبر"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "scene": "s1+s5",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "The gold price in Cairo fell after his visit",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://worldhistorycommons.org/al-umaris-account-mansa-musas-visit-cairo",
+    "collection": "al-Umari, Masalik al-Absar (Levtzion & Hopkins, Corpus of Early Arabic Sources for West African History, CUP 1981)",
+    "number": "pp. 269-273",
+    "grading": "historical (primary via edition)",
+    "supports": "'from that time its value fell and it cheapened in price'"
+   },
+   {
+    "type": "history",
+    "url": "https://gate.ahram.org.eg/News/4278311.aspx",
+    "collection": "al-Maqrizi, al-Suluk (quoted, Al-Ahram 2023)",
+    "number": "-",
+    "grading": "historical (primary via edition)",
+    "supports": "حتى انحطَّ سعر الدينار ستة دراهم"
+   },
+   {
+    "type": "history",
+    "url": "https://www.academia.edu/81562385",
+    "collection": "W. C. Schultz, 'Mansa Musa's Gold in Mamluk Cairo: A Reappraisal' (2006)",
+    "number": "-",
+    "grading": "historical (scholarly secondary)",
+    "supports": "al-Umari: 'They exchanged gold until they depressed its value in Egypt'; Schultz: a short-term fluctuation, one Mamluk source ties it to a long drop"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "scene": "s3",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "He left no court emir nor holder of a royal office without the gift of a load of gold",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://worldhistorycommons.org/al-umaris-account-mansa-musas-visit-cairo",
+    "collection": "al-Umari, Masalik al-Absar (Levtzion & Hopkins, Corpus of Early Arabic Sources for West African History, CUP 1981)",
+    "number": "pp. 269-273",
+    "grading": "historical (primary via edition)",
+    "supports": "'He left no court emir nor holder of a royal office without the gift of a load of gold.'"
+   },
+   {
+    "type": "history",
+    "url": "https://www.academia.edu/81562385",
+    "collection": "Schultz 2006 (quotes al-Umari)",
+    "number": "-",
+    "grading": "historical (scholarly secondary)",
+    "supports": "same sentence, from the mihmandar Abu al-Abbas b. al-Hakim"
+   },
+   {
+    "type": "history",
+    "url": "https://www.worldhistory.org/Mansa_Musa_I/",
+    "collection": "World History Encyclopedia (Cartwright 2019)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "gave 50,000 gold dinars to the sultan of Egypt as a first-meeting gesture"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "scene": "s4",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "Before the sultan (al-Nasir Muhammad) he was told to kiss the ground; he refused, saying he prostrates only to God (reported speech)",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://worldhistorycommons.org/al-umaris-account-mansa-musas-visit-cairo",
+    "collection": "al-Umari, Masalik al-Absar (Levtzion & Hopkins, Corpus of Early Arabic Sources for West African History, CUP 1981)",
+    "number": "pp. 269-273",
+    "grading": "historical (primary via edition)",
+    "supports": "'Kiss the ground!' but he refused outright saying: 'How may this be?' … 'I make obeisance to God who created me!'"
+   },
+   {
+    "type": "history",
+    "url": "https://gate.ahram.org.eg/News/4278311.aspx",
+    "collection": "al-Maqrizi, al-Suluk (quoted, Al-Ahram 2023)",
+    "number": "-",
+    "grading": "historical (primary via edition)",
+    "supports": "وامتنع عن تقبيل الأرض، فلم يُجبر على ذلك… إنه لا يسجد إلا لله"
+   },
+   {
+    "type": "history",
+    "url": "https://www.worldhistory.org/Mansa_Musa_I/",
+    "collection": "World History Encyclopedia",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "the sultan insisted that Mansa Musa kiss the ground in homage"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "scene": "s5+s6",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "al-Umari: the mithqal had not gone below 25 dirhams; afterwards it did not exceed 22; it stayed so for about twelve years (attributed to al-Umari in the narration)",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://worldhistorycommons.org/al-umaris-account-mansa-musas-visit-cairo",
+    "collection": "al-Umari, Masalik al-Absar (Levtzion & Hopkins, Corpus of Early Arabic Sources for West African History, CUP 1981)",
+    "number": "pp. 269-273",
+    "grading": "historical (primary via edition)",
+    "supports": "'The mithqal did not go below 25 dirhams…' 'does not exceed 22 dirhams or less' 'for about twelve years until this day'"
+   },
+   {
+    "type": "history",
+    "url": "https://www.academia.edu/81562385",
+    "collection": "Schultz 2006 (quotes al-Umari)",
+    "number": "-",
+    "grading": "historical (scholarly secondary)",
+    "supports": "25 / 22 dirhams; 'This has been the state of affairs for about twelve years'"
+   },
+   {
+    "type": "history",
+    "url": "https://www.digitalhistory.uh.edu/active_learning/explorations/1492/mansa_musa_visit.cfm",
+    "collection": "Digital History, UH (same al-Umari passage, L&H)",
+    "number": "pp. 269-273",
+    "grading": "historical (primary via edition)",
+    "supports": "same figures"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "scene": "s7",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "On the way back his money ran out and he borrowed from Egyptian merchants",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://www.noonpost.com/content/26846",
+    "collection": "Ibn Khaldun, al-Ibar (quoted, Noon Post 2019)",
+    "number": "-",
+    "grading": "historical (primary via edition)",
+    "supports": "فنفدت كلها، وأعجزته النفقة فاقترض من أعيان التجار"
+   },
+   {
+    "type": "history",
+    "url": "https://gate.ahram.org.eg/News/4278311.aspx",
+    "collection": "al-Maqrizi / Mamluk sources (quoted, Al-Ahram 2023)",
+    "number": "-",
+    "grading": "historical (primary via edition)",
+    "supports": "استدان من بعض كبار تجارها المصريين… ابن الكويك"
+   },
+   {
+    "type": "history",
+    "url": "https://www.worldhistory.org/Mansa_Musa_I/",
+    "collection": "World History Encyclopedia",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "'so overspent that they left the city in debt'"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "scene": "s8",
+  "where": "narration+label",
+  "label": "historical",
+  "text": "His name: Mansa Musa, king of Mali",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://www.worldhistory.org/Mansa_Musa_I/",
+    "collection": "World History Encyclopedia",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "Mansa Musa I, king of the Mali Empire (r. 1312-1337)"
+   },
+   {
+    "type": "history",
+    "url": "https://www.academia.edu/81562385",
+    "collection": "Schultz 2006",
+    "number": "-",
+    "grading": "historical (scholarly secondary)",
+    "supports": "Mansa Musa's pilgrimage to Mecca in 724/1324-1325"
+   }
+  ]
+ }
+]
