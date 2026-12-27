@@ -1,0 +1,27 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 39.42,
+ "words": 98,
+ "wpm": 149.2,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.01,
+  "changed": [
+   {
+    "script": "fibres",
+    "heard": "fibers"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Every  stair  hurts  and  it's  not  lactic  acid  lactic  acid  washes  out  of  your  muscles  within  an  hour  But  this  pain  only  shows  up  the  next  day.  So  what's  hurting?  Running  downhill  or  lowering  a  weight  makes  muscles  work  while  they  stretch  Scientists  think  that  strain  leaves  tiny  damage  inside  the  fibers  Your  body  starts  a  repair  job  and  the  area  swells  that  makes  your  nerves  extra  sensitive  So  every  stretch  hurts  It  usually  peaks  one  to  three  days  later  But  the  repair  pays  off  next  time  the  same  workout  hurts  far  less  It's  not  acid.  It's  repair"
+ },
+ "verdict": "PASS"
+}

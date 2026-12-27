@@ -173,3 +173,10 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-26 · for channel/topics-covered.md
 | 2026-12-26 | WonderSynapse | Why your nose runs in the cold (nose warms and humidifies each breath before the lungs; cold, dry air stimulates nasal nerves → cholinergic reflex: vessels swell to heat the air, glands pour out watery fluid; more than the air can soak up drips out; second source: warm exhaled breath condenses on the cold nose; normal and protective, "cold-induced rhinitis/skier's nose") | videos/2026-12-26/wonder-runny-nose.mp4 |
+
+## 2026-12-27 · for channel/autopilot-log.md
+| 2026-12-27 16:30 | WONDER | sore-muscles | Every stair hurts. And it's not lactic acid. | V3; TOPIC: sore muscles the day after (lactate gone in ~1 h; lengthening work → scientists think tiny fibre damage → repair + swelling → pain nerves extra sensitive; peaks 1–3 days; less sore next time) 76/100; HOOK: act + contradiction; HOOKTEST: symptom; QC: 85.5 (hook 8.5, accuracy 9, no hard fails; machine PASS 95.7, soft pace 149 wpm); MUSIC: px_ambient-electronic-background-explainer, ducked 18.9 dB under, stair thud/sting/flush/tick/creak/zap/chime SFX, −14.0 LUFS; VOICE: Gemini Kore $0.0084 (1 take); LEN 40.3 s; FRAME0 saffron stairwell, wince + thigh x-ray lens; RETENTION test: cause in motion before terms (no DOMS/eccentric spoken); GPT review: none pending | TikTok + IG scheduled 18:00 (vidIQ); YT wj6Y6obLIw8 via vidIQ (slot 3/3), private until 18:00 | 8f8ade41-a453-406a-8521-333bd2e5b64c | loop ending |
+
+## 2026-12-27 · for channel/topics-covered.md
+| 2026-12-27 | WonderSynapse | Why muscles are sore the day after exercise (DOMS: not lactic acid, lactate clears within ~1 h; lengthening/eccentric work such as downhill or lowering a weight → scientists think ultrastructural fibre damage → repair/inflammatory response + swelling → mechanical hyperalgesia of pain nerves; peaks 24–72 h; repeated bout effect; rhabdo warning card) | videos/2026-12-27/wonder-sore-muscles.mp4 |
+

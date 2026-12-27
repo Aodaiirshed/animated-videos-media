@@ -1,0 +1,11 @@
+[["hook","Every stair hurts. And it's not lactic acid.",0.35],
+["acid","Lactic acid washes out of your muscles within an hour.",0.2],
+["delay","But this pain only shows up the next day.",0.3],
+["question","So what's hurting?",0.35],
+["strain","Running downhill or lowering a weight makes muscles work while they stretch.",0.2],
+["reveal","Scientists think that strain leaves tiny damage inside the fibres.",0.25],
+["repair","Your body starts a repair job, and the area swells.",0.2],
+["nerves","That makes your nerves extra sensitive, so every stretch hurts.",0.3],
+["peak","It usually peaks one to three days later.",0.35],
+["payoff","But the repair pays off. Next time, the same workout hurts far less.",0.45],
+["loop","It's not acid. It's repair.",0.0]]

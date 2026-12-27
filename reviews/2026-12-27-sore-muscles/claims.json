@@ -1,0 +1,341 @@
+[
+ {
+  "id": "c1",
+  "text": "Soreness after exercise is not caused by lactic acid",
+  "where": "narration+label",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.qut.edu.au/insights/health/why-are-my-muscles-sore-after-exercise",
+    "type": "institution",
+    "study_type": "university explainer (Robergs & Torrens, QUT / The Conversation)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "lactic acid has nothing to do with it"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716961",
+    "type": "review",
+    "study_type": "narrative review + rat data (Mizumura & Taguchi, J Physiol Sci)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "this hypothesis has been strongly discredited"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8431437",
+    "type": "review",
+    "study_type": "narrative review (Wilke & Behringer, Int J Mol Sci)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "the lactic acid theory has been largely rejected as a cause of DOMS"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Lactic acid (lactate) clears from the muscles within about an hour after exercise",
+  "where": "narration+label+visual",
+  "scene": "acid",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716961",
+    "type": "review",
+    "study_type": "narrative review + rat data (Mizumura & Taguchi, J Physiol Sci)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "lactic acid levels return to pre-exercise levels within an hour after exercise"
+   },
+   {
+    "url": "https://www.uc.edu/news/articles/legacy/healthnews/2011/10/uc-health-line--delayed-onset-muscle-sorenessa-real-pain-after-exercise.html",
+    "type": "institution",
+    "study_type": "university health news (Dan Carl PhD, UC)",
+    "sample": "n/a",
+    "year": 2011,
+    "supports": "Lactic acid clears out fairly quickly from the muscles, within 15 to 20 minutes, if you do any sort of cooldown"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The soreness appears after a delay, typically the next day (pain-free period of 12-24 h)",
+  "where": "narration+visual",
+  "scene": "delay",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716961",
+    "type": "review",
+    "study_type": "narrative review + rat data (Mizumura & Taguchi, J Physiol Sci)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "it usually appears after a pain-free period (12-24 h)"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+    "type": "institution",
+    "study_type": "patient page, medically reviewed",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Muscle pain sets in one to three days after intense exercise"
+   },
+   {
+    "url": "https://www.uc.edu/news/articles/legacy/healthnews/2011/10/uc-health-line--delayed-onset-muscle-sorenessa-real-pain-after-exercise.html",
+    "type": "institution",
+    "study_type": "university health news (Dan Carl PhD, UC)",
+    "sample": "n/a",
+    "year": 2011,
+    "supports": "severe soreness ... will develop between 24 and 48 hours after exercise"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Exercise where muscles work while lengthening (eccentric) such as running downhill or lowering a weight causes it most",
+  "where": "narration+visual",
+  "scene": "strain",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+    "type": "institution",
+    "study_type": "patient page, medically reviewed",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "These are known as eccentric exercises ... Walking or running downhill ... The lowering phase of a bicep curl"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8431437",
+    "type": "review",
+    "study_type": "narrative review (Wilke & Behringer, Int J Mol Sci)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "DOMS is particularly caused by eccentric contraction ... downhill running"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716961",
+    "type": "review",
+    "study_type": "narrative review + rat data (Mizumura & Taguchi, J Physiol Sci)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "lengthening (eccentric) but not shortening (concentric) contraction"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Scientists think the strain causes tiny (ultrastructural) damage inside muscle fibres; the exact pathway is still debated",
+  "where": "narration+label+visual",
+  "scene": "reveal",
+  "label": "debated",
+  "sources": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30537791/",
+    "type": "review",
+    "study_type": "review (Sportverletz Sportschaden 32:243)",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "the primary mechanism is currently considered to be the ultrastructural damage of muscle cells ... Although the exact pathophysiological pathway remains unknown"
+   },
+   {
+    "url": "https://www.qut.edu.au/insights/health/why-are-my-muscles-sore-after-exercise",
+    "type": "institution",
+    "study_type": "university explainer (Robergs & Torrens, QUT / The Conversation)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "you can cause microscopic damage to your muscles and their connections to tendons"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+    "type": "institution",
+    "study_type": "patient page, medically reviewed",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "you can sometimes cause tiny tears in those fibers"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The body mounts a repair/inflammatory response and the area swells",
+  "where": "narration+visual",
+  "scene": "repair",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.qut.edu.au/insights/health/why-are-my-muscles-sore-after-exercise",
+    "type": "institution",
+    "study_type": "university explainer (Robergs & Torrens, QUT / The Conversation)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "causing localised swelling and stimulation of nerve endings"
+   },
+   {
+    "url": "https://www.uc.edu/news/articles/legacy/healthnews/2011/10/uc-health-line--delayed-onset-muscle-sorenessa-real-pain-after-exercise.html",
+    "type": "institution",
+    "study_type": "university health news (Dan Carl PhD, UC)",
+    "sample": "n/a",
+    "year": 2011,
+    "supports": "stimulation of the bodys inflammatory-repair response"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30537791/",
+    "type": "review",
+    "study_type": "review (Sportverletz Sportschaden 32:243)",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "a local inflammatory response"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Pain nerves become more sensitive to stretch/pressure (mechanical hyperalgesia), so movement hurts",
+  "where": "narration+visual",
+  "scene": "nerves",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716961",
+    "type": "review",
+    "study_type": "narrative review + rat data (Mizumura & Taguchi, J Physiol Sci)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "The observed augmented sensitivity to mechanical stimulation is the neural basis for mechanical hyperalgesia after exercise"
+   },
+   {
+    "url": "https://www.qut.edu.au/insights/health/why-are-my-muscles-sore-after-exercise",
+    "type": "institution",
+    "study_type": "university explainer (Robergs & Torrens, QUT / The Conversation)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "stimulation of nerve endings"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8431437",
+    "type": "review",
+    "study_type": "narrative review (Wilke & Behringer, Int J Mol Sci)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "a rich supply of algogenic nociceptors"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Soreness usually peaks one to three days after exercise",
+  "where": "narration+label",
+  "scene": "peak",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716961",
+    "type": "review",
+    "study_type": "narrative review + rat data (Mizumura & Taguchi, J Physiol Sci)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "peaks at 24-72 h, and disappears within 7 days"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8431437",
+    "type": "review",
+    "study_type": "narrative review (Wilke & Behringer, Int J Mol Sci)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "reaching maximal levels after one to three days"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30537791/",
+    "type": "review",
+    "study_type": "review (Sportverletz Sportschaden 32:243)",
+    "sample": "n/a",
+    "year": 2018,
+    "supports": "peak soreness at 48 - 72 h post-exercise"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Repeating the same exercise later causes much less soreness (repeated bout effect)",
+  "where": "narration+visual",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.qut.edu.au/insights/health/why-are-my-muscles-sore-after-exercise",
+    "type": "institution",
+    "study_type": "university explainer (Robergs & Torrens, QUT / The Conversation)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "the next time you do the same activity there will be much less damage and discomfort"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716961",
+    "type": "review",
+    "study_type": "narrative review + rat data (Mizumura & Taguchi, J Physiol Sci)",
+    "sample": "n/a",
+    "year": 2015,
+    "supports": "It is well known that DOMS is reduced when the same exercise is repeated after a specific interval"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "On-screen card: extreme pain or dark urine after a workout? Talk to a doctor (rhabdomyolysis warning signs)",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.cdc.gov/niosh/rhabdo/signs-symptoms/index.html",
+    "type": "institution",
+    "study_type": "CDC/NIOSH patient page",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Dark urine ... tea- or cola-colored ... Seek medical attention immediately if you experience any symptoms"
+   },
+   {
+    "url": "https://health.osu.edu/wellness/exercise-and-nutrition/exercise-induced-rhabdomyolysis",
+    "type": "institution",
+    "study_type": "OSU Wexner (Bryant Walrod MD)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "soreness becomes intense pain that you can't push through, that's a warning sign ... seek evaluation for dark colored urine after an intense workout"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+    "type": "institution",
+    "study_type": "patient page, medically reviewed",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Your pee is unusually dark or has blood in it ... These are medical emergencies"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Visual: quadriceps on the front of the thigh shown working while the knee bends going downstairs; fibres drawn as stylised bundles",
+  "where": "visual",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/delayed-onset-muscle-soreness",
+    "type": "institution",
+    "study_type": "patient page, medically reviewed",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Walking or running downhill (eccentric)"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8431437",
+    "type": "review",
+    "study_type": "narrative review (Wilke & Behringer, Int J Mol Sci)",
+    "sample": "n/a",
+    "year": 2021,
+    "supports": "downhill running"
+   }
+  ]
+ }
+]
