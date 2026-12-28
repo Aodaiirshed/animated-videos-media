@@ -1,0 +1,83 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 40.92,
+ "words": 108,
+ "wpm": 158.3,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Hurst (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.148,
+  "changed": [
+   {
+    "script": "fourteen",
+    "heard": "14"
+   },
+   {
+    "script": "geoff hurst",
+    "heard": "jeff hearst"
+   },
+   {
+    "script": "nineteen sixtysix hurst",
+    "heard": "1966 hearst"
+   },
+   {
+    "script": "hattrick",
+    "heard": "hat trick"
+   },
+   {
+    "script": "fourtwo",
+    "heard": "4 2"
+   },
+   {
+    "script": "touchline",
+    "heard": "touch line"
+   },
+   {
+    "script": "eleven",
+    "heard": "11"
+   },
+   {
+    "script": "fortythree",
+    "heard": "43"
+   },
+   {
+    "script": "fortyfour",
+    "heard": "44"
+   },
+   {
+    "script": "fortythree",
+    "heard": "43"
+   }
+  ],
+  "names_checked": [
+   "Greaves",
+   "World",
+   "Cup",
+   "Alf",
+   "Ramsey",
+   "France",
+   "Hurst",
+   "Argentina",
+   "West",
+   "Germany",
+   "Downing",
+   "Street",
+   "Prime",
+   "Minister",
+   "England"
+  ],
+  "names_not_heard": [
+   "Hurst"
+  ],
+  "transcript": "Jimmy  Greaves  was  fit  for  the  World  Cup  final  and  Alf  Ramsey  left  him  out.  In  the  group  stage  against  France,  a  player's  studs  raked  his  shin,  14  stitches.  Jeff  Hearst  took  his  place  and  scored  the  only  goal  against  Argentina.  By  the  final,  Greaves  was  fit  again,  but  Ramsey  kept  the  winning  team.  Wembley  1966.  Hearst  scored  a  hat -trick.  England  beat  West  Germany  4 -2.  Greaves  watched  from  the  touch  line  in  a  suit,  and  only  the  11  on  the  pitch  got  medals.  43  years  later  at  Downing  Street,  the  Prime  Minister  finally  handed  him  one.  44  goals  for  England  and  a  World  Cup  medal.  43  years  late."
+ },
+ "verdict": "FAIL"
+}

@@ -1,0 +1,174 @@
+[
+ {
+  "id": "c1",
+  "text": "Greaves was fit to play in the 1966 World Cup final but Alf Ramsey did not pick him (kept the winning team)",
+  "where": "narration",
+  "scene": "hook",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Greaves",
+    "type": "encyclopedia (Wikipedia)",
+    "supports": "Greaves was fit to play in the final, but manager Alf Ramsey opted against changing a winning team"
+   },
+   {
+    "url": "https://www.inkl.com/news/why-didn-t-jimmy-greaves-play-for-england-in-1966-world-cup-final",
+    "type": "news (Wales Online via inkl)",
+    "supports": "Greaves was fit to start the game, according to reports, but Ramsey opted to maintain his winning XI"
+   },
+   {
+    "url": "https://theweek.com/uk/sport/61264/hear-it-for-jimmy-greaves-before-auction-hammer-falls",
+    "type": "news (The Week, 10 Nov 2014)",
+    "supports": "Greaves had recovered from his injury before the day of the final, Hurst had the spot"
+   },
+   {
+    "url": "https://uk.sports.yahoo.com/news/jimmy-greaves-supposed-englands-1966-181238258.html",
+    "type": "news (Telegraph, 19 Sep 2021, via Yahoo)",
+    "supports": "having recovered from his knock"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Injured in the group-stage win over France: studs raked down his shin, 14 stitches",
+  "where": "narration",
+  "scene": "injury",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Greaves",
+    "type": "encyclopedia",
+    "supports": "in the win against France, midfielder Joseph Bonnel raked his studs down Greaves's shin, causing a wound that required 14 stitches"
+   },
+   {
+    "url": "https://www.inkl.com/news/why-didn-t-jimmy-greaves-play-for-england-in-1966-world-cup-final",
+    "type": "news",
+    "supports": "Joseph Bonnel raked his studs down Greaves' shin, leading to the striker having 14 stitches"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Geoff Hurst replaced him for the quarter-final against Argentina and scored the only goal",
+  "where": "narration",
+  "scene": "replace",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Greaves",
+    "type": "encyclopedia",
+    "supports": "Hurst replaced him in the quarter-final against Argentina and scored the only goal"
+   },
+   {
+    "url": "https://www.inkl.com/news/why-didn-t-jimmy-greaves-play-for-england-in-1966-world-cup-final",
+    "type": "news",
+    "supports": "Hurst came in for the quarter-final v Argentina and scored the only goal"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "1966 final at Wembley: England 4–2 West Germany, Hurst hat-trick",
+  "where": "narration",
+  "scene": "cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Greaves",
+    "type": "encyclopedia",
+    "supports": "4–2 win over West Germany; Hurst scored a hat-trick as England won the tournament"
+   },
+   {
+    "url": "https://www.inkl.com/news/why-didn-t-jimmy-greaves-play-for-england-in-1966-world-cup-final",
+    "type": "news",
+    "supports": "hit a hat-trick in the final against West Germany"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Greaves watched the final from the Wembley touchline in a suit",
+  "where": "narration",
+  "scene": "suit",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://uk.sports.yahoo.com/news/jimmy-greaves-supposed-englands-1966-181238258.html",
+    "type": "news (Telegraph 2021)",
+    "supports": "obliged to watch in a suit from the Wembley sidelines"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/11095/12411982/jimmy-greaves-englands-goalscoring-genius-who-missed-their-greatest-triumph",
+    "type": "news (Sky Sports/PA 2021)",
+    "supports": "bewildered, besuited figure on the Wembley touchline"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Only the 11 players on the pitch at the end of the final received medals in 1966",
+  "where": "narration",
+  "scene": "medals",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Greaves",
+    "type": "encyclopedia",
+    "supports": "Only the 11 players on the pitch at the end of the 4–2 win over West Germany received medals"
+   },
+   {
+    "url": "https://itv.com/news/2014-11-08/jimmy-greaves-is-selling-his-1966-world-cup-medal",
+    "type": "news (ITV, 8 Nov 2014)",
+    "supports": "only the 11 winning players on the pitch at the end of the final received the award"
+   },
+   {
+    "url": "https://www.inkl.com/news/why-didn-t-jimmy-greaves-play-for-england-in-1966-world-cup-final",
+    "type": "news",
+    "supports": "only the 11 on the field that received winners' medals"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Greaves received his medal from Prime Minister Gordon Brown at 10 Downing Street on 10 June 2009 (43 years after 1966)",
+  "where": "narration",
+  "scene": "twist",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Greaves",
+    "type": "encyclopedia",
+    "supports": "presented with his medal by Gordon Brown at a ceremony at 10 Downing Street on 10 June 2009"
+   },
+   {
+    "url": "https://itv.com/news/2014-11-08/jimmy-greaves-is-selling-his-1966-world-cup-medal",
+    "type": "news (ITV 2014)",
+    "supports": "presented by then-prime minister Gordon Brown at a reception at Downing Street in 2009"
+   },
+   {
+    "url": "https://www.inkl.com/news/why-didn-t-jimmy-greaves-play-for-england-in-1966-world-cup-final",
+    "type": "news",
+    "supports": "on 10 June 2009 at Downing Street"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Greaves scored 44 goals for England (57 caps)",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jimmy_Greaves",
+    "type": "encyclopedia",
+    "supports": "44 goals in 57 caps, 1959-1967"
+   },
+   {
+    "url": "https://www.inkl.com/news/why-didn-t-jimmy-greaves-play-for-england-in-1966-world-cup-final",
+    "type": "news",
+    "supports": "44 goals in 57 games"
+   }
+  ]
+ }
+]
