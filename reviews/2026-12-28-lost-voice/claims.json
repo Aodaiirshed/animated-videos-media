@@ -1,0 +1,349 @@
+[
+ {
+  "id": "c1",
+  "text": "Voice is made when air from the lungs makes two vocal folds in the voice box vibrate",
+  "where": "narration+visual",
+  "scene": "hook,vibrate",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/laryngitis/symptoms-causes/syc-20374262",
+    "type": "institution",
+    "study_type": "patient page (Mayo Clinic, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Speech occurs when air flows from the lungs ... causes the vocal cords to vibrate, creating sound"
+   },
+   {
+    "url": "https://med.umn.edu/ent/patient-care/lions-voice-clinic/about-the-voice/how-it-works/physiology",
+    "type": "institution",
+    "study_type": "university voice clinic (U Minnesota Lions Voice Clinic)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "The air makes the vocal folds vibrate."
+   },
+   {
+    "url": "https://voice.weill.cornell.edu/voice-evaluation/normal-voice-function",
+    "type": "institution",
+    "study_type": "university voice centre (Weill Cornell, normal voice function)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Voice is produced by vibration of the vocal folds."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The voice box sits in the front of the neck (lens over the front of the throat)",
+  "where": "visual",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://theconversation.com/curious-kids-why-might-you-wake-up-without-a-voice-132592",
+    "type": "institution",
+    "study_type": "expert explainer (speech pathologist, The Conversation)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "two small folds of muscle in your voice box which is in the front of your neck"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/laryngitis/symptoms-causes/syc-20374262",
+    "type": "institution",
+    "study_type": "patient page (Mayo Clinic, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "vocal cords ... in the voice box (larynx)"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "They vibrate more than a hundred times a second when speaking (label 100+ PER SECOND)",
+  "where": "narration+label",
+  "scene": "vibrate",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://voice.weill.cornell.edu/voice-evaluation/normal-voice-function",
+    "type": "institution",
+    "study_type": "university voice centre (Weill Cornell, normal voice function)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "vocal folds vibrate in excess of 100 times per second during voicing"
+   },
+   {
+    "url": "https://med.umn.edu/ent/patient-care/lions-voice-clinic/about-the-voice/how-it-works/physiology",
+    "type": "institution",
+    "study_type": "university voice clinic (U Minnesota Lions Voice Clinic)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "men average about 115 Hz in conversation; women about 200 Hz"
+   },
+   {
+    "url": "https://theconversation.com/curious-kids-why-might-you-wake-up-without-a-voice-132592",
+    "type": "institution",
+    "study_type": "expert explainer (speech pathologist, The Conversation)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "A grown man's vocal cords open and close about 120 times each second"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "With each vibration the folds' edges come together (meet in the middle) and are pushed apart again",
+  "where": "narration+visual",
+  "scene": "meet",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://voice.weill.cornell.edu/voice-evaluation/normal-voice-function",
+    "type": "institution",
+    "study_type": "university voice centre (Weill Cornell, normal voice function)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "meet in the midline only to be pushed aside by more air from the lungs"
+   },
+   {
+    "url": "https://theconversation.com/curious-kids-why-might-you-wake-up-without-a-voice-132592",
+    "type": "institution",
+    "study_type": "expert explainer (speech pathologist, The Conversation)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "open and close many times each second (move apart and together again)"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/laryngitis/symptoms-causes/syc-20374262",
+    "type": "institution",
+    "study_type": "patient page (Mayo Clinic, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "close to produce sound when vibrating together"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Shouting bashes the folds together harder",
+  "where": "narration+label+visual",
+  "scene": "hook,shout",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://theconversation.com/curious-kids-why-might-you-wake-up-without-a-voice-132592",
+    "type": "institution",
+    "study_type": "expert explainer (speech pathologist, The Conversation)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "When you yell or scream, you are bashing your vocal cords together extra hard with each vibration"
+   },
+   {
+    "url": "https://med.umn.edu/ent/patient-care/lions-voice-clinic/about-the-voice/how-it-works/physiology",
+    "type": "institution",
+    "study_type": "university voice clinic (U Minnesota Lions Voice Clinic)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "With loud phonation ... the vocal folds snap back with high impact ... harder on the vocal folds"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Cheering/shouting a lot can leave the voice hoarse or croaky (vocal strain causes acute laryngitis)",
+  "where": "narration",
+  "scene": "morning",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/laryngitis/symptoms-causes/syc-20374262",
+    "type": "institution",
+    "study_type": "patient page (Mayo Clinic, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Repeated overuse of the voice, such as when you sing, talk loudly or shout a lot; vocal strain is another common cause of acute laryngitis"
+   },
+   {
+    "url": "https://www.health.harvard.edu/a_to_z/laryngitis-a-to-z",
+    "type": "institution",
+    "study_type": "patient page (Harvard Health, laryngitis A to Z)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "can occur when the vocal cords are inflamed by straining the voice, such as when yelling"
+   },
+   {
+    "url": "https://www.nhs.uk/conditions/laryngitis/",
+    "type": "institution",
+    "study_type": "patient page (NHS, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "a hoarse (croaky) voice"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Strained folds get irritated and swell (label SWELLING, visual puffy fold edges)",
+  "where": "narration+label+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/laryngitis/",
+    "type": "institution",
+    "study_type": "patient page (NHS, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "your voice box or vocal cords in the throat become irritated or swollen"
+   },
+   {
+    "url": "https://www.health.harvard.edu/a_to_z/laryngitis-a-to-z",
+    "type": "institution",
+    "study_type": "patient page (Harvard Health, laryngitis A to Z)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Laryngitis makes the vocal cords swell"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/laryngitis/symptoms-causes/syc-20374262",
+    "type": "institution",
+    "study_type": "patient page (Mayo Clinic, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "the vocal cords become inflamed"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Swollen folds can't vibrate properly, so the voice turns rough, cracks or disappears",
+  "where": "narration+visual",
+  "scene": "uneven",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://theconversation.com/curious-kids-why-might-you-wake-up-without-a-voice-132592",
+    "type": "institution",
+    "study_type": "expert explainer (speech pathologist, The Conversation)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "They can't vibrate properly when they are swollen so the sound of your voice will change"
+   },
+   {
+    "url": "https://www.health.harvard.edu/a_to_z/laryngitis-a-to-z",
+    "type": "institution",
+    "study_type": "patient page (Harvard Health, laryngitis A to Z)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "changing the way they vibrate ... may become mildly hoarse, turn into a croak or whisper or even disappear temporarily"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/laryngitis/symptoms-causes/syc-20374262",
+    "type": "institution",
+    "study_type": "patient page (Mayo Clinic, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "This distorts the sounds ... strained, rough, breathy, weak, or higher or lower in pitch; short-term voice loss"
+   },
+   {
+    "url": "https://voice.weill.cornell.edu/voice-evaluation/normal-voice-function",
+    "type": "institution",
+    "study_type": "university voice centre (Weill Cornell, normal voice function)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Hoarseness is the result of irregularity of mucosal vibration"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Even whispering strains the vocal folds",
+  "where": "narration+label",
+  "scene": "twist",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/laryngitis/",
+    "type": "institution",
+    "study_type": "patient page (NHS, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "do not talk loudly or whisper - both strain your voice"
+   },
+   {
+    "url": "https://www.health.harvard.edu/a_to_z/laryngitis-a-to-z",
+    "type": "institution",
+    "study_type": "patient page (Harvard Health, laryngitis A to Z)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Avoid whispering, too, because it strains the voice as much as normal speech"
+   },
+   {
+    "url": "https://theconversation.com/curious-kids-why-might-you-wake-up-without-a-voice-132592",
+    "type": "institution",
+    "study_type": "expert explainer (speech pathologist, The Conversation)",
+    "sample": "n/a",
+    "year": 2020,
+    "supports": "not whispered as this can also push your cords together"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "With rest the swelling usually settles within a week or two (label USUALLY 1-2 WEEKS)",
+  "where": "narration+label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/laryngitis/",
+    "type": "institution",
+    "study_type": "patient page (NHS, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "It usually goes away by itself within 1 to 2 weeks ... try to speak as little as possible"
+   },
+   {
+    "url": "https://www.health.harvard.edu/a_to_z/laryngitis-a-to-z",
+    "type": "institution",
+    "study_type": "patient page (Harvard Health, laryngitis A to Z)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "usually clears up within a few days to a week ... To rest your vocal cords, talk as little as possible"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/laryngitis/symptoms-causes/syc-20374262",
+    "type": "institution",
+    "study_type": "patient page (Mayo Clinic, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "usually last less than 2 to 3 weeks; often involves self-care or resting the voice"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "On-screen card: Hoarse for over 2 weeks, or trouble breathing? Talk to a doctor.",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/laryngitis/",
+    "type": "institution",
+    "study_type": "patient page (NHS, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "See a GP if your symptoms do not improve after 2 weeks; call 999 if difficulty breathing"
+   },
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/laryngitis/symptoms-causes/syc-20374262",
+    "type": "institution",
+    "study_type": "patient page (Mayo Clinic, laryngitis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "appointment if your voice is hoarse for 2 to 4 weeks; get medical care right away if you have trouble breathing or swallowing"
+   }
+  ]
+ }
+]

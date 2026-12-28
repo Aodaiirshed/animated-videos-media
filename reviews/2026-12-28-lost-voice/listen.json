@@ -1,0 +1,27 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 35.19,
+ "words": 97,
+ "wpm": 165.4,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.01,
+  "changed": [
+   {
+    "script": "settles",
+    "heard": "saddles"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Every  shout  slams  these  folds  shut.  Cheer  all  night  and  by  morning  your  voice  is  a  croak.  So  what  happened  in  there?  Air  from  your  lungs  makes  these  two  folds  vibrate  more  than  a  hundred  times  a  second.  Each  time  their  soft  edges  meet.  A  shout  bashes  them  together  extra  hard.  So  the  folds  get  irritated  and  they  swell.  Swollen  folds  can't  vibrate  properly.  So  your  voice  turns  rough,  cracks,  or  disappears.  And  even  a  whisper  strains  them.  With  rest  the  swelling  usually  saddles  within  a  week  or  two.  Your  voice  isn't  gone,  your  folds  are  swollen."
+ },
+ "verdict": "PASS"
+}
