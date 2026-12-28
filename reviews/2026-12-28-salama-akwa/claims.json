@@ -1,0 +1,251 @@
+[
+ {
+  "id": "c1",
+  "text": "أُخذت لقاح النبي ﷺ (غطفان) بذي قرد — narrated as «أغاروا على إبل النبي»",
+  "where": "narration+visual",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4194",
+    "collection": "Sahih al-Bukhari",
+    "number": "4194 (Book 64 #234, باب غزوة ذات القرد)",
+    "grading": "sahih",
+    "supports": "وكانت لقاح رسول الله ﷺ ترعى بذي قرد… قلت من أخذها قال غطفان"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/rZWANGeQ",
+    "collection": "Sahih Muslim",
+    "number": "1806 (Book 32 #159; sunnah.com/urn/244490)",
+    "grading": "sahih",
+    "supports": "فقلت من أخذها قال غطفان"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1807a",
+    "collection": "Sahih Muslim",
+    "number": "1807a (Book 32 #160)",
+    "grading": "sahih",
+    "supports": "فإذا عبد الرحمن الفزاري قد أغار على ظهر رسول الله ﷺ (second raid wording) · في أرض غطفان"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "صرخ ثلاث صرخات: يا صباحاه",
+  "where": "narration+visual",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4194",
+    "collection": "Sahih al-Bukhari",
+    "number": "4194 (Book 64 #234, باب غزوة ذات القرد)",
+    "grading": "sahih",
+    "supports": "فصرخت ثلاث صرخات ـ يا صباحاه ـ فأسمعت ما بين لابتي المدينة"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/rZWANGeQ",
+    "collection": "Sahih Muslim",
+    "number": "1806 (Book 32 #159; sunnah.com/urn/244490)",
+    "grading": "sahih",
+    "supports": "فصرخت ثلاث صرخات يا صباحاه"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "ثم اندفع خلفهم يرميهم بنبله (وكان راميًا)",
+  "where": "narration+visual",
+  "scene": "s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4194",
+    "collection": "Sahih al-Bukhari",
+    "number": "4194 (Book 64 #234, باب غزوة ذات القرد)",
+    "grading": "sahih",
+    "supports": "ثم اندفعت على وجهي حتى أدركتهم… فجعلت أرميهم بنبلي، وكنت راميًا"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/rZWANGeQ",
+    "collection": "Sahih Muslim",
+    "number": "1806 (Book 32 #159; sunnah.com/urn/244490)",
+    "grading": "sahih",
+    "supports": "ثم اندفعت على وجهي حتى أدركتهم بذي قرد… فجعلت أرميهم بنبلي وكنت راميا"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "قال (Salama, not the Prophet): أنا ابن الأكوع، واليوم يوم الرضع",
+  "where": "narration+visual",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4194",
+    "collection": "Sahih al-Bukhari",
+    "number": "4194 (Book 64 #234, باب غزوة ذات القرد)",
+    "grading": "sahih",
+    "supports": "وأقول أنا ابن الأكوع، اليوم يوم الرضع"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/rZWANGeQ",
+    "collection": "Sahih Muslim",
+    "number": "1806 (Book 32 #159; sunnah.com/urn/244490)",
+    "grading": "sahih",
+    "supports": "وأقول أنا ابن الأكوع واليوم يوم الرضع"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1807a",
+    "collection": "Sahih Muslim",
+    "number": "1807a (Book 32 #160)",
+    "grading": "sahih",
+    "supports": "وأقول أنا ابن الأكوع واليوم يوم الرضع"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "أدركهم عند الماء… حتى استنقذ الإبل منهم",
+  "where": "narration+visual",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4194",
+    "collection": "Sahih al-Bukhari",
+    "number": "4194 (Book 64 #234, باب غزوة ذات القرد)",
+    "grading": "sahih",
+    "supports": "حتى أدركتهم وقد أخذوا يستقون من الماء… حتى استنقذت اللقاح منهم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/rZWANGeQ",
+    "collection": "Sahih Muslim",
+    "number": "1806 (Book 32 #159; sunnah.com/urn/244490)",
+    "grading": "sahih",
+    "supports": "وقد أخذوا يسقون من الماء… حتى استنقذت اللقاح منهم"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "قال سلمة: يا نبي الله، قد حميت القوم الماء وهم عطاش، فابعث إليهم الساعة (quoted verbatim, Bukhari wording)",
+  "where": "narration+visual",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4194",
+    "collection": "Sahih al-Bukhari",
+    "number": "4194 (Book 64 #234, باب غزوة ذات القرد)",
+    "grading": "sahih",
+    "supports": "يا نبي الله قد حميت القوم الماء وهم عطاش، فابعث إليهم الساعة"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/rZWANGeQ",
+    "collection": "Sahih Muslim",
+    "number": "1806 (Book 32 #159; sunnah.com/urn/244490)",
+    "grading": "sahih",
+    "supports": "يا نبي الله إني قد حميت القوم الماء وهم عطاش فابعث إليهم الساعة"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "قال النبي ﷺ: يا ابن الأكوع، ملكت فأسجح",
+  "where": "narration+visual",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4194",
+    "collection": "Sahih al-Bukhari",
+    "number": "4194 (Book 64 #234, باب غزوة ذات القرد)",
+    "grading": "sahih",
+    "supports": "يا ابن الأكوع، ملكت فأسجح"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/rZWANGeQ",
+    "collection": "Sahih Muslim",
+    "number": "1806 (Book 32 #159; sunnah.com/urn/244490)",
+    "grading": "sahih",
+    "supports": "يا ابن الأكوع ملكت فأسجح"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/215252",
+    "collection": "Sahih al-Bukhari (dorar sharh)",
+    "number": "3041",
+    "grading": "sahih",
+    "supports": "يا ابن الأكوع ملكت فأسجح (Bukhari 3041)"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "معنى «ملكت فأسجح»: قدرت عليهم فارفق وأحسن العفو (gloss, not a quote of the Prophet ﷺ)",
+  "where": "narration+visual",
+  "scene": "s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/hadith/sharh/215252",
+    "collection": "Sahih al-Bukhari (dorar sharh)",
+    "number": "3041",
+    "grading": "sahih",
+    "supports": "شرح: «أي قدرت عليهم فارفق وأحسن بالعفو ولا تأخذ بالشدة»"
+   },
+   {
+    "type": "lexicon",
+    "url": "https://arabiclexicon.hawramani.com/%D8%B3%D8%AC%D8%AD/",
+    "collection": "al-Nihaya (Ibn al-Athir) + al-Sihah (al-Jawhari) + Lisan al-Arab, entry سجح",
+    "number": "سجح",
+    "grading": "n/a (lexicon)",
+    "supports": "الإسجاح: حسن العفو · ملكت فأسجح: أي قدرت فسهّل وأحسن العفو"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "الراوي والبطل: سلمة بن الأكوع",
+  "where": "narration+visual",
+  "scene": "s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4194",
+    "collection": "Sahih al-Bukhari",
+    "number": "4194 (Book 64 #234, باب غزوة ذات القرد)",
+    "grading": "sahih",
+    "supports": "عن سلمة بن الأكوع… أنا ابن الأكوع"
+   },
+   {
+    "type": "hadith",
+    "url": "https://dorar.net/h/rZWANGeQ",
+    "collection": "Sahih Muslim",
+    "number": "1806 (Book 32 #159; sunnah.com/urn/244490)",
+    "grading": "sahih",
+    "supports": "عن سلمة بن الأكوع"
+   }
+  ]
+ }
+]
