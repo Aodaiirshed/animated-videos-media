@@ -1,0 +1,160 @@
+[
+ {
+  "id": "c1",
+  "where": "label",
+  "scene": "hook",
+  "label": "confirmed",
+  "text": "قصة سامي مثال افتراضي بلا مُقرِض أو علامة: قرض قصير بمئة ورسوم خمسة عشر لكل أسبوعين؛ رسوم 15 لكل 100 لقرض أسبوعين شائعة في قروض يوم الدفع الأمريكية",
+  "sources": [
+   {
+    "type": "regulator (CFPB, Ask CFPB, reviewed Nov 2024)",
+    "url": "https://consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/",
+    "supports": "'A charge of $15 per $100 is common' … 'for a two-week loan'"
+   },
+   {
+    "type": "regulator (FTC consumer advice)",
+    "url": "https://consumer.ftc.gov/node/77512",
+    "supports": "'a fee of $15 per $100' for a typical two-week loan; 'Lenders usually charge from $10 to $30 for every $100 borrowed'"
+   },
+   {
+    "type": "regulator (CFPB factsheet, Jun 2016)",
+    "url": "https://files.consumerfinance.gov/f/documents/Payday_Loans_Highlights_From_CFPB_Research.pdf",
+    "supports": "'median fee … $15 per $100 borrowed, and the median loan term is 14 days'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "where": "narration",
+  "scene": "situation",
+  "label": "confirmed",
+  "text": "القرض يُردّ كاملًا مع الرسوم دفعة واحدة في موعده: 100 + 15 = 115 بعد أسبوعين (حساب افتراضي)",
+  "sources": [
+   {
+    "type": "regulator (CFPB, Ask CFPB)",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-does-it-mean-to-renew-or-roll-over-a-payday-loan-en-1573/",
+    "supports": "rollover example: a $300 loan with a $45 finance charge due at the end of the term"
+   },
+   {
+    "type": "regulator (FTC consumer advice)",
+    "url": "https://consumer.ftc.gov/node/77512",
+    "supports": "$500 loan with a $75 fee due on the due date unless rolled over"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "where": "narration",
+  "scene": "choice",
+  "label": "confirmed",
+  "text": "التمديد (rollover): يدفع الرسوم وحدها فيُمدَّد موعد القرض، ولا تُنقص الرسوم المبلغ الأصلي، وتُفرض رسوم جديدة",
+  "sources": [
+   {
+    "type": "regulator (FTC consumer advice)",
+    "url": "https://consumer.ftc.gov/node/77512",
+    "supports": "'Each time you roll over the loan, the lender will charge you a new fee and you'll still owe the entire original loan amount.'"
+   },
+   {
+    "type": "regulator (CFPB, Ask CFPB)",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-does-it-mean-to-renew-or-roll-over-a-payday-loan-en-1573/",
+    "supports": "'you pay a fee to delay paying back the loan. This fee does not reduce the amount you owe.'"
+   },
+   {
+    "type": "regulator (FTC publication 1079a, Aug 2024)",
+    "url": "https://www.bulkorder.ftc.gov/sites/bulkorder.ftc.gov/files/publications/1079a_paydayloans-508.pdf",
+    "supports": "'you'll still owe the original money you borrowed'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "text": "بعد القرض الأول وست تجديدات تصبح الرسوم 7×15 = 105 > 100 والمبلغ الأصلي ما زال مستحقًا (تحقق بالحساب؛ 6×15 = 90 < 100)",
+  "sources": [
+   {
+    "type": "regulator (CFPB press release, 25 Mar 2014)",
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed",
+    "supports": "with a typical 15 percent fee, 'consumers who take out an initial loan and six renewals will have paid more in fees than the original loan amount'"
+   },
+   {
+    "type": "regulator (FTC consumer advice)",
+    "url": "https://consumer.ftc.gov/node/77512",
+    "supports": "'If you roll over the loan several times, you may pay hundreds of dollars in fees and still owe the original amount you borrowed.'"
+   },
+   {
+    "type": "news (NBC News, Mar 2014)",
+    "url": "https://www.nbcnews.com/business/consumer/most-payday-loans-are-rolled-over-report-finds-n61686",
+    "supports": "'three of five payday loans are made to borrowers whose fee expenses exceeded the initial loan amount'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "text": "وجد مكتب الحماية المالية للمستهلك الأمريكي (CFPB، 2014) أن أربعة من كل خمسة قروض يوم دفع تُجدَّد أو تُمدَّد خلال 14 يومًا",
+  "sources": [
+   {
+    "type": "regulator (CFPB press release, 25 Mar 2014)",
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed",
+    "supports": "'four out of five payday loans are rolled over or renewed within 14 days'"
+   },
+   {
+    "type": "consumer body (Consumers Union / Consumer Reports, 25 Mar 2014)",
+    "url": "https://www.consumerreports.org/media-room/press-releases/2014/03/cu-cfpb-report-puts-a-spotlight-on-need-for-payday-lending-reforms/",
+    "supports": "'four out of five payday loans are rolled over or renewed within 14 days'"
+   },
+   {
+    "type": "news (NBC News, Mar 2014)",
+    "url": "https://www.nbcnews.com/business/consumer/most-payday-loans-are-rolled-over-report-finds-n61686",
+    "supports": "'Four out of five payday loans are renewed or rolled over'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "where": "label",
+  "scene": "mechanism",
+  "label": "confirmed",
+  "text": "تحليل تحريري: القرض يُستحق كاملًا دفعة واحدة، فمن اقترض لنقص المال قد لا يملك المبلغ مع الرسوم بعد أسبوعين، فيجدّد",
+  "sources": [
+   {
+    "type": "regulator (CFPB press release, 25 Mar 2014)",
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed",
+    "supports": "'Only 15 percent of borrowers repay all of their payday debts when due without re-borrowing within 14 days'"
+   },
+   {
+    "type": "regulator (FTC consumer advice)",
+    "url": "https://consumer.ftc.gov/node/77512",
+    "supports": "if you can't repay on the due date the lender may offer to roll the loan over by paying only the fee"
+   },
+   {
+    "type": "news (NBC News, Mar 2014)",
+    "url": "https://www.nbcnews.com/business/consumer/most-payday-loans-are-rolled-over-report-finds-n61686",
+    "supports": "'Only 15 percent of borrowers repay their payday debts when due without re-borrowing within 14 days'"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "text": "نصيحة تحريرية: قبل الاقتراض تأكد أنك تستطيع ردّ المبلغ كله مع الرسوم في موعده، وإلا تكررت الرسوم",
+  "sources": [
+   {
+    "type": "regulator (FTC publication 1079a, Aug 2024)",
+    "url": "https://www.bulkorder.ftc.gov/sites/bulkorder.ftc.gov/files/publications/1079a_paydayloans-508.pdf",
+    "supports": "to roll over you pay the fee due plus a new fee; you still owe the original money"
+   },
+   {
+    "type": "regulator (CFPB, Ask CFPB)",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-does-it-mean-to-renew-or-roll-over-a-payday-loan-en-1573/",
+    "supports": "each rollover fee 'does not reduce the amount you owe'"
+   }
+  ]
+ }
+]

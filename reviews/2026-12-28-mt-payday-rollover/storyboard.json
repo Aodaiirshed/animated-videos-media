@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 6.192,
+  "narration": "قرضُ سامي مئة، ورسومُه خمسةَ عشرَ كلَّ أسبوعين… متى تتجاوزُ الرسومُ القرض؟",
+  "visual": "Frame 0: Sami (≈41% height, worried, mouth open) holds a phone «قرض فوري 100 / اقترض» beside a smoking red car; aligned cards: right «القرض 100 قرض سريع» (gold) vs left «الرسوم 15 كل أسبوعين» (white); loan card pulses on «مئة», fee card on «خمسة», red repeat loop on «أسبوعين», ؟ medallion on «متى», fee card nudges toward the loan on «تتجاوز»."
+ },
+ {
+  "scene": "situation",
+  "t0": 6.192,
+  "t1": 12.858,
+  "narration": "اقترضَها حينَ تعطّلتْ سيّارتُه. وبعدَ أسبوعين، عليه أن يردَّ مئةً وخمسةَ عشرَ دفعةً واحدة.",
+  "visual": "Car shakes and smokes on «تعطلت»; repair bill «فاتورة الإصلاح 100» pops; three coins fly phone → bill, «مدفوعة» stamp; 14-day strip fills on «وبعد أسبوعين», day 14 turns red on «يرد»; formula 100 + 15 = 115 built word by word; «دفعة واحدة» stamp. «مثال افتراضي»."
+ },
+ {
+  "scene": "choice",
+  "t0": 12.858,
+  "t1": 19.358,
+  "narration": "لم يملكْها، فدفعَ الرسومَ وحدَها ومدّدَ القرض. ثمّ تكرّرَ ذلك. فبعدَ كم مرّة؟",
+  "visual": "Two aligned columns on one floor: right «القرض» fixed 100 bar, left «الرسوم» empty. Wallet opens empty (dust) on «يملكها», Sami slumps; first 15 block drops on «وحدها»; «تمديد» stamp on the loan bar on «ومدد»; second block on «ذلك», formula 15 × 2 = 30; 100-line + ؟ marker on «كم»; options 4؟ 6؟ 8؟ only after «مرة» ends."
+ },
+ {
+  "scene": "reveal",
+  "t0": 19.358,
+  "t1": 25.082,
+  "narration": "بعدَ ستِّ تجديدات. سبعُ رسومٍ صارتْ مئةً وخمسة، والمئةُ ما زالتْ عليه.",
+  "visual": "Blocks 3–7 drop one at a time (counter 15 × 3 … × 7) across «ست تجديدات… سبع رسوم»; stack turns red as it crosses the 100 line; «= 105» lands with shake on «مئة وخمسة», «> 100» chip; loan bar outlines red + «ما زالت عليه» badge on «والمئة»; Sami shocked. Source line: 15 × 6 = 90 < 100 · 15 × 7 = 105 > 100."
+ },
+ {
+  "scene": "evidence",
+  "t0": 25.082,
+  "t1": 32.642,
+  "narration": "ووجدتْ هيئةٌ أمريكيّةٌ لحمايةِ المستهلك، أنّ أربعةً من كلِّ خمسةِ قروضٍ كهذه تُجدَّدُ خلالَ أسبوعين.",
+  "visual": "Report folder (shield, 2014) drops; five «قرض 100» cards; four get spinning red renew loops one by one on «أربعة من كل خمسة», fifth a green check on «قروض»; badge «4 من 5»; 14-day clock sweeps on «تجدد خلال أسبوعين». Source: CFPB 25 Mar 2014."
+ },
+ {
+  "scene": "mechanism",
+  "t0": 32.642,
+  "t1": 39.709,
+  "narration": "السِّرّ: القرضُ يُستحَقُّ كاملًا دفعةً واحدة. ومن لم يملكِ المئةَ اليوم، قد لا يملكُ أكثرَ منها بعدَ أسبوعين.",
+  "visual": "Badge «السر»; 14-day strip; red «115» block slams onto day 14 on «كاملا» + «دفعة واحدة» stamp; then cut to aligned price tags: right «اليوم 100» (white) vs left «بعد أسبوعين 115» (red, bigger); Sami (0.9 scale) holds his empty wallet. Source: CFPB 2014 only 15% repay when due without re-borrowing."
+ },
+ {
+  "scene": "payoff",
+  "t0": 39.709,
+  "t1": 45.884,
+  "narration": "فقبلَ أن تقترض، اسألْ: هل أستطيعُ ردَّ المبلغِ كلِّه في موعدِه؟ وإلّا، فالرسومُ ستتكرّر.",
+  "visual": "Question «هل أستطيع ردّ المبلغ كله في موعده؟»; Sami (0.92) reaches toward a big loan phone; «115» + calendar «14» appear on «كله / موعده»; on «وإلا» a ring of red 15 coins orbits the phone, Sami pulls his hand back, the «اقترض» button greys out on «ستتكرر»."
+ },
+ {
+  "scene": "outro",
+  "t0": 45.884,
+  "t1": 49.7,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي»; Sami keeps his wallet; greyed loan phone stamped «ليس الآن»; slogan words light up; gold flash on «الثمن»."
+ }
+]

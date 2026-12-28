@@ -33,6 +33,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-25 | 26 | خصمانِ أم خصمٌ واحد… أيُّهما أرخصُ لمعطفِ سامي؟ (exploratory: stacked discounts 50% + extra 20% = 60%; no GPT pitch left) | stacked-discount | reviews/2026-12-25-mt-stacked-discount |
 | 2026-12-26 | 27 | خمسونَ بالمئةِ مجانًا أم خصمُ خمسةٍ وثلاثين… أيُّهما أرخص؟ (exploratory: bonus pack +50% = 33% off vs 35% discount; no GPT pitch left) | bonus-pack | reviews/2026-12-26-mt-bonus-pack |
 | 2026-12-27 | 28 | اشتراكٌ بسبعين أم عشرةٌ لكلِّ زيارة… أيُّهما أرخصُ لسامي؟ (exploratory: gym flat monthly fee vs pay-per-visit, cost per actual visit; no GPT pitch left) | gym-pass | reviews/2026-12-27-mt-gym-pass |
+| 2026-12-28 | 29 | قرضُ سامي مئة، ورسومُه خمسةَ عشرَ كلَّ أسبوعين… متى تتجاوزُ الرسومُ القرض؟ (exploratory: short-term loan rollovers, fee repeats while the principal stays; no GPT pitch left) | payday-rollover | reviews/2026-12-28-mt-payday-rollover |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟
