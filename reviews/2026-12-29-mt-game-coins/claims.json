@@ -1,0 +1,34 @@
+[
+ {"id":"c1","where":"label","scene":"hook","label":"confirmed",
+  "text":"قصة سامي مثال افتراضي بلا لعبة أو شركة مسمّاة: زي بـ800 عملة، 100 عملة = دولار، حزم من 500 فقط. بيع العملات الافتراضية في حزم ثابتة قد يجبر اللاعب على شراء أكثر من حاجته",
+  "sources":[
+   {"type":"consumer body (BEUC complaint to the Commission and CPC network, 12 Sep 2024)","url":"https://www.beuc.eu/game-over","supports":"'the need to buy extra currency in bundles pushes consumers to spend more'"},
+   {"type":"law-firm summary of CPC Key Principle 3 (Reed Smith, 27 Mar 2025)","url":"https://www.reedsmith.com/articles/qas-on-the-eu-consumer-protection-authorities-joint-guidance-paper/","supports":"'Practices that force consumers to purchase unwanted in-game virtual currency should be avoided.'"}
+  ]},
+ {"id":"c2","where":"narration","scene":"reveal","label":"confirmed",
+  "text":"حساب افتراضي: 800 عملة = 8 دولارات؛ حزمتان من 500 = 1000 عملة = 10 دولارات؛ الباقي 200 عملة = 2 دولار",
+  "sources":[
+   {"type":"arithmetic (code-checked)","url":"local:python","supports":"800/100=8; 2*500=1000; 1000/100=10; 1000-800=200"},
+   {"type":"consumer body (BEUC, Sep 2024)","url":"https://www.beuc.eu/game-over","supports":"'Consumers cannot see the real cost of digital items, leading to overspending'"}
+  ]},
+ {"id":"c3","where":"narration","scene":"evidence","label":"confirmed",
+  "text":"في 2025 (21 مارس) أصدرت شبكة هيئات حماية المستهلك الأوروبية (CPC) مبادئ غير ملزمة: أن يُعرض سعر المحتوى داخل اللعبة بالمال الحقيقي أيضًا، وألا تُصمَّم الألعاب لتجبر المستهلك على إنفاق مال حقيقي على عملات أكثر من حاجته",
+  "sources":[
+   {"type":"law-firm summary (Reed Smith, 27 Mar 2025, citing Commission press release 21 Mar 2025)","url":"https://www.reedsmith.com/articles/qas-on-the-eu-consumer-protection-authorities-joint-guidance-paper/","supports":"'the price should also be indicated in real-world money'; 'Traders should not design video games in ways that force the consumers to spend more real-world money on in-game currency than they need'"},
+   {"type":"law-firm summary (Bird & Bird, 2025)","url":"https://www.twobirds.com/en/insights/2025/european-move-towards-protecting-users-from-harmful-practices-in-video-games-eu-consumer-protection","supports":"'any item sold in in-game shops must show both in-game currency and real-world currency'; 'consumers should be able to choose the specific amount of in-game currency to be purchased'"},
+   {"type":"law-firm summary (Linklaters, 27 Mar 2025)","url":"https://techinsights.linklaters.com/post/102k6t4/game-changer-eu-introduces-consumer-protection-guidance-for-in-game-virtual-curr","supports":"CPC Network 'introduced 7 new principles'; inform players about the value of every in-game purchase in 'real world' money"}
+  ]},
+ {"id":"c4","where":"label","scene":"mechanism","label":"confirmed",
+  "text":"رأي تحريري مدعوم: العملة الافتراضية تُخفي السعر الحقيقي، والعملات الباقية تدفع إلى شراء جديد",
+  "sources":[
+   {"type":"consumer body (BEUC, Sep 2024)","url":"https://www.beuc.eu/game-over","supports":"'Consumers cannot see the real cost of digital items'; bundles push consumers to spend more"},
+   {"type":"news (Euronews, 12 Sep 2024)","url":"https://www.euronews.com/2024/09/12/real-life-money-for-in-game-products-eu-consumers-group-files-complaints","supports":"BEUC 'recommends using real-life currency to help users better understand the amount of money being spent'"},
+   {"type":"law-firm summary of CPC Key Principle 2 (Reed Smith)","url":"https://www.reedsmith.com/articles/qas-on-the-eu-consumer-protection-authorities-joint-guidance-paper/","supports":"'Practices obscuring the cost of in-game digital content and services should be avoided.'"}
+  ]},
+ {"id":"c5","where":"label","scene":"payoff","label":"confirmed",
+  "text":"نصيحة: حوّل سعر العملات إلى مال حقيقي واحسب ما سيبقى قبل الشراء",
+  "sources":[
+   {"type":"consumer body (BEUC)","url":"https://www.beuc.eu/game-over","supports":"'In-game purchases should always be displayed in real currency.'"},
+   {"type":"law-firm summary (Bird & Bird)","url":"https://www.twobirds.com/en/insights/2025/european-move-towards-protecting-users-from-harmful-practices-in-video-games-eu-consumer-protection","supports":"consumers should be able to choose the specific amount of currency purchased"}
+  ]}
+]
