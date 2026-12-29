@@ -1,0 +1,324 @@
+[
+ {
+  "id": "c1",
+  "text": "Lips chap in cold, dry winter air while the rest of the face often doesn't (lips more vulnerable)",
+  "where": "narration+visual",
+  "scene": "hook,wind,loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/22005-chapped-lips",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, chapped lips; reviewed 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "wintertime can be especially brutal on your lips when the air is cold and dry"
+   },
+   {
+    "url": "https://health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
+    "type": "institution",
+    "study_type": "university medical centre article (Ohio State Wexner)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Lips have no oil glands and lose water faster than the rest of your facial skin."
+   },
+   {
+    "url": "https://www.uwhealth.org/news/help-for-chapped-and-dry-lips",
+    "type": "institution",
+    "study_type": "university health system article (UW Health)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "especially common in cold, dry weather"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Cheek/facial skin has oil glands whose oil helps seal water in (shown as oil coating the surface)",
+  "where": "narration+visual",
+  "scene": "cheek",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.uwhealth.org/news/help-for-chapped-and-dry-lips",
+    "type": "institution",
+    "study_type": "university health system article (UW Health)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "the lips have fewer oil glands that help protect from dehydration"
+   },
+   {
+    "url": "https://www.livescience.com/health/anatomy/why-do-lips-get-so-chapped-in-winter",
+    "type": "institution",
+    "study_type": "science journalism quoting a physician + citing StatPearls",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Your lips also have fewer oil glands compared to other parts of the body"
+   },
+   {
+    "url": "https://health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
+    "type": "institution",
+    "study_type": "university medical centre article (Ohio State Wexner)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Lips have no oil glands and lose water faster than the rest of your facial skin."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Lips have almost no oil glands",
+  "where": "narration+label",
+  "scene": "lips",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/22005-chapped-lips",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, chapped lips; reviewed 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "your lips don't contain any oil glands"
+   },
+   {
+    "url": "https://health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
+    "type": "institution",
+    "study_type": "university medical centre article (Ohio State Wexner)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Lips have no oil glands"
+   },
+   {
+    "url": "https://www.upmc.com/healthbeat/skin-care/chapped-lips-treatment",
+    "type": "institution",
+    "study_type": "health system article (UPMC HealthBeat)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "our lips lack oil glands and can't produce moisture"
+   },
+   {
+    "url": "https://www.uwhealth.org/news/help-for-chapped-and-dry-lips",
+    "type": "institution",
+    "study_type": "university health system article (UW Health)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "the lips have fewer oil glands"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Lip skin is far thinner than cheek/facial skin",
+  "where": "narration+visual",
+  "scene": "lips",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/22005-chapped-lips",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, chapped lips; reviewed 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "The skin on your lips is thinner and more sensitive than the skin on the rest of your body."
+   },
+   {
+    "url": "https://www.uwhealth.org/news/help-for-chapped-and-dry-lips",
+    "type": "institution",
+    "study_type": "university health system article (UW Health)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "the skin of the lips is really thin compared to other parts of the body"
+   },
+   {
+    "url": "https://www.livescience.com/health/anatomy/why-do-lips-get-so-chapped-in-winter",
+    "type": "institution",
+    "study_type": "science journalism quoting a physician + citing StatPearls",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "the cellular layers of skin on your face are up to six times thicker than found on your lips"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Cold, dry air pulls water out of the lips (they lose water faster)",
+  "where": "narration+visual",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
+    "type": "institution",
+    "study_type": "university medical centre article (Ohio State Wexner)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "lose water faster than the rest of your facial skin"
+   },
+   {
+    "url": "https://www.livescience.com/health/anatomy/why-do-lips-get-so-chapped-in-winter",
+    "type": "institution",
+    "study_type": "science journalism quoting a physician + citing StatPearls",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "This continuous exposure to dry air dehydrates the delicate skin of the lips"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/22005-chapped-lips",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, chapped lips; reviewed 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "when the air is cold and dry"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Dry lips peel and crack",
+  "where": "narration+label",
+  "scene": "crack",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/22005-chapped-lips",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, chapped lips; reviewed 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Cracking skin; Peeling skin"
+   },
+   {
+    "url": "https://health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
+    "type": "institution",
+    "study_type": "university medical centre article (Ohio State Wexner)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "chapped lips can start to peel, become inflamed and feel sore"
+   },
+   {
+    "url": "https://www.livescience.com/health/anatomy/why-do-lips-get-so-chapped-in-winter",
+    "type": "institution",
+    "study_type": "science journalism quoting a physician + citing StatPearls",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "causing it to crack, peel and bleed"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Licking makes lips drier: saliva evaporates and leaves lips drier",
+  "where": "narration+visual",
+  "scene": "lick,saliva",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.upmc.com/healthbeat/skin-care/chapped-lips-treatment",
+    "type": "institution",
+    "study_type": "health system article (UPMC HealthBeat)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "saliva worsens the problem over time, leaving the lips drier after it evaporates"
+   },
+   {
+    "url": "https://health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
+    "type": "institution",
+    "study_type": "university medical centre article (Ohio State Wexner)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "frequent lip licking actually causes more irritation and worsens dryness"
+   },
+   {
+    "url": "https://www.livescience.com/health/anatomy/why-do-lips-get-so-chapped-in-winter",
+    "type": "institution",
+    "study_type": "science journalism quoting a physician + citing StatPearls",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "the dried saliva removes the natural oily protective layer"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Saliva contains digestive enzymes that irritate the thin lip skin",
+  "where": "narration+label",
+  "scene": "enzyme",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
+    "type": "institution",
+    "study_type": "university medical centre article (Ohio State Wexner)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Saliva also may be somewhat acidic and contain some digestive enzymes that can aggravate the already-thin lip barrier"
+   },
+   {
+    "url": "https://www.livescience.com/health/anatomy/why-do-lips-get-so-chapped-in-winter",
+    "type": "institution",
+    "study_type": "science journalism quoting a physician + citing StatPearls",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "digestive enzymes, such as amylase ... lipase"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Lips can't produce/hold their own moisture",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.upmc.com/healthbeat/skin-care/chapped-lips-treatment",
+    "type": "institution",
+    "study_type": "health system article (UPMC HealthBeat)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "can't produce moisture"
+   },
+   {
+    "url": "https://health.osu.edu/health/skin-and-body/kiss-chapped-lips-goodbye",
+    "type": "institution",
+    "study_type": "university medical centre article (Ohio State Wexner)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "Lips have no oil glands and lose water faster"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "On-screen card: 'Cracks not healing after a few weeks, swelling or pus? Talk to a doctor.'",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/22005-chapped-lips",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, chapped lips; reviewed 2024)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "If you treat your chapped lips and they get worse or don't improve for more than a few weeks, visit your healthcare provider"
+   },
+   {
+    "url": "https://www.upmc.com/healthbeat/skin-care/chapped-lips-treatment",
+    "type": "institution",
+    "study_type": "health system article (UPMC HealthBeat)",
+    "sample": "n/a",
+    "year": 2026,
+    "supports": "persistent cracks, bleeding, or signs of infection, such as swelling or pus"
+   },
+   {
+    "url": "https://www.uwhealth.org/news/help-for-chapped-and-dry-lips",
+    "type": "institution",
+    "study_type": "university health system article (UW Health)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "sores that won't heal, that's when it is time to check with your doctor"
+   }
+  ]
+ }
+]

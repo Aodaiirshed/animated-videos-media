@@ -185,3 +185,10 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2026-12-28 · for channel/topics-covered.md
 | 2026-12-28 | WonderSynapse | Why shouting makes you lose your voice (air makes the two vocal folds vibrate >100 times a second, edges meet each cycle; shouting bashes them together harder → irritated and swollen (acute laryngitis from vocal strain) → swollen folds can't vibrate properly → hoarse/croaky/lost voice; even whispering strains them; usually settles in 1–2 weeks with rest; care card: hoarse >2 weeks or trouble breathing) | videos/2026-12-28/wonder-lost-voice.mp4 |
+
+## 2026-12-29 · for channel/autopilot-log.md
+| 2026-12-29 15:50 | WONDER | chapped-lips | Your lips crack. Your cheeks don't. | V3; TOPIC: chapped lips in winter (cheek oil glands seal water in + thick outer layer; lips almost no oil glands + thin skin → cold dry air pulls water out → dry, peel, crack; licking: spit evaporates → drier, digestive enzymes irritate) 75/100; HOOK: contradiction; HOOKTEST: symptom; QC: 85 (hook 8.5, accuracy 9, no hard fails; qc_gate PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked 19.1 dB under, crack/wind/plop/lick/hiss/chime SFX, −14.0 LUFS; VOICE: Gemini Kore $0.0088 (1 take, no fallback); LEN 41.8 s; FRAME0 rose alpenglow + cherry beanie, lower lip splitting on a lit face; RETENTION test: cause in motion before terms (no "sebaceous" spoken) + face inset through the section; GPT review: none pending | YT JpXvZCMCBI8 (vidIQ slot 3/3, public at 18:00) + TikTok + IG scheduled 16:00 UTC | 67924950-30a2-4c0d-a2a3-30f63d12846d | loop ending |
+
+## 2026-12-29 · for channel/topics-covered.md
+| 2026-12-29 | WonderSynapse | Why lips crack in winter but cheeks don't (cheek skin: oil glands opening into hair follicles keep coating it and sealing water in, thick outer layer; lips: almost no oil glands and much thinner skin, so cold, dry air pulls water out → dry, peel, crack; twist: licking leaves lips drier as saliva evaporates, and saliva's digestive enzymes irritate the thin skin; care card: cracks not healing after a few weeks, swelling or pus) | videos/2026-12-29/wonder-chapped-lips.mp4 |
+

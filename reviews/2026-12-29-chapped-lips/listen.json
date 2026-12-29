@@ -1,0 +1,27 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 40.95,
+ "words": 111,
+ "wpm": 162.6,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.018,
+  "changed": [
+   {
+    "script": "on to",
+    "heard": "onto"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Your  lips  crack.  Your  cheeks  don't.  Same  face,  same  freezing  wind.  So  why  only  your  lips?  Zoom  into  your  cheek.  Tiny  glands  keep  coating  it  in  oil,  sealing  the  water  in.  Now  your  lips.  Almost  no  oil  glands.  And  skin  far  thinner  than  your  cheek.  So  cold,  dry  air  pulls  the  water  straight  out  of  them.  They  dry  out,  peel,  and  crack  open.  So  you  lick  them.  Big  mistake.  Spit  evaporates  fast  and  leaves  your  lips  even  drier  than  before.  Plus,  it  carries  digestive  enzymes  that  irritate  that  thin  skin.  Your  lips  can't  hold  onto  their  own  water.  Winter  steals  it.  That's  why  your  lips  crack  and  your  cheeks  don't."
+ },
+ "verdict": "PASS"
+}
