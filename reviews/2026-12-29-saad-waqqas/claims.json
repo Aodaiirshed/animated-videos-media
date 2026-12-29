@@ -1,0 +1,184 @@
+[
+ {
+  "id": "c1",
+  "text": "أقسمت أم سعد ألا تأكل ولا تشرب حتى يكفر بدينه",
+  "where": "narration+visual",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1748c",
+    "collection": "Sahih Muslim",
+    "number": "1748c (Book 44 #68, فضائل سعد بن أبي وقاص)",
+    "grading": "sahih",
+    "supports": "حلفت أم سعد أن لا تكلمه أبدا حتى يكفر بدينه ولا تأكل ولا تشرب"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/adab:24",
+    "collection": "al-Adab al-Mufrad (al-Bukhari)",
+    "number": "24 (باب بر الوالد المشرك)",
+    "grading": "sahih",
+    "supports": "كانت أمي حلفت أن لا تأكل ولا تشرب حتى أفارق محمدا",
+    "grader": "al-Albani"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-16273.html",
+    "collection": "Sunan al-Tirmidhi",
+    "number": "3189 (تفسير سورة العنكبوت)",
+    "grading": "sahih",
+    "supports": "حتى أموت أو تكفر… لا تأكل ولا تشرب",
+    "grader": "al-Albani"
+   },
+   {
+    "type": "classical",
+    "url": "https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0246AhmadDawraqi/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shia001919-ara1",
+    "collection": "Musnad Sa'd ibn Abi Waqqas (al-Dawraqi)",
+    "number": "43 (Shu'ba–Simak–Mus'ab ibn Sa'd)",
+    "supports": "والله لا آكل طعاما ولا أشرب شرابا حتى تشرك بالله",
+    "note": "Musnad Sa'd, same Simak–Mus'ab chain as Muslim 1748; corroborates wording, not graded here"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "وألا تكلمه أبدا؛ وقالت: زعمت أن الله وصاك بوالديك وأنا أمك وأنا آمرك بهذا (lafz Muslim; meaning also in Tirmidhi and Dawraqi)",
+  "where": "narration",
+  "scene": "s2",
+  "label": "sahih",
+  "quote_who": "أم سعد",
+  "quote_when": "in Makkah, after Sa'd embraced Islam",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1748c",
+    "collection": "Sahih Muslim",
+    "number": "1748c (Book 44 #68, فضائل سعد بن أبي وقاص)",
+    "grading": "sahih",
+    "supports": "قالت زعمت أن الله وصاك بوالديك وأنا أمك وأنا آمرك بهذا"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-16273.html",
+    "collection": "Sunan al-Tirmidhi",
+    "number": "3189 (تفسير سورة العنكبوت)",
+    "grading": "sahih",
+    "supports": "أليس قد أمر الله بالبر",
+    "grader": "al-Albani"
+   },
+   {
+    "type": "classical",
+    "url": "https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0246AhmadDawraqi/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shia001919-ara1",
+    "collection": "Musnad Sa'd ibn Abi Waqqas (al-Dawraqi)",
+    "number": "43 (Shu'ba–Simak–Mus'ab ibn Sa'd)",
+    "supports": "أليس قد أمر الله بصلة الرحم",
+    "note": "Musnad Sa'd, same Simak–Mus'ab chain as Muslim 1748; corroborates wording, not graded here"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "مكثت ثلاثا حتى غشي عليها من الجهد (three days + fainting: Muslim 1748c wording; the prolonged refusal to the point of being force-fed is in Tirmidhi 3189 and Dawraqi 43)",
+  "where": "narration+visual",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1748c",
+    "collection": "Sahih Muslim",
+    "number": "1748c (Book 44 #68, فضائل سعد بن أبي وقاص)",
+    "grading": "sahih",
+    "supports": "مكثت ثلاثا حتى غشي عليها من الجهد"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-16273.html",
+    "collection": "Sunan al-Tirmidhi",
+    "number": "3189 (تفسير سورة العنكبوت)",
+    "grading": "sahih",
+    "supports": "فكانوا إذا أرادوا أن يطعموها شجروا فاها",
+    "grader": "al-Albani"
+   },
+   {
+    "type": "classical",
+    "url": "https://raw.githubusercontent.com/OpenITI/0250AH/master/data/0246AhmadDawraqi/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas/0246AhmadDawraqi.MusnadSacdIbnAbiWaqqas.Shia001919-ara1",
+    "collection": "Musnad Sa'd ibn Abi Waqqas (al-Dawraqi)",
+    "number": "43 (Shu'ba–Simak–Mus'ab ibn Sa'd)",
+    "supports": "فامتنعت من الطعام والشراب حتى جعلوا يشجرون فاها بالعصا",
+    "note": "Musnad Sa'd, same Simak–Mus'ab chain as Muslim 1748; corroborates wording, not graded here"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "نزل فيه قرآن: لقمان 31:15 «وإن جاهداك على أن تشرك بي ما ليس لك به علم فلا تطعهما وصاحبهما في الدنيا معروفا»",
+  "where": "narration+visual",
+  "scene": "s4-s5,s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1748c",
+    "collection": "Sahih Muslim",
+    "number": "1748c (Book 44 #68, فضائل سعد بن أبي وقاص)",
+    "grading": "sahih",
+    "supports": "فأنزل الله… وإن جاهداك على أن تشرك بي… وفيها وصاحبهما في الدنيا معروفا"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/adab:24",
+    "collection": "al-Adab al-Mufrad (al-Bukhari)",
+    "number": "24 (باب بر الوالد المشرك)",
+    "grading": "sahih",
+    "supports": "فلا تطعهما وصاحبهما في الدنيا معروفا",
+    "grader": "al-Albani"
+   },
+   {
+    "type": "quran",
+    "url": "https://quran.com/31/15",
+    "collection": "Qur'an",
+    "number": "Luqman 31:15",
+    "grading": "quran",
+    "supports": "exact ayah text, Luqman 31:15"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "لم يترك سعد دينه (implicit in every version: the oath failed and the verse was revealed about him)",
+  "where": "visual",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:1748c",
+    "collection": "Sahih Muslim",
+    "number": "1748c (Book 44 #68, فضائل سعد بن أبي وقاص)",
+    "grading": "sahih",
+    "supports": "فجعلت تدعو على سعد فأنزل الله"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/adab:24",
+    "collection": "al-Adab al-Mufrad (al-Bukhari)",
+    "number": "24 (باب بر الوالد المشرك)",
+    "grading": "sahih",
+    "supports": "نزلت في أربع آيات",
+    "grader": "al-Albani"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-16273.html",
+    "collection": "Sunan al-Tirmidhi",
+    "number": "3189",
+    "grading": "sahih",
+    "grader": "al-Albani",
+    "supports": "فنزلت هذه الآية: ووصينا الإنسان بوالديه حسنا وإن جاهداك"
+   }
+  ]
+ }
+]

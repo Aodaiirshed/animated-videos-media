@@ -1,0 +1,263 @@
+{
+ "video": "/home/claude/eng/sahaba/out/sahaba-46-waqqas.mp4",
+ "channel": "daftarnoor",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 43.1,
+  "video_duration": 43.1,
+  "audio_duration": 43.1,
+  "has_audio": true
+ },
+ "first_frame": {
+  "f0_mean": 60.82060241699219,
+  "f0_std": 33.440242767333984,
+  "f05_mean": 69.80313110351562,
+  "f0_to_05_diff": 13.984752655029297
+ },
+ "beats": {
+  "beats": [
+   0.25,
+   1.5,
+   2.0,
+   2.75,
+   3.25,
+   3.75,
+   4.5,
+   5.5,
+   6.25,
+   7.75,
+   8.25,
+   8.75,
+   11.0,
+   12.0,
+   12.5,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   16.25,
+   16.75,
+   18.0,
+   18.5,
+   19.25,
+   21.25,
+   21.75,
+   22.25,
+   25.75,
+   26.75,
+   27.25,
+   27.75,
+   28.25,
+   28.75,
+   29.75,
+   30.5,
+   31.0,
+   32.0,
+   34.75,
+   35.25,
+   35.75,
+   37.75,
+   38.25,
+   38.75,
+   40.0,
+   42.0,
+   42.5
+  ],
+  "max_gap_s": 3.5,
+  "max_gap_at_s": 22.25,
+  "beats_per_10s": 10.7,
+  "gaps_over_limit": 1,
+  "mean_motion": 4.62,
+  "caption_rows_masked": [
+   6
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.3,
+  "true_peak_db": -1.4,
+  "lra": 2.8
+ },
+ "silences": [],
+ "gates": [
+  {
+   "gate": "format_1080x1920_30fps",
+   "pass": true,
+   "hard": true,
+   "value": "1080x1920@30.00",
+   "expect": "1080x1920@30"
+  },
+  {
+   "gate": "duration_hard",
+   "pass": true,
+   "hard": true,
+   "value": 43.1,
+   "expect": [
+    22,
+    62
+   ]
+  },
+  {
+   "gate": "duration_nominal",
+   "pass": true,
+   "hard": false,
+   "value": 43.1,
+   "expect": [
+    25,
+    55
+   ]
+  },
+  {
+   "gate": "first_frame_not_dark_or_empty",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "mean": 60.8,
+    "std": 33.4
+   },
+   "expect": "mean>=10, std>=12 (0-255)"
+  },
+  {
+   "gate": "first_frame_bright_enough",
+   "pass": true,
+   "hard": false,
+   "value": 60.8,
+   "expect": "mean luma >=25: a dim frame 0 reads as empty in a bright feed"
+  },
+  {
+   "gate": "no_fade_in_on_frame0",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "f0": 60.8,
+    "t0.5": 69.8
+   },
+   "expect": "frame0 luma >= 60% of luma at 0.5 s"
+  },
+  {
+   "gate": "motion_in_first_0.5s",
+   "pass": true,
+   "hard": false,
+   "value": 13.98,
+   "expect": ">=2.0 mean abs diff"
+  },
+  {
+   "gate": "no_black_frames",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "none >=0.25 s"
+  },
+  {
+   "gate": "no_frozen_video_2s",
+   "pass": true,
+   "hard": true,
+   "value": [],
+   "expect": "no freeze >=2 s"
+  },
+  {
+   "gate": "no_tiled_glitch_frames",
+   "pass": true,
+   "hard": true,
+   "value": {
+    "frames": [],
+    "count": 0,
+    "times_s": []
+   },
+   "expect": "no frame rendered as a grid of small copies (render with --concurrency=1)"
+  },
+  {
+   "gate": "visual_beat_cadence",
+   "pass": false,
+   "hard": false,
+   "value": {
+    "max_gap_s": 3.5,
+    "at_s": 22.25,
+    "beats_per_10s": 10.7
+   },
+   "expect": "new beat at least every 3.0 s"
+  },
+  {
+   "gate": "audio_present",
+   "pass": true,
+   "hard": true,
+   "value": true,
+   "expect": true
+  },
+  {
+   "gate": "audio_video_in_sync",
+   "pass": true,
+   "hard": true,
+   "value": 0.0,
+   "expect": "|a-v| <= 0.25 s"
+  },
+  {
+   "gate": "loudness_-14_lufs",
+   "pass": true,
+   "hard": true,
+   "value": -14.3,
+   "expect": [
+    -15.0,
+    -13.0
+   ]
+  },
+  {
+   "gate": "true_peak",
+   "pass": true,
+   "hard": true,
+   "value": -1.4,
+   "expect": "<= -1.0 dBTP"
+  },
+  {
+   "gate": "no_long_silence",
+   "pass": true,
+   "hard": false,
+   "value": [],
+   "expect": "no silence >1.4 s before the tail"
+  },
+  {
+   "gate": "narration_pace_wpm",
+   "pass": true,
+   "hard": false,
+   "value": 115.3,
+   "expect": [
+    110,
+    165
+   ]
+  }
+ ],
+ "hard_fail": [],
+ "soft_warn": [
+  "visual_beat_cadence"
+ ],
+ "auto_score": 95.0,
+ "verdict": "PASS",
+ "contact_sheet": {
+  "path": "/home/claude/work/waqqas/sheet.png",
+  "times_s": [
+   0.0,
+   6.47,
+   10.78,
+   15.08,
+   19.4,
+   23.71,
+   28.02,
+   32.33,
+   36.64,
+   40.95
+  ]
+ },
+ "comparison": {
+  "reference": "videos/v3/DaftarNoor_FatimaAlFihri_v2.mp4",
+  "regressions": [],
+  "deltas": {
+   "auto_score": 20.0,
+   "beats_per_10s": 1.01,
+   "max_beat_gap_s": 0.25,
+   "integrated_lufs": 1.1,
+   "duration_s": -12.67
+  },
+  "verdict": "OK"
+ }
+}
