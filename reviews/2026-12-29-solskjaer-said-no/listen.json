@@ -1,0 +1,86 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 40.78,
+ "words": 99,
+ "wpm": 145.7,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Solskjær, Forest, Sheringham (listen to these spans)"
+ ],
+ "asr": {
+  "model": "base",
+  "wer": 0.172,
+  "changed": [
+   {
+    "script": "solskjær",
+    "heard": "solshar"
+   },
+   {
+    "script": "chairmen",
+    "heard": "chairman"
+   },
+   {
+    "script": "forest",
+    "heard": "forced"
+   },
+   {
+    "script": "eightone",
+    "heard": "eight one"
+   },
+   {
+    "script": "ninety",
+    "heard": "90"
+   },
+   {
+    "script": "bayern",
+    "heard": "byron"
+   },
+   {
+    "script": "onenil",
+    "heard": "1 0"
+   },
+   {
+    "script": "sheringham equalises",
+    "heard": "sharing him equalizes"
+   },
+   {
+    "script": "sheringham",
+    "heard": "sharing him"
+   },
+   {
+    "script": "solskjær",
+    "heard": "solshar"
+   },
+   {
+    "script": "twoone",
+    "heard": "2 1"
+   }
+  ],
+  "names_checked": [
+   "Ole",
+   "Gunnar",
+   "Solskjær",
+   "Alex",
+   "Ferguson",
+   "Forest",
+   "Champions",
+   "League",
+   "Barcelona",
+   "Munich",
+   "Sheringham",
+   "United"
+  ],
+  "names_not_heard": [
+   "Solskjær",
+   "Forest",
+   "Sheringham"
+  ],
+  "transcript": "United  agreed  to  sell  Ole  Gunnar  Solshar,  and  he  said,  no.  Tottenham  bid  five  and  a  half  million  pounds.  Both  chairman  said  yes,  but  Alex  Ferguson  called  him  in  and  asked  him  to  stay.  So  he  stayed  on  the  bench.  Nottingham  forced  away.  He  comes  off  the  bench  late  and  scores  four,  United  win  eight -one.  Then  the  Champions  League  final  in  Barcelona,  90  minutes  gone,  Byron  Munich  lead  1 -0.  Beckham's  corner,  Teddy  sharing  him  equalizes.  Another  corner,  sharing  him  heads  it  on,  and  Solshar,  the  striker  United  almost  sold,  wins  it.  2 -1  United  win  the  treble,  all  because  he  said  no."
+ },
+ "verdict": "FAIL"
+}

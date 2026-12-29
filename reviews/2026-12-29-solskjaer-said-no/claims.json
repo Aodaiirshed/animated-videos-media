@@ -1,0 +1,179 @@
+[
+ {
+  "id": "c1",
+  "text": "Manchester United accepted/agreed Tottenham's £5.5m bid for Solskjær in 1998 (both chairmen, Martin Edwards and Alan Sugar, agreed the fee)",
+  "where": "narration",
+  "scene": "hook/fax",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.90min.com/posts/ole-gunnar-solskjaer-reveals-almost-leaving-man-utd-tottenham-liverpool-interest",
+    "type": "news (90min, 8 Mar 2024, Solskjær on Stick to Football)",
+    "supports": "\"I have a signed fax between Alan Sugar and Martin Edwards, £5.5m, it was all agreed\""
+   },
+   {
+    "url": "https://www.pressreader.com/uk/sunday-mirror/20190113/283300343707202",
+    "type": "news (Sunday Mirror interview, 13 Jan 2019)",
+    "supports": "chairmen had agreed a £5.5million fee"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/news/ole-gunnar-solskjaer-admits-he-is-still-scared-of-former-manchester-united-manager-sir-alex-ferguson-to-this-day",
+    "type": "news (FourFourTwo, 5 Apr 2024)",
+    "supports": "\"have put a bid in for £5.5 million, Martin Edwards has said yes\" (Solskjær recalling Ferguson)"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Solskjær turned the move down after Alex Ferguson called him in and asked him to stay (paraphrase, no quote spoken)",
+  "where": "narration",
+  "scene": "decision/ferguson",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.90min.com/posts/ole-gunnar-solskjaer-reveals-almost-leaving-man-utd-tottenham-liverpool-interest",
+    "type": "news (90min, 8 Mar 2024, Solskjær on Stick to Football)",
+    "supports": "\"I said no because the gaffer actually asked me to stay.\""
+   },
+   {
+    "url": "https://www.pressreader.com/uk/sunday-mirror/20190113/283300343707202",
+    "type": "news (Sunday Mirror interview, 13 Jan 2019)",
+    "supports": "Ferguson called me into his office ... I didn't really want to go"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/news/ole-gunnar-solskjaer-admits-he-is-still-scared-of-former-manchester-united-manager-sir-alex-ferguson-to-this-day",
+    "type": "news (FourFourTwo, 5 Apr 2024)",
+    "supports": "\"after I turned Tottenham down ... to stay at United\""
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "He stayed as a substitute (bench) — came on as a sub at Forest and in the final",
+  "where": "narration",
+  "scene": "bench",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/features/20-years-solskjaers-four-goal-haul-forest-and-9-more-great-solo-goal-rushes",
+    "type": "feature (FourFourTwo, 6 Feb 2019)",
+    "supports": "introduced as a late substitute, 18 minutes on the field"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nottingham_Forest_1%E2%80%938_Manchester_United",
+    "type": "encyclopedia (Wikipedia)",
+    "supports": "Yorke was replaced by Solskjær in the 72nd minute"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/8620802/treble-of-1999",
+    "type": "news (Sky Sports)",
+    "supports": "substitutes Sheringham and Solskjær"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Nottingham Forest 1–8 Manchester United, City Ground, 6 Feb 1999: Solskjær came off the bench late and scored four (on-screen: FOREST 1–8 UNITED, 6 FEB 1999, 4 ball icons)",
+  "where": "narration+label",
+  "scene": "forest",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nottingham_Forest_1%E2%80%938_Manchester_United",
+    "type": "encyclopedia (Wikipedia)",
+    "supports": "8-1 away win; Solskjær 80', 88', 90', 90'"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/20-years-solskjaers-four-goal-haul-forest-and-9-more-great-solo-goal-rushes",
+    "type": "feature (FourFourTwo, 6 Feb 2019)",
+    "supports": "United triumphed 8-1 ... scored four in 18 minutes as a substitute"
+   },
+   {
+    "url": "https://www.manutd.com/en/news/detail/treble-anniversary-nottingham-forest-1-man-united-8-on-6-february-1999",
+    "type": "club official (manutd.com, title/meta only)",
+    "supports": "#Treble99: When Solskjaer scored four at Forest — 6 February 1999"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "1999 Champions League final in Barcelona (Camp Nou, 26 May 1999); Bayern led 1–0 (Basler, 6') after 90 minutes (on-screen: CAMP NOU · 26 MAY 1999, clock 90:00, BAYERN 1–0)",
+  "where": "narration+label",
+  "scene": "final",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2019/05/26/day-1999-man-utd-secure-historic-treble-champions-league-win-over-bayern-munich",
+    "type": "news (Sports Illustrated, 26 May 2019)",
+    "supports": "Mario Basler opened the scoring after just six minutes ... United were trailing going into stoppage time"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/8620802/treble-of-1999",
+    "type": "news (Sky Sports)",
+    "supports": "Basler's sixth-minute free kick; United behind until injury time"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "From a David Beckham corner, Teddy Sheringham equalised in stoppage time (on-screen 1–1, clock 90+)",
+  "where": "narration+label",
+  "scene": "equaliser",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2019/05/26/day-1999-man-utd-secure-historic-treble-champions-league-win-over-bayern-munich",
+    "type": "news (Sports Illustrated, 26 May 2019)",
+    "supports": "Beckham corner ... Sheringham diverted it in"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/8620802/treble-of-1999",
+    "type": "news (Sky Sports)",
+    "supports": "Sheringham equalised in the 91st minute from a Beckham corner"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "From another Beckham corner Sheringham headed it on and Solskjær scored the winner, 2–1 (on-screen 2–1)",
+  "where": "narration+label",
+  "scene": "corner/winner",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2019/05/26/day-1999-man-utd-secure-historic-treble-champions-league-win-over-bayern-munich",
+    "type": "news (Sports Illustrated, 26 May 2019)",
+    "supports": "second Beckham corner that Sheringham nodded into Solskjær's path"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/8620802/treble-of-1999",
+    "type": "news (Sky Sports)",
+    "supports": "Solskjær poked in the winner around two minutes later"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The win completed United's treble (league, FA Cup, Champions League)",
+  "where": "narration+label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2019/05/26/day-1999-man-utd-secure-historic-treble-champions-league-win-over-bayern-munich",
+    "type": "news (Sports Illustrated, 26 May 2019)",
+    "supports": "secured the yet-to-be replicated treble"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/8620802/treble-of-1999",
+    "type": "news (Sky Sports)",
+    "supports": "Treble completed"
+   },
+   {
+    "url": "https://www.90min.com/posts/ole-gunnar-solskjaer-reveals-almost-leaving-man-utd-tottenham-liverpool-interest",
+    "type": "news (90min, 8 Mar 2024, Solskjær on Stick to Football)",
+    "supports": "first English club to complete the treble"
+   }
+  ]
+ }
+]
