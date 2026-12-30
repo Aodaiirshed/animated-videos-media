@@ -1,0 +1,112 @@
+[
+ {
+  "id": "c1",
+  "where": "label",
+  "scene": "hook",
+  "label": "confirmed",
+  "text": "قصة سامي مثال افتراضي بلا شركة مسمّاة: عقد هاتف مع خط بخمسين شهريًا لمدة سنتين، والخط نفسه بلا هاتف بعشرين. في بعض العقود المجمّعة جزء من السعر الشهري يسترد ثمن الهاتف",
+  "sources": [
+   {
+    "type": "regulator (Ofcom statement and consultation, 22 Jul 2019)",
+    "url": "https://www.ofcom.org.uk/__data/assets/pdf_file/0037/157699/statement-and-consultation-mobile-handsets.pdf",
+    "supports": "part of the price 'may have been designed to recover the value of the handset they were given'"
+   },
+   {
+    "type": "regulator (CMA press release, 19 Dec 2018)",
+    "url": "https://www.gov.uk/government/news/cma-tackles-loyalty-penalty-charges",
+    "supports": "customers charged 'the same rate once they've effectively paid off their handsets'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "text": "إذا لم يتصرف العميل عند نهاية المدة الدنيا، قد يستمر بدفع السعر نفسه الذي يشمل ثمن الهاتف رغم سداده (حساب افتراضي: 50 − 20 = 30 شهريًا)",
+  "sources": [
+   {
+    "type": "regulator (Ofcom, 22 Jul 2019)",
+    "url": "https://www.ofcom.org.uk/__data/assets/pdf_file/0037/157699/statement-and-consultation-mobile-handsets.pdf",
+    "supports": "'continue to pay the same price if they do not take action at the end of their minimum contract period'"
+   },
+   {
+    "type": "consumer body (Which?, 28 Aug 2020)",
+    "url": "https://www.which.co.uk/news/2020/08/third-of-mobile-network-customers-still-being-hit-by-overpayments-rip-off/",
+    "supports": "'still being charged the full price of their contract even after paying off the cost of their handset'"
+   },
+   {
+    "type": "arithmetic (code-checked)",
+    "url": "local:python",
+    "supports": "50-20=30"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "text": "في بريطانيا وجدت هيئة الاتصالات (Ofcom) أن بعض عملاء العقود المجمّعة يستمرون بالسعر نفسه بعد انتهاء المدة الدنيا؛ ومنذ 15 فبراير 2020 صار على المزوّدين إرسال إشعار بنهاية العقد",
+  "sources": [
+   {
+    "type": "regulator (Ofcom, 22 Jul 2019)",
+    "url": "https://www.ofcom.org.uk/__data/assets/pdf_file/0037/157699/statement-and-consultation-mobile-handsets.pdf",
+    "supports": "'continue to pay the same price after the end of their minimum contract period'; 'from February 2020, providers will be required to send an end-of-contract notification' (in effect 15 Feb 2020)"
+   },
+   {
+    "type": "consumer body (Which?, 15 Feb 2020)",
+    "url": "https://www.which.co.uk/news/2020/02/new-rules-in-place-to-end-rip-off-prices-for-telecoms-customers",
+    "supports": "standalone notification 10–40 days before contract end, including at least one SIM-only deal for handset contracts"
+   },
+   {
+    "type": "regulator (CMA, 19 Dec 2018)",
+    "url": "https://www.gov.uk/government/news/cma-tackles-loyalty-penalty-charges",
+    "supports": "recommended Ofcom stop providers charging the same rate after handsets are paid off"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "where": "label",
+  "scene": "mechanism",
+  "label": "confirmed",
+  "text": "رأي تحريري مدعوم: ثمن الهاتف مدمج في الفاتورة الشهرية فلا يظهر متى ينتهي سداده",
+  "sources": [
+   {
+    "type": "consumer body (Which?, 15 Feb 2020)",
+    "url": "https://www.which.co.uk/news/2020/02/new-rules-in-place-to-end-rip-off-prices-for-telecoms-customers",
+    "supports": "'not every provider automatically removes the cost of the handset when it's technically been paid off'"
+   },
+   {
+    "type": "regulator (Ofcom, 22 Jul 2019)",
+    "url": "https://www.ofcom.org.uk/__data/assets/pdf_file/0037/157699/statement-and-consultation-mobile-handsets.pdf",
+    "supports": "customers must be told 'the price at which they could buy the handset and airtime elements separately'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "text": "حساب افتراضي: 30 × 12 = 360 في سنة. نصيحة: قبل نهاية العقد قارن سعر الخط وحده (SIM-only) ثم قرّر، فليس كل عميل يوفّر بالانتقال",
+  "sources": [
+   {
+    "type": "regulator (Ofcom, 22 Jul 2019)",
+    "url": "https://www.ofcom.org.uk/__data/assets/pdf_file/0037/157699/statement-and-consultation-mobile-handsets.pdf",
+    "supports": "customers 'could save money on a SIM-only deal'; but more than a quarter 'would pay more if they switched'"
+   },
+   {
+    "type": "consumer body (Which?, 28 Aug 2020)",
+    "url": "https://www.which.co.uk/news/2020/08/third-of-mobile-network-customers-still-being-hit-by-overpayments-rip-off/",
+    "supports": "'check your phone bills to see if you can save money with a Sim-only deal or with an upgrade'"
+   },
+   {
+    "type": "arithmetic (code-checked)",
+    "url": "local:python",
+    "supports": "30*12=360"
+   }
+  ]
+ }
+]

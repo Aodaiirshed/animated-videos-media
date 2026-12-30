@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.129,
+  "t1": 4.56,
+  "narration": "سدَّدَ سامي ثمنَ هاتفِه كاملًا… فلماذا ما زالَ يدفعُ خمسين؟",
+  "visual": "Frame 0: Sami (1.3 scale, ~41% height) holds his phone (20/24 payments); aligned bills above: «فاتورته» SIM+phone 50 (right) ≠ «الخط وحده» SIM 20 (left). Bar fills to 24/24 and ✓ on «كاملا»; «؟» on «فلماذا»; a coin flies from his phone into the 50 bill on «ما زال يدفع»."
+ },
+ {
+  "scene": "situation",
+  "t0": 4.56,
+  "t1": 10.579,
+  "narration": "قبلَ سَنَتَيْن، أخذَ الهاتفَ مع خطٍّ بخمسينَ في الشهر. والخطُّ نفسُه بلا هاتف، بعشرين.",
+  "visual": "«قبل 24 شهرًا» chip; phone + SIM pop on «الهاتف/خط» and merge over the right column; the 50 stack builds one block of 10 at a time on «بخمسين», «كل شهر 50»; left: SIM + struck-out phone on «بلا هاتف», 20 stack builds two blocks on «بعشرين»."
+ },
+ {
+  "scene": "choice",
+  "t0": 10.579,
+  "t1": 16.233,
+  "narration": "انتهتِ السنتان، وصارَ الهاتفُ مِلْكَه. فكم يدفعُ في الشَّهْرِ التالي؟ عشرين أم خمسين؟",
+  "visual": "Big phone fills 24 payment segments on «انتهت السنتان», green «مِلْكُه» stamp; «الشهر 25» chip on «التالي»; «20؟» and «50؟» appear above their columns as spoken, neither marked."
+ },
+ {
+  "scene": "reveal",
+  "t0": 16.233,
+  "t1": 21.871,
+  "narration": "خمسين. الفاتورةُ لم تتغيّر، فالثلاثونَ التي كانت ثمنَ الهاتف، ما زالت تُدفَع.",
+  "visual": "Bill «الشهر 25: 50» slams with shake on «خمسين», 20 column greys; «الشهر 24: 50» = month 25 on «لم تتغيّر». Signature x-ray split on «فالثلاثون»: top 3 blocks turn red-hatched and lift, phone tag «30», SIM tag «20»; coins keep rising from the red share; stamp «ما زالت تُدفَع»."
+ },
+ {
+  "scene": "evidence",
+  "t0": 21.871,
+  "t1": 32.491,
+  "narration": "وفي بريطانيا، وجدَتْ هيئةُ الاتصالات أنّ بعضَ العملاءِ يبقَوْنَ على السعرِ نفسِه بعدَ انتهاءِ العقد. ومُنْذُ عامِ ألفينِ وعشرين، صارَ إشعارُهم بنهايةِ العقدِ إلزاميًّا.",
+  "visual": "«بريطانيا» + «هيئة الاتصالات» badges; RTL timeline: 24/24 paid → «نهاية العقد» mark → three 50 bills keep coming (on «بعد انتهاء العقد»); then «2020», Sami (0.95) gets an «عقدُك ينتهي» notification on his phone, «إلزامي» stamp. Source line Ofcom 2019 / Feb 2020 / CMA 2018."
+ },
+ {
+  "scene": "mechanism",
+  "t0": 32.491,
+  "t1": 38.095,
+  "narration": "السِّرّ: ثمنُ الهاتفِ مخفيٌّ داخلَ الفاتورة، فلا تلاحظُ متى ينتهي.",
+  "visual": "«السر» badge; the bill shows only «50»; an x-ray window opens on «مخفيّ»: SIM 20 + phone 30, closes on «الفاتورة»; month chip ticks 25→30 on «فلا تلاحظ متى ينتهي» while the bill stays 50; Sami looks away, tired."
+ },
+ {
+  "scene": "payoff",
+  "t0": 38.095,
+  "t1": 46.457,
+  "narration": "في سَنَةٍ واحدة، ثلاثُمئةٍ وستّونَ لهاتفٍ تملكُه. فقبلَ نهايةِ عقدِك، قارِنْ سعرَ الخطِّ وحدَه، ثمّ قرِّر.",
+  "visual": "12 red tiles of 30 appear one at a time over «في سنةٍ واحدة», «30 × 12 = 360» rolls on «ثلاثمئة وستون», phone ✓ on «تملكه»; then «الشهر 23» chip on «فقبل نهاية عقدك», bills 50 vs «الخط وحده» 20 side by side, green «قارِن ثم قرِّر»."
+ },
+ {
+  "scene": "outro",
+  "t0": 46.457,
+  "t1": 49.328,
+  "narration": "اعرف اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "«الفخ المالي» logo, Sami with paid phone and a SIM card, «قارِن أولًا» stamp, slogan words lit as spoken."
+ }
+]
