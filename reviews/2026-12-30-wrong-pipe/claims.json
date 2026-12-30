@@ -1,0 +1,293 @@
+[
+ {
+  "id": "c1",
+  "text": "Drink/food can go into the windpipe ('down the wrong pipe'), which makes you cough",
+  "where": "narration+visual",
+  "scene": "hook,laugh,slip,loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/whats-going-on-when-something-goes-down-the-wrong-pipe",
+    "type": "institution",
+    "study_type": "health article (Cleveland Clinic Health Essentials)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "goes into your windpipe (trachea) ... A gag or cough reflex will start automatically"
+   },
+   {
+    "url": "https://www.ipm.org/show/amomentofscience/2019-09-12/down-the-wrong-tube",
+    "type": "institution",
+    "study_type": "university science broadcast (Indiana University, A Moment of Science)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "food or liquid ... This normally triggers a strong coughing reflex to clear the airway"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Laughing or talking while drinking/eating makes it more likely",
+  "where": "narration+visual",
+  "scene": "laugh,reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/whats-going-on-when-something-goes-down-the-wrong-pipe",
+    "type": "institution",
+    "study_type": "health article (Cleveland Clinic Health Essentials)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "more likely to happen when you're ... talking or laughing while you eat"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24278-epiglottis",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, epiglottis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Eating while talking increases the chance food or liquid will end up in your larynx"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/choking",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, choking)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "especially if you're laughing, talking or eating quickly"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The throat leads to two pipes: the windpipe in front for air, the food pipe (esophagus) behind it",
+  "where": "narration+label+visual",
+  "scene": "pipes",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ipm.org/show/amomentofscience/2019-09-12/down-the-wrong-tube",
+    "type": "institution",
+    "study_type": "university science broadcast (Indiana University, A Moment of Science)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "the front branch channels air towards the lungs ... Just behind the larynx is the gullet or esophagus"
+   },
+   {
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2023.1060635",
+    "type": "review",
+    "study_type": "peer-reviewed article for young readers (Frontiers for Young Minds, dysphagia researchers)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Your throat connects to two tubes ... trachea moves air into and out of your lungs; esophagus leads food and drink down to your stomach"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "On every swallow the voice box (larynx) rises",
+  "where": "narration+visual",
+  "scene": "seal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24278-epiglottis",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, epiglottis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "The larynx and hyoid move up and forward"
+   },
+   {
+    "url": "https://www.ipm.org/show/amomentofscience/2019-09-12/down-the-wrong-tube",
+    "type": "institution",
+    "study_type": "university science broadcast (Indiana University, A Moment of Science)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "larynx ... sealing off the air tube when we swallow"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "A small flap (epiglottis) folds down/back to cover the airway opening during a swallow",
+  "where": "narration+label+visual",
+  "scene": "seal,slip",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://medlineplus.gov/ency/imagepages/19595.htm",
+    "type": "institution",
+    "study_type": "image page (NIH MedlinePlus, epiglottis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "When a person swallows the epiglottis folds backward to cover the entrance of the larynx"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24278-epiglottis",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, epiglottis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "When you swallow, however, your epiglottis moves to cover the top of your larynx"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Vocal folds also close the airway during a swallow (shown visually only)",
+  "where": "visual",
+  "scene": "seal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2023.1060635",
+    "type": "review",
+    "study_type": "peer-reviewed article for young readers (Frontiers for Young Minds, dysphagia researchers)",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "your brain automatically tells your vocal folds and epiglottis to close off the trachea"
+   },
+   {
+    "url": "https://www.ipm.org/show/amomentofscience/2019-09-12/down-the-wrong-tube",
+    "type": "institution",
+    "study_type": "university science broadcast (Indiana University, A Moment of Science)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "larynx sealing off the air tube"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Talking or laughing can make the airway seal close a split second too late, so liquid slips into the airway",
+  "where": "narration+label+visual",
+  "scene": "reveal,slip",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ipm.org/show/amomentofscience/2019-09-12/down-the-wrong-tube",
+    "type": "institution",
+    "study_type": "university science broadcast (Indiana University, A Moment of Science)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "Eating while talking or laughing can sometimes cause the larynx to be a bit tardy in sealing off the air tube"
+   },
+   {
+    "url": "https://health.clevelandclinic.org/whats-going-on-when-something-goes-down-the-wrong-pipe",
+    "type": "institution",
+    "study_type": "health article (Cleveland Clinic Health Essentials)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "more likely ... if you're talking or laughing while you eat"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The body responds with an automatic, forceful cough that pushes it back out",
+  "where": "narration+visual",
+  "scene": "cough",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/whats-going-on-when-something-goes-down-the-wrong-pipe",
+    "type": "institution",
+    "study_type": "health article (Cleveland Clinic Health Essentials)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "A gag or cough reflex will start automatically, and this often fixes the problem"
+   },
+   {
+    "url": "https://www.ipm.org/show/amomentofscience/2019-09-12/down-the-wrong-tube",
+    "type": "institution",
+    "study_type": "university science broadcast (Indiana University, A Moment of Science)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "This normally triggers a strong coughing reflex to clear the airway"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/body/24278-epiglottis",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, epiglottis)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Your body reacts by making you cough so your larynx can dislodge the food and fluid"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "The coughing fit is the body's protective rescue, not the problem",
+  "where": "narration+label",
+  "scene": "twist",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/whats-going-on-when-something-goes-down-the-wrong-pipe",
+    "type": "institution",
+    "study_type": "health article (Cleveland Clinic Health Essentials)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "coughing is your body's natural way of removing foreign objects from your airway"
+   },
+   {
+    "url": "https://www.ipm.org/show/amomentofscience/2019-09-12/down-the-wrong-tube",
+    "type": "institution",
+    "study_type": "university science broadcast (Indiana University, A Moment of Science)",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "Although uncomfortable, this strenuous coughing is entirely necessary"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Card: Can't cough, speak or breathe? Call emergency services.",
+  "where": "label",
+  "scene": "twist",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/choking",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, choking)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Call 911 or call emergency services ... if someone has signs of severe choking, like they can't cough, speak or breathe"
+   },
+   {
+    "url": "https://www.mayoclinic.org/first-aid/first-aid-choking/basics/art-20056637",
+    "type": "institution",
+    "study_type": "first-aid page (Mayo Clinic)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "If a person can't cough, talk, cry or laugh forcefully, give first aid ... call 911 or your local emergency number"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Card: Still coughing hours later? Talk to a doctor.",
+  "where": "label",
+  "scene": "twist",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://health.clevelandclinic.org/whats-going-on-when-something-goes-down-the-wrong-pipe",
+    "type": "institution",
+    "study_type": "health article (Cleveland Clinic Health Essentials)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "if you're still coughing two to four hours after an episode of aspiration, call a doctor"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/choking",
+    "type": "institution",
+    "study_type": "patient page (Cleveland Clinic, choking)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "See a provider after a partial choking episode if you: ... Keep coughing"
+   }
+  ]
+ }
+]

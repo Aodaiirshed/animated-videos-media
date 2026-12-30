@@ -1,0 +1,31 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 36.39,
+ "words": 105,
+ "wpm": 173.1,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.038,
+  "changed": [
+   {
+    "script": "midsip",
+    "heard": "mid sip"
+   },
+   {
+    "script": "midsip",
+    "heard": "mid sip"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Water  just  slipped  into  your  windpipe.  You  laughed  mid -sip.  Now  you  can't  stop  coughing.  So  how  did  it  get  in  there?  Your  throat  splits  in  two.  The  windpipe  in  front  for  air,  the  food  pipe  behind  it.  Every  swallow,  your  voice  box  rises  and  a  little  flap  folds  down  to  cap  the  airway.  But  laugh  or  talk  mid -sip  and  that  seal  closes  a  split  second  too  late.  Water  slips  past  the  flap  into  your  windpipe.  So  your  body  fires  a  forceful  cough  to  blast  it  back  out.  That  coughing  fit  isn't  the  problem.  It's  the  rescue.  One  late  flap  and  water  slips  into  your  windpipe."
+ },
+ "verdict": "PASS"
+}

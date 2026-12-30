@@ -1,0 +1,10 @@
+[["hook","Water just slipped into your windpipe.",0.35],
+["laugh","You laughed mid-sip. Now you can't stop coughing.",0.3],
+["question","So how did it get in there?",0.3],
+["pipes","Your throat splits in two: the windpipe in front for air, the food pipe behind it.",0.25],
+["seal","Every swallow, your voice box rises, and a little flap folds down to cap the airway.",0.3],
+["reveal","But laugh or talk mid-sip, and that seal closes a split second too late.",0.2],
+["slip","Water slips past the flap, into your windpipe.",0.3],
+["cough","So your body fires a forceful cough to blast it back out.",0.3],
+["twist","That coughing fit isn't the problem. It's the rescue.",0.45],
+["loop","One late flap, and water slips into your windpipe.",0.2]]
