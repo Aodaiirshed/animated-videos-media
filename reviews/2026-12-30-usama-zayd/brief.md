@@ -1,0 +1,47 @@
+Channel: Daftar Noor
+# #47 Usama ibn Zayd at al-Huruqat, «أفلا شققتَ عن قلبِه؟» · 36.2 s · LEN: short · TYPE: core (built 30 Dec 2026, for 31 Dec)
+Topic score: Usama and an Ansari overtake a man at dawn; he says «لا إله إلا الله»; the Ansari holds back, Usama kills him; «أقال لا إله إلا الله وقتلتَه؟»… «إنما قالها خوفًا من السلاح»… «أفلا شققتَ عن قلبه حتى تعلم أقالها أم لا؟»; repeated until he wished he had not been Muslim before that day | pillar: core (Sahaba) | slot: core, short arm after #46 long | evidence: learnings 27 Dec "named challenge + one decisive line" (hint, n=3) + v5 note "one act under pressure, end on a quotable line"; demand n/a (exploratory within core) | cur 9 emo 9 rec 8 nov 8 vis 8 prog 9 pay 9 share 9 | evid 5 | stakes 10 = 84/100. Runner-up: Khabbab «ألا تستنصر لنا» (Bukhari 3612; lower stakes on frame 0, no single decisive turn).
+Hooks: 1) USED «رجلٌ قالَ: لا إلهَ إلّا الله… والرمحُ فوقَه» (act + stakes, the flame under two spear tips on frame 0; 8.5) 2) «أقالَ لا إلهَ إلّا الله… وقتلتَه؟» (quote-first; strong, but spends the turn at 0 s and needs context after; 8) 3) «سؤالٌ واحد… تمنّى بعدَه لو لم يكن أسلم» (abstract; 7).
+Growth V4/V5: skills rev ce58f24 (repo HEAD at start) | MP4 commit ab93605 | experiment LEN short; TRANSITION-ANCHOR arm 12 | key colour steel-blue dawn + bone sand, one crimson accent (spear pennant) (last: pomegranate/silver, copper-rose, plum-rose/gold) | FRAME0: clay oil lamp + flame fill the width at z 2.75, two spear tips converging over the flame, 2 hook lines; whoosh + clang on frame 0, voice 0.06 s.
+Opening poses (stills, sound/title off): A medium (z 2.3: lamp, flame, spear; lower 45 % empty sand) vs B close (z 2.75, lamp lower in frame, light pool on sand); B used. 0/1/2 s (decoded 5 fps): 0.0 spear lowering over the flame, slow push; 1.0 «لا» flame flares + gold rings, camera onto the flame; 2.0 «الله» second ring burst, flame tall.
+RETENTION: ref #45 Akwa (last short) + #46 Waqqas (last, long) vs #33 Umm Haram / #32 Usayd (~55-pt loss 4–10 s across a scene change) | carried forward: one world on a global clock, no cuts; act on frame 0; name only at the end (30.7 s); subject fills frame 0, lit ground | test (one change, from #46's weak spot "3.5 s with no new beat"): no hold without a state change; qc_gate max beat gap 3.0 s (21.5–24.5 s, the three repeats; rings + washes every ~0.5 s by eye) | anchor: the SPEAR, legible in every shot; its state is the story (hovers over the flame → thrust → carried upright to Madina, blade glints at «السلاح» → laid on the sand at «قبل ذلك اليوم»); 2nd anchor the clay lamp, dark from 4 s | frame-zero action: the spear lowers over the speaking flame (the man said it when overtaken: Bukhari 4269) | 4–10 s action: «فكفَّ عنه» the Ansari's lantern lifts its spear and steps back (4.0–5.3 s); «وطعنه» thrust, shake (6.1 s); «قتله» flame dies to smoke (7.7 s); travel east, Madina light from beyond the edge (8.2–9.1 s) | timed proof: «أقال… وقتلتَه؟» cream rings, his flame shrinks (11.1–13.0 s); «السلاح» blade glint close-up (15.4 s); «أفلا شققتَ عن قلبه» whip back to the closed lamp, a seam of light traces the lid and it never opens (17.6–18.0 s), «أقالها… أم لا» inner glow pulses twice (19.0/19.6 s); «يكرّرها» three rings, the lantern bows (21.9–23.4 s); spear laid down (24.4 s); «فالقلوب… الله» wide, sunrise on both lights (26.6–29.3 s); «أسامة» ring flare (30.7 s), «حِبُّ رسول الله» light wraps him, flame gold (31.9 s); card «أفلا شققتَ عن قلبِه؟» + sources | QC evidence: qc_gate PASS auto 100; first 2 s at 5 fps; adjacent frames 111–115, 180–184 (contact), 245–249, 490–494, 549–553 (payoff), 796–800, 1080–1084 (final hold); ~40 preview stills | metric: IG skip + 3 s/10 s retention and YT 0–5/5–10 s vs #45 (short) and #46 at 24 h/48 h/D7, same 10:00 slot | next: if 10 s beats #45, keep "no hold without a state change"; test captions moved off the subject in close shots (s4 weak spot).
+Applied from GPT review: none new (no pending review; latest reply 2026-12-17-abu-dharr).
+## Script by scene (t = start in the final video)
+- 0.0 s1 «رجلٌ قالَ: لا إلهَ إلّا الله… والرمحُ فوقَه.» Hook lines (Reem Kufi); flame flares, spear tips over it.
+- 3.8 s2 «فكفَّ عنه رجلٌ من الأنصار… وطعنَه صاحبُه حتى قتلَه.» Ansari steps back; thrust; flame out.
+- 8.2 s3 «فقالَ له النبيُّ صلّى اللهُ عليه وسلّم: أقالَ لا إلهَ إلّا الله… وقتلتَه؟» Travel to Madina's light; rings; flame shrinks.
+- 13.7 s4 «قال: إنّما قالها خوفًا من السلاح.» Up the shaft; blade glint.
+- 16.4 s5 «قال: أفلا شَقَقْتَ عن قلبِه… حتى تعلمَ أقالها أم لا؟» Back to the closed lamp; seam; two pulses.
+- 21.1 s6 «فما زالَ يُكرِّرُها… حتى تمنّى أنّه لم يكن أسلمَ قبلَ ذلك اليوم.» Three rings, lantern bows, spear laid down.
+- 26.6 s7 «فالقلوبُ… لا يعلمُ ما فيها إلّا الله.» Wide; sunrise on both.
+- 29.7 s8 «إنه أُسامةُ بنُ زيد… حِبُّ رسولِ الله صلّى اللهُ عليه وسلّم.» Stamp; light wraps him; card + CTA (1.4 s hold).
+No people drawn: Usama = sky-ring lantern, the Ansari = olive-ring lantern, the man = a clay oil lamp; the Prophet ﷺ = only light from beyond the right edge. Ambience wind 0.06; sfx whoosh+clang (frame 0), thud (thrust), whoosh (travel, whip), clang (blade), shimmer (قلبه), thud (spear down). No music.
+## Claims (claims.json → claims_check --kind islamic: CLAIMS OK)
+- Huruqat, overtaken man says the shahada, Ansari holds back, Usama kills him with his spear: Bukhari 4269 (sunnah.com, sahih) + Muslim 96a/96b (sunnah.com; surahquran 1441; sounah.com 8583) + Abu Dawud 2643 (sahih, al-Albani).
+- «أقال لا إله إلا الله وقتلته؟»: Muslim 96a wording; Bukhari 4269 «يا أسامة أقتلته بعد ما قال لا إله إلا الله».
+- «إنما قالها خوفًا من السلاح»: Muslim 96a (sounah.com 8583); Abu Dawud 2643 «مخافة السلاح»; Bukhari 4269/Muslim 96b «كان متعوّذًا».
+- «أفلا شققتَ عن قلبه حتى تعلم أقالها أم لا؟»: Muslim 96a (sunnah.com + sounah.com) + Abu Dawud 2643 (without «حتى تعلم…» there).
+- «حتى تمنّى أنه لم يكن أسلم قبل ذلك اليوم»: Bukhari 4269 + Muslim 96b wording (96a: «أني أسلمت يومئذ»).
+- «حِبّ رسول الله ﷺ»: Muslim 1688 + Bukhari 3475 (surahquran 1847/1853, read); sunnah.com pages for these were blocked, a dorar search hit was not opened.
+- «فالقلوب… لا يعلم ما فيها إلا الله» is the narrator's lesson, not attributed. Spoken «فقال له النبي ﷺ» compresses Bukhari's «فلما قدمنا بلغ النبي». The Ansari's stepping back and the spear's states are symbolic, not added events. Accuracy 9.5/10.
+## QC
+QC machine: PASS auto 100 | LUFS -14.4 TP -1.8 | beats 9.17/10 s, max gap 3.0 s @21.5 | vs ref DaftarNoor_FatimaAlFihri_v2: OK | 0 tiled frames; 36.2 s.
+QC creative: Hook 8.5 · Script 9 · Pacing 8.5 · Animation 8 · Motion 8 · Camera & scenes 8.5 · Audio 8.5 · Emotion 8.5 · Readability 8 · Accuracy 9.5 = **85/100**
+Fixes before publish: stills 1 → clay lamp read as a teapot (redrawn flat), subject too high and under captions (camera re-framed), dark band in the blade close-up (far plane extended), wide shot clipped the lamp; stills 2 → two spear tips touching (Ansari angle), spear lying mid-air (lowered); render 1 → soft warns: no motion in 0–0.5 s (push + spear lowering added) and 4.5 s gap in s8 (name ring + light-wrap beats); render 2 → flat blue-grey far plane in s4 read as water (warmed); render 3 clean.
+## Weak spots
+- s4 (13.7–16 s): the caption sits over the lantern's top in the close-up; readable, but over the subject.
+- The man is a clay lamp: an object, so the killing reads symbolically; it may feel cooler than a "person" light.
+- Spoken salawat twice in 36 s costs ~2.5 s in a short arm.
+- Playback audit: decoded frames + levels + Whisper only; no real-time full playback or fluent listen.
+## Narration
+- gemini-3.8-flash-tts · Sadaltager (1.05) via GitHub Actions; take 2 used (take 1 job 20261230T202628-daftarnoor-68eee63f, 39.9 s; take 2 job 20261230T203018-daftarnoor-0470c6a8, s3 shortened, full re-voice, no cache hit). Audio: daftarnoor/vo/usama.tgz.
+- Take 2: 37.6 s raw, 121.3 wpm (range 110–165); pauses capped 0.18–0.22 s → 34.6 s stem; final mix 126.3 wpm.
+- listen_check (Whisper medium): stem WER 0 %, final mix 1.3 %, names_not_heard none. Checked: «الله» ×6, لا إله إلا الله ×2, الأنصار, وطعنَه, صلّى الله عليه وسلّم ×2, وقتلتَه (take 1 heard «وقتلت»; per-scene Whisper on take 1 and take 2 both heard «وقتلته»), شَقَقْتَ, يُكرِّرُها, أُسامةُ بنُ زيد, حِبُّ. Case endings by ear: not verified. No pron/ar.json change.
+- Mix -14.4 LUFS, TP -1.8; wind 0.06 under the voice. Subtitle sync: Whisper word stamps per scene (prep_usama.py, no WARN).
+- narration_cost_usd $0.00814 (take 2) + $0.00883 (take 1) = $0.0170; shared_month_spend_usd $3.5309. fallback_used: false. Retention vs pre-Gemini median: pending.
+## Questions for GPT
+1. With sound off, does frame 0 (a flame with two spear tips over it) read as "a man at the mercy of the spear", or only as a still life with a lamp?
+2. Does the closed lamp with a seam of light carry «أفلا شققتَ عن قلبه» clearly, or is the symbol too quiet for a payoff?
+3. In a 36 s short, is the spoken salawat on both mentions worth the ~2.5 s, or should the second be on screen only?
+Distribution: IG @daftarnoor 31 Dec 10:00 +02:00 scheduled (publicationId 67467b11, status scheduled) | YouTube public ~10:05 via send_later trig_014zumxBtNa9aAvgE1yk3oHy (publicationId 5abef7d3), manual fallback if the daily limit refuses. vidIQ postId 9a05cbd5-affe-4ab6-b316-2a1b590207cf. Original symbolic visuals; AI narration (Gemini) disclosed in the YouTube description.
+MP4: daftarnoor/sahaba-47-usama.mp4 (commit ab93605)

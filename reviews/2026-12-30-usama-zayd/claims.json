@@ -1,0 +1,284 @@
+[
+ {
+  "id": "c1",
+  "text": "لحق رجلًا من العدو فلما غشيه قال لا إله إلا الله، فكفّ عنه الأنصاري وطعنه أسامة برمحه حتى قتله",
+  "where": "narration+visual",
+  "scene": "s1-s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4269",
+    "collection": "Sahih al-Bukhari",
+    "number": "4269 (Book 64 #303, بعث أسامة إلى الحرقات)",
+    "grading": "sahih",
+    "supports": "فلما غشيناه قال لا إله إلا الله فكف الأنصاري فطعنته برمحي حتى قتلته"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:96b",
+    "collection": "Sahih Muslim",
+    "number": "96b (Book 1 #184)",
+    "grading": "sahih",
+    "supports": "فكف عنه الأنصاري"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:96a",
+    "collection": "Sahih Muslim",
+    "number": "96a (Book 1 #183, تحريم قتل الكافر بعد أن قال لا إله إلا الله)",
+    "grading": "sahih",
+    "supports": "فأدركت رجلا فقال لا إله إلا الله فطعنته"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-1441.html",
+    "collection": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "number": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "grading": "sahih",
+    "supports": "فكف عنه الأنصاري… قتلته"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "غزوة الحُرَقات من جهينة صباحًا",
+  "where": "visual (dawn raid)",
+  "scene": "s1",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:96a",
+    "collection": "Sahih Muslim",
+    "number": "96a (Book 1 #183, تحريم قتل الكافر بعد أن قال لا إله إلا الله)",
+    "grading": "sahih",
+    "supports": "فصبحنا الحرقات من جهينة"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4269",
+    "collection": "Sahih al-Bukhari",
+    "number": "4269 (Book 64 #303, بعث أسامة إلى الحرقات)",
+    "grading": "sahih",
+    "supports": "بعثنا رسول الله ﷺ إلى الحرقة فصبحنا القوم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/abudawud:2643",
+    "collection": "Sunan Abi Dawud",
+    "number": "2643 (Book 15 #167)",
+    "grading": "sahih",
+    "supports": "إلى الحرقات",
+    "grader": "al-Albani"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-1441.html",
+    "collection": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "number": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "grading": "sahih",
+    "supports": "إلى الحرقة من جهينة"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sounah.com/hadith/8583/",
+    "collection": "Sahih Muslim",
+    "number": "96 (باب تحريم قتل الكافر بعد أن قال لا إله إلا الله)",
+    "grading": "sahih",
+    "supports": "فصبحنا الحرقات"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "فلما بلغ ذلك النبيَّ ﷺ قال: أقال لا إله إلا الله وقتلته؟",
+  "where": "narration",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:96a",
+    "collection": "Sahih Muslim",
+    "number": "96a (Book 1 #183, تحريم قتل الكافر بعد أن قال لا إله إلا الله)",
+    "grading": "sahih",
+    "supports": "أقال لا إله إلا الله وقتلته"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4269",
+    "collection": "Sahih al-Bukhari",
+    "number": "4269 (Book 64 #303, بعث أسامة إلى الحرقات)",
+    "grading": "sahih",
+    "supports": "فلما قدمنا بلغ النبي ﷺ فقال يا أسامة أقتلته بعد ما قال لا إله إلا الله"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-1441.html",
+    "collection": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "number": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "grading": "sahih",
+    "supports": "يا أسامة، أقتلته بعد ما قال لا إله إلا الله"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "قال: إنما قالها خوفًا من السلاح",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:96a",
+    "collection": "Sahih Muslim",
+    "number": "96a (Book 1 #183, تحريم قتل الكافر بعد أن قال لا إله إلا الله)",
+    "grading": "sahih",
+    "supports": "إنما قالها خوفا من السلاح"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/abudawud:2643",
+    "collection": "Sunan Abi Dawud",
+    "number": "2643 (Book 15 #167)",
+    "grading": "sahih",
+    "supports": "إنما قالها مخافة السلاح",
+    "grader": "al-Albani"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4269",
+    "collection": "Sahih al-Bukhari",
+    "number": "4269 (Book 64 #303, بعث أسامة إلى الحرقات)",
+    "grading": "sahih",
+    "supports": "كان متعوذا (same meaning)"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sounah.com/hadith/8583/",
+    "collection": "Sahih Muslim",
+    "number": "96 (باب تحريم قتل الكافر بعد أن قال لا إله إلا الله)",
+    "grading": "sahih",
+    "supports": "إنما قالها خوفا من السلاح"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-1441.html",
+    "collection": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "number": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "grading": "sahih",
+    "supports": "إنما كان متعوذا"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "أفلا شققت عن قلبه حتى تعلم أقالها أم لا؟",
+  "where": "narration+card",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:96a",
+    "collection": "Sahih Muslim",
+    "number": "96a (Book 1 #183, تحريم قتل الكافر بعد أن قال لا إله إلا الله)",
+    "grading": "sahih",
+    "supports": "أفلا شققت عن قلبه حتى تعلم أقالها أم لا"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/abudawud:2643",
+    "collection": "Sunan Abi Dawud",
+    "number": "2643 (Book 15 #167)",
+    "grading": "sahih",
+    "supports": "أفلا شققت عن قلبه",
+    "grader": "al-Albani"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sounah.com/hadith/8583/",
+    "collection": "Sahih Muslim",
+    "number": "96 (باب تحريم قتل الكافر بعد أن قال لا إله إلا الله)",
+    "grading": "sahih",
+    "supports": "أفلا شققت عن قلبه حتى تعلم أقالها أم لا"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "فما زال يكررها حتى تمنى أنه لم يكن أسلم قبل ذلك اليوم",
+  "where": "narration",
+  "scene": "s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:4269",
+    "collection": "Sahih al-Bukhari",
+    "number": "4269 (Book 64 #303, بعث أسامة إلى الحرقات)",
+    "grading": "sahih",
+    "supports": "فما زال يكررها حتى تمنيت أني لم أكن أسلمت قبل ذلك اليوم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:96b",
+    "collection": "Sahih Muslim",
+    "number": "96b (Book 1 #184)",
+    "grading": "sahih",
+    "supports": "حتى تمنيت أني لم أكن أسلمت قبل ذلك اليوم"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/muslim:96a",
+    "collection": "Sahih Muslim",
+    "number": "96a (Book 1 #183, تحريم قتل الكافر بعد أن قال لا إله إلا الله)",
+    "grading": "sahih",
+    "supports": "فما زال يكررها علي حتى تمنيت أني أسلمت يومئذ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-1441.html",
+    "collection": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "number": "Sahih Muslim 96 (+ Bukhari 6872 on the same page)",
+    "grading": "sahih",
+    "supports": "حتى تمنيت أني لم أكن أسلمت قبل ذلك اليوم"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "أسامة بن زيد حِبّ رسول الله ﷺ",
+  "where": "narration+card",
+  "scene": "s8",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-1847.html",
+    "collection": "Sahih Muslim 1688",
+    "number": "Sahih Muslim 1688",
+    "grading": "sahih",
+    "supports": "ومن يجترئ عليه إلا أسامة بن زيد، حب رسول الله"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-1853.html",
+    "collection": "Sahih al-Bukhari 3475",
+    "number": "Sahih al-Bukhari 3475",
+    "grading": "sahih",
+    "supports": "ومن يجترئ عليه إلا أسامة بن زيد، حب رسول الله"
+   },
+   {
+    "type": "search",
+    "url": "https://dorar.net/h/PN4Uf1Lq",
+    "collection": "al-Durar al-Saniyya (search result, not opened)",
+    "number": "-",
+    "grading": "sahih",
+    "supports": "title match"
+   }
+  ]
+ }
+]
