@@ -1,0 +1,50 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 40.99,
+ "words": 98,
+ "wpm": 143.5,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.092,
+  "changed": [
+   {
+    "script": "nineteen",
+    "heard": "19"
+   },
+   {
+    "script": "eight hundred thousand",
+    "heard": "800 000"
+   },
+   {
+    "script": "eightynine",
+    "heard": "89"
+   },
+   {
+    "script": "eight hundred thousand eightynine",
+    "heard": "800 000 89"
+   }
+  ],
+  "names_checked": [
+   "Pogba",
+   "Manchester",
+   "United's",
+   "United",
+   "Ferguson",
+   "Juventus",
+   "Champions",
+   "League",
+   "Old",
+   "Trafford"
+  ],
+  "names_not_heard": [],
+  "transcript": "Paul  Pogba  pushed  back  Manchester  United's  contract.  He  was  19,  so  United  let  him  go  for  800 ,000  pounds.  Alex  Ferguson  told  the  club's  TV  channel,  I  don't  think  he  showed  us  any  respect  at  all.  Pogba  went  to  Juventus,  four  league  titles  in  four  seasons,  a  Champions  League  final.  And  now,  United  wanted  him  back.  89  million  pounds,  a  world  record,  the  most  expensive  footballer  on  the  planet.  Six  years  later,  his  United  contract  ran  out.  Again.  And  he  walked  out  of  Old  Trafford  for  nothing.  Straight  back  to  Juventus.  800 ,000.  89  million.  Zero."
+ },
+ "verdict": "PASS"
+}

@@ -1,0 +1,188 @@
+[
+ {
+  "id": "c1",
+  "text": "In 2012 Pogba, 19, refused/snubbed Manchester United's new contract offer (chose not to renew)",
+  "where": "narration",
+  "scene": "hook/decision",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/uefachampionsleague/news/0200-0e7e98ea6dc3-112eecc6f8a6-1000--pogba-joins-juventus-krasic-departs/",
+    "type": "UEFA.com, 4 Aug 2012",
+    "supports": "'after choosing not to renew his deal with Manchester United FC' ... 'The former Le Havre AC trainee, 19'"
+   },
+   {
+    "url": "https://www.goal.com/en-us/news/paul-pogba-left-man-utd-2012-alex-ferguson-heartbroken/ebookglmg2l0zjs15yhu08x4",
+    "type": "Goal, 14 Apr 2020",
+    "supports": "'to snub the offer of a new contract and take on a new challenge in Italy with Serie A giants Juventus'"
+   },
+   {
+    "url": "https://foxsports.com/articles/soccer/pogba-leaving-united-for-free-after-joining-for-record-fee",
+    "type": "AP via Fox Sports, 1 Jun 2022",
+    "supports": "'he allowed his contract to run down and join Juventus'"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "United received about \u00a3800,000 (tribunal training compensation) when he left in 2012",
+  "where": "narration",
+  "scene": "decision",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.foxsports.com/stories/soccer/on-this-day-four-years-ago-paul-pogba-left-manchester-united-and-signed-with-juventus",
+    "type": "Fox Sports",
+    "supports": "training compensation at a price set by a tribunal ... \u00a3800,000"
+   },
+   {
+    "url": "https://theweek.com/manchester-united/74746/paul-pogba-how-the-one-that-got-away-cost-man-united-100m",
+    "type": "The Week, Jul 2016",
+    "supports": "'just \u00a3800,000 in compensation'"
+   },
+   {
+    "url": "https://www.si.com/soccer/2016/08/08/paul-pogba-transfer-manchester-united-juventus-fee",
+    "type": "AP via SI, 8 Aug 2016",
+    "supports": "Juventus 'reportedly had to pay 800,000 pounds'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Ferguson to MUTV, summer 2012: \"I don't think he showed us any respect at all.\"",
+  "where": "narration",
+  "scene": "ferguson",
+  "label": "quote",
+  "sources": [
+   {
+    "url": "https://www.iol.co.za/sport/soccer/premier-league/pogba-lacks-respect---fergie-1333968",
+    "type": "IOL (Daily Mail reprint), Jul 2012",
+    "supports": "'It's a bit disappointing because I don't think he showed us any respect at all.' Ferguson told in-house TV station MUTV",
+    "who": "Alex Ferguson",
+    "when": "July 2012, MUTV"
+   },
+   {
+    "url": "https://theweek.com/manchester-united/74746/paul-pogba-how-the-one-that-got-away-cost-man-united-100m",
+    "type": "The Week, Jul 2016",
+    "supports": "'I don't think he showed us any respect at all,' he said when Pogba left.",
+    "who": "Alex Ferguson",
+    "when": "2012, when Pogba left"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "At Juventus 2012-16: four Serie A titles in four seasons and a Champions League final (2015)",
+  "where": "narration",
+  "scene": "juventus",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.si.com/soccer/2016/08/08/paul-pogba-transfer-manchester-united-juventus-fee",
+    "type": "AP via SI",
+    "supports": "'after winning four successive Serie A titles'"
+   },
+   {
+    "url": "https://www.juventus.com/en/news/articles/paul-pogba-joins-manchester-united",
+    "type": "Juventus.com, 9 Aug 2016",
+    "supports": "'lifted four of the Bianconeri's five history making consecutive Scudetto titles'"
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/on-this-day-four-years-ago-paul-pogba-left-manchester-united-and-signed-with-juventus",
+    "type": "Fox Sports",
+    "supports": "'four Serie A titles, two Coppa Italias and make a Champions League final'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "United re-signed him on 9 Aug 2016 for a world-record \u00a389m (EUR 105m), passing Bale; most expensive footballer",
+  "where": "narration",
+  "scene": "fee",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2016-manchester-united-pay-high-price-to-re-sign-paul-pogba-1596884412000",
+    "type": "FourFourTwo",
+    "supports": "'for a world-record \u00a389million'; surpassed \u00a385m Bale"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/11667/10528626/paul-pogba-joins-manchester-united-for-world-record-89m",
+    "type": "Sky Sports, 9 Aug 2016",
+    "supports": "'world-record transfer fee of \u00a389m'"
+   },
+   {
+    "url": "https://www.juventus.com/en/news/articles/paul-pogba-joins-manchester-united",
+    "type": "Juventus.com",
+    "supports": "EUR 105m, 'surpasses the previous record set by the transfer of Gareth Bale', 'most valuable player in the sport's history'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "In 2022 (six years later) his United contract expired and he left for nothing / on a free",
+  "where": "narration",
+  "scene": "later/payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://foxsports.com/articles/soccer/pogba-leaving-united-for-free-after-joining-for-record-fee",
+    "type": "AP via Fox Sports, 1 Jun 2022",
+    "supports": "'departing Old Trafford at the end of the month when his contract expires' ... 'He'll leave the English club for nothing.'"
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/37628964/man-united-announce-paul-pogba-leave-club-free-transfer",
+    "type": "ESPN, Jun 2022",
+    "supports": "Man United announce Paul Pogba to leave club on free transfer"
+   },
+   {
+    "url": "https://www.skysports.com/football/news/12638980/paul-pogba-juventus-complete-re-signing-of-france-midfielder-from-manchester-united",
+    "type": "Sky Sports, 11 Jul 2022",
+    "supports": "'returns to Juventus ... on a free transfer'"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "He went straight back to Juventus (Jul 2022)",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.skysports.com/football/news/12638980/paul-pogba-juventus-complete-re-signing-of-france-midfielder-from-manchester-united",
+    "type": "Sky Sports, 11 Jul 2022",
+    "supports": "completed return to Juventus, four-year contract"
+   },
+   {
+    "url": "https://www.espn.com/soccer/story/_/id/37629365/paul-pogba-completes-juventus-return-manchester-united-exit-sources",
+    "type": "ESPN, Jul 2022",
+    "supports": "Pogba completes Juventus return"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "On-screen: \u00a3800K (2012) \u00b7 \u00a389M (2016) \u00b7 \u00a30 (2022) \u00b7 JUVENTUS 4 SERIE A titles \u00b7 2015 CL final; no crests, plain red/white-black-stripe-free tops",
+  "where": "label",
+  "scene": "all",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/news/on-this-day-in-2016-manchester-united-pay-high-price-to-re-sign-paul-pogba-1596884412000",
+    "type": "FourFourTwo",
+    "supports": "\u00a389m 2016"
+   },
+   {
+    "url": "https://theweek.com/manchester-united/74746/paul-pogba-how-the-one-that-got-away-cost-man-united-100m",
+    "type": "The Week",
+    "supports": "\u00a3800,000 2012"
+   },
+   {
+    "url": "https://foxsports.com/articles/soccer/pogba-leaving-united-for-free-after-joining-for-record-fee",
+    "type": "AP 2022",
+    "supports": "for nothing 2022"
+   }
+  ]
+ }
+]
