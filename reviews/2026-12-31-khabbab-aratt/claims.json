@@ -1,0 +1,279 @@
+[
+ {
+  "id": "c1",
+  "text": "خبّاب كان قينًا (حدّادًا) وله دين على العاص بن وائل (من قريش)، فقال: لا أعطيك حتى تكفر بمحمد ﷺ، فقال: لا أكفر حتى يميتك الله ثم تُبعث",
+  "where": "narration+visual",
+  "scene": "s1-s2",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://quranx.com/Hadith/Bukhari/DarusSalam/Hadith-2091",
+    "collection": "Sahih al-Bukhari",
+    "number": "2091 (Darussalam; Kitab al-Buyu', باب ذكر القين والحداد)",
+    "grading": "sahih",
+    "supports": "كُنْتُ قَيْنًا فِي الْجَاهِلِيَّةِ وَكَانَ لِي عَلَى الْعَاصِ بْنِ وَائِلٍ دَيْنٌ … لاَ أُعْطِيكَ حَتَّى تَكْفُرَ بِمُحَمَّدٍ … لاَ أَكْفُرُ حَتَّى يُمِيتَكَ اللَّهُ ثُمَّ تُبْعَثَ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14305.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "2425 + 4733 (blocks on the page, graded صحيح)",
+    "grading": "sahih",
+    "supports": "كُنْتُ قَيْنًا … العَاصِ بنِ وائِلٍ … لا أُعْطِيكَ حتَّى تَكْفُرَ بمُحَمَّدٍ … حتَّى يُمِيتَكَ اللَّهُ ثُمَّ يَبْعَثَكَ; Maryam 19:77"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-14308.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "4734 (graded صحيح)",
+    "grading": "sahih",
+    "supports": "لا أُعْطِيكَ حتَّى تَكْفُرَ بمُحَمَّدٍ فَقالَ: واللَّهِ لا أكْفُرُ حتَّى يُمِيتَكَ اللَّهُ ثُمَّ يَبْعَثَكَ"
+   }
+  ],
+  "note": "«رجلٌ من قريش» = al-As ibn Wa'il al-Sahmi; «مالَك» = the debt (دين). Name withheld to s9."
+ },
+ {
+  "id": "c2",
+  "text": "لقوا من المشركين شدة فأتوا النبي ﷺ وهو متوسد بردة له في ظل الكعبة",
+  "where": "narration+visual",
+  "scene": "s3",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:3852",
+    "collection": "Sahih al-Bukhari",
+    "number": "3852 (Book 63 #77, Manaqib al-Ansar)",
+    "grading": "sahih",
+    "supports": "وَهْوَ مُتَوَسِّدٌ بُرْدَةً وَهْوَ فِي ظِلِّ الْكَعْبَةِ وَقَدْ لَقِينَا مِنَ الْمُشْرِكِينَ شِدَّةً … فَقَعَدَ وَهْوَ مُحْمَرٌّ وَجْهُهُ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-60303.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "3612 (Bukhari block on the page; graded صحيح)",
+    "grading": "sahih",
+    "supports": "شكونا … وهو متوسد بردة له في ظل الكعبة … ألا تستنصر لنا ألا تدعو الله لنا … فيُشَقُّ باثنتين … ويُمشط بأمشاط الحديد ما دون لحمه من عظم أو عصب … ولكنكم تستعجلون"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4246",
+    "collection": "Sahih al-Bukhari via Riyad al-Salihin (HadeethEnc)",
+    "number": "HadeethEnc 4246, التخريج: رواه البخاري",
+    "grading": "sahih",
+    "supports": "ألا تستنصر لنا … والله ليتمن الله هذا الأمر … من صنعاء إلى حضرموت لا يخاف إلا الله والذئب على غنمه … ولكنكم تستعجلون; درجة الحديث: صحيح"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "قالوا: ألا تستنصر لنا؟ ألا تدعو الله لنا؟",
+  "where": "narration",
+  "scene": "s4",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-60303.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "3612 (Bukhari block on the page; graded صحيح)",
+    "grading": "sahih",
+    "supports": "شكونا … وهو متوسد بردة له في ظل الكعبة … ألا تستنصر لنا ألا تدعو الله لنا … فيُشَقُّ باثنتين … ويُمشط بأمشاط الحديد ما دون لحمه من عظم أو عصب … ولكنكم تستعجلون"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4246",
+    "collection": "Sahih al-Bukhari via Riyad al-Salihin (HadeethEnc)",
+    "number": "HadeethEnc 4246, التخريج: رواه البخاري",
+    "grading": "sahih",
+    "supports": "ألا تستنصر لنا … والله ليتمن الله هذا الأمر … من صنعاء إلى حضرموت لا يخاف إلا الله والذئب على غنمه … ولكنكم تستعجلون; درجة الحديث: صحيح"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/abudawud:2649",
+    "collection": "Sunan Abi Dawud",
+    "number": "2649 (باب في الأسير يكره على الكفر) — graded sahih by al-Albani",
+    "grading": "sahih",
+    "supports": "فَجَلَسَ مُحْمَرًّا وَجْهُهُ … بِالْمِنْشَارِ … بِأَمْشَاطِ الْحَدِيدِ … مَا بَيْنَ صَنْعَاءَ وَحَضْرَمَوْتَ … وَالذِّئْبَ عَلَى غَنَمِهِ … وَلَكِنَّكُمْ تَعْجَلُونَ"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "فقعد وهو محمر وجهه",
+  "where": "narration",
+  "scene": "s5",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:3852",
+    "collection": "Sahih al-Bukhari",
+    "number": "3852 (Book 63 #77, Manaqib al-Ansar)",
+    "grading": "sahih",
+    "supports": "وَهْوَ مُتَوَسِّدٌ بُرْدَةً وَهْوَ فِي ظِلِّ الْكَعْبَةِ وَقَدْ لَقِينَا مِنَ الْمُشْرِكِينَ شِدَّةً … فَقَعَدَ وَهْوَ مُحْمَرٌّ وَجْهُهُ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/abudawud:2649",
+    "collection": "Sunan Abi Dawud",
+    "number": "2649 (باب في الأسير يكره على الكفر) — graded sahih by al-Albani",
+    "grading": "sahih",
+    "supports": "فَجَلَسَ مُحْمَرًّا وَجْهُهُ … بِالْمِنْشَارِ … بِأَمْشَاطِ الْحَدِيدِ … مَا بَيْنَ صَنْعَاءَ وَحَضْرَمَوْتَ … وَالذِّئْبَ عَلَى غَنَمِهِ … وَلَكِنَّكُمْ تَعْجَلُونَ"
+   }
+  ],
+  "note": "visual: only the cream light beyond the edge rises; nothing depicts him ﷺ or his face"
+ },
+ {
+  "id": "c5",
+  "text": "كان الرجل فيمن قبلكم يحفر له في الأرض فيجاء بالمنشار فيشق باثنتين ويمشط بأمشاط الحديد فما يصده ذلك عن دينه",
+  "where": "narration+visual",
+  "scene": "s5-s6",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-60303.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "3612 (Bukhari block on the page; graded صحيح)",
+    "grading": "sahih",
+    "supports": "شكونا … وهو متوسد بردة له في ظل الكعبة … ألا تستنصر لنا ألا تدعو الله لنا … فيُشَقُّ باثنتين … ويُمشط بأمشاط الحديد ما دون لحمه من عظم أو عصب … ولكنكم تستعجلون"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/bukhari:6943",
+    "collection": "Sahih al-Bukhari",
+    "number": "6943 (Kitab al-Ikrah)",
+    "grading": "sahih",
+    "supports": "فَيُجْعَلُ نِصْفَيْنِ … بِأَمْشَاطِ الْحَدِيدِ … وَاللَّهِ لَيَتِمَّنَّ هَذَا الأَمْرُ … لاَ يَخَافُ إِلاَّ اللَّهَ وَالذِّئْبَ عَلَى غَنَمِهِ … وَلَكِنَّكُمْ تَسْتَعْجِلُونَ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:3852",
+    "collection": "Sahih al-Bukhari",
+    "number": "3852 (Book 63 #77, Manaqib al-Ansar)",
+    "grading": "sahih",
+    "supports": "وَهْوَ مُتَوَسِّدٌ بُرْدَةً وَهْوَ فِي ظِلِّ الْكَعْبَةِ وَقَدْ لَقِينَا مِنَ الْمُشْرِكِينَ شِدَّةً … فَقَعَدَ وَهْوَ مُحْمَرٌّ وَجْهُهُ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/abudawud:2649",
+    "collection": "Sunan Abi Dawud",
+    "number": "2649 (باب في الأسير يكره على الكفر) — graded sahih by al-Albani",
+    "grading": "sahih",
+    "supports": "فَجَلَسَ مُحْمَرًّا وَجْهُهُ … بِالْمِنْشَارِ … بِأَمْشَاطِ الْحَدِيدِ … مَا بَيْنَ صَنْعَاءَ وَحَضْرَمَوْتَ … وَالذِّئْبَ عَلَى غَنَمِهِ … وَلَكِنَّكُمْ تَعْجَلُونَ"
+   }
+  ],
+  "note": "3612 «وما يصده»; spoken «فما يصدّه» (3852 «ما يصرفه»); combs line shortened (ما دون لحمه… omitted, ellipsis)"
+ },
+ {
+  "id": "c6",
+  "text": "والله ليتمن هذا الأمر حتى يسير الراكب من صنعاء إلى حضرموت لا يخاف إلا الله والذئب على غنمه",
+  "where": "narration+visual",
+  "scene": "s7",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/bukhari:6943",
+    "collection": "Sahih al-Bukhari",
+    "number": "6943 (Kitab al-Ikrah)",
+    "grading": "sahih",
+    "supports": "فَيُجْعَلُ نِصْفَيْنِ … بِأَمْشَاطِ الْحَدِيدِ … وَاللَّهِ لَيَتِمَّنَّ هَذَا الأَمْرُ … لاَ يَخَافُ إِلاَّ اللَّهَ وَالذِّئْبَ عَلَى غَنَمِهِ … وَلَكِنَّكُمْ تَسْتَعْجِلُونَ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4246",
+    "collection": "Sahih al-Bukhari via Riyad al-Salihin (HadeethEnc)",
+    "number": "HadeethEnc 4246, التخريج: رواه البخاري",
+    "grading": "sahih",
+    "supports": "ألا تستنصر لنا … والله ليتمن الله هذا الأمر … من صنعاء إلى حضرموت لا يخاف إلا الله والذئب على غنمه … ولكنكم تستعجلون; درجة الحديث: صحيح"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/abudawud:2649",
+    "collection": "Sunan Abi Dawud",
+    "number": "2649 (باب في الأسير يكره على الكفر) — graded sahih by al-Albani",
+    "grading": "sahih",
+    "supports": "فَجَلَسَ مُحْمَرًّا وَجْهُهُ … بِالْمِنْشَارِ … بِأَمْشَاطِ الْحَدِيدِ … مَا بَيْنَ صَنْعَاءَ وَحَضْرَمَوْتَ … وَالذِّئْبَ عَلَى غَنَمِهِ … وَلَكِنَّكُمْ تَعْجَلُونَ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-60303.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "3612 (Bukhari block on the page; graded صحيح)",
+    "grading": "sahih",
+    "supports": "شكونا … وهو متوسد بردة له في ظل الكعبة … ألا تستنصر لنا ألا تدعو الله لنا … فيُشَقُّ باثنتين … ويُمشط بأمشاط الحديد ما دون لحمه من عظم أو عصب … ولكنكم تستعجلون"
+   }
+  ],
+  "note": "6943 wording; 3612 «أو الذئب»; 3852 «وليتمن الله»"
+ },
+ {
+  "id": "c7",
+  "text": "ولكنكم تستعجلون",
+  "where": "narration+label",
+  "scene": "s8",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://surahquran.com/Hadith-60303.html",
+    "collection": "Sahih al-Bukhari",
+    "number": "3612 (Bukhari block on the page; graded صحيح)",
+    "grading": "sahih",
+    "supports": "شكونا … وهو متوسد بردة له في ظل الكعبة … ألا تستنصر لنا ألا تدعو الله لنا … فيُشَقُّ باثنتين … ويُمشط بأمشاط الحديد ما دون لحمه من عظم أو عصب … ولكنكم تستعجلون"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/bukhari:6943",
+    "collection": "Sahih al-Bukhari",
+    "number": "6943 (Kitab al-Ikrah)",
+    "grading": "sahih",
+    "supports": "فَيُجْعَلُ نِصْفَيْنِ … بِأَمْشَاطِ الْحَدِيدِ … وَاللَّهِ لَيَتِمَّنَّ هَذَا الأَمْرُ … لاَ يَخَافُ إِلاَّ اللَّهَ وَالذِّئْبَ عَلَى غَنَمِهِ … وَلَكِنَّكُمْ تَسْتَعْجِلُونَ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadeethenc.com/ar/browse/hadith/4246",
+    "collection": "Sahih al-Bukhari via Riyad al-Salihin (HadeethEnc)",
+    "number": "HadeethEnc 4246, التخريج: رواه البخاري",
+    "grading": "sahih",
+    "supports": "ألا تستنصر لنا … والله ليتمن الله هذا الأمر … من صنعاء إلى حضرموت لا يخاف إلا الله والذئب على غنمه … ولكنكم تستعجلون; درجة الحديث: صحيح"
+   }
+  ],
+  "note": "Abu Dawud 2649 «تعجلون»; absent from 3852"
+ },
+ {
+  "id": "c8",
+  "text": "صاحب القصة هو خباب بن الأرت رضي الله عنه (راوي الحديثين)",
+  "where": "narration+label",
+  "scene": "s9",
+  "label": "sahih",
+  "sources": [
+   {
+    "type": "hadith",
+    "url": "https://sunnah.com/bukhari:3852",
+    "collection": "Sahih al-Bukhari",
+    "number": "3852 (Book 63 #77, Manaqib al-Ansar)",
+    "grading": "sahih",
+    "supports": "وَهْوَ مُتَوَسِّدٌ بُرْدَةً وَهْوَ فِي ظِلِّ الْكَعْبَةِ وَقَدْ لَقِينَا مِنَ الْمُشْرِكِينَ شِدَّةً … فَقَعَدَ وَهْوَ مُحْمَرٌّ وَجْهُهُ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://quranx.com/Hadith/Bukhari/DarusSalam/Hadith-2091",
+    "collection": "Sahih al-Bukhari",
+    "number": "2091 (Darussalam; Kitab al-Buyu', باب ذكر القين والحداد)",
+    "grading": "sahih",
+    "supports": "كُنْتُ قَيْنًا فِي الْجَاهِلِيَّةِ وَكَانَ لِي عَلَى الْعَاصِ بْنِ وَائِلٍ دَيْنٌ … لاَ أُعْطِيكَ حَتَّى تَكْفُرَ بِمُحَمَّدٍ … لاَ أَكْفُرُ حَتَّى يُمِيتَكَ اللَّهُ ثُمَّ تُبْعَثَ"
+   },
+   {
+    "type": "hadith",
+    "url": "https://hadithunlocked.com/bukhari:6943",
+    "collection": "Sahih al-Bukhari",
+    "number": "6943 (Kitab al-Ikrah)",
+    "grading": "sahih",
+    "supports": "فَيُجْعَلُ نِصْفَيْنِ … بِأَمْشَاطِ الْحَدِيدِ … وَاللَّهِ لَيَتِمَّنَّ هَذَا الأَمْرُ … لاَ يَخَافُ إِلاَّ اللَّهَ وَالذِّئْبَ عَلَى غَنَمِهِ … وَلَكِنَّكُمْ تَسْتَعْجِلُونَ"
+   }
+  ]
+ }
+]
