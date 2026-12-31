@@ -1,0 +1,195 @@
+[
+ {
+  "id": "c1",
+  "text": "1990 World Cup semi-final, West Germany v England, Stadio delle Alpi, Turin, 4 Jul 1990: 1-1 aet, West Germany won 4-3 on penalties",
+  "where": "narration",
+  "scene": "cost/turin",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.thefa.com/news/2015/jul/03/england-west-germany-italia-90-world-cup",
+    "type": "The FA, 3 Jul 2015",
+    "supports": "4 July 1990, 1-1 in Turin, 4-3 shootout"
+   },
+   {
+    "url": "https://www.englandstats.com/matches.php?mid=663",
+    "type": "englandstats.com",
+    "supports": "Wednesday 4th July 1990, 1-1 aet, penalty shoot-out"
+   },
+   {
+    "url": "https://www.11v11.com/matches/germany-v-england-04-july-1990-242461/",
+    "type": "11v11",
+    "supports": "04 July 1990, kick-by-kick"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Pearce (England's 4th taker) - shot hit goalkeeper Bodo Illgner's legs/knee and was saved; Waddle then shot over the bar",
+  "where": "narration",
+  "scene": "cost/turin",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.thefa.com/news/2015/jul/03/england-west-germany-italia-90-world-cup",
+    "type": "The FA",
+    "supports": "Pearce's firm shot hit Illgner's legs ... Waddle's effort flew high over the bar"
+   },
+   {
+    "url": "https://www.englandstats.com/matches.php?mid=663",
+    "type": "englandstats.com",
+    "supports": "Pearce Saved ... Illgner ... left knee in the way; Waddle Shoots Over"
+   },
+   {
+    "url": "https://www.90min.com/posts/stuart-pearce-iconic-euro-96-penalty-spain-story",
+    "type": "90min, 18 Jun 2021",
+    "supports": "cannoned off the trailing leg of Germany goalkeeper Bodo Illgner"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Euro 96 quarter-final, England v Spain, Wembley, 22 Jun 1996: 0-0 aet, England won 4-2 on penalties; Pearce England's 3rd taker, scored (score 2-1 to England when he stepped up: Shearer scored, Hierro bar, Platt scored, Amor scored)",
+  "where": "narration",
+  "scene": "euro/kick",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.11v11.com/matches/england-v-spain-22-june-1996-246647/",
+    "type": "11v11",
+    "supports": "22 June 1996, Wembley, 0-0 aet, England won 4-2; Shearer, Platt, Pearce, Gascoigne scored; Hierro, Nadal missed"
+   },
+   {
+    "url": "https://www.uefa.com/uefaeuro/history/news/0254-0d7b2e225f36-5c4b809df8fa-1000--hosts-england-reach-euro-96-semis-with-shoot-out-defeat-of-spai/",
+    "type": "UEFA.com",
+    "supports": "Spain 0-0 England (England win 4-2 on penalties); Hierro struck the bar; Seaman stopped Nadal"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/euro-96-england-spain-complete-history-penalty-shootout-quarter-final-stuart-pearce-david-seaman",
+    "type": "FourFourTwo",
+    "supports": "Pearce stepped up as England's third taker"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Pearce told Venables he would take the third penalty (volunteered)",
+  "where": "narration",
+  "scene": "ask",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.planetfootball.com/nostalgia/pearce-venables-said-are-you-fcking-sure-when-i-went-to-take-spain-pen",
+    "type": "Planet Football, 24 Apr 2022 (Pearce on Quickly Kevin podcast)",
+    "supports": "'I'll take the third penalty'"
+   },
+   {
+    "url": "https://www.inkl.com/news/england-icon-stuart-pearce-says-germans-taught-him-lesson-with-world-cup-act-of-respect",
+    "type": "Daily Mirror via inkl (Pearce on Running on Emotion podcast)",
+    "supports": "After saying at the final whistle 'I'll take the third penalty'"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/euro-96-england-spain-complete-history-penalty-shootout-quarter-final-stuart-pearce-david-seaman",
+    "type": "FourFourTwo (Pearce, 2014)",
+    "supports": "Terry Venables asked for some volunteers, so I put my hand up"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Paraphrase of Pearce's own account: Venables asked if he was sure, with a swear word ('Are you f***ing/effing sure?'); Pearce said he was sure until Venables asked",
+  "where": "narration",
+  "scene": "sure/reply",
+  "label": "quote",
+  "sources": [
+   {
+    "url": "https://www.planetfootball.com/nostalgia/pearce-venables-said-are-you-fcking-sure-when-i-went-to-take-spain-pen",
+    "type": "Planet Football, 24 Apr 2022",
+    "supports": "He looked at me and went, 'Are you fucking sure?!' ... 'Yeah, I think I am. I was before you said that!'",
+    "who": "Stuart Pearce (recounting Terry Venables)",
+    "when": "Quickly Kevin podcast, reported 24 Apr 2022"
+   },
+   {
+    "url": "https://www.inkl.com/news/england-icon-stuart-pearce-says-germans-taught-him-lesson-with-world-cup-act-of-respect",
+    "type": "Daily Mirror via inkl",
+    "supports": "said 'are you effing sure?' ... thought 'I was sure, until you said that...'",
+    "who": "Stuart Pearce (recounting Terry Venables)",
+    "when": "Running on Emotion podcast, c.2025"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/euro-96-england-spain-complete-history-penalty-shootout-quarter-final-stuart-pearce-david-seaman",
+    "type": "FourFourTwo",
+    "supports": "'Are you f**king sure?'",
+    "who": "Stuart Pearce",
+    "when": "2014"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Pearce scored low into the bottom corner and celebrated with a roar (fist-clenched scream)",
+  "where": "narration",
+  "scene": "kick/roar",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.planetfootball.com/nostalgia/pearce-venables-said-are-you-fcking-sure-when-i-went-to-take-spain-pen",
+    "type": "Planet Football",
+    "supports": "bottom corner; 'It was just an emotion'"
+   },
+   {
+    "url": "https://www.90min.com/posts/stuart-pearce-iconic-euro-96-penalty-spain-story",
+    "type": "90min",
+    "supports": "bottom corner"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/euro-96-england-spain-complete-history-penalty-shootout-quarter-final-stuart-pearce-david-seaman",
+    "type": "FourFourTwo",
+    "supports": "bottom right corner; 'The emotion completely consumed me'"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Euro 96 semi-final, Germany v England, Wembley, 26 Jun 1996 (four days later): 1-1, Germany won 6-5 on penalties; Pearce took England's 3rd kick and scored again",
+  "where": "narration",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.uefa.com/news/newsid=1625354.html",
+    "type": "UEFA.com",
+    "supports": "Germany 1-1 England (6-5 pens), Wembley, 26 June 1996; Pearce ... scored again"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/euro-96-complete-history-england-germany-semi-final-penalty-shootout-alan-shearer-gareth-southgate",
+    "type": "FourFourTwo",
+    "supports": "Wednesday 26 June 1996 ... Pearce went hard left"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "On-screen: TURIN 1990 · W.GERMANY 3-3 ENGLAND (pens, before Pearce) → 4-3 · SAVED; WEMBLEY 1996 · ENGLAND 2-1 SPAIN (pens, before Pearce) → 3-1 · 4-2; EURO 96 SEMI 26 JUN; quote card paraphrase 'ARE YOU ___ SURE?'; plain white/grey tops, no crests, no numbers",
+  "where": "label",
+  "scene": "all",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.englandstats.com/matches.php?mid=663",
+    "type": "englandstats.com",
+    "supports": "1990 kick order"
+   },
+   {
+    "url": "https://www.11v11.com/matches/england-v-spain-22-june-1996-246647/",
+    "type": "11v11",
+    "supports": "1996 kick order"
+   },
+   {
+    "url": "https://www.uefa.com/news/newsid=1625354.html",
+    "type": "UEFA.com",
+    "supports": "semi 26 June 1996"
+   }
+  ]
+ }
+]

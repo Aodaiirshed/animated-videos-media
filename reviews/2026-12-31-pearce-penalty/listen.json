@@ -1,0 +1,65 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 43.0,
+ "words": 106,
+ "wpm": 147.9,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [
+  "names not heard as written: Pearce (listen to these spans)"
+ ],
+ "asr": {
+  "model": "small",
+  "wer": 0.085,
+  "changed": [
+   {
+    "script": "pearce",
+    "heard": "pierce"
+   },
+   {
+    "script": "semifinal",
+    "heard": "semi final"
+   },
+   {
+    "script": "too",
+    "heard": "two"
+   },
+   {
+    "script": "ninetysix",
+    "heard": "96"
+   },
+   {
+    "script": "pearce",
+    "heard": "pierce"
+   },
+   {
+    "script": "pearce",
+    "heard": "pierce"
+   },
+   {
+    "script": "runup",
+    "heard": "run up"
+   }
+  ],
+  "names_checked": [
+   "Pearce",
+   "World",
+   "Cup",
+   "Turin",
+   "Waddle",
+   "Germany",
+   "Euro",
+   "Terry",
+   "Venables"
+  ],
+  "names_not_heard": [
+   "Pearce"
+  ],
+  "transcript": "Stuart  Pierce  wanted  the  kick  that  broke  him.  Six  years  earlier,  his  penalty  hit  the  keeper's  legs.  England  were  out  of  the  World  Cup.  A  semi -final  in  Turin.  Chris  Waddle  missed  two,  West  Germany  went  through.  So  Euro  96,  Wembley,  Spain,  penalties  again.  Pierce  told  Terry  Venables  he'd  take  the  third  one.  Venables  asked  if  he  was  sure,  with  a  swear  word  in  the  middle.  Pierce  later  said  he  was  sure  until  Venables  asked.  Six  years  of  that  miss.  One  run  up,  bottom  corner,  and  that  roar.  England  won  the  shootout.  Four  days  later  against  Germany,  he  took  another  one  and  scored  again.  Turin  saved.  Wembley  scored."
+ },
+ "verdict": "FAIL"
+}
