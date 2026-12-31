@@ -1,0 +1,57 @@
+[
+[
+"hook",
+"Got a cold? Your food tastes like nothing.",
+0.25
+],
+[
+"tongue",
+"But your tongue still works. Sugar still tastes sweet.",
+0.2
+],
+[
+"pinch",
+"Try it: pinch your nose and chew a jelly bean. Just sweet.",
+0.8
+],
+[
+"release",
+"Let go, and the fruit flavor floods in.",
+0.35
+],
+[
+"route",
+"As you chew and breathe out, scent drifts up the back of your mouth into your nose.",
+0.15
+],
+[
+"sensors",
+"Smell sensors high inside read it, and your brain blends it with taste.",
+0.2
+],
+[
+"reveal",
+"So much of what you call taste is really smell.",
+0.4
+],
+[
+"cold",
+"A cold swells your nose and floods it with mucus.",
+0.15
+],
+[
+"block",
+"So the scent can't reach the sensors. Only plain taste is left.",
+0.45
+],
+[
+"payoff",
+"Your food never lost its flavor. Your nose just can't catch it.",
+0.35
+],
+[
+"loop",
+"That's why a cold makes your food taste like nothing.",
+0.3
+]
+]

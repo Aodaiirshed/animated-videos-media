@@ -1,0 +1,235 @@
+[
+ {
+  "id": "c1",
+  "text": "With a cold, food tastes bland / like nothing",
+  "where": "narration+visual",
+  "scene": "hook,loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+    "type": "institution",
+    "study_type": "NIH NIDCD fact sheet",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "such as when your nose is stuffed up by a cold or flu ... Without smell, foods tend to taste bland and have little or no flavor"
+   },
+   {
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2024.1347445",
+    "type": "review",
+    "study_type": "Frontiers for Young Minds peer-reviewed review (Meissner-Bernard & Fleischmann)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Why Does Food Taste Flavorless When You Have a Cold?"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The tongue still detects basic tastes (sugar still tastes sweet) with a cold; true taste loss is rare",
+  "where": "narration+label",
+  "scene": "tongue",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://goaskalice.columbia.edu/answered-questions/why-cant-i-taste-when-i-have-cold",
+    "type": "institution",
+    "study_type": "Columbia University health Q&A (Go Ask Alice!)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "you may still be able to taste the broad differences between sweet, salty, sour, and bitter tastes"
+   },
+   {
+    "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+    "type": "institution",
+    "study_type": "NIH NIDCD fact sheet",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "True taste loss, however, is rare ... Most often, people are experiencing a loss of smell instead of a loss of taste"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Pinching the nose while chewing a jelly bean leaves only sweetness; releasing it brings the flavor back",
+  "where": "narration+visual",
+  "scene": "pinch,release",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/bring-science-home-jelly-bean-taste-smell/",
+    "type": "institution",
+    "study_type": "Scientific American / Society for Neuroscience classroom activity",
+    "sample": "n/a",
+    "year": 2013,
+    "supports": "you can only taste the candy's sweetness ... that's not enough information to tell which flavor you are chewing"
+   },
+   {
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2024.1347445",
+    "type": "review",
+    "study_type": "Frontiers for Young Minds peer-reviewed review (Meissner-Bernard & Fleischmann)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "You should taste the sweetness of the chocolate, but not the full flavor ... unpinch your nose. You should now experience the added odor component"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "While chewing and breathing out, aroma travels from the back of the mouth through the throat up into the nose (retronasal route)",
+  "where": "narration+visual",
+  "scene": "route",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+    "type": "institution",
+    "study_type": "NIH NIDCD fact sheet",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Chewing food releases aromas that access the olfactory sensory neurons through the second channel"
+   },
+   {
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2024.1347445",
+    "type": "review",
+    "study_type": "Frontiers for Young Minds peer-reviewed review (Meissner-Bernard & Fleischmann)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "some molecules in your mouth are carried toward the back of your nose via your throat ... when you breathe air out while eating"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Smell sensors sit in a small patch high inside the nose",
+  "where": "narration+visual",
+  "scene": "sensors",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+    "type": "institution",
+    "study_type": "NIH NIDCD fact sheet",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "found in a small patch of tissue high inside the nose"
+   },
+   {
+    "url": "https://goaskalice.columbia.edu/answered-questions/why-cant-i-taste-when-i-have-cold",
+    "type": "institution",
+    "study_type": "Columbia University health Q&A (Go Ask Alice!)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "High up inside your nose, there are specialized cells called olfactory sensory neurons"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "The brain blends smell with taste into flavor",
+  "where": "narration+label",
+  "scene": "sensors",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+    "type": "institution",
+    "study_type": "NIH NIDCD fact sheet",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "combine with a food's aroma to produce a perception of flavor"
+   },
+   {
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2024.1347445",
+    "type": "review",
+    "study_type": "Frontiers for Young Minds peer-reviewed review (Meissner-Bernard & Fleischmann)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "flavor is the result of your brain integrating information from several sensory systems"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Much of what people call taste is really smell",
+  "where": "narration+label",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.scientificamerican.com/article/bring-science-home-jelly-bean-taste-smell/",
+    "type": "institution",
+    "study_type": "Scientific American / Society for Neuroscience classroom activity",
+    "sample": "n/a",
+    "year": 2013,
+    "supports": "much of the experience comes from scents rather than taste itself"
+   },
+   {
+    "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+    "type": "institution",
+    "study_type": "NIH NIDCD fact sheet",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "Most people who think they have a taste disorder actually have a problem with smell"
+   },
+   {
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2024.1347445",
+    "type": "review",
+    "study_type": "Frontiers for Young Minds peer-reviewed review (Meissner-Bernard & Fleischmann)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "taste is just a small component of your perception of flavor"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "A cold swells the nasal lining and adds mucus, blocking scent from reaching the smell sensors",
+  "where": "narration+visual",
+  "scene": "cold,block",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2024.1347445",
+    "type": "review",
+    "study_type": "Frontiers for Young Minds peer-reviewed review (Meissner-Bernard & Fleischmann)",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "the swelling of the turbinates can block air circulation ... fewer odor molecules can reach the olfactory epithelium"
+   },
+   {
+    "url": "https://goaskalice.columbia.edu/answered-questions/why-cant-i-taste-when-i-have-cold",
+    "type": "institution",
+    "study_type": "Columbia University health Q&A (Go Ask Alice!)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Your nose also produces extra mucus ... If your nose is stuffed up, the passage connecting your throat and nose becomes blocked"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Card: smell usually returns as the cold clears; if it doesn't come back, talk to a doctor (no time frame stated)",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://goaskalice.columbia.edu/answered-questions/why-cant-i-taste-when-i-have-cold",
+    "type": "institution",
+    "study_type": "Columbia University health Q&A (Go Ask Alice!)",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "smell and taste will likely return once your nose clears up and you recover"
+   },
+   {
+    "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+    "type": "institution",
+    "study_type": "NIH NIDCD fact sheet",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "If you are experiencing a smell disorder, talk with your doctor"
+   }
+  ]
+ }
+]

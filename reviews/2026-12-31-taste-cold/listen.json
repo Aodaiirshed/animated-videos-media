@@ -1,0 +1,22 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 39.89,
+ "words": 121,
+ "wpm": 182.0,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.0,
+  "changed": [],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Got  a  cold?  Your  food  tastes  like  nothing.  But  your  tongue  still  works.  Sugar  still  tastes  sweet.  Try  it.  Pinch  your  nose  and  chew  a  jelly  bean.  Just  sweet.  Let  go  and  the  fruit  flavor  floods  in.  As  you  chew  and  breathe  out,  scent  drifts  up  the  back  of  your  mouth  into  your  nose.  Smell  sensors  high  inside  read  it  and  your  brain  blends  it  with  taste.  So  much  of  what  you  call  taste  is  really  smell.  A  cold  swells  your  nose  and  floods  it  with  mucus.  So  the  scent  can't  reach  the  sensors.  Only  plain  taste  is  left.  Your  food  never  lost  its  flavor.  Your  nose  just  can't  catch  it.  That's  why  a  cold  makes  your  food  taste  like  nothing."
+ },
+ "verdict": "PASS"
+}
