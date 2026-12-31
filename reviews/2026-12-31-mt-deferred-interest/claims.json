@@ -1,0 +1,175 @@
+[
+ {
+  "id": "c1",
+  "where": "label",
+  "scene": "hook",
+  "label": "confirmed",
+  "text": "قصة سامي مثال افتراضي بلا متجر أو مصرف مسمّى، أرقامه مأخوذة من مثال الهيئة: تلفاز بـ400، فائدة 25% سنويًا، 25 شهريًا لمدة 12 شهرًا. يوجد نوعان من عروض «بلا فوائد»: 0% فعلية، وفوائد مؤجّلة",
+  "sources": [
+   {
+    "type": "regulator (CFPB blog, 8 Jun 2017, archived)",
+    "url": "https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/",
+    "supports": "$400 TV, 25% interest, $25/month, $100 left; 'Look for the \"if.\"' — 0% intro APR vs 'No interest if paid in full'"
+   },
+   {
+    "type": "regulator (CFPB press release, 8 Jun 2017)",
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/consumer-financial-protection-bureau-encourages-retail-credit-card-companies-consider-more-transparent-promotions",
+    "supports": "deferred-interest APRs 'generally about 25 percent'; zero-percent promotion: interest 'not charged retroactively'"
+   },
+   {
+    "type": "credit bureau guidance (Experian, 15 Apr 2026)",
+    "url": "https://www.experian.com/blogs/ask-experian/what-is-deferred-interest/",
+    "supports": "distinguishes deferred interest from 0% intro APR"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "where": "narration",
+  "scene": "choice",
+  "label": "confirmed",
+  "text": "في عرض 0% الفعلي، إن بقي رصيد بعد نهاية العرض تبدأ الفائدة على الرصيد المتبقي فقط من نهاية العرض؛ فيبقى المستحق 100 (حساب افتراضي: 400 − 25×12 = 100)",
+  "sources": [
+   {
+    "type": "regulator (CFPB blog, 2017)",
+    "url": "https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/",
+    "supports": "'you will start to pay interest on that remaining balance only from the date the promotional period ends'; owes $100 under 0%"
+   },
+   {
+    "type": "news (CNBC, 15 Dec 2023)",
+    "url": "https://www.cnbc.com/2023/12/15/what-to-know-about-store-credit-cards-deferred-interest-financing.html",
+    "supports": "'you'll just owe interest on your remaining balance'"
+   },
+   {
+    "type": "credit bureau guidance (Experian, 2026)",
+    "url": "https://www.experian.com/blogs/ask-experian/what-is-deferred-interest/",
+    "supports": "'Interest starts accruing from the date the promotional period ends.'"
+   },
+   {
+    "type": "arithmetic (code-checked)",
+    "url": "local:python",
+    "supports": "400-25*12=100"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "text": "في عرض الفوائد المؤجّلة («بلا فوائد إذا سدّدت كاملًا»)، إن لم يُسدَّد الرصيد كاملًا قبل نهاية المدة تُحتسب الفوائد بأثر رجعي من تاريخ الشراء وتُضاف دفعة واحدة؛ في مثال الهيئة يصبح المستحق 165 (100 + نحو 65 فائدة)",
+  "sources": [
+   {
+    "type": "regulator (Ask CFPB, reviewed 22 Jan 2024)",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-deferred-interest-promotion-en-40/",
+    "supports": "'you would owe all of the interest back to the original date of the charge'"
+   },
+   {
+    "type": "regulator (CFPB blog, 2017)",
+    "url": "https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/",
+    "supports": "'you will owe $165 after the promotional period ends'; $65 accrued"
+   },
+   {
+    "type": "news (CNBC, 2023)",
+    "url": "https://www.cnbc.com/2023/12/15/what-to-know-about-store-credit-cards-deferred-interest-financing.html",
+    "supports": "'charged for all of the interest that has accrued since you made the purchase'"
+   },
+   {
+    "type": "consumer body (NCLC report, 16 Dec 2015)",
+    "url": "https://www.nclc.org/resources/deceptive-bargain-the-hidden-time-bomb-of-deferred-interest-credit-cards/",
+    "supports": "lender will 'retroactively charge' interest 'dating back one year'"
+   },
+   {
+    "type": "arithmetic (code-checked)",
+    "url": "local:python",
+    "supports": "sum((400-25k)*0.25/12, k=0..11)=65.625 → ≈65; 100+65=165"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "where": "label",
+  "scene": "mechanism",
+  "label": "confirmed",
+  "text": "طريقة الحساب تختلف بين العقود: الهيئة تحسب الفائدة على الرصيد في كل شهر، ومصادر أخرى تذكر الحساب على المبلغ كله؛ لذلك الرقم 65 يُعرض كمثال الهيئة لا كقاعدة",
+  "sources": [
+   {
+    "type": "regulator (Ask CFPB, 2024)",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-deferred-interest-promotion-en-40/",
+    "supports": "interest 'calculated based on the balance you owed in each month since you first made the purchase'"
+   },
+   {
+    "type": "credit bureau guidance (Experian, 2026)",
+    "url": "https://www.experian.com/blogs/ask-experian/what-is-deferred-interest/",
+    "supports": "'calculated on the entire balance … going back to the date of the purchase'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "where": "narration",
+  "scene": "evidence",
+  "label": "confirmed",
+  "text": "هيئة حماية المستهلك المالي الأمريكية تشرح الفرق بين العرضين، وتنبّه إلى أن الحد الأدنى للدفع غالبًا لا يكفي لسداد الرصيد قبل نهاية العرض",
+  "sources": [
+   {
+    "type": "regulator (Ask CFPB, 2024)",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-deferred-interest-promotion-en-40/",
+    "supports": "'Your minimum payments probably won't be enough to pay off the entire balance by the end of the deferred interest period.'"
+   },
+   {
+    "type": "regulator (CFPB blog, 2017)",
+    "url": "https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/",
+    "supports": "'The minimum payment due is usually not enough to pay off the balance by the end of the period.'"
+   },
+   {
+    "type": "credit bureau guidance (Experian, 2026)",
+    "url": "https://www.experian.com/blogs/ask-experian/what-is-deferred-interest/",
+    "supports": "'Minimum payments typically aren't enough to do this'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "text": "نصيحة: ابحث عن «إذا» في العرض، واقسم السعر على أشهر العرض وادفع هذا المبلغ كل شهر لتسدّد قبل النهاية (حساب افتراضي: 400 ÷ 12 ≈ 34، و34 × 12 = 408 ≥ 400)",
+  "sources": [
+   {
+    "type": "regulator (CFPB blog, 2017)",
+    "url": "https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/",
+    "supports": "'Look for the \"if.\"'; 'figure out how much you will need to pay each month to pay off the promotional balance before the promotional period ends'"
+   },
+   {
+    "type": "credit bureau guidance (Experian, 2026)",
+    "url": "https://www.experian.com/blogs/ask-experian/what-is-deferred-interest/",
+    "supports": "'calculate how much you'd need to pay each month to clear the balance on time'"
+   },
+   {
+    "type": "arithmetic (code-checked)",
+    "url": "local:python",
+    "supports": "400/12=33.33→34; 34*12=408"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "where": "label",
+  "scene": "evidence",
+  "label": "confirmed",
+  "text": "تقول الهيئة إن هذه العروض قد تكون أقل شفافية وقد تفاجئ المستهلك بفوائد رجعية مرتفعة؛ لا نصف أي شركة بالخداع",
+  "sources": [
+   {
+    "type": "regulator (CFPB press release, 2017)",
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/consumer-financial-protection-bureau-encourages-retail-credit-card-companies-consider-more-transparent-promotions",
+    "supports": "'may surprise consumers with high, retroactive interest charges'; 'more confusing and less transparent'"
+   },
+   {
+    "type": "consumer body (NCLC, 2015)",
+    "url": "https://www.nclc.org/resources/deceptive-bargain-the-hidden-time-bomb-of-deferred-interest-credit-cards/",
+    "supports": "describes the retroactive charge as a 'hidden time bomb'"
+   }
+  ]
+ }
+]

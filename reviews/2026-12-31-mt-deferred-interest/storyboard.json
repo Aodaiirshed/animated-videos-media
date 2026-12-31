@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.129,
+  "t1": 4.069,
+  "narration": "عرضانِ بلا فوائد… لكنّ أحدَهما سيكلّفُ سامي أكثر.",
+  "visual": "Frame 0: TV with 400 tag above Sami (1.42 scale, mid-frame), offer cards aligned left/right: «العرض الثاني · بلا فوائد · إذا سدّدت كاملًا» vs «العرض الأول · 0% فائدة»; both glow on «بلا فوائد»; red «+؟» chip swings between the offers on «أحدهما… سيكلّف» (Sami's gaze follows), hits centre with shake on «أكثر»."
+ },
+ {
+  "scene": "situation",
+  "t0": 4.328,
+  "t1": 10.819,
+  "narration": "التلفازُ بأربعِمئة. يدفعُ سامي خمسةً وعشرينَ كلَّ شهر، فيبقى عليه بعدَ سنةٍ مئة.",
+  "visual": "Same floor for both offers: two identical columns of 16 × 25 build bottom-up (= 400); one block per column flies to Sami's hand on «خمسة وعشرين» (−25 chip), month counter 1→12 removes one block per month on each column; totals roll 400→100, glow on «مئة»."
+ },
+ {
+  "scene": "choice",
+  "t0": 11.078,
+  "t1": 15.598,
+  "narration": "في العرضِ الأوّل، يدفعُ المئةَ فقط. وفي العرضِ الثاني، كم يدفع؟",
+  "visual": "Month 12 badge; mini offer cards over each column; right total 100 gets a green tick on «فقط»; left column shows 100 + red «+؟» on «كم يدفع؟» — question finished before any answer."
+ },
+ {
+  "scene": "reveal",
+  "t0": 15.943,
+  "t1": 22.79,
+  "narration": "مئةً وخمسةً وستّين. فالعرضُ الثاني يقول: بلا فوائدَ «إذا» سدَّدْتَ المبلغَ كاملًا.",
+  "visual": "On «مئة» a striped red 65 block slams onto the left column (shake), +65 chip, total rolls 100→165 by «وستين»; the second offer card enlarges at the top and a magnifier lands on «إذا», which turns red (signature); remaining blocks turn red on «سدّدت»."
+ },
+ {
+  "scene": "mechanism",
+  "t0": 23.091,
+  "t1": 28.597,
+  "narration": "بقيَتْ عليه مئة، فعادتِ الفوائدُ إلى يومِ الشراء، وأُضيفَتْ كلُّها مرّةً واحدة.",
+  "visual": "Rewind: month track 12→1 (RTL) with «يوم الشراء» TV; red playhead sweeps back to the purchase day on «فعادت… يوم الشراء», a red interest coin pops on every month; coins gather into the receipt «100 + 65 = 165» on «مرّة واحدة»."
+ },
+ {
+  "scene": "evidence",
+  "t0": 28.856,
+  "t1": 36.516,
+  "narration": "وتشرحُ هيئةُ حمايةِ المستهلكِ الماليِّ في أمريكا هذا الفرق، وتنبّهُ إلى أنّ الحدَّ الأدنى للدفعِ لا يكفي غالبًا.",
+  "visual": "Badge «هيئة حماية المستهلك المالي» + «أمريكا» pin; the two offers side by side with ≠ on «الفرق»; then a «الحد الأدنى» payment bar that stops short of the «نهاية العرض» flag, stamp «لا يكفي غالبًا». Large Sami pointing."
+ },
+ {
+  "scene": "payoff",
+  "t0": 36.775,
+  "t1": 42.485,
+  "narration": "فابحثْ عن كلمةِ «إذا». واقسمِ السعرَ على أشهرِ العرض، وادفعْه كاملًا قبلَ نهايتِه.",
+  "visual": "Magnifier finds «إذا» on the offer («اقرأ الشرط»); formula 400 ÷ 12 ≈ 34 built term by term on «السعر/أشهر/العرض»; 12 green tiles of 34 fill as «وادفعه كاملًا» is spoken, «34 × 12 = 408 ≥ 400», stamp «قبل نهاية العرض»."
+ },
+ {
+  "scene": "outro",
+  "t0": 42.744,
+  "t1": 45.528,
+  "narration": "اِعْرِفِ اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo, Sami + TV, stamp «ابحث عن إذا», slogan words lit as spoken."
+ }
+]
