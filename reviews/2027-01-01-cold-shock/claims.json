@@ -1,0 +1,357 @@
+[
+ {
+  "id": "c1",
+  "text": "Sudden immersion in cold water triggers an involuntary gasp you do not choose",
+  "where": "narration+visual",
+  "scene": "hook,loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://weather.gov/safety/coldwater",
+    "type": "institution",
+    "study_type": "US National Weather Service cold-water safety page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Cold Water Immersion can trigger involuntary gasping, rapid breathing or hyperventilating"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231206",
+    "type": "primary-study",
+    "study_type": "Tipton, Eglin & Golden, J Physiol 1998, controlled immersion study",
+    "sample": "n=16 (10 °C immersions)",
+    "year": 1998,
+    "supports": "a reflex inspiratory gasp followed by a short period of uncontrollable hyperventilation"
+   },
+   {
+    "url": "https://rnli.org/safety/know-the-risks/cold-water-shock",
+    "type": "institution",
+    "study_type": "RNLI water-safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "The sudden cooling of the skin by cold water also causes an involuntary gasp for breath"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "The gasp is triggered by cold receptors in the skin sensing a sudden drop in skin temperature",
+  "where": "narration+visual",
+  "scene": "skin",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231206",
+    "type": "primary-study",
+    "study_type": "Tipton, Eglin & Golden, J Physiol 1998, controlled immersion study",
+    "sample": "n=16 (10 °C immersions)",
+    "year": 1998,
+    "supports": "Sudden stimulation of the peripheral cutaneous cold receptors on immersion in cold water initiates the cold shock response"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3659607/",
+    "type": "primary-study",
+    "study_type": "Respir Physiol 1987, human immersion study (abstract)",
+    "sample": "small laboratory sample",
+    "year": 1987,
+    "supports": "the inspiratory reflex is the result of cutaneous thermoreceptor activity"
+   },
+   {
+    "url": "https://www.pbs.org/newshour/science/as-heat-waves-hit-worldwide-a-reminder-that-diving-into-cold-water-can-be-deadly",
+    "type": "review",
+    "study_type": "Expert review article by Prof. Mike Tipton (Univ. Portsmouth), The Conversation/PBS",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "the rate of change of your skin temperature"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The skin signal is processed centrally (nervous system/brain) and drives breathing, overriding conscious control",
+  "where": "narration+visual",
+  "scene": "brain",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3659607/",
+    "type": "primary-study",
+    "study_type": "Respir Physiol 1987, human immersion study (abstract)",
+    "sample": "small laboratory sample",
+    "year": 1987,
+    "supports": "differences in the central integration of thermoafferent information"
+   },
+   {
+    "url": "https://researchportal.port.ac.uk/en/publications/respiratory-responses-to-cold-water-immersion-neural-pathways-int/",
+    "type": "review",
+    "study_type": "Datta & Tipton, J Appl Physiol 2006, narrative review",
+    "sample": "n/a",
+    "year": 2006,
+    "supports": "The respiratory responses to skin cooling override both conscious and other autonomic respiratory controls"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "After the gasp comes rapid, uncontrollable breathing (hyperventilation)",
+  "where": "narration+label",
+  "scene": "pant",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231206",
+    "type": "primary-study",
+    "study_type": "Tipton, Eglin & Golden, J Physiol 1998, controlled immersion study",
+    "sample": "n=16 (10 °C immersions)",
+    "year": 1998,
+    "supports": "followed by a short period of uncontrollable hyperventilation and tachycardia"
+   },
+   {
+    "url": "https://www.coldwatersafety.org/cold-shock",
+    "type": "institution",
+    "study_type": "National Center for Cold Water Safety",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Gasping is immediately followed by hyperventilation - very rapid, out-of-control breathing"
+   },
+   {
+    "url": "https://rnli.org/safety/know-the-risks/cold-water-shock",
+    "type": "institution",
+    "study_type": "RNLI water-safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Breathing rates can change uncontrollably"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Heart rate and blood pressure jump",
+  "where": "narration+label",
+  "scene": "heart",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://weather.gov/safety/coldwater",
+    "type": "institution",
+    "study_type": "US National Weather Service cold-water safety page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Cold water can cause a sudden spike in heart rate and blood pressure"
+   },
+   {
+    "url": "https://rnli.org/safety/know-the-risks/cold-water-shock",
+    "type": "institution",
+    "study_type": "RNLI water-safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Heart rate is also increased ... your blood pressure goes up"
+   },
+   {
+    "url": "https://researchportal.port.ac.uk/en/publications/respiratory-responses-to-cold-water-immersion-neural-pathways-int/",
+    "type": "review",
+    "study_type": "Datta & Tipton, J Appl Physiol 2006, narrative review",
+    "sample": "n/a",
+    "year": 2006,
+    "supports": "comprising an initial gasp, hypertension, and hyperventilation"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "If the face is underwater during the gasp, water is inhaled, which can lead to drowning",
+  "where": "narration+visual",
+  "scene": "danger",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.coldwatersafety.org/cold-shock",
+    "type": "institution",
+    "study_type": "National Center for Cold Water Safety",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "If your head is underwater when you gasp, you will immediately drown"
+   },
+   {
+    "url": "https://www.rya.org.uk/water-safety/cold-water-shock-safety/cold-water-shock/",
+    "type": "institution",
+    "study_type": "Royal Yachting Association safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "can cause you to inhale water from gasping and drown without coming back to the surface"
+   },
+   {
+    "url": "https://www.pbs.org/newshour/science/as-heat-waves-hit-worldwide-a-reminder-that-diving-into-cold-water-can-be-deadly",
+    "type": "review",
+    "study_type": "Expert review article by Prof. Mike Tipton (Univ. Portsmouth), The Conversation/PBS",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "The resulting loss of control of breathing makes the odds of inhaling the 1.5 litres of water needed to drown much more likely"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Cold water can kill within minutes, long before hypothermia (freezing) sets in",
+  "where": "narration+label",
+  "scene": "reveal",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.pbs.org/newshour/science/as-heat-waves-hit-worldwide-a-reminder-that-diving-into-cold-water-can-be-deadly",
+    "type": "review",
+    "study_type": "Expert review article by Prof. Mike Tipton (Univ. Portsmouth), The Conversation/PBS",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "hypothermia takes at least 30 minutes before it is fatal ... couldn't explain the rapid incapacitation"
+   },
+   {
+    "url": "https://www.rya.org.uk/water-safety/cold-water-shock-safety/cold-water-shock/",
+    "type": "institution",
+    "study_type": "Royal Yachting Association safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "cold water shock can be lethal in minutes ... hypothermia kills slowly"
+   },
+   {
+    "url": "https://weather.gov/safety/coldwater",
+    "type": "institution",
+    "study_type": "US National Weather Service cold-water safety page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "After the initial dangers of Cold Shock in the first few minutes of immersion"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "The worst of the shock passes within a few minutes",
+  "where": "narration+label",
+  "scene": "passes",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://rnli.org/safety/know-the-risks/cold-water-shock",
+    "type": "institution",
+    "study_type": "RNLI water-safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "The initial effects of cold water pass in less than a minute"
+   },
+   {
+    "url": "https://www.pbs.org/newshour/science/as-heat-waves-hit-worldwide-a-reminder-that-diving-into-cold-water-can-be-deadly",
+    "type": "review",
+    "study_type": "Expert review article by Prof. Mike Tipton (Univ. Portsmouth), The Conversation/PBS",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "This takes about a minute in most people"
+   },
+   {
+    "url": "https://weather.gov/safety/coldwater",
+    "type": "institution",
+    "study_type": "US National Weather Service cold-water safety page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "occurs during the first 2-3 minutes or more"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Safety: fight the urge to swim or thrash; float with your face/mouth clear of the water until the shock passes",
+  "where": "narration+label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://rnli.org/safety/know-the-risks/cold-water-shock",
+    "type": "institution",
+    "study_type": "RNLI water-safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Take a minute ... Relax and Float to Live"
+   },
+   {
+    "url": "https://www.pbs.org/newshour/science/as-heat-waves-hit-worldwide-a-reminder-that-diving-into-cold-water-can-be-deadly",
+    "type": "review",
+    "study_type": "Expert review article by Prof. Mike Tipton (Univ. Portsmouth), The Conversation/PBS",
+    "sample": "n/a",
+    "year": 2019,
+    "supports": "You must fight this instinct and stay still with your mouth clear of the water until the cold water shock goes away"
+   },
+   {
+    "url": "https://weather.gov/safety/coldwater",
+    "type": "institution",
+    "study_type": "US National Weather Service cold-water safety page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "keep your head out of the water"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "text": "Card: cold water strains the heart; people with heart problems face extra risk (talk to a doctor)",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://weather.gov/safety/coldwater",
+    "type": "institution",
+    "study_type": "US National Weather Service cold-water safety page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "This increase can cause heart failure and stroke for vulnerable people"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231206",
+    "type": "primary-study",
+    "study_type": "Tipton, Eglin & Golden, J Physiol 1998, controlled immersion study",
+    "sample": "n=16 (10 °C immersions)",
+    "year": 1998,
+    "supports": "underlying heart or circulatory pathology ... cardiovascular accident"
+   },
+   {
+    "url": "https://rnli.org/safety/know-the-risks/cold-water-shock",
+    "type": "institution",
+    "study_type": "RNLI water-safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Cold water shock can therefore cause heart attacks, even in the relatively young and healthy"
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "text": "Label: cold water = below 15 °C",
+  "where": "label",
+  "scene": "hook",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://rnli.org/safety/know-the-risks/cold-water-shock",
+    "type": "institution",
+    "study_type": "RNLI water-safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Anything below 15°C is defined as cold water and can seriously affect your breathing and movement"
+   },
+   {
+    "url": "https://www.rya.org.uk/water-safety/cold-water-shock-safety/cold-water-shock/",
+    "type": "institution",
+    "study_type": "Royal Yachting Association safety guidance",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Cold water shock is a real danger in water below 15°C"
+   },
+   {
+    "url": "https://weather.gov/safety/coldwater",
+    "type": "institution",
+    "study_type": "US National Weather Service cold-water safety page",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "50-60°F (10-15°C)"
+   }
+  ]
+ }
+]

@@ -1,0 +1,52 @@
+[
+[
+"hook",
+"Ice water hits, and you gasp. You didn't choose to.",
+0.3
+],
+[
+"skin",
+"Cold sensors all over your skin fire at the same instant.",
+0.15
+],
+[
+"brain",
+"The alarm races to your brain, and it forces in a huge breath.",
+0.2
+],
+[
+"pant",
+"Then you breathe fast and hard, and you can't slow it down.",
+0.15
+],
+[
+"heart",
+"Your heart races. Your blood pressure jumps.",
+0.35
+],
+[
+"danger",
+"Here's the danger: if your face is underwater, that gasp pulls in water.",
+0.2
+],
+[
+"reveal",
+"That's why cold water can kill in minutes, long before you freeze.",
+0.45
+],
+[
+"passes",
+"But the worst of it passes within a few minutes.",
+0.15
+],
+[
+"payoff",
+"So if you fall in, fight the urge to swim. Float, and keep your face out.",
+0.4
+],
+[
+"loop",
+"That gasp was never your choice. Your skin pulled the trigger.",
+0.3
+]
+]

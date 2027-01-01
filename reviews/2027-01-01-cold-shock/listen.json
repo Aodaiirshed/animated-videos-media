@@ -1,0 +1,27 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 40.04,
+ "words": 115,
+ "wpm": 172.3,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.017,
+  "changed": [
+   {
+    "script": "underwater",
+    "heard": "under water"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Ice  water  hits  and  you  gasp.  You  didn't  choose  to.  Cold  sensors  all  over  your  skin  fire  at  the  same  instant.  The  alarm  races  to  your  brain  and  it  forces  in  a  huge  breath.  Then  you  breathe  fast  and  hard  and  you  can't  slow  it  down.  Your  heart  races,  your  blood  pressure  jumps.  Here's  the  danger.  If  your  face  is  under  water,  that  gasp  pulls  in  water.  That's  why  cold  water  can  kill  in  minutes,  long  before  you  freeze.  But  the  worst  of  it  passes  within  a  few  minutes.  So  if  you  fall  in,  fight  the  urge  to  swim.  Float  and  keep  your  face  out.  That  gasp  was  never  your  choice.  Your  skin  pulled  the  trigger."
+ },
+ "verdict": "PASS"
+}
