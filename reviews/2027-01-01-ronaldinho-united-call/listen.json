@@ -1,0 +1,76 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 43.16,
+ "words": 109,
+ "wpm": 151.5,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": false,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.128,
+  "changed": [
+   {
+    "script": "fortyeight",
+    "heard": "48"
+   },
+   {
+    "script": "rosell",
+    "heard": "rosal"
+   },
+   {
+    "script": "at",
+    "heard": "of"
+   },
+   {
+    "script": "rosell",
+    "heard": "rossell"
+   },
+   {
+    "script": "rosell's",
+    "heard": "rossell's"
+   },
+   {
+    "script": "twelve",
+    "heard": "12"
+   },
+   {
+    "script": "pounds",
+    "heard": ""
+   },
+   {
+    "script": "eighteenyearold",
+    "heard": "18 year old"
+   },
+   {
+    "script": "d'or",
+    "heard": "d 'or"
+   },
+   {
+    "script": "d'or",
+    "heard": "d 'or"
+   }
+  ],
+  "names_checked": [
+   "Manchester",
+   "United",
+   "Barcelona",
+   "Real",
+   "Madrid",
+   "Sandro",
+   "Rosell",
+   "Rosell's",
+   "Ronaldinho",
+   "Lisbon",
+   "Ronaldo",
+   "Ballon"
+  ],
+  "names_not_heard": [],
+  "transcript": "Ronaldinho  was  48  hours  from  Manchester  United.  Then  his  phone  rang.  He  put  the  pen  down  and  chose  Barcelona.  Beckham  had  just  joined  Real  Madrid.  Ronaldinho  was  meant  to  replace  him.  The  caller  was  Sandro  Rosal,  a  friend  of  Barcelona.  Months  earlier,  Rossell  had  asked  him,  if  I  become  Barcelona  president,  will  you  come?  Ronaldinho  said  yes.  Then  Rossell's  side  won  the  election.  So  Ronaldinho  kept  his  word.  United  had  to  move  on.  Weeks  later,  they  paid  £12  million  for  an  18 -year -old  from  Lisbon,  Cristiano  Ronaldo.  Two  years  later,  Ronaldinho  won  the  Ballon  d 'Or.  Three  years  after  that,  so  did  Ronaldo.  One  phone  call,  two  Ballon  d 'Or  winners."
+ },
+ "verdict": "PASS"
+}
