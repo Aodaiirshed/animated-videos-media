@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "t0": 0.125,
+  "t1": 4.042,
+  "narration": "كنبةٌ واحدة، وطريقتانِ للدفع… إحداهما أغلى بكثير.",
+  "visual": "Frame 0: Sami (1.36, ~44 % height) facing a teal sofa with an 800 tag; both ways to pay aligned: «كل أسبوع 22» card left, «نقدًا 800» card right. Cards glow on «وطريقتان»; red «؟» chip swings between them on «إحداهما أغلى», slams on «بكثير» (shake + thud)."
+ },
+ {
+  "scene": "situation",
+  "t0": 4.292,
+  "t1": 10.442,
+  "narration": "في المحلّ، الكنبةُ بثمانِمئةٍ نقدًا. وفي محلٍّ آخر: خُذْها اليوم، وادْفَعِ اثنينِ وعشرينَ في الأسبوع.",
+  "visual": "Same scale columns: cash bar of notes rises to 800 on «بثمانمئة» (right, green); «خذها اليوم» the sofa slides to the weekly side while the 800 tag stays with the cash store; one 22 coin leaves Sami's hand on «اثنين وعشرين» and becomes the first slice; «الأسبوع 1» tile."
+ },
+ {
+  "scene": "choice",
+  "t0": 10.692,
+  "t1": 14.277,
+  "narration": "لمدّةِ مئةٍ وأربعةِ أسابيع. فكم يدفعُ سامي في النهاية؟",
+  "visual": "104-coin grid (8 × 13) fills row by row while «مئة وأربعة أسابيع» is spoken, week tile counts 1→104; «؟» total pops on «فكم», cash 800 stays beside it (prediction finished before any answer)."
+ },
+ {
+  "scene": "reveal",
+  "t0": 14.611,
+  "t1": 20.164,
+  "narration": "ألفينِ ومئتينِ وثمانيةً وثمانين. أي نحوَ ثلاثةِ أضعافِ السعر.",
+  "visual": "Grid coins fly into the weekly column; it rises to 2288 on the same scale as the 800 bar, total rolls 2000→2200→2208→2288 with the spoken words, slam on «وثمانين». Signature: three dashed 800 blocks drawn over the weekly column on «ثلاثة أضعاف» + «≈ ×3» chip."
+ },
+ {
+  "scene": "mechanism",
+  "t0": 20.456,
+  "t1": 26.988,
+  "narration": "ولا تصبحُ الكنبةُ له إلا بعدَ آخرِ دفعة. وإن توقّفَ عن الدفع، قد تُستعادُ منه، ولا يستردُّ ما دفعَه.",
+  "visual": "Close-up: padlock on the sofa on «الكنبة»; a 104-week progress bar with a key at week 104 on «آخر دفعة»; progress freezes red («توقّف») on «توقف»; sofa slides away on «تستعاد»; paid coins fly off with it + «لا يعود» stamp on «يسترد»."
+ },
+ {
+  "scene": "evidence",
+  "t0": 27.238,
+  "t1": 30.988,
+  "narration": "والأرقامُ من مثالٍ نشرَتْه الوكالةُ الكنديّةُ للمستهلكِ الماليّ.",
+  "visual": "FCAC badge + card: محل تجزئة 800 / استأجر حتى تتملك 22 × 104 / المجموع 2288; caveat «قبل الضرائب · الشروط تختلف بين البلدان»; source line."
+ },
+ {
+  "scene": "payoff",
+  "t0": 31.238,
+  "t1": 39.538,
+  "narration": "قبلَ التوقيع، اضربِ الدفعةَ في عددِ الدفعات. ولو انتظرَ سامي وجمعَ المبلغَ نفسَه، لاشترى الكنبةَ نقدًا بعدَ سبعةٍ وثلاثينَ أسبوعًا.",
+  "visual": "Contract + pen, «قبل التوقيع» stamp; formula 22 × 104 = 2288 built term by term on «الدفعة/عدد/الدفعات», «بدل 800». Then a jar on the same 800 line fills one 22 slice per week, counter to 37, ✓ at 37; sofa bought cash; top row «37 أسبوعًا بدل 104 أسابيع» + 22 × 37 = 814."
+ },
+ {
+  "scene": "outro",
+  "t0": 39.788,
+  "t1": 42.169,
+  "narration": "اِعْرِفِ اللعبةَ قبل أن تدفعَ الثمن.",
+  "visual": "Logo «الفخ المالي», Sami beside the sofa with its 800 tag, stamp «اضرب قبل أن توقّع», slogan word by word."
+ }
+]

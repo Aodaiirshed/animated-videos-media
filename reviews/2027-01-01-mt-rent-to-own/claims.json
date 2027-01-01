@@ -1,0 +1,150 @@
+[
+ {
+  "id": "c1",
+  "where": "label",
+  "scene": "hook",
+  "label": "confirmed",
+  "text": "قصة سامي مثال افتراضي بلا متجر مسمّى، أرقامه من مثال الوكالة الكندية: كنبة 800 نقدًا في متجر تجزئة، أو خطة استئجار حتى التملّك 22 أسبوعيًا × 104 أسابيع = 2288 (قبل الضرائب)؛ والمثال منشور على صفحة الوكالة الكندية للمستهلك المالي (FCAC) — يُذكر في مشهد evidence",
+  "sources": [
+   {
+    "type": "regulator (FCAC, modified 2025-10-14)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+    "supports": "sofa: retail $800; '$22 per week for 104 weeks' = '$2,288 ($22 × 104)' before taxes"
+   },
+   {
+    "type": "state AG (NH DOJ Consumer Sourcebook)",
+    "url": "https://www.doj.nh.gov/consumer/sourcebook/rent-to-own.htm",
+    "supports": "parallel worked example: '$12.00 per week for 78 weeks … total of $936' for a $500 TV — total of weekly payments exceeds the cash value"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "confirmed",
+  "text": "المجموع 22 × 104 = 2288، أي نحو ثلاثة أضعاف 800 (2288 ÷ 800 ≈ 2.86؛ حساب على المثال وحده، لا نسبة عامة)",
+  "sources": [
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+    "supports": "$2,288 vs $800 in the table"
+   },
+   {
+    "type": "state consumer agency (Wisconsin DATCP)",
+    "url": "https://datcp.wi.gov/Pages/Publications/RentToOwn166.aspx",
+    "supports": "'Multiply the amount of each rental payment times the number of payments'; cost potentially 'doubling or tripling'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "where": "narration",
+  "scene": "mechanism",
+  "label": "confirmed",
+  "text": "لا يملك المستأجر السلعة إلا بعد إتمام الدفعات المطلوبة",
+  "sources": [
+   {
+    "type": "state consumer agency (Wisconsin DATCP)",
+    "url": "https://datcp.wi.gov/Pages/Publications/RentToOwn166.aspx",
+    "supports": "'ownership does not occur until the last payment is made'"
+   },
+   {
+    "type": "state AG (NH DOJ)",
+    "url": "https://www.doj.nh.gov/consumer/sourcebook/rent-to-own.htm",
+    "supports": "'the consumer cannot own the goods until the consumer has made the required total payments'"
+   },
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+    "supports": "'You'll own the item only if you meet the conditions in your agreement.'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "where": "narration",
+  "scene": "mechanism",
+  "label": "confirmed",
+  "text": "إن توقّف عن الدفع قد تُستعاد السلعة ولا يُستردّ ما دُفع",
+  "sources": [
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+    "supports": "'the company takes back, or repossesses the item'; 'You won't get back the money you've paid.'"
+   },
+   {
+    "type": "state AG (NH DOJ)",
+    "url": "https://www.doj.nh.gov/consumer/sourcebook/rent-to-own.htm",
+    "supports": "'could face repossession'; 'lose all right to purchase the item and all money paid'"
+   },
+   {
+    "type": "regulator (FTC, Military Consumer, 23 Mar 2015)",
+    "url": "https://www.militaryconsumer.gov/blog/rent-own-consider-your-alternatives",
+    "supports": "'if you miss one or more payments, the goods could be repossessed'; 'you risk losing everything you paid'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "text": "نصيحة: احسب المجموع بضرب الدفعة في عدد الدفعات وقارنه بالسعر النقدي",
+  "sources": [
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+    "supports": "'multiply the regular payment amount by the number of payments in your contract'"
+   },
+   {
+    "type": "state consumer agency (Wisconsin DATCP)",
+    "url": "https://datcp.wi.gov/Pages/Publications/RentToOwn166.aspx",
+    "supports": "'Multiply the amount of each rental payment times the number of payments required'"
+   },
+   {
+    "type": "consumer agency page (consumerprotectionbc.ca)",
+    "url": "https://consumerprotectionbc.ca/?p=1134",
+    "supports": "'Add up all of the payments to find out the ultimate cost to you.'"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "text": "إن أمكن الانتظار، الادّخار ثم الشراء نقدًا بديل؛ 22 × 37 = 814 ≥ 800 و 22 × 36 = 792 < 800 (حساب افتراضي)",
+  "sources": [
+   {
+    "type": "regulator (FTC consumer advice)",
+    "url": "https://consumer.ftc.gov/articles/rent-own-lease-own-layaway-and-buying-over-time",
+    "supports": "'If you can wait for a few months, you could save up money so you could buy instead of renting or leasing.'"
+   },
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+    "supports": "'Ask yourself if you need the item now, if it can wait'; compare with 'buying the item outright'"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "where": "label",
+  "scene": "evidence",
+  "label": "confirmed",
+  "text": "تنبيه: الخطة قانونية وليست احتيالًا بذاتها؛ الشروط والضرائب والقوانين تختلف بين البلدان (مثلًا بريطانيا وضعت سقفًا للتكلفة عام 2019)",
+  "sources": [
+   {
+    "type": "regulator (FCA PS19/6, Mar 2019)",
+    "url": "https://www.fca.org.uk/publication/policy/ps19-06.pdf",
+    "supports": "rent-to-own price cap in force 1 April 2019"
+   },
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+    "supports": "presents rent-to-own as one buying option to compare with others"
+   }
+  ]
+ }
+]
