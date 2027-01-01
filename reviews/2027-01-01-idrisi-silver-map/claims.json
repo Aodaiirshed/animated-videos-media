@@ -1,0 +1,225 @@
+[
+ {
+  "id": "c1",
+  "scene": "s1",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "A Muslim scholar (al-Sharif al-Idrisi) drew a map of the world, and it was engraved on silver weighing 400 (Roman) ratls. Visual: a silver disc (LOC 'silver disc'; Zaki/AJ say كرة; EBSCO gives 450 Roman pounds — we use the preface's 400).",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%A8%D8%B3/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF_82/%D8%A7%D9%84%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A_%D9%88%D8%B5%D8%A7%D8%AD%D8%A8_%D8%B5%D9%82%D9%84%D9%8A%D8%A9",
+    "collection": "al-Idrisi, preface to Nuzhat al-Mushtaq, quoted by Ahmad Zaki Pasha, al-Muqtabas no. 82 (1912)",
+    "number": "-",
+    "grading": "historical (primary via quotation)",
+    "supports": "في وزن أربعمائة رطل بالرومي، في كل رطل منها مائة درهم واثنا عشر درهماً؛ الكرة الفضية تضمنت صور الأقاليم"
+   },
+   {
+    "type": "history",
+    "url": "https://www.aljazeera.net/encyclopedia/2025/9/17/%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d8%a5%d8%af%d8%b1%d9%8a%d8%b3%d9%8a-%d9%88%d8%a7%d8%b6%d8%b9-%d8%a3%d9%88%d9%84-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b4%d8%a7%d9%85%d9%84%d8%a9",
+    "collection": "Al Jazeera Encyclopedia, 'الشريف الإدريسي واضع أول خريطة شاملة للعالم' (17 Sep 2025)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "صاغ الإدريسي خريطة شاملة على كرة من الفضة تزن 400 رطل رومي"
+   },
+   {
+    "type": "institution",
+    "url": "https://blogs.loc.gov/maps/2022/01/al-idrisis-masterpiece-of-medieval-geography/",
+    "collection": "Library of Congress, Worlds Revealed blog (C. Pastuch, 13 Jan 2022)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "a map on a six-foot silver disc"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "scene": "s2",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "For fifteen years travellers were questioned; conflicting reports were dropped and the agreeing ones recorded.",
+  "sources": [
+   {
+    "type": "institution",
+    "url": "https://blogs.loc.gov/maps/2022/01/al-idrisis-masterpiece-of-medieval-geography/",
+    "collection": "Library of Congress, Worlds Revealed blog (2022)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "worked for 15 years… interviewed and documented consistent reports from travelers, and eliminated conflicting information"
+   },
+   {
+    "type": "history",
+    "url": "https://www.aljazeera.net/encyclopedia/2025/9/17/%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d8%a5%d8%af%d8%b1%d9%8a%d8%b3%d9%8a-%d9%88%d8%a7%d8%b6%d8%b9-%d8%a3%d9%88%d9%84-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b4%d8%a7%d9%85%d9%84%d8%a9",
+    "collection": "Al Jazeera Encyclopedia (2025)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "أمضى الإدريسي 15 عاما في جمع المعلومات… شهادات الرحالة والرسل… فكان يقارن المعلومات ويحققها بدقة"
+   },
+   {
+    "type": "history",
+    "url": "https://www.ebsco.com/research-starters/biography/al-idrisi",
+    "collection": "EBSCO Research Starters, 'al-Idrisi' (D. Reinhartz, 2024)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "fifteen-year collaboration; relied on… other travelers"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "scene": "s3",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "At the court of Roger II, the Christian (Norman) king of Sicily, the seven climes were drawn with their lands and rivers.",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://www.aljazeera.net/encyclopedia/2025/9/17/%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d8%a5%d8%af%d8%b1%d9%8a%d8%b3%d9%8a-%d9%88%d8%a7%d8%b6%d8%b9-%d8%a3%d9%88%d9%84-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b4%d8%a7%d9%85%d9%84%d8%a9",
+    "collection": "Al Jazeera Encyclopedia (2025)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "أن ينقشوا عليها صور الأقاليم السبعة ببلادها وأقطارها وأنهارها"
+   },
+   {
+    "type": "history",
+    "url": "https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%A8%D8%B3/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF_82/%D8%A7%D9%84%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A_%D9%88%D8%B5%D8%A7%D8%AD%D8%A8_%D8%B5%D9%82%D9%84%D9%8A%D8%A9",
+    "collection": "al-Idrisi, preface to Nuzhat al-Mushtaq, quoted by Ahmad Zaki Pasha, al-Muqtabas no. 82 (1912)",
+    "number": "-",
+    "grading": "historical (primary via quotation)",
+    "supports": "وحيث هي من الأقاليم السبعة؛ بعث إلى سائر بلاده فأحضر العارفين بها"
+   },
+   {
+    "type": "history",
+    "url": "https://www.ebsco.com/research-starters/biography/al-idrisi",
+    "collection": "EBSCO Research Starters (2024)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "Roger had sent out reliable agents… divided into seven horizontal climatic zones"
+   },
+   {
+    "type": "institution",
+    "url": "https://blogs.loc.gov/maps/2022/01/al-idrisis-masterpiece-of-medieval-geography/",
+    "collection": "Library of Congress (2022)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "in consultation with King Roger II"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "scene": "s4",
+  "where": "narration+label",
+  "label": "historical",
+  "text": "With it came a book, Nuzhat al-Mushtaq (fi Ikhtiraq al-Afaq), by al-Sharif al-Idrisi (completed 548 AH / 1154 CE).",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%A8%D8%B3/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF_82/%D8%A7%D9%84%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A_%D9%88%D8%B5%D8%A7%D8%AD%D8%A8_%D8%B5%D9%82%D9%84%D9%8A%D8%A9",
+    "collection": "al-Idrisi, preface to Nuzhat al-Mushtaq, quoted by Ahmad Zaki Pasha, al-Muqtabas no. 82 (1912)",
+    "number": "-",
+    "grading": "historical (primary via quotation)",
+    "supports": "أن يسمي هذا الكتاب بنزهة المشتاق في اختراق الآفاق… شوال سنة ثمان وأربعين وخمسمائة"
+   },
+   {
+    "type": "history",
+    "url": "https://www.aljazeera.net/encyclopedia/2025/9/17/%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d8%a5%d8%af%d8%b1%d9%8a%d8%b3%d9%8a-%d9%88%d8%a7%d8%b6%d8%b9-%d8%a3%d9%88%d9%84-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b4%d8%a7%d9%85%d9%84%d8%a9",
+    "collection": "Al Jazeera Encyclopedia (2025)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "نزهة المشتاق في اختراق الآفاق… وقد انتهى منه عام 548 هـ/1154م"
+   },
+   {
+    "type": "institution",
+    "url": "https://blogs.loc.gov/maps/2022/01/al-idrisis-masterpiece-of-medieval-geography/",
+    "collection": "Library of Congress (2022)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "Nuzhat al-mushtaq fi ikhtiraq al-afaq"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "scene": "s5",
+  "where": "narration+visual",
+  "label": "weak-marked",
+  "text": "تروي المصادر: years later, rebels seized the silver and divided it (Palermo uprising, 1160 / 555 AH). Reported without a cited primary source, hence «تروي المصادر».",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://www.ebsco.com/research-starters/biography/al-idrisi",
+    "collection": "EBSCO Research Starters (2024)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "The world map and presumably also the globe fell into the hands of a mob in 1160 and were smashed"
+   },
+   {
+    "type": "history",
+    "url": "https://www.aljazeera.net/encyclopedia/2025/9/17/%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d8%a5%d8%af%d8%b1%d9%8a%d8%b3%d9%8a-%d9%88%d8%a7%d8%b6%d8%b9-%d8%a3%d9%88%d9%84-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b4%d8%a7%d9%85%d9%84%d8%a9",
+    "collection": "Al Jazeera Encyclopedia (2025)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "سطا الثوار عليها أثناء الاضطرابات التي عرفتها صقلية في سنة 555 هـ… اقتسموا أجزاءها"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "scene": "s6",
+  "where": "narration+visual",
+  "label": "historical",
+  "text": "The silver was lost but the book survived, with seventy maps, and is still read and studied today.",
+  "sources": [
+   {
+    "type": "institution",
+    "url": "https://blogs.loc.gov/maps/2022/01/al-idrisis-masterpiece-of-medieval-geography/",
+    "collection": "Library of Congress (2022)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "70 maps of population centers… Northern Hemisphere into 70 sections; Konrad Miller's reconstruction of the maps (1928)"
+   },
+   {
+    "type": "history",
+    "url": "https://www.aljazeera.net/encyclopedia/2025/9/17/%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d8%a5%d8%af%d8%b1%d9%8a%d8%b3%d9%8a-%d9%88%d8%a7%d8%b6%d8%b9-%d8%a3%d9%88%d9%84-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b4%d8%a7%d9%85%d9%84%d8%a9",
+    "collection": "Al Jazeera Encyclopedia (2025)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "ووضع لكل قسم من الأقسام الـ70 خريطة خاصة؛ جمع ميلر أجزاء الخريطة (1931)"
+   },
+   {
+    "type": "history",
+    "url": "https://www.ebsco.com/research-starters/biography/al-idrisi",
+    "collection": "EBSCO Research Starters (2024)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "seventy manuscript maps"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "scene": "s7",
+  "where": "narration",
+  "label": "historical",
+  "text": "Closing line «الفضّة تُنهَب… والعلم لا يُنهَب» is the narrator's lesson drawn from c5–c6, not attributed to anyone.",
+  "sources": [
+   {
+    "type": "history",
+    "url": "https://www.ebsco.com/research-starters/biography/al-idrisi",
+    "collection": "EBSCO (2024)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "map smashed 1160; book survives"
+   },
+   {
+    "type": "history",
+    "url": "https://www.aljazeera.net/encyclopedia/2025/9/17/%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d8%a5%d8%af%d8%b1%d9%8a%d8%b3%d9%8a-%d9%88%d8%a7%d8%b6%d8%b9-%d8%a3%d9%88%d9%84-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b4%d8%a7%d9%85%d9%84%d8%a9",
+    "collection": "Al Jazeera (2025)",
+    "number": "-",
+    "grading": "historical (secondary)",
+    "supports": "rebels divided the silver; the book remains"
+   }
+  ]
+ }
+]
