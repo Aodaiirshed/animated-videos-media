@@ -1,0 +1,31 @@
+{
+ "channel": "wondersynapse",
+ "duration_s": 40.12,
+ "words": 114,
+ "wpm": 170.5,
+ "wpm_range": [
+  150,
+  185
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.018,
+  "changed": [
+   {
+    "script": "brake",
+    "heard": "break"
+   },
+   {
+    "script": "",
+    "heard": "some"
+   }
+  ],
+  "names_checked": [],
+  "names_not_heard": [],
+  "transcript": "Your  eyes  say  you're  sitting  still.  Your  ears  say  you're  moving.  Every  turn,  break,  and  bump  shifts  fluid  and  tiny  crystals  deep  inside  your  ears.  But  your  eyes  are  locked  on  a  screen  that  isn't  moving  at  all.  So  your  brain  gets  two  reports  that  can't  both  be  true.  Some  scientists  think  that  clash  is  what  makes  you  carsick.  Your  body  answers  with  cold  sweat,  pale  skin,  and  a  rising  wave  of  nausea.  So  why  doesn't  the  driver  feel  it?  They  steer  every  turn,  so  their  brain  sees  each  move  coming.  So  look  up,  out  at  the  horizon.  Let  your  eyes  see  the  motion  your  ears  feel.  Your  eyes  said  still,  your  ears  knew  better."
+ },
+ "verdict": "PASS"
+}

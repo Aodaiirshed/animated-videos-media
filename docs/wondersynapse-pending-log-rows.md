@@ -203,3 +203,9 @@ The scheduled run can't reach the Claude project docs, so it appends its rows he
 
 ## 2027-01-01 · for channel/topics-covered.md
 | 2027-01-01 | WonderSynapse | Why cold water makes you gasp (cold shock response: sudden skin cooling fires cold receptors → central reflex gasp + uncontrollable hyperventilation, heart rate and blood pressure spike; gasping with the face underwater inhales water → drowning within minutes, long before hypothermia; worst passes within a few minutes → fight the urge to swim, float, keep the face out (RNLI Float to Live); card: cold water strains the heart, heart problems → talk to a doctor) | videos/2027-01-01/wonder-cold-shock.mp4 |
+
+## 2027-01-02 · for channel/autopilot-log.md
+| 2027-01-02 15:45 | WONDER | car-sick | Your eyes say you're sitting still. Your ears say you're moving. | V3; TOPIC: car sickness (inner-ear fluid + crystals sense turns/brakes/bumps, eyes on a still screen see none; scientists think the clash causes cold sweat, pale skin, nausea; drivers steer and anticipate; look at the horizon) 79/100; HOOK: contradiction; HOOKTEST: cutaway; QC: 87 (hook 8.5, accuracy 9, no hard fails; machine PASS 100); MUSIC: px_ambient-electronic-background-explainer, ducked 19.4 dB, −14.3 LUFS; VOICE: Gemini Kore $0.0174; LEN 41.0 s; GPT review: none pending | YT sJHLmytSr2Y private until 18:00; TikTok + IG scheduled 16:00 UTC | f72fc58a-1b9c-4ed8-9842-2b383453ddfc | loop ending |
+
+## 2027-01-02 · for channel/topics-covered.md
+| 2027-01-02 | WonderSynapse | Why reading in a car makes you sick (motion sickness, sensory conflict: inner-ear canal fluid and otolith crystals sense the car's turns, braking and bumps while eyes on a still screen report no motion; scientists think the mismatch causes nausea, cold sweat and pallor; drivers control/anticipate motion and are rarely sick; looking at the horizon helps) | videos/2027-01-02/wonder-car-sick.mp4 |

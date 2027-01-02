@@ -1,0 +1,259 @@
+[
+ {
+  "id": "c1",
+  "text": "Motion sickness happens when the inner ear senses motion the eyes don't see: the brain gets conflicting signals",
+  "where": "narration+visual",
+  "scene": "hook,clash,loop",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/motion-sickness/",
+    "type": "institution",
+    "study_type": "NHS patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "The inner ear sends different signals to your brain from those your eyes are seeing."
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/12782-motion-sickness",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "It happens when your eyes, inner ear and body send conflicting messages to your brain."
+   },
+   {
+    "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/motion-sickness/motion-sickness",
+    "type": "textbook",
+    "study_type": "Merck Manual consumer edition",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "It can also occur when the brain receives contradictory information from its motion sensors"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "Inner-ear fluid in the canals lags and bends sensors on turns",
+  "where": "narration+visual",
+  "scene": "sense",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://openbooks.lib.msu.edu/introneuroscience1/chapter/vestibular-system/",
+    "type": "textbook",
+    "study_type": "Introduction to Neuroscience (MSU open textbook), ch. 33",
+    "sample": "n/a",
+    "year": 2022,
+    "supports": "These semicircular canals are filled with endolymph ... responsible for detecting head rotation and angular acceleration"
+   },
+   {
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/General_Biology_(Boundless)/36%3A_Sensory_Systems/36.11%3A_Hearing_and_Vestibular_Sensation_-_Balance_and_Determining_Equilibrium",
+    "type": "textbook",
+    "study_type": "General Biology (Boundless), 36.11",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "As the head rotates ... the fluid lags, deflecting the cupula in the direction opposite to the head movement."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "Tiny calcium-carbonate crystals in the inner ear shift with braking, speeding up and bumps (linear acceleration)",
+  "where": "narration+visual",
+  "scene": "sense",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK10792/",
+    "type": "textbook",
+    "study_type": "Purves et al., Neuroscience 2nd ed. (NCBI Bookshelf)",
+    "sample": "n/a",
+    "year": 2001,
+    "supports": "crystals of calcium carbonate called otoconia ... shearing motion ... when the head undergoes linear accelerations"
+   },
+   {
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/General_Biology_(Boundless)/36%3A_Sensory_Systems/36.11%3A_Hearing_and_Vestibular_Sensation_-_Balance_and_Determining_Equilibrium",
+    "type": "textbook",
+    "study_type": "General Biology (Boundless), 36.11",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "The otolith contains calcium carbonate crystals, making it denser and giving it greater inertia than the macula."
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "text": "Reading or a screen in a moving car feeds the eyes a still scene and makes it worse",
+  "where": "narration+visual",
+  "scene": "eyes",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/motion-sickness/",
+    "type": "institution",
+    "study_type": "NHS patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "do not read, watch films or use electronic devices"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/12782-motion-sickness",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "If you're reading, put your book, phone or tablet away and look at objects in the distance or the horizon."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753518",
+    "type": "review",
+    "study_type": "Bertolini & Straumann, Front Neurol 2016, narrative review",
+    "sample": "n/a",
+    "year": 2016,
+    "supports": "Vision, for example, cannot distinguish the effect of self-motion from the actual motion in the observed scene"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "Scientists think the clash (sensory conflict) causes the sickness; it is the leading theory, not fully proven",
+  "where": "narration",
+  "scene": "reveal",
+  "label": "debated",
+  "sources": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753518",
+    "type": "review",
+    "study_type": "Bertolini & Straumann, Front Neurol 2016, narrative review",
+    "sample": "n/a",
+    "year": 2016,
+    "supports": "the most widely accepted theory on motion sickness (sensory mismatch)"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2178753/",
+    "type": "review",
+    "study_type": "Oman, Can J Physiol Pharmacol 1990, review",
+    "sample": "n/a",
+    "year": 1990,
+    "supports": "our present understanding of the neurophysiological basis of motion sickness is incomplete"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "Symptoms: cold sweat, pale skin, nausea",
+  "where": "narration+label",
+  "scene": "sick",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/motion-sickness/",
+    "type": "institution",
+    "study_type": "NHS patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "feeling cold and going pale ... sweating"
+   },
+   {
+    "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/motion-sickness/motion-sickness",
+    "type": "textbook",
+    "study_type": "Merck Manual consumer edition",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "the face may become pale, and the person may break into a cold sweat ... nausea, vomiting"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/12782-motion-sickness",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "Symptoms include nausea, breaking out in cold sweat or headache."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "text": "Drivers get car sick much less than passengers because they control and anticipate the car's motion",
+  "where": "narration+visual",
+  "scene": "driver,answer",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1915252/",
+    "type": "primary-study",
+    "study_type": "Rolnick & Lubow, Ergonomics 1991 (title: 'Why is the driver rarely motion sick? The role of controllability')",
+    "sample": "n/a",
+    "year": 1991,
+    "supports": "title: Why is the driver rarely motion sick? The role of controllability in motion sickness"
+   },
+   {
+    "url": "https://personal.fgb.vu.nl/~jsmeets/2024/Anticipation_sickness_road-TRA04.pdf",
+    "type": "primary-study",
+    "study_type": "Reuten et al., Transp Res F 2024, on-road test-track study",
+    "sample": "n=14",
+    "year": 2024,
+    "supports": "Car passengers experience much more car sickness than car drivers ... drivers can better anticipate the car's motions"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Looking out at the horizon / a fixed distant point helps",
+  "where": "narration+visual",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/motion-sickness/",
+    "type": "institution",
+    "study_type": "NHS patient page",
+    "sample": "n/a",
+    "year": 2023,
+    "supports": "look straight ahead at a fixed point, such as the horizon"
+   },
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/12782-motion-sickness",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "look at objects in the distance or the horizon"
+   },
+   {
+    "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/motion-sickness/motion-sickness",
+    "type": "textbook",
+    "study_type": "Merck Manual consumer edition",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Keeping the eyes fixed on a distant object (for example, watching the horizon while on a boat)"
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "text": "Card: sick even when not moving, or nausea that won't stop? Talk to a doctor",
+  "where": "label",
+  "scene": "payoff",
+  "label": "established",
+  "sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/12782-motion-sickness",
+    "type": "institution",
+    "study_type": "Cleveland Clinic patient page",
+    "sample": "n/a",
+    "year": 2024,
+    "supports": "talk to a healthcare provider if you have: chronic, persistent nausea or vomiting; symptoms when not in a moving activity"
+   },
+   {
+    "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/motion-sickness/motion-sickness",
+    "type": "textbook",
+    "study_type": "Merck Manual consumer edition",
+    "sample": "n/a",
+    "year": 2025,
+    "supports": "Prolonged vomiting can lead to low blood pressure and dehydration."
+   }
+  ]
+ }
+]

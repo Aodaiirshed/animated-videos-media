@@ -1,0 +1,52 @@
+[
+[
+"hook",
+"Your eyes say you're sitting still. Your ears say you're moving.",
+0.3
+],
+[
+"sense",
+"Every turn, brake and bump shifts fluid and tiny crystals deep inside your ears.",
+0.2
+],
+[
+"eyes",
+"But your eyes are locked on a screen that isn't moving at all.",
+0.2
+],
+[
+"clash",
+"So your brain gets two reports that can't both be true.",
+0.25
+],
+[
+"reveal",
+"Scientists think that clash is what makes you carsick.",
+0.3
+],
+[
+"sick",
+"Your body answers with cold sweat, pale skin and a rising wave of nausea.",
+0.35
+],
+[
+"driver",
+"So why doesn't the driver feel it?",
+0.3
+],
+[
+"answer",
+"They steer every turn, so their brain sees each move coming.",
+0.35
+],
+[
+"payoff",
+"So look up, out at the horizon. Let your eyes see the motion your ears feel.",
+0.4
+],
+[
+"loop",
+"Your eyes said still. Your ears knew better.",
+0.2
+]
+]
