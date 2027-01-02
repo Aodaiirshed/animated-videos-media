@@ -1,0 +1,206 @@
+[
+ {
+  "id": "c1",
+  "text": "Jan 2009: Manchester City bid about £100m (≈€111m) for Kaká; Kaká turned it down and stayed at Milan",
+  "where": "narration",
+  "scene": "hook/cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://old.jamaica-gleaner.com/gleaner/20090120/sports/sports14.html",
+    "type": "AP via Jamaica Gleaner, 20 Jan 2009",
+    "supports": "'a bid that was said to be £100 million ($147 million, €111 million)'; 'record-breaking offer'; Berlusconi: 'Kaka is staying with Milan'"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/why-kaka-didnt-join-manchester-city-2009-his-own-words-situation-messed-me",
+    "type": "FourFourTwo, Kaká first-person, 29 Nov 2017",
+    "supports": "'proposed £100m move'; 'My decision is to stay with Milan'"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+    "type": "Wikipedia (citing BBC 13 Jan 2009)",
+    "supports": "'over £100 million'; 19 Jan Berlusconi announced City ended their bid"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "text": "That night fans chanted outside his home in Milan and he showed/waved his Milan shirt from the window",
+  "where": "narration+visual",
+  "scene": "window/cost",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://old.jamaica-gleaner.com/gleaner/20090120/sports/sports14.html",
+    "type": "AP photo caption, 20 Jan 2009",
+    "supports": "Kaká 'shows his jersey from the window of his house in Milan'"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/why-kaka-didnt-join-manchester-city-2009-his-own-words-situation-messed-me",
+    "type": "FourFourTwo 2017 (Kaká's account)",
+    "supports": "'hundreds of Milan supporters gathered in the street near my building'; 'happily waving my Milan shirt'"
+   },
+   {
+    "url": "https://www.soccernews.com/kaka-salutes-fans-pleading-with-him-to-stay/13475",
+    "type": "SoccerNews, 19 Jan 2009",
+    "supports": "fans chanted until 'their idol acknowledged them from his window'"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+    "type": "Wikipedia",
+    "supports": "'saluted them by flashing his jersey outside a window'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "text": "The fee would have been a world record ('biggest transfer in history')",
+  "where": "narration",
+  "scene": "record",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://www.soccernews.com/kaka-salutes-fans-pleading-with-him-to-stay/13475",
+    "type": "SoccerNews, 19 Jan 2009",
+    "supports": "'what would be a world record fee for a player'"
+   },
+   {
+    "url": "https://www.rnz.co.nz/news/sport/17614/kaka-staying-at-ac-milan",
+    "type": "RNZ, 20 Jan 2009",
+    "supports": "'what could have been a world record transfer deal'"
+   },
+   {
+    "url": "https://honoluluadvertiser.com/article/2009/Jun/08/br/hawaii90608078.html",
+    "type": "AP, 8 Jun 2009",
+    "supports": "'a record 100 million euros transfer to Manchester City'"
+   }
+  ],
+  "note": "as reported: would have been"
+ },
+ {
+  "id": "c4",
+  "text": "Kaká: chose with his heart; 'It was absolutely not economical.'",
+  "where": "narration+quote card",
+  "scene": "heart",
+  "label": "confirmed",
+  "quote": {
+   "who": "Kaká",
+   "when": "Milan Channel interview, 19 Jan 2009 (reported by AP, 20 Jan 2009)",
+   "text": "All the messages coming my way said to choose with my heart and at the end that's what the choice was. It was absolutely not economical."
+  },
+  "sources": [
+   {
+    "url": "https://old.jamaica-gleaner.com/gleaner/20090120/sports/sports14.html",
+    "type": "AP, 20 Jan 2009",
+    "supports": "verbatim quote"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/why-kaka-didnt-join-manchester-city-2009-his-own-words-situation-messed-me",
+    "type": "FourFourTwo 2017",
+    "supports": "'my decision to deny City's offer is proof that the money was never a priority'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "text": "19 Jan 2009 (evening): Milan owner Silvio Berlusconi announced 'Kaka is staying with Milan'",
+  "where": "narration+visual",
+  "scene": "night",
+  "label": "confirmed",
+  "quote": {
+   "who": "Silvio Berlusconi",
+   "when": "19 Jan 2009, evening (AP)",
+   "text": "Kaka is staying with Milan"
+  },
+  "sources": [
+   {
+    "url": "https://old.jamaica-gleaner.com/gleaner/20090120/sports/sports14.html",
+    "type": "AP, 20 Jan 2009",
+    "supports": "Berlusconi 'broke the news'; 'Kaka is staying with Milan'"
+   },
+   {
+    "url": "https://www.rnz.co.nz/news/sport/17614/kaka-staying-at-ac-milan",
+    "type": "RNZ, 20 Jan 2009",
+    "supports": "Berlusconi said the player turned City down"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+    "type": "Wikipedia",
+    "supports": "'On 19 January, Silvio Berlusconi announced that Manchester City had officially ended their bid'"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "text": "June 2009 (about five months later): Milan sold Kaká to Real Madrid, reported fee €65–68m (over €60m), six-year contract",
+  "where": "narration+visual",
+  "scene": "twist/real",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://honoluluadvertiser.com/article/2009/Jun/08/br/hawaii90608078.html",
+    "type": "AP, 8 Jun 2009",
+    "supports": "'reports said Madrid will pay Milan 65 million euros'; six-year contract"
+   },
+   {
+    "url": "https://fourfourtwo.com/news/its-official-kaka-joins-madrid-milan",
+    "type": "Reuters via FourFourTwo, 9 Jun 2009",
+    "supports": "'around 68 million Euro (about £58.6m)'"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+    "type": "Wikipedia",
+    "supports": "'On 8 June, Milan and Real Madrid confirmed'; '€67 million fee'"
+   }
+  ],
+  "note": "fee reported, not disclosed; shown as 'OVER €60M'"
+ },
+ {
+  "id": "c7",
+  "text": "Milan said the reasons for the sale were economic",
+  "where": "narration",
+  "scene": "real",
+  "label": "confirmed",
+  "quote": {
+   "who": "Adriano Galliani (Milan vice-president)",
+   "when": "Gazzetta dello Sport, 4 Jun 2009 (cited by Wikipedia)",
+   "text": "The reasons behind Kaká's departure would be economic."
+  },
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+    "type": "Wikipedia",
+    "supports": "Galliani quote"
+   },
+   {
+    "url": "https://honoluluadvertiser.com/article/2009/Jun/08/br/hawaii90608078.html",
+    "type": "AP, 8 Jun 2009",
+    "supports": "Berlusconi and Galliani 'said the club had made huge financial losses'"
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "text": "Kaká won the 2007 Ballon d'Or; Messi and Cristiano Ronaldo won every Ballon d'Or 2008–2017 (ten), Modrić 2018",
+  "where": "narration+visual",
+  "scene": "payoff",
+  "label": "confirmed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+    "type": "Wikipedia",
+    "supports": "'On 2 December 2007, Kaká became the eighth Milan player to win the Ballon d'Or'"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/kakas-ballon-dor-alicia-keys-and-fred-claus-last-time-messi-and-ronaldo-didnt-rule",
+    "type": "FourFourTwo, 4 Dec 2018",
+    "supports": "'Starting in 2008, great rivals Messi and Ronaldo had combined to account for the honour in 10 consecutive years'; 'the monopoly that began after Kaka's sole win'"
+   },
+   {
+    "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+    "type": "Topend Sports winners table",
+    "supports": "2007 Kaká; 2008–2017 Ronaldo/Messi; 2018 Modric"
+   }
+  ]
+ }
+]

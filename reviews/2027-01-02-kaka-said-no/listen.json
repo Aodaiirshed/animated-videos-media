@@ -1,0 +1,58 @@
+{
+ "channel": "secretfootfiles",
+ "duration_s": 39.47,
+ "words": 110,
+ "wpm": 167.2,
+ "wpm_range": [
+  155,
+  195
+ ],
+ "pace_ok": true,
+ "pace_hard": false,
+ "hard_fail": [],
+ "asr": {
+  "model": "small",
+  "wer": 0.082,
+  "changed": [
+   {
+    "script": "kaká",
+    "heard": "kaka"
+   },
+   {
+    "script": "kaká",
+    "heard": "kaka"
+   },
+   {
+    "script": "kaká",
+    "heard": "kaka"
+   },
+   {
+    "script": "sixty",
+    "heard": "60"
+   },
+   {
+    "script": "kaká's ballon d'or",
+    "heard": "kaka's balon d 'or"
+   },
+   {
+    "script": "ten",
+    "heard": "10"
+   }
+  ],
+  "names_checked": [
+   "Milan",
+   "City's",
+   "January",
+   "Milan's",
+   "Silvio",
+   "Berlusconi",
+   "Madrid",
+   "Ballon",
+   "Messi",
+   "Ronaldo"
+  ],
+  "names_not_heard": [],
+  "transcript": "Kaka  turned  down  a  hundred  million  pounds.  He  leaned  out  of  his  window  and  waved  his  Milan  shirt.  Manchester  City's  bid  was  dead.  The  fans  below  went  wild.  It  would  have  been  the  biggest  transfer  in  history.  Kaka  said  he  chose  with  his  heart.  It  was  absolutely  not  economical.  That  night  in  January  2009,  Milan's  owner,  Silvio  Berlusconi,  confirmed  it.  Kaka  is  staying.  Five  months  later,  Milan  sold  him  anyway.  Real  Madrid  paid  over  60  million  euros.  Milan  said  the  reasons  were  economic.  Kaka's  Balon  d 'Or  was  the  last  one  before  Messi  and  Ronaldo  won  the  next  10.  He  said  no  to  a  hundred  million  and  still  had  to  leave."
+ },
+ "verdict": "PASS"
+}
