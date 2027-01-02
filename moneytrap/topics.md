@@ -38,6 +38,7 @@ If it has no unused recommendation, take the next unused topic from the backlog 
 | 2026-12-30 | 31 | سدَّدَ سامي ثمنَ هاتفِه كاملًا… فلماذا ما زالَ يدفعُ خمسين؟ (exploratory: bundled phone contract keeps the handset price after 24 months, 50 vs SIM-only 20, 30 × 12 = 360; no GPT pitch left) | phone-contract | reviews/2026-12-30-mt-phone-contract |
 | 2026-12-31 | 32 | عرضانِ بلا فوائد… لكنّ أحدَهما سيكلّفُ سامي أكثر (exploratory: deferred interest «بلا فوائد إذا سدّدتَ كاملًا» vs true 0%, CFPB example 400, 25 × 12, 100 left → 100 vs 165; no GPT pitch left) | deferred-interest | reviews/2026-12-31-mt-deferred-interest |
 | 2027-01-01 | 33 | كنبةٌ واحدة، وطريقتانِ للدفع… إحداهما أغلى بكثير (exploratory: rent-to-own 22 a week × 104 = 2288 vs 800 cash, FCAC example; save 22 for 37 weeks → 814; no GPT pitch left) | rent-to-own | reviews/2027-01-01-mt-rent-to-own |
+| 2027-01-02 | 34 | البطاقةُ نفسُها، والأربعُمئةِ نفسُها… لكنَّ طريقةً واحدةً أغلى (exploratory: credit-card purchase vs cash advance at the ATM, CFPB example 400 → fee 20 + interest 10 = 30, ≈90 % a year; no GPT pitch left) | cash-advance | reviews/2027-01-02-mt-cash-advance |
 
 ## Backlog (from the production directive)
 2. لماذا الطابعة رخيصة والحبر غالٍ؟

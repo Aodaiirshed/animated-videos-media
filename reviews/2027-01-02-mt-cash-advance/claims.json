@@ -1,0 +1,145 @@
+[
+ {
+  "id": "c1",
+  "where": "label",
+  "scene": "hook",
+  "label": "confirmed",
+  "text": "قصة سامي مثال افتراضي بلا بنك مسمّى؛ الأرقام من مثال CFPB: سحب نقدي 400 من بطاقة ائتمان لشهر واحد = رسم 20 + فوائد 10 (30% سنويًا)، ويُذكر المصدر في مشهد evidence",
+  "sources": [
+   {
+    "type": "regulator (CFPB Data Spotlight, 16 Dec 2024)",
+    "url": "https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-credit-card-cash-advance-fees-spike-after-legalization-of-sports-gambling/",
+    "supports": "'$10 in interest on top of a $20 cash advance fee (equivalent to an annual interest rate of 90%)' for a $400 advance held one month at 30% APR"
+   },
+   {
+    "type": "law-firm regulatory summary (Orrick InfoBytes, 20 Dec 2024)",
+    "url": "https://infobytes.orrick.com/2024-12-20/cfpb-data-spotlight-targets-credit-card-cash-advance-fees-related-to-sports-betting/",
+    "supports": "inputs of the example: fees 'often the greater of $10 or 5 percent' (5% × 400 = 20) and 'a common APR of 30 percent' (400 × 30% ÷ 12 = 10)"
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "where": "narration",
+  "scene": "situation",
+  "label": "confirmed",
+  "text": "سحب النقود من الصرّاف ببطاقة الائتمان يُعدّ سلفة نقدية (cash advance) لا عملية شراء",
+  "sources": [
+   {
+    "type": "regulator (FCAC, modified 2025-10-15)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+    "supports": "cash advance includes 'taking out cash at an automatic teller machine (ATM)'"
+   },
+   {
+    "type": "regulator (CFPB credit card contract definitions)",
+    "url": "https://www.consumerfinance.gov/data-research/credit-card-data/know-you-owe-credit-cards/credit-card-contract-definitions/",
+    "supports": "cash advance: cash from an ATM or any other source; purchase of cash equivalents 'is a cash advance, not a purchase'"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "where": "narration",
+  "scene": "choice",
+  "label": "confirmed",
+  "text": "عند سداد كامل رصيد المشتريات في موعد الاستحقاق تُطبَّق فترة سماح فلا تُحتسب فوائد على المشتريات (صفر فوائد)",
+  "sources": [
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+    "supports": "federally regulated issuers 'must provide a minimum 21-day grace period'; purchase interest-free if paid in full by the due date"
+   },
+   {
+    "type": "provincial government (B.C., 2022-04-29)",
+    "url": "https://www2.gov.bc.ca/gov/content/family-social-supports/borrowing-money/conventional-loans-credit-cards/credit-cards",
+    "supports": "'If you pay off the amount of the purchase on your credit card, you are not charged any interest'"
+   },
+   {
+    "type": "regulator (CFPB definitions)",
+    "url": "https://www.consumerfinance.gov/data-research/credit-card-data/know-you-owe-credit-cards/credit-card-contract-definitions/",
+    "supports": "grace period applies 'as long as you continue to pay your full account balance every month by the due date'"
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "where": "narration",
+  "scene": "mechanism",
+  "label": "confirmed",
+  "text": "للسلفة النقدية رسم عند كل سحب، وفوائدها تبدأ من يوم السحب بلا فترة سماح، وبنسبة أعلى عادة من المشتريات",
+  "sources": [
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+    "supports": "'There is no interest-free grace period with cash advances. You'll pay interest from the date you get a cash advance'; 'You may also have to pay a fee each time you get a cash advance'; rate 'usually higher than for regular purchases'"
+   },
+   {
+    "type": "regulator (CFPB Data Spotlight)",
+    "url": "https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-credit-card-cash-advance-fees-spike-after-legalization-of-sports-gambling/",
+    "supports": "cash advances 'start accruing interest from day one', even for cardholders who pay purchases in full"
+   },
+   {
+    "type": "provincial government (B.C.)",
+    "url": "https://www2.gov.bc.ca/gov/content/family-social-supports/borrowing-money/conventional-loans-credit-cards/credit-cards",
+    "supports": "'Cash advances usually have no interest-free grace period and are charged a higher rate of interest than for purchases'"
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "where": "narration",
+  "scene": "proof",
+  "label": "confirmed",
+  "text": "30 على 400 في شهر = 7.5% شهريًا ≈ 90% سنويًا (حساب على المثال وحده)",
+  "sources": [
+   {
+    "type": "regulator (CFPB Data Spotlight)",
+    "url": "https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-credit-card-cash-advance-fees-spike-after-legalization-of-sports-gambling/",
+    "supports": "'(equivalent to an annual interest rate of 90%)'"
+   },
+   {
+    "type": "law-firm summary (Orrick)",
+    "url": "https://infobytes.orrick.com/2024-12-20/cfpb-data-spotlight-targets-credit-card-cash-advance-fees-related-to-sports-betting/",
+    "supports": "fee and APR inputs; arithmetic 30/400 × 12 = 0.90 checked in code"
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "where": "label",
+  "scene": "evidence",
+  "label": "confirmed",
+  "text": "الرسوم والنسب تختلف بين البنوك والبطاقات؛ راجع عقد بطاقتك (لا نسبة عامة تُقال)",
+  "sources": [
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+    "supports": "fee may be fixed, a percentage, or both; 'Some financial institutions set a minimum and a maximum'; check your agreement"
+   },
+   {
+    "type": "law-firm summary (Orrick)",
+    "url": "https://infobytes.orrick.com/2024-12-20/cfpb-data-spotlight-targets-credit-card-cash-advance-fees-related-to-sports-betting/",
+    "supports": "fees 'often' the greater of $10 or 5% — 'often', not always"
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "where": "label",
+  "scene": "payoff",
+  "label": "confirmed",
+  "text": "نصيحة عامة: ادفع بالبطاقة مباشرة بدل السحب النقدي إن أمكن، واقرأ رسم السحب في العقد — توعية عامة لا نصيحة مالية فردية",
+  "sources": [
+   {
+    "type": "regulator (FCAC)",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+    "supports": "cash advances cost more: fee each time + interest from the date of the advance; read the credit card agreement"
+   },
+   {
+    "type": "regulator (CFPB Data Spotlight)",
+    "url": "https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-credit-card-cash-advance-fees-spike-after-legalization-of-sports-gambling/",
+    "supports": "cash advance fees and APR apply even when purchases would incur no interest"
+   }
+  ]
+ }
+]
